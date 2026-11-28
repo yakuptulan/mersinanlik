@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-28T22:01:44.959Z",
+ "guncelleme": "2026-11-28T22:31:48.267Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 16,
@@ -218,7 +218,7 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -255,7 +255,7 @@
   },
   "mezitli": {
    "sicaklik": 16,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -291,7 +291,7 @@
   },
   "mut": {
    "sicaklik": 11,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-11-28T21:54:21.897Z",
+  "guncelleme": "2026-11-28T22:31:51.364Z",
   "liste": [
    {
     "ad": "Atlas Eczanesi",
@@ -675,11 +675,11 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-11-28T21:01:57.560Z",
+  "guncelleme": "2026-11-28T22:31:52.258Z",
   "liste": []
  },
  "piyasa": {
-  "guncelleme": "2026-11-28T22:02:09.302Z",
+  "guncelleme": "2026-11-28T22:31:54.399Z",
   "kalemler": {
    "gram": {
     "alis": 5963.87,
@@ -712,9 +712,9 @@
     "degisim": 2.18
    },
    "btc": {
-    "satis": 3010209,
-    "usd": 59322,
-    "degisim": -0.69
+    "satis": 3010496,
+    "usd": 59327,
+    "degisim": -0.64
    }
   },
   "altinlar": [
@@ -847,7 +847,7 @@
     "degisim": -0.03
    }
   ],
-  "kaynakSaati": "2026-11-29 01:02:01"
+  "kaynakSaati": "2026-11-29 01:31:01"
  },
  "akaryakit": {
   "guncelleme": "2026-11-28T21:54:37.292Z",
@@ -21380,7 +21380,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-11-28T22:02:20.204Z",
+  "guncelleme": "2026-11-28T22:32:05.324Z",
   "liste": [
    {
     "yol": "/haber/1964-silifke-spor-yarin-deplasmanda-ayos-osmaniyespor-ile-karsilasacak-o06530/",
@@ -21428,6 +21428,10 @@
    },
    {
     "yol": "/haber/tarsus-a-iklim-dostu-park-kazandirilacak-zagi5n/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/mersin-de-yilbasi-pazari-bu-yil-da-kurulacak-mi-1nuv8z7/",
     "sayi": 2
    },
    {
@@ -21479,20 +21483,16 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-de-yilbasi-pazari-bu-yil-da-kurulacak-mi-1nuv8z7/",
-    "sayi": 1
-   },
-   {
     "yol": "/spor/2-lig-beyaz/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-11-28T22:03:15.627Z",
+  "guncelleme": "2026-11-28T22:32:07.114Z",
   "deniz": {
    "sicaklik": 21.1,
-   "dalga": 0.28
+   "dalga": 0.3
   },
   "hava": {
    "aqi": 30,
@@ -21502,7 +21502,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-11-28T21:54:42.376Z",
+  "guncelleme": "2026-11-28T22:32:08.725Z",
   "giden": [
    {
     "no": [
@@ -22072,30 +22072,6 @@
   "gelen": [
    {
     "no": [
-     "PC2096"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-11-28T22:00:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "XQ1703"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Stuttgart",
-    "planlanan": "2026-11-28T22:05:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
      "XQ1611"
     ],
     "havayolu": "SunExpress",
@@ -22103,7 +22079,7 @@
     "planlanan": "2026-11-28T22:35:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "dis"
    },
    {
@@ -22115,7 +22091,7 @@
     "planlanan": "2026-11-28T23:25:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "dis"
    },
    {
@@ -22645,11 +22621,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2096"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-11-29T22:05:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-11-28T22:03:17.225Z",
+  "guncelleme": "2026-11-28T22:32:08.724Z",
   "liste": [
    {
     "id": 6386,
