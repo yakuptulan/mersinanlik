@@ -46,4 +46,17 @@ try {
     ig.n++; ig.begeni += m.like_count || 0; ig.yorum += m.comments_count || 0;
   }
   console.log('IG_GONDERILER', JSON.stringify(ig));
+  // Reels izlenmeleri
+  try {
+    const k = JSON.parse(fs.readFileSync('data/reels-kuyruk.json', 'utf8'));
+    for (const x of k) {
+      const id = x.durum?.instagram?.id; if (!id) continue;
+      const m = await graph(`/${id}/insights?metric=views,reach,likes,comments,shares,saved`);
+      const v = Object.fromEntries((m.data || []).map((z) => [z.name, z.values?.[0]?.value]));
+      console.log('REELS_IG', x.id, JSON.stringify(m.error ? { hata: m.error.message.slice(0, 80) } : v));
+      const f = x.durum?.facebook?.id;
+      if (f) { const q = await (await fetch(`https://graph.facebook.com/v23.0/${f}/video_insights?metric=blue_reels_play_count,post_impressions_unique&access_token=${s.access_token}`)).json();
+        console.log('REELS_FB', x.id, JSON.stringify(q.error ? { hata: q.error.message.slice(0, 80) } : Object.fromEntries((q.data || []).map((z) => [z.name, z.values?.[0]?.value])))); }
+    }
+  } catch (e) { console.log('REELS_HATA', e.message); }
 } catch (e) { console.log('SOSYAL_HATA', e.message); }
