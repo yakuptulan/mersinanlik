@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T20:01:52.648Z",
+ "guncelleme": "2026-11-29T20:21:58.706Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 14,
@@ -38,13 +38,13 @@
    ]
   },
   "anamur": {
-   "sicaklik": 14,
-   "durum": "Az bulutlu",
+   "sicaklik": 13,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
      "min": 13,
-     "max": 14,
+     "max": 13,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -290,13 +290,13 @@
    ]
   },
   "mut": {
-   "sicaklik": 12,
+   "sicaklik": 11,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-11-29",
      "min": 11,
-     "max": 12,
+     "max": 11,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-11-29T20:01:56.633Z",
+  "guncelleme": "2026-11-29T20:22:02.772Z",
   "liste": [
    {
     "ad": "Değer Eczanesi",
@@ -763,7 +763,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-11-29T20:01:57.566Z",
+  "guncelleme": "2026-11-29T20:22:03.921Z",
   "liste": [
    {
     "tur": "su",
@@ -784,7 +784,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-11-29T20:01:59.813Z",
+  "guncelleme": "2026-11-29T20:22:08.325Z",
   "kalemler": {
    "gram": {
     "alis": 5963.87,
@@ -817,9 +817,9 @@
     "degisim": 2.18
    },
    "btc": {
-    "satis": 3066526,
-    "usd": 60432,
-    "degisim": 1.88
+    "satis": 3057922,
+    "usd": 60262,
+    "degisim": 1.63
    }
   },
   "altinlar": [
@@ -952,10 +952,10 @@
     "degisim": -0.03
    }
   ],
-  "kaynakSaati": "2026-11-29 23:01:01"
+  "kaynakSaati": "2026-11-29 23:22:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-11-29T20:02:01.903Z",
+  "guncelleme": "2026-11-29T20:22:11.310Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 70.26,
@@ -21485,7 +21485,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-11-29T20:02:02.864Z",
+  "guncelleme": "2026-11-29T20:22:11.750Z",
   "liste": [
    {
     "yol": "/haber/yilin-ogretmeni-dilek-tokhay-24-kasim-da-mersin-i-temsil-etti-sc8mwv/",
@@ -21524,12 +21524,12 @@
     "sayi": 5
    },
    {
-    "yol": "/spor/takim/amed-sportif-faaliyetler/",
+    "yol": "/haber/yoruk-turkmenler-festivalde-bulusuyor-1ybcz5x/",
     "sayi": 3
    },
    {
-    "yol": "/haber/yoruk-turkmenler-festivalde-bulusuyor-1ybcz5x/",
-    "sayi": 3
+    "yol": "/spor/takim/amed-sportif-faaliyetler/",
+    "sayi": 2
    },
    {
     "yol": "/nobetci-eczane/",
@@ -21602,7 +21602,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-11-29T20:02:53.679Z",
+  "guncelleme": "2026-11-29T20:22:13.356Z",
   "deniz": {
    "sicaklik": 20.9,
    "dalga": 0.4
@@ -21615,20 +21615,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-11-29T20:02:55.356Z",
+  "guncelleme": "2026-11-29T20:22:15.338Z",
   "giden": [
-   {
-    "no": [
-     "PC1860"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-11-29T20:20:00.000Z",
-    "tahmini": "2026-11-29T20:50:00.000Z",
-    "kapi": "102",
-    "durum": "KONTUAR KAPALI",
-    "hat": "dis"
-   },
    {
     "no": [
      "PC2089"
@@ -21638,7 +21626,7 @@
     "planlanan": "2026-11-29T20:50:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -22144,21 +22132,33 @@
     "kapi": "102",
     "durum": "",
     "hat": "dis"
-   }
-  ],
-  "gelen": [
+   },
    {
     "no": [
-     "PC4112"
+     "VF3147"
     ],
-    "havayolu": "Pegasus",
+    "havayolu": "AJet",
     "yer": "Sabiha Gökçen",
-    "planlanan": "2026-11-29T20:05:00.000Z",
+    "planlanan": "2026-11-30T20:05:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "107",
     "durum": "",
     "hat": "ic"
    },
+   {
+    "no": [
+     "PC1860"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-11-30T20:20:00.000Z",
+    "tahmini": null,
+    "kapi": "104",
+    "durum": "",
+    "hat": "dis"
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "PC3014"
@@ -22702,7 +22702,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-11-29T20:02:55.355Z",
+  "guncelleme": "2026-11-29T20:22:15.337Z",
   "liste": [
    {
     "id": 6386,
