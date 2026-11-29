@@ -17,7 +17,7 @@ const mime = p.foto.endsWith('.png') ? 'png' : 'jpeg';
 const bas = tr(p.baslik);
 const boy = Math.min(250, Math.floor(960 / (bas.length * 0.43)));
 const etiketG = Math.round(tr(p.etiket).length * 15.5 + 60);
-const yBas = 408 + boy * 0.82;
+const yBas = 498 + boy * 0.82;
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
 <defs>
 <linearGradient id="ust" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050C16" stop-opacity="0.96"/><stop offset="0.28" stop-color="#071426" stop-opacity="0.85"/><stop offset="0.45" stop-color="#0A1E33" stop-opacity="0"/></linearGradient>
@@ -27,15 +27,15 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
 </defs>
 <image href="data:image/${mime};base64,${foto}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="xMidYMid slice"/>
 <rect width="${W}" height="${H}" fill="url(#ust)"/>
-<rect x="${CX - etiketG / 2}" y="330" width="${etiketG}" height="50" rx="25" fill="${AC}"/>
-<text x="${CX}" y="364" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="23" fill="#061020" letter-spacing="1.5">${kacis(tr(p.etiket))}</text>
+<rect x="${CX - etiketG / 2}" y="420" width="${etiketG}" height="50" rx="25" fill="${AC}"/>
+<text x="${CX}" y="454" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="23" fill="#061020" letter-spacing="1.5">${kacis(tr(p.etiket))}</text>
 <g filter="url(#isil)"><text x="${CX}" y="${yBas}" text-anchor="middle" font-family="League Gothic" font-size="${boy}" fill="#F2F6FA" filter="url(#gol)">${kacis(bas)}</text></g>
 <g filter="url(#gol)">
 <text x="${CX}" y="${yBas + 82}" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="44" fill="#FFFFFF">${vurgulu(p.alt1)}</text>
 ${p.alt2 ? `<text x="${CX}" y="${yBas + 140}" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="44" fill="#FFFFFF">${vurgulu(p.alt2)}</text>` : ''}
 </g>
 <rect y="${H - 520}" width="${W}" height="520" fill="url(#alt)"/>
-<image href="data:image/png;base64,${logo}" x="${CX - 120}" y="1510" width="240" height="160"/>
+<image href="data:image/png;base64,${logo}" x="${CX - 120}" y="1370" width="240" height="160"/>
 </svg>`;
 const png = new Resvg(svg, { font: { fontFiles: ['assets/fonts/Poppins-Bold.ttf', 'assets/fonts/Poppins-Medium.ttf', 'assets/fonts/LeagueGothic.ttf'], loadSystemFonts: false, defaultFontFamily: 'Poppins' }, fitTo: { mode: 'width', value: W } }).render().asPng();
 const sharp = (await import('sharp').catch(() => null))?.default;
