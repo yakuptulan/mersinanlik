@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-11-29T07:01:50.528Z",
+ "guncelleme": "2026-11-29T07:22:23.278Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 17,
+   "sicaklik": 18,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -38,7 +38,7 @@
    ]
   },
   "anamur": {
-   "sicaklik": 16,
+   "sicaklik": 19,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -49,13 +49,13 @@
     },
     {
      "tarih": "2026-11-30",
-     "min": 12,
-     "max": 19,
-     "durum": "Hafif yağmurlu"
+     "min": 11,
+     "max": 20,
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-01",
-     "min": 12,
+     "min": 11,
      "max": 19,
      "durum": "Parçalı bulutlu"
     },
@@ -63,7 +63,7 @@
      "tarih": "2026-12-02",
      "min": 11,
      "max": 13,
-     "durum": "Kuvvetli yağmur"
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-03",
@@ -110,7 +110,7 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 14,
+   "sicaklik": 19,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -121,9 +121,9 @@
     },
     {
      "tarih": "2026-11-30",
-     "min": 10,
+     "min": 9,
      "max": 20,
-     "durum": "Hafif yağmurlu"
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-01",
@@ -134,8 +134,8 @@
     {
      "tarih": "2026-12-02",
      "min": 10,
-     "max": 13,
-     "durum": "Kuvvetli yağmur"
+     "max": 12,
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-03",
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-11-29T07:01:54.642Z",
+  "guncelleme": "2026-11-29T07:22:27.839Z",
   "liste": [
    {
     "ad": "Değer Eczanesi",
@@ -774,7 +774,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-11-29T07:01:55.751Z",
+  "guncelleme": "2026-11-29T07:22:29.250Z",
   "liste": [
    {
     "tur": "su",
@@ -788,6 +788,22 @@
       "ad": "Tarsus",
       "mahalleler": [
        "Yeni"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Bozyazı İlçesi Akcami Mahallesi'nde hat yenileme çalışmasından kaynaklı arıza nedeniyle saat 19:00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-11-29T07:10:00.000Z",
+    "bitis": "2026-11-29T16:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "bozyazi",
+      "ad": "Bozyazı",
+      "mahalleler": [
+       "Akcami"
       ]
      }
     ]
@@ -998,7 +1014,7 @@
   "kaynakSaati": "2026-11-29 10:01:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-11-29T07:02:02.339Z",
+  "guncelleme": "2026-11-29T07:22:44.701Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 70.26,
@@ -21528,7 +21544,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-11-29T07:02:03.107Z",
+  "guncelleme": "2026-11-29T07:22:44.977Z",
   "liste": [
    {
     "yol": "/haber/buyuksehir-arac-filosunu-33-yeni-arac-ve-is-makinesiyle-guclendirdi-s1g4fj/",
@@ -21567,15 +21583,7 @@
     "sayi": 3
    },
    {
-    "yol": "/uretilen/11unt0c.webp",
-    "sayi": 2
-   },
-   {
     "yol": "/haber/tarsus-a-iklim-dostu-park-kazandirilacak-zagi5n/",
-    "sayi": 2
-   },
-   {
-    "yol": "/",
     "sayi": 2
    },
    {
@@ -21583,8 +21591,16 @@
     "sayi": 2
    },
    {
+    "yol": "/uretilen/11unt0c.webp",
+    "sayi": 2
+   },
+   {
     "yol": "/haber/babasinin-izinden-giden-elif-dursun-13-yasinda-siyah-kusak-oldu-1sy41fw/",
     "sayi": 2
+   },
+   {
+    "yol": "/is-ilanlari/tarsus/",
+    "sayi": 1
    },
    {
     "yol": "/spor/2-lig-kirmizi/",
@@ -21595,7 +21611,11 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/tarsus/",
+    "yol": "/burclar/",
+    "sayi": 1
+   },
+   {
+    "yol": "/arsiv/2026-11/",
     "sayi": 1
    },
    {
@@ -21607,7 +21627,7 @@
     "sayi": 1
    },
    {
-    "yol": "/burclar/",
+    "yol": "/",
     "sayi": 1
    },
    {
@@ -21615,7 +21635,7 @@
     "sayi": 1
    },
    {
-    "yol": "/arsiv/2026-11/",
+    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
     "sayi": 1
    },
    {
@@ -21637,7 +21657,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-11-29T07:03:06.419Z",
+  "guncelleme": "2026-11-29T07:22:47.279Z",
   "deniz": {
    "sicaklik": 21,
    "dalga": 0.44
@@ -21650,68 +21670,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-11-29T05:31:50.653Z",
+  "guncelleme": "2026-11-29T07:22:49.943Z",
   "giden": [
-   {
-    "no": [
-     "XQ9007"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
-    "planlanan": "2026-11-29T05:50:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3011"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-11-29T06:05:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF3143"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-11-29T06:15:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "KAPIYA GİDİNİZ",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2453"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-11-29T06:25:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3620"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Milas Bodrum",
-    "planlanan": "2026-11-29T06:45:00.000Z",
-    "tahmini": null,
-    "kapi": "104",
-    "durum": "KONTUAR AÇIK",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2083"
@@ -21721,7 +21681,7 @@
     "planlanan": "2026-11-29T07:35:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -21745,7 +21705,7 @@
     "planlanan": "2026-11-29T08:45:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21757,7 +21717,7 @@
     "planlanan": "2026-11-29T09:00:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -22239,57 +22199,81 @@
     "kapi": "106",
     "durum": "",
     "hat": "ic"
-   }
-  ],
-  "gelen": [
+   },
    {
     "no": [
-     "TK2452"
+     "XQ9007"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2026-11-30T05:50:00.000Z",
+    "tahmini": null,
+    "kapi": "104",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3011"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-11-30T06:10:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2453"
     ],
     "havayolu": "THY",
     "yer": "İstanbul",
-    "planlanan": "2026-11-29T05:40:00.000Z",
+    "planlanan": "2026-11-30T06:25:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "108",
     "durum": "",
     "hat": "ic"
    },
    {
     "no": [
-     "XQ7630"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Antalya",
-    "planlanan": "2026-11-29T05:50:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3707"
+     "PC3640"
     ],
     "havayolu": "Pegasus",
-    "yer": "Trabzon",
-    "planlanan": "2026-11-29T06:10:00.000Z",
+    "yer": "Van",
+    "planlanan": "2026-11-30T06:35:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "105",
     "durum": "",
     "hat": "ic"
    },
    {
     "no": [
-     "PC2082"
+     "PC3620"
     ],
     "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-11-29T07:00:00.000Z",
+    "yer": "Milas Bodrum",
+    "planlanan": "2026-11-30T06:45:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "109",
     "durum": "",
     "hat": "ic"
    },
+   {
+    "no": [
+     "VF4087"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2026-11-30T06:50:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "PC1851"
@@ -22805,11 +22789,83 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3010"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-11-30T05:35:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2452"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-11-30T05:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3600"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Antalya",
+    "planlanan": "2026-11-30T06:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3707"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Trabzon",
+    "planlanan": "2026-11-30T06:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF4086"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2026-11-30T06:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2082"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-11-30T06:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-11-29T07:03:08.291Z",
+  "guncelleme": "2026-11-29T07:22:49.942Z",
   "liste": [
    {
     "id": 6386,
