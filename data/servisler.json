@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T06:02:06.838Z",
+ "guncelleme": "2026-11-29T06:31:47.128Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 17,
@@ -110,8 +110,8 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 12,
-   "durum": "Bulutlu",
+   "sicaklik": 14,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -290,7 +290,7 @@
    ]
   },
   "mut": {
-   "sicaklik": 11,
+   "sicaklik": 12,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -326,8 +326,8 @@
    ]
   },
   "silifke": {
-   "sicaklik": 15,
-   "durum": "Bulutlu",
+   "sicaklik": 17,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-11-29T06:02:10.957Z",
+  "guncelleme": "2026-11-29T06:31:50.983Z",
   "liste": [
    {
     "ad": "Değer Eczanesi",
@@ -774,8 +774,24 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-11-29T06:02:12.017Z",
+  "guncelleme": "2026-11-29T06:31:52.144Z",
   "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "❌Tarsus ilçesi Yeni Mahalle ana isale hattında meydana gelen arıza nedeniyle su kesintisi yaşanmaktadır. Suyun tahmini olarak saat 12:00'de verilmesi planlanmaktadır.",
+    "baslangic": "2026-11-29T06:16:00.000Z",
+    "bitis": "2026-11-29T09:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Yeni"
+      ]
+     }
+    ]
+   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -795,7 +811,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-11-29T06:02:15.502Z",
+  "guncelleme": "2026-11-29T06:31:56.461Z",
   "kalemler": {
    "gram": {
     "alis": 5963.87,
@@ -828,9 +844,9 @@
     "degisim": 2.18
    },
    "btc": {
-    "satis": 3020988,
-    "usd": 59534,
-    "degisim": -0.3
+    "satis": 3018283,
+    "usd": 59481,
+    "degisim": -0.52
    }
   },
   "altinlar": [
@@ -963,10 +979,10 @@
     "degisim": -0.03
    }
   ],
-  "kaynakSaati": "2026-11-29 09:02:01"
+  "kaynakSaati": "2026-11-29 09:31:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-11-29T06:02:18.116Z",
+  "guncelleme": "2026-11-29T06:31:59.171Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 70.26,
@@ -1787,7 +1803,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-11-29T03:32:12.685Z",
+  "guncelleme": "2026-11-29T06:32:02.445Z",
   "liste": [
    {
     "id": "1ge5f2x",
@@ -21496,7 +21512,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-11-29T06:02:18.536Z",
+  "guncelleme": "2026-11-29T06:31:59.562Z",
   "liste": [
    {
     "yol": "/haber/tarsus-belediyesinden-kis-aylarinda-sicak-corba-ikrami-1f51oax/",
@@ -21511,10 +21527,6 @@
     "sayi": 8
    },
    {
-    "yol": "/haber/mersin-buyuksehir-gencleri-is-dunyasinin-deneyimiyle-bulusturdu-1b219wx/",
-    "sayi": 6
-   },
-   {
     "yol": "/haber/mersin-de-kestane-tezgahlara-indi-kilogram-fiyati-400-lirayi-buldu-jyni3f/",
     "sayi": 6
    },
@@ -21523,11 +21535,15 @@
     "sayi": 6
    },
    {
+    "yol": "/haber/mersin-buyuksehir-gencleri-is-dunyasinin-deneyimiyle-bulusturdu-1b219wx/",
+    "sayi": 6
+   },
+   {
     "yol": "/haber/yoruk-turkmenler-festivalde-bulusuyor-1ybcz5x/",
     "sayi": 4
    },
    {
-    "yol": "/spor/takim/amed-sportif-faaliyetler/",
+    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
     "sayi": 3
    },
    {
@@ -21535,7 +21551,7 @@
     "sayi": 3
    },
    {
-    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
+    "yol": "/spor/takim/amed-sportif-faaliyetler/",
     "sayi": 3
    },
    {
@@ -21555,15 +21571,19 @@
     "sayi": 2
    },
    {
-    "yol": "/burclar/",
-    "sayi": 1
-   },
-   {
     "yol": "/arsiv/2026-11/",
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/meslek/forklift-operatoru/",
+    "yol": "/burclar/",
+    "sayi": 1
+   },
+   {
+    "yol": "/hava-durumu/bozyazi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/yeni-mersin-idman-yurdu-100-kadin-taraftari-tribunde-misafir-edecek-13qosn3/",
     "sayi": 1
    },
    {
@@ -21575,7 +21595,7 @@
     "sayi": 1
    },
    {
-    "yol": "/hava-durumu/bozyazi/",
+    "yol": "/is-ilanlari/",
     "sayi": 1
    },
    {
@@ -21595,14 +21615,6 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/yeni-mersin-idman-yurdu-100-kadin-taraftari-tribunde-misafir-edecek-13qosn3/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/",
-    "sayi": 1
-   },
-   {
     "yol": "/hakkimizda/",
     "sayi": 1
    },
@@ -21613,10 +21625,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-11-29T06:03:21.585Z",
+  "guncelleme": "2026-11-29T06:32:02.446Z",
   "deniz": {
    "sicaklik": 21,
-   "dalga": 0.42
+   "dalga": 0.44
   },
   "hava": {
    "aqi": 34,
@@ -22785,7 +22797,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-11-29T06:03:23.577Z",
+  "guncelleme": "2026-11-29T06:32:04.588Z",
   "liste": [
    {
     "id": 6386,
