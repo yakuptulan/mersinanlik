@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-11-29T08:32:33.579Z",
+ "guncelleme": "2026-11-29T09:02:45.320Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 19,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -75,7 +75,7 @@
   },
   "aydincik": {
    "sicaklik": 20,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -183,7 +183,7 @@
   },
   "erdemli": {
    "sicaklik": 19,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -290,8 +290,8 @@
    ]
   },
   "mut": {
-   "sicaklik": 16,
-   "durum": "Az bulutlu",
+   "sicaklik": 18,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -399,7 +399,7 @@
   },
   "toroslar": {
    "sicaklik": 19,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-11-29T08:32:37.555Z",
+  "guncelleme": "2026-11-29T09:02:49.274Z",
   "liste": [
    {
     "ad": "Değer Eczanesi",
@@ -774,24 +774,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-11-29T08:32:38.671Z",
+  "guncelleme": "2026-11-29T09:02:50.388Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "❌Tarsus ilçesi Yeni Mahalle ana isale hattında meydana gelen arıza nedeniyle su kesintisi yaşanmaktadır. Suyun tahmini olarak saat 12:00'de verilmesi planlanmaktadır.",
-    "baslangic": "2026-11-29T06:16:00.000Z",
-    "bitis": "2026-11-29T09:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "tarsus",
-      "ad": "Tarsus",
-      "mahalleler": [
-       "Yeni"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -844,6 +828,62 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Çamlıyayla ilçesi sebil mahallesi 202 sokak 209 sokak 207 sokak karahasan çayırlığı sokak şebeke hattında meydana gelen arızadan dolayı sular kesik durumdadır. Sular tahmini olarak saat 18:00 da verilmesi planlanmaktadır.",
+    "baslangic": "2026-11-29T09:00:00.000Z",
+    "bitis": "2026-11-29T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "toroslar",
+      "ad": "Toroslar",
+      "mahalleler": [
+       "Sadiye"
+      ]
+     },
+     {
+      "ilce": "camliyayla",
+      "ad": "Çamlıyayla",
+      "mahalleler": [
+       "Sebil"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "❌ Yenişehir ilçesi Kuzeykent Mahallesi 3158. Sokak'ta bulunan 110'luk PVC hatta meydana gelen arıza nedeniyle saat 13:30'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-11-29T08:45:00.000Z",
+    "bitis": "2026-11-29T10:30:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "yenisehir",
+      "ad": "Yenişehir",
+      "mahalleler": [
+       "Kuzeykent"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Silifke ilçesi Gazi ve Göksu mahallelerinde ana şebeke arızasından kaynaklı olarak sular saat 16:00 'a kadar kesinti durumunda olacaktır.",
+    "baslangic": "2026-11-29T09:00:00.000Z",
+    "bitis": "2026-11-29T13:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "silifke",
+      "ad": "Silifke",
+      "mahalleler": [
+       "Gazi",
+       "Göksu"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "Silifke ilçesi Atayurt mahallesi (Bakanlıklar caddesi ve Karadedeli mevki hariç) ana şebeke arızasından kaynaklı olarak saat 14:00' a kadar su kesintisi yaşanacaktır.",
     "baslangic": "2026-11-29T07:50:00.000Z",
     "bitis": "2026-11-29T11:00:00.000Z",
@@ -860,7 +900,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-11-29T08:32:41.140Z",
+  "guncelleme": "2026-11-29T09:02:54.122Z",
   "kalemler": {
    "gram": {
     "alis": 5963.87,
@@ -893,9 +933,9 @@
     "degisim": 2.18
    },
    "btc": {
-    "satis": 2983823,
-    "usd": 58802,
-    "degisim": -1.28
+    "satis": 2978979,
+    "usd": 58706,
+    "degisim": -1.41
    }
   },
   "altinlar": [
@@ -1028,10 +1068,10 @@
     "degisim": -0.03
    }
   ],
-  "kaynakSaati": "2026-11-29 11:32:01"
+  "kaynakSaati": "2026-11-29 12:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-11-29T08:32:43.555Z",
+  "guncelleme": "2026-11-29T09:02:56.629Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 70.26,
@@ -1956,7 +1996,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-11-29T08:02:34.227Z",
+  "guncelleme": "2026-11-29T09:02:58.545Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -4908,7 +4948,7 @@
       ]
      },
      "31": {
-      "alindi": "2026-11-28T08:03:02.644Z",
+      "alindi": "2026-11-29T09:03:09.682Z",
       "maclar": [
        {
         "ev": "Arca Çorum FK",
@@ -4976,7 +5016,7 @@
       ]
      },
      "32": {
-      "alindi": "2026-11-28T08:03:03.952Z",
+      "alindi": "2026-11-29T09:03:10.972Z",
       "maclar": [
        {
         "ev": "Beşiktaş",
@@ -7953,7 +7993,7 @@
       ]
      },
      "34": {
-      "alindi": "2026-11-28T08:03:10.523Z",
+      "alindi": "2026-11-29T09:03:17.468Z",
       "maclar": [
        {
         "ev": "Ekenler Beton Sivasspor",
@@ -8028,7 +8068,7 @@
       ]
      },
      "35": {
-      "alindi": "2026-11-28T08:03:11.955Z",
+      "alindi": "2026-11-29T09:03:18.760Z",
       "maclar": [
        {
         "ev": "Metro Holding Kayserispor",
@@ -10760,7 +10800,7 @@
       ]
      },
      "32": {
-      "alindi": "2026-11-28T08:03:18.566Z",
+      "alindi": "2026-11-29T09:03:25.293Z",
       "maclar": [
        {
         "ev": "Efor Çay Erbaaspor",
@@ -10828,7 +10868,7 @@
       ]
      },
      "33": {
-      "alindi": "2026-11-28T08:03:19.882Z",
+      "alindi": "2026-11-29T09:03:26.590Z",
       "maclar": [
        {
         "ev": "Muş Spor",
@@ -13160,7 +13200,7 @@
       ]
      },
      "32": {
-      "alindi": "2026-11-28T08:03:26.475Z",
+      "alindi": "2026-11-29T09:03:33.118Z",
       "maclar": [
        {
         "ev": "Akedaş Kahramanmaraş İstiklal Spor",
@@ -15660,7 +15700,7 @@
       ]
      },
      "32": {
-      "alindi": "2026-11-28T08:03:33.234Z",
+      "alindi": "2026-11-29T09:03:39.685Z",
       "maclar": [
        {
         "ev": "Kartal Bulvar Kartalimen Spor",
@@ -15728,7 +15768,7 @@
       ]
      },
      "33": {
-      "alindi": "2026-11-28T08:03:34.556Z",
+      "alindi": "2026-11-29T09:03:40.987Z",
       "maclar": [
        {
         "ev": "Düzce Cam Düzcespor",
@@ -18310,7 +18350,7 @@
       ]
      },
      "32": {
-      "alindi": "2026-11-28T08:03:41.200Z",
+      "alindi": "2026-11-29T09:03:48.311Z",
       "maclar": [
        {
         "ev": "Eskişehirspor",
@@ -18378,7 +18418,7 @@
       ]
      },
      "33": {
-      "alindi": "2026-11-28T08:03:42.522Z",
+      "alindi": "2026-11-29T09:03:49.613Z",
       "maclar": [
        {
         "ev": "Alanya 1221",
@@ -20960,7 +21000,7 @@
       ]
      },
      "32": {
-      "alindi": "2026-11-28T08:03:49.154Z",
+      "alindi": "2026-11-29T09:03:56.171Z",
       "maclar": [
        {
         "ev": "Ağrı 1970 Spor",
@@ -21028,7 +21068,7 @@
       ]
      },
      "33": {
-      "alindi": "2026-11-28T08:03:50.476Z",
+      "alindi": "2026-11-29T09:03:57.472Z",
       "maclar": [
        {
         "ev": "Bitlis 1916",
@@ -21298,7 +21338,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-11-29T08:03:31.785Z",
+    "guncelleme": "2026-11-29T09:03:58.773Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21380,12 +21420,12 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-11-29T08:03:32.995Z",
+    "guncelleme": "2026-11-29T09:04:00.050Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
       "kulup": "Bursaspor",
-      "gol": 18
+      "gol": 19
      },
      {
       "ad": "DANİEL MORENO MOSQUERA",
@@ -21462,7 +21502,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-11-29T08:03:34.213Z",
+    "guncelleme": "2026-11-29T09:04:01.342Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21561,7 +21601,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-11-29T08:32:43.978Z",
+  "guncelleme": "2026-11-29T09:02:57.006Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-belediyenin-arac-filosu-yeni-yatirimlarla-gucleniyor-1leyijt/",
@@ -21674,45 +21714,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-11-29T08:32:45.885Z",
+  "guncelleme": "2026-11-29T09:04:02.543Z",
   "deniz": {
-   "sicaklik": 21,
-   "dalga": 0.46
+   "sicaklik": 21.1,
+   "dalga": 0.48
   },
   "hava": {
-   "aqi": 35,
-   "pm25": 12.6,
-   "pm10": 21.8,
+   "aqi": 34,
+   "pm25": 12.1,
+   "pm10": 21,
    "uvMax": 1.25
   }
  },
  "ucus": {
-  "guncelleme": "2026-11-29T08:32:48.007Z",
+  "guncelleme": "2026-11-29T09:04:14.251Z",
   "giden": [
-   {
-    "no": [
-     "TK2455"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-11-29T08:45:00.000Z",
-    "tahmini": "2026-11-29T09:20:00.000Z",
-    "kapi": "105",
-    "durum": "GECİKME",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF1051"
-    ],
-    "havayolu": "AJet",
-    "yer": "Ercan",
-    "planlanan": "2026-11-29T09:00:00.000Z",
-    "tahmini": null,
-    "kapi": "103",
-    "durum": "SON ÇAĞRI",
-    "hat": "dis"
-   },
    {
     "no": [
      "PC2085"
@@ -21722,7 +21738,7 @@
     "planlanan": "2026-11-29T09:40:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21732,9 +21748,9 @@
     "havayolu": "THY",
     "yer": "İstanbul",
     "planlanan": "2026-11-29T10:30:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-11-29T10:40:00.000Z",
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21746,7 +21762,7 @@
     "planlanan": "2026-11-29T10:35:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -22288,6 +22304,18 @@
     "kapi": "102",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2455"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-11-30T08:45:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
@@ -22298,7 +22326,7 @@
     "havayolu": "THY",
     "yer": "İstanbul",
     "planlanan": "2026-11-29T09:45:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-11-29T09:55:00.000Z",
     "kapi": "",
     "durum": "",
     "hat": "ic"
