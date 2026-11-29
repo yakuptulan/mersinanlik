@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-11-29T05:31:37.167Z",
+ "guncelleme": "2026-11-29T06:02:06.838Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 16,
+   "sicaklik": 17,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -38,8 +38,8 @@
    ]
   },
   "anamur": {
-   "sicaklik": 14,
-   "durum": "Bulutlu",
+   "sicaklik": 16,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -74,7 +74,7 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 16,
+   "sicaklik": 17,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -146,7 +146,7 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 7,
+   "sicaklik": 8,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -182,7 +182,7 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 16,
+   "sicaklik": 17,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -218,7 +218,7 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -254,7 +254,7 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 16,
+   "sicaklik": 17,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -362,7 +362,7 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 16,
+   "sicaklik": 17,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 16,
+   "sicaklik": 17,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -434,7 +434,7 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 16,
+   "sicaklik": 17,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-11-29T05:31:39.771Z",
+  "guncelleme": "2026-11-29T06:02:10.957Z",
   "liste": [
    {
     "ad": "Değer Eczanesi",
@@ -774,11 +774,28 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-11-29T05:31:40.709Z",
-  "liste": []
+  "guncelleme": "2026-11-29T06:02:12.017Z",
+  "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Mezitli ilçesi Çevlik Mahallesi'nde meydana gelen şebeke arızası nedeniyle mahallenin bir kısmında su kesintisi yaşanmaktadır. Suyun tahmini olarak saat 12:30'da verilmesi planlanmaktadır.",
+    "baslangic": "2026-11-29T05:41:00.000Z",
+    "bitis": "2026-11-29T09:30:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mezitli",
+      "ad": "Mezitli",
+      "mahalleler": [
+       "Çevlik"
+      ]
+     }
+    ]
+   }
+  ]
  },
  "piyasa": {
-  "guncelleme": "2026-11-29T05:31:44.614Z",
+  "guncelleme": "2026-11-29T06:02:15.502Z",
   "kalemler": {
    "gram": {
     "alis": 5963.87,
@@ -811,9 +828,9 @@
     "degisim": 2.18
    },
    "btc": {
-    "satis": 3014255,
-    "usd": 59401,
-    "degisim": -0.57
+    "satis": 3020988,
+    "usd": 59534,
+    "degisim": -0.3
    }
   },
   "altinlar": [
@@ -946,10 +963,10 @@
     "degisim": -0.03
    }
   ],
-  "kaynakSaati": "2026-11-29 08:31:01"
+  "kaynakSaati": "2026-11-29 09:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-11-29T05:31:47.255Z",
+  "guncelleme": "2026-11-29T06:02:18.116Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 70.26,
@@ -1874,7 +1891,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-11-29T05:02:12.273Z",
+  "guncelleme": "2026-11-29T06:02:19.750Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -4418,7 +4435,7 @@
       ]
      },
      "25": {
-      "alindi": "2026-11-28T05:02:07.619Z",
+      "alindi": "2026-11-29T06:02:30.046Z",
       "maclar": [
        {
         "ev": "Beşiktaş",
@@ -4486,7 +4503,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-11-28T05:02:08.873Z",
+      "alindi": "2026-11-29T06:02:31.274Z",
       "maclar": [
        {
         "ev": "Kocaelispor",
@@ -7421,7 +7438,7 @@
       ]
      },
      "28": {
-      "alindi": "2026-11-28T05:02:15.225Z",
+      "alindi": "2026-11-29T06:02:37.455Z",
       "maclar": [
        {
         "ev": "Batman Petrol Spor",
@@ -7496,7 +7513,7 @@
       ]
      },
      "29": {
-      "alindi": "2026-11-28T05:02:16.478Z",
+      "alindi": "2026-11-29T06:02:38.684Z",
       "maclar": [
        {
         "ev": "Artı Değer Van Spor",
@@ -10270,7 +10287,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-11-28T05:02:22.793Z",
+      "alindi": "2026-11-29T06:02:44.899Z",
       "maclar": [
        {
         "ev": "Çorlu Spor 1947",
@@ -10338,7 +10355,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-11-28T05:02:24.049Z",
+      "alindi": "2026-11-29T06:02:46.134Z",
       "maclar": [
        {
         "ev": "Kızılkaya Tarım Şanlıurfaspor",
@@ -12712,7 +12729,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-11-28T05:02:30.349Z",
+      "alindi": "2026-11-29T06:02:52.326Z",
       "maclar": [
        {
         "ev": "52 Orduspor FK",
@@ -12773,7 +12790,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-11-28T05:02:31.604Z",
+      "alindi": "2026-11-29T06:02:53.557Z",
       "maclar": [
        {
         "ev": "Akedaş Kahramanmaraş İstiklal Spor",
@@ -15170,7 +15187,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-11-28T05:02:37.933Z",
+      "alindi": "2026-11-29T06:02:59.988Z",
       "maclar": [
        {
         "ev": "Kartal Bulvar Kartalimen Spor",
@@ -15238,7 +15255,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-11-28T05:02:39.194Z",
+      "alindi": "2026-11-29T06:03:01.222Z",
       "maclar": [
        {
         "ev": "Düzce Cam Düzcespor",
@@ -17820,7 +17837,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-11-28T05:02:45.517Z",
+      "alindi": "2026-11-29T06:03:07.443Z",
       "maclar": [
        {
         "ev": "Eskişehirspor",
@@ -17888,7 +17905,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-11-28T05:02:46.776Z",
+      "alindi": "2026-11-29T06:03:08.679Z",
       "maclar": [
        {
         "ev": "Kepez Spor",
@@ -20470,7 +20487,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-11-28T05:02:53.102Z",
+      "alindi": "2026-11-29T06:03:15.297Z",
       "maclar": [
        {
         "ev": "Yeni Mersin İdmanyurdu",
@@ -20538,7 +20555,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-11-28T05:02:54.360Z",
+      "alindi": "2026-11-29T06:03:16.686Z",
       "maclar": [
        {
         "ev": "Yeni Malatyaspor",
@@ -21216,7 +21233,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-11-29T05:03:10.351Z",
+    "guncelleme": "2026-11-29T06:03:17.925Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21298,7 +21315,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-11-29T05:03:11.563Z",
+    "guncelleme": "2026-11-29T06:03:19.149Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21380,7 +21397,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-11-29T05:03:12.783Z",
+    "guncelleme": "2026-11-29T06:03:20.384Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21479,7 +21496,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-11-29T05:31:47.636Z",
+  "guncelleme": "2026-11-29T06:02:18.536Z",
   "liste": [
    {
     "yol": "/haber/tarsus-belediyesinden-kis-aylarinda-sicak-corba-ikrami-1f51oax/",
@@ -21498,11 +21515,11 @@
     "sayi": 6
    },
    {
-    "yol": "/haber/aydincik-ta-su-kesintisi-28-kasim-buyuk-ada-cumhuriyet-ve-4-mahalle-da-sebe31/",
+    "yol": "/haber/mersin-de-kestane-tezgahlara-indi-kilogram-fiyati-400-lirayi-buldu-jyni3f/",
     "sayi": 6
    },
    {
-    "yol": "/haber/mersin-de-kestane-tezgahlara-indi-kilogram-fiyati-400-lirayi-buldu-jyni3f/",
+    "yol": "/haber/aydincik-ta-su-kesintisi-28-kasim-buyuk-ada-cumhuriyet-ve-4-mahalle-da-sebe31/",
     "sayi": 6
    },
    {
@@ -21510,7 +21527,7 @@
     "sayi": 4
    },
    {
-    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
+    "yol": "/spor/takim/amed-sportif-faaliyetler/",
     "sayi": 3
    },
    {
@@ -21518,7 +21535,7 @@
     "sayi": 3
    },
    {
-    "yol": "/spor/takim/amed-sportif-faaliyetler/",
+    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
     "sayi": 3
    },
    {
@@ -21534,19 +21551,11 @@
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/",
-    "sayi": 1
+    "yol": "/uretilen/11unt0c.webp",
+    "sayi": 2
    },
    {
-    "yol": "/haber/yeni-mersin-idman-yurdu-100-kadin-taraftari-tribunde-misafir-edecek-13qosn3/",
-    "sayi": 1
-   },
-   {
-    "yol": "/hava-durumu/bozyazi/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/meslek/forklift-operatoru/",
+    "yol": "/burclar/",
     "sayi": 1
    },
    {
@@ -21554,15 +21563,7 @@
     "sayi": 1
    },
    {
-    "yol": "/burclar/",
-    "sayi": 1
-   },
-   {
-    "yol": "/hakkimizda/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/tarsus/",
+    "yol": "/is-ilanlari/meslek/forklift-operatoru/",
     "sayi": 1
    },
    {
@@ -21574,7 +21575,7 @@
     "sayi": 1
    },
    {
-    "yol": "/uretilen/11unt0c.webp",
+    "yol": "/hava-durumu/bozyazi/",
     "sayi": 1
    },
    {
@@ -21582,25 +21583,45 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-de-sanayinin-kasli-ustasi-100-kiloluk-motorlari-tek-basina-kald-x22had/",
+    "yol": "/haber/akkuyu-da-cevre-duzenleme-ve-temizlik-ilani-paylasildi-njhnu/",
     "sayi": 1
    },
    {
     "yol": "/spor/2-lig-beyaz/",
     "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-sanayinin-kasli-ustasi-100-kiloluk-motorlari-tek-basina-kald-x22had/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/yeni-mersin-idman-yurdu-100-kadin-taraftari-tribunde-misafir-edecek-13qosn3/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/",
+    "sayi": 1
+   },
+   {
+    "yol": "/hakkimizda/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/tarsus/",
+    "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-11-29T05:31:49.028Z",
+  "guncelleme": "2026-11-29T06:03:21.585Z",
   "deniz": {
    "sicaklik": 21,
    "dalga": 0.42
   },
   "hava": {
-   "aqi": 33,
-   "pm25": 11.6,
-   "pm10": 24.3,
+   "aqi": 34,
+   "pm25": 11.9,
+   "pm10": 24.1,
    "uvMax": 1.25
   }
  },
@@ -22764,7 +22785,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-11-29T05:31:50.653Z",
+  "guncelleme": "2026-11-29T06:03:23.577Z",
   "liste": [
    {
     "id": 6386,
