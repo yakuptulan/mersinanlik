@@ -1,44 +1,41 @@
-// Reels kapağı (sade): bulanık-karartılmış video karesi, ortada büyük oynat düğmesi, ortalı başlık, bölüm rozeti.
-// Önemli her şey ortadaki 3:4 alanda (y 240-1680): profil ızgarasında kırpılınca da bütün görünür.
-// Kullanım: node scripts/reels-kapak.js ayar.json  {foto, satir1, satir2, rozet, cikti}
+// Reels kapağı: videodaki çizim sahnesi + üstte seri etiketi, dev başlık, vurgulu alt başlık.
+// Videonun kendi dili (lacivert + narenciye turuncusu, League Gothic). Önemli her şey 3:4 alanda (y 240-1680).
+// Kullanım: node scripts/reels-kapak.js ayar.json
+//   {foto, etiket, baslik, alt1, alt2, vurgu (alt satırlarda turuncu yazılacak kelimeler), cikti}
 import fs from 'node:fs';
 import { Resvg } from '@resvg/resvg-js';
 
 const p = JSON.parse(process.argv[2].endsWith('.json') ? fs.readFileSync(process.argv[2], 'utf8') : process.argv[2]);
-const W = 1080, H = 1920, CX = W / 2;
+const W = 1080, H = 1920, CX = W / 2, AC = '#FF9A3C';
 const kacis = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const ortaYazi = (y, s, boyut, renk, agirlik = 700, ek = '') => `<text x="${CX}" y="${y}" text-anchor="middle" font-family="Poppins" font-weight="${agirlik}" font-size="${boyut}" fill="${renk}" ${ek}>${kacis(s)}</text>`;
+const tr = (s) => s.toLocaleUpperCase('tr-TR');
+const vurgulu = (s) => s.split(' ').map((k) => (p.vurgu || []).some((v) => k.toLocaleLowerCase('tr-TR').startsWith(v.toLocaleLowerCase('tr-TR')))
+  ? `<tspan fill="${AC}">${kacis(k)}</tspan>` : kacis(k)).join(' ');
 const foto = fs.readFileSync(p.foto).toString('base64');
-const logo = fs.readFileSync('assets/logo-seffaf.png').toString('base64');
-const s1 = p.satir1.toLocaleUpperCase('tr-TR'), s2 = p.satir2.toLocaleUpperCase('tr-TR');
-const boy = Math.min(124, Math.floor(900 / (Math.max(s1.length, s2.length) * 0.66)));
-const rozetG = Math.round(p.rozet.length * 19 + 90);
+const mime = p.foto.endsWith('.png') ? 'png' : 'jpeg';
+const bas = tr(p.baslik);
+const boy = Math.min(250, Math.floor(960 / (bas.length * 0.43)));
+const etiketG = Math.round(tr(p.etiket).length * 15.5 + 60);
+const yBas = 430 + boy * 0.82;
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
 <defs>
-<filter id="bl" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="14"/></filter>
-<radialGradient id="ort" cx="0.5" cy="0.45" r="0.7"><stop offset="0" stop-color="#0A2A4A" stop-opacity="0.35"/><stop offset="1" stop-color="#050B1C" stop-opacity="0.92"/></radialGradient>
-<radialGradient id="isik" cx="0.5" cy="0.44" r="0.32"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
-<filter id="gol"><feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#000" flood-opacity="0.5"/></filter>
+<linearGradient id="ust" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050C16" stop-opacity="0.96"/><stop offset="0.28" stop-color="#071426" stop-opacity="0.85"/><stop offset="0.45" stop-color="#0A1E33" stop-opacity="0"/></linearGradient>
+<filter id="gol"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity="0.55"/></filter>
+<filter id="isil"><feDropShadow dx="0" dy="0" stdDeviation="16" flood-color="${AC}" flood-opacity="0.35"/></filter>
 </defs>
-<rect width="${W}" height="${H}" fill="#050B1C"/>
-<image href="data:image/jpeg;base64,${foto}" x="-40" y="-40" width="${W + 80}" height="${H + 80}" preserveAspectRatio="xMidYMid slice" filter="url(#bl)" opacity="0.85"/>
-<rect width="${W}" height="${H}" fill="url(#ort)"/>
-<rect width="${W}" height="${H}" fill="url(#isik)"/>
-<image href="data:image/png;base64,${logo}" x="${CX - 105}" y="285" width="210" height="140"/>
+<image href="data:image/${mime};base64,${foto}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="xMidYMid slice"/>
+<rect width="${W}" height="${H}" fill="url(#ust)"/>
+<rect x="${CX - 130}" y="292" width="260" height="46" rx="23" fill="#050C16" fill-opacity="0.6" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2"/>
+<text x="${CX}" y="323" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="21" fill="#FFFFFF" letter-spacing="2.5">MERSİN ANLIK</text>
+<rect x="${CX - etiketG / 2}" y="356" width="${etiketG}" height="48" rx="6" fill="${AC}"/>
+<text x="${CX}" y="389" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="23" fill="#061020" letter-spacing="1.5">${kacis(tr(p.etiket))}</text>
+<g filter="url(#isil)"><text x="${CX}" y="${yBas}" text-anchor="middle" font-family="League Gothic" font-size="${boy}" fill="#F2F6FA" filter="url(#gol)">${kacis(bas)}</text></g>
 <g filter="url(#gol)">
- <circle cx="${CX}" cy="830" r="112" fill="#FFFFFF" fill-opacity="0.95"/>
- <path d="M${CX - 30} 772 L${CX - 30} 888 L${CX + 62} 830 Z" fill="#0A1530"/>
+<text x="${CX}" y="${yBas + 82}" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="44" fill="#FFFFFF">${vurgulu(p.alt1)}</text>
+${p.alt2 ? `<text x="${CX}" y="${yBas + 140}" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="44" fill="#FFFFFF">${vurgulu(p.alt2)}</text>` : ''}
 </g>
-<circle cx="${CX}" cy="830" r="140" fill="none" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="4"/>
-<g filter="url(#gol)">
-${ortaYazi(1135, s1, boy, '#FFFFFF')}
-${ortaYazi(1135 + boy * 1.12, s2, boy, '#22D3EE')}
-</g>
-<rect x="${CX - rozetG / 2}" y="${1135 + boy * 1.12 + 70}" width="${rozetG}" height="64" rx="32" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="3"/>
-${ortaYazi(1135 + boy * 1.12 + 113, p.rozet, 30, '#FFFFFF', 700, 'letter-spacing="3"')}
-${ortaYazi(1630, 'mersinanlik.com', 28, '#9FB3D1', 500, 'letter-spacing="1"')}
 </svg>`;
-const png = new Resvg(svg, { font: { fontFiles: ['assets/fonts/Poppins-Bold.ttf', 'assets/fonts/Poppins-Medium.ttf'], loadSystemFonts: false, defaultFontFamily: 'Poppins' }, fitTo: { mode: 'width', value: W } }).render().asPng();
+const png = new Resvg(svg, { font: { fontFiles: ['assets/fonts/Poppins-Bold.ttf', 'assets/fonts/Poppins-Medium.ttf', 'assets/fonts/LeagueGothic.ttf'], loadSystemFonts: false, defaultFontFamily: 'Poppins' }, fitTo: { mode: 'width', value: W } }).render().asPng();
 const sharp = (await import('sharp').catch(() => null))?.default;
 if (sharp && p.cikti.endsWith('.jpg')) await sharp(png).jpeg({ quality: 90 }).toFile(p.cikti); else fs.writeFileSync(p.cikti, png);
 console.log('kapak:', p.cikti);
