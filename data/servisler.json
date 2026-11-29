@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T18:47:00.385Z",
+ "guncelleme": "2026-11-29T19:00:58.785Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 14,
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-11-29T18:47:03.897Z",
+  "guncelleme": "2026-11-29T19:01:03.314Z",
   "liste": [
    {
     "ad": "Değer Eczanesi",
@@ -763,7 +763,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-11-29T18:47:04.906Z",
+  "guncelleme": "2026-11-29T19:01:04.512Z",
   "liste": [
    {
     "tur": "su",
@@ -784,7 +784,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-11-29T18:47:08.245Z",
+  "guncelleme": "2026-11-29T19:01:07.158Z",
   "kalemler": {
    "gram": {
     "alis": 5963.87,
@@ -817,9 +817,9 @@
     "degisim": 2.18
    },
    "btc": {
-    "satis": 3075730,
-    "usd": 60613,
-    "degisim": 1.97
+    "satis": 3073910,
+    "usd": 60577,
+    "degisim": 1.91
    }
   },
   "altinlar": [
@@ -952,7 +952,7 @@
     "degisim": -0.03
    }
   ],
-  "kaynakSaati": "2026-11-29 21:47:01"
+  "kaynakSaati": "2026-11-29 22:01:01"
  },
  "akaryakit": {
   "guncelleme": "2026-11-29T18:47:10.429Z",
@@ -1880,7 +1880,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-11-29T18:02:10.712Z",
+  "guncelleme": "2026-11-29T19:01:19.707Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -1943,6 +1943,20 @@
     },
     {
      "sira": 5,
+     "takim": "Fenerbahçe",
+     "ham": "FENERBAHÇE A.Ş.",
+     "o": 13,
+     "g": 7,
+     "b": 2,
+     "m": 4,
+     "a": 34,
+     "y": 12,
+     "av": 22,
+     "p": 23,
+     "mersin": false
+    },
+    {
+     "sira": 6,
      "takim": "İstanbul Başakşehir FK",
      "ham": "İSTANBUL BAŞAKŞEHİR FK",
      "o": 13,
@@ -1956,7 +1970,7 @@
      "mersin": false
     },
     {
-     "sira": 6,
+     "sira": 7,
      "takim": "Kasımpaşa",
      "ham": "KASIMPAŞA A.Ş.",
      "o": 13,
@@ -1970,7 +1984,7 @@
      "mersin": false
     },
     {
-     "sira": 7,
+     "sira": 8,
      "takim": "Kocaelispor",
      "ham": "KOCAELİSPOR",
      "o": 13,
@@ -1981,20 +1995,6 @@
      "y": 11,
      "av": 5,
      "p": 23,
-     "mersin": false
-    },
-    {
-     "sira": 8,
-     "takim": "Fenerbahçe",
-     "ham": "FENERBAHÇE A.Ş.",
-     "o": 12,
-     "g": 6,
-     "b": 2,
-     "m": 4,
-     "a": 31,
-     "y": 12,
-     "av": 19,
-     "p": 20,
      "mersin": false
     },
     {
@@ -2041,20 +2041,6 @@
     },
     {
      "sira": 12,
-     "takim": "Erzurumspor FK",
-     "ham": "ERZURUMSPOR FK",
-     "o": 12,
-     "g": 4,
-     "b": 2,
-     "m": 6,
-     "a": 10,
-     "y": 18,
-     "av": -8,
-     "p": 14,
-     "mersin": false
-    },
-    {
-     "sira": 13,
      "takim": "Gençlerbirliği",
      "ham": "GENÇLERBİRLİĞİ",
      "o": 13,
@@ -2064,6 +2050,20 @@
      "a": 14,
      "y": 24,
      "av": -10,
+     "p": 14,
+     "mersin": false
+    },
+    {
+     "sira": 13,
+     "takim": "Erzurumspor FK",
+     "ham": "ERZURUMSPOR FK",
+     "o": 13,
+     "g": 4,
+     "b": 2,
+     "m": 7,
+     "a": 10,
+     "y": 21,
+     "av": -11,
      "p": 14,
      "mersin": false
     },
@@ -2191,7 +2191,7 @@
      "tarih": "2026-11-29",
      "saat": "19:00",
      "ev": "Fenerbahçe",
-     "skor": null,
+     "skor": "3-0",
      "dep": "Erzurumspor FK",
      "mersin": false
     },
@@ -3593,7 +3593,7 @@
       {
        "ev": "Fenerbahçe",
        "dep": "Erzurumspor FK",
-       "skor": null
+       "skor": "3-0"
       },
       {
        "ev": "Göztepe",
@@ -5134,11 +5134,11 @@
       "G"
      ],
      "Fenerbahçe": [
-      "G",
       "M",
       "M",
       "G",
-      "B"
+      "B",
+      "G"
      ],
      "İstanbul Başakşehir FK": [
       "M",
@@ -5191,7 +5191,7 @@
      ],
      "Erzurumspor FK": [
       "G",
-      "G",
+      "M",
       "M",
       "M",
       "M"
@@ -21222,17 +21222,17 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-11-29T18:02:50.925Z",
+    "guncelleme": "2026-11-29T19:02:04.579Z",
     "liste": [
+     {
+      "ad": "GIFT EMMANUEL ORBAN",
+      "kulup": "Amed Sportif Faaliyetler",
+      "gol": 12
+     },
      {
       "ad": "DUSAN VLAHOVIC",
       "kulup": "Beşiktaş",
       "gol": 11
-     },
-     {
-      "ad": "GIFT EMMANUEL ORBAN",
-      "kulup": "Amed Sportif Faaliyetler",
-      "gol": 10
      },
      {
       "ad": "ADRIAN DAWID BENEDYCZAK",
@@ -21304,7 +21304,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-11-29T18:02:52.137Z",
+    "guncelleme": "2026-11-29T19:02:05.873Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21386,7 +21386,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-11-29T18:02:53.354Z",
+    "guncelleme": "2026-11-29T19:02:07.178Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21485,7 +21485,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-11-29T18:47:11.050Z",
+  "guncelleme": "2026-11-29T19:01:17.592Z",
   "liste": [
    {
     "yol": "/haber/yilin-ogretmeni-dilek-tokhay-24-kasim-da-mersin-i-temsil-etti-sc8mwv/",
@@ -21536,6 +21536,10 @@
     "sayi": 2
    },
    {
+    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
+    "sayi": 2
+   },
+   {
     "yol": "/haber/mtso-da-sigorta-acentelerinin-gelecegi-masaya-yatirildi-e1aphn/",
     "sayi": 2
    },
@@ -21548,15 +21552,7 @@
     "sayi": 1
    },
    {
-    "yol": "/burclar/",
-    "sayi": 1
-   },
-   {
     "yol": "/is-ilanlari/erdemli/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/tarsus/",
     "sayi": 1
    },
    {
@@ -21584,7 +21580,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
+    "yol": "/is-ilanlari/toroslar/",
     "sayi": 1
    },
    {
@@ -21602,20 +21598,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-11-29T18:47:12.269Z",
+  "guncelleme": "2026-11-29T19:02:08.379Z",
   "deniz": {
    "sicaklik": 20.9,
    "dalga": 0.44
   },
   "hava": {
-   "aqi": 45,
-   "pm25": 23.3,
-   "pm10": 30.3,
+   "aqi": 43,
+   "pm25": 20.3,
+   "pm10": 29.1,
    "uvMax": 0.9
   }
  },
  "ucus": {
-  "guncelleme": "2026-11-29T18:47:13.877Z",
+  "guncelleme": "2026-11-29T19:02:11.067Z",
   "giden": [
    {
     "no": [
@@ -22726,7 +22722,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-11-29T18:47:13.877Z",
+  "guncelleme": "2026-11-29T19:02:11.066Z",
   "liste": [
    {
     "id": 6386,
