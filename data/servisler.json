@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T08:02:21.423Z",
+ "guncelleme": "2026-11-29T08:32:33.579Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 19,
@@ -75,7 +75,7 @@
   },
   "aydincik": {
    "sicaklik": 20,
-   "durum": "Parçalı bulutlu",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 13,
-   "durum": "Parçalı bulutlu",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -327,7 +327,7 @@
   },
   "silifke": {
    "sicaklik": 19,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -362,7 +362,7 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 18,
+   "sicaklik": 19,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-11-29T08:02:24.967Z",
+  "guncelleme": "2026-11-29T08:32:37.555Z",
   "liste": [
    {
     "ad": "Değer Eczanesi",
@@ -774,7 +774,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-11-29T08:02:25.953Z",
+  "guncelleme": "2026-11-29T08:32:38.671Z",
   "liste": [
    {
     "tur": "su",
@@ -827,6 +827,23 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli ilçesi Merkez Mahallesi ve Akdeniz Mahallesi genelinde içme suyu şebeke arızasından kaynaklı saat 14:00’e kadar su kesintisi uygulanmaktadır.",
+    "baslangic": "2026-11-29T08:21:00.000Z",
+    "bitis": "2026-11-29T11:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Akdeniz",
+       "Merkez"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "Silifke ilçesi Atayurt mahallesi (Bakanlıklar caddesi ve Karadedeli mevki hariç) ana şebeke arızasından kaynaklı olarak saat 14:00' a kadar su kesintisi yaşanacaktır.",
     "baslangic": "2026-11-29T07:50:00.000Z",
     "bitis": "2026-11-29T11:00:00.000Z",
@@ -843,7 +860,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-11-29T08:02:29.709Z",
+  "guncelleme": "2026-11-29T08:32:41.140Z",
   "kalemler": {
    "gram": {
     "alis": 5963.87,
@@ -876,9 +893,9 @@
     "degisim": 2.18
    },
    "btc": {
-    "satis": 3009462,
-    "usd": 59307,
-    "degisim": -0.77
+    "satis": 2983823,
+    "usd": 58802,
+    "degisim": -1.28
    }
   },
   "altinlar": [
@@ -1011,10 +1028,10 @@
     "degisim": -0.03
    }
   ],
-  "kaynakSaati": "2026-11-29 11:02:01"
+  "kaynakSaati": "2026-11-29 11:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-11-29T08:02:32.272Z",
+  "guncelleme": "2026-11-29T08:32:43.555Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 70.26,
@@ -21544,8 +21561,12 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-11-29T08:02:32.703Z",
+  "guncelleme": "2026-11-29T08:32:43.978Z",
   "liste": [
+   {
+    "yol": "/haber/mersin-de-belediyenin-arac-filosu-yeni-yatirimlarla-gucleniyor-1leyijt/",
+    "sayi": 12
+   },
    {
     "yol": "/haber/buyuksehir-arac-filosunu-33-yeni-arac-ve-is-makinesiyle-guclendirdi-s1g4fj/",
     "sayi": 12
@@ -21559,15 +21580,11 @@
     "sayi": 10
    },
    {
-    "yol": "/haber/mersin-buyuksehir-ispanya-da-surdurulebilir-gida-politikalarini-degerl-sitblj/",
-    "sayi": 8
-   },
-   {
-    "yol": "/haber/mersin-de-kestane-tezgahlara-indi-kilogram-fiyati-400-lirayi-buldu-jyni3f/",
+    "yol": "/haber/aydincik-ta-su-kesintisi-28-kasim-buyuk-ada-cumhuriyet-ve-4-mahalle-da-sebe31/",
     "sayi": 6
    },
    {
-    "yol": "/haber/aydincik-ta-su-kesintisi-28-kasim-buyuk-ada-cumhuriyet-ve-4-mahalle-da-sebe31/",
+    "yol": "/haber/mersin-de-kestane-tezgahlara-indi-kilogram-fiyati-400-lirayi-buldu-jyni3f/",
     "sayi": 6
    },
    {
@@ -21575,16 +21592,12 @@
     "sayi": 5
    },
    {
-    "yol": "/spor/takim/amed-sportif-faaliyetler/",
-    "sayi": 3
-   },
-   {
     "yol": "/haber/mersin-de-yilbasi-pazari-bu-yil-da-kurulacak-mi-1nuv8z7/",
     "sayi": 3
    },
    {
-    "yol": "/haber/tarsus-a-iklim-dostu-park-kazandirilacak-zagi5n/",
-    "sayi": 2
+    "yol": "/spor/takim/amed-sportif-faaliyetler/",
+    "sayi": 3
    },
    {
     "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
@@ -21595,11 +21608,39 @@
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/tarsus/",
+    "yol": "/haber/tarsus-a-iklim-dostu-park-kazandirilacak-zagi5n/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/yeni-mersin-idman-yurdu-100-kadin-taraftari-tribunde-misafir-edecek-13qosn3/",
+    "sayi": 1
+   },
+   {
+    "yol": "/hava-durumu/bozyazi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
+    "sayi": 1
+   },
+   {
+    "yol": "/",
+    "sayi": 1
+   },
+   {
+    "yol": "/hakkimizda/",
+    "sayi": 1
+   },
+   {
+    "yol": "/arsiv/2026-11/",
     "sayi": 1
    },
    {
     "yol": "/burclar/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/tarsus/",
     "sayi": 1
    },
    {
@@ -21615,10 +21656,6 @@
     "sayi": 1
    },
    {
-    "yol": "/arsiv/2026-11/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/bu-hafta-mersin-de-neler-var-23-kasim-29-kasim-etkinlik-rehberi-a45e0d/",
     "sayi": 1
    },
@@ -21627,27 +21664,7 @@
     "sayi": 1
    },
    {
-    "yol": "/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/mersin-de-sanayinin-kasli-ustasi-100-kiloluk-motorlari-tek-basina-kald-x22had/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
-    "sayi": 1
-   },
-   {
-    "yol": "/hava-durumu/bozyazi/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/yeni-mersin-idman-yurdu-100-kadin-taraftari-tribunde-misafir-edecek-13qosn3/",
-    "sayi": 1
-   },
-   {
-    "yol": "/hakkimizda/",
     "sayi": 1
    },
    {
@@ -21657,7 +21674,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-11-29T08:03:35.414Z",
+  "guncelleme": "2026-11-29T08:32:45.885Z",
   "deniz": {
    "sicaklik": 21,
    "dalga": 0.46
@@ -21670,20 +21687,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-11-29T08:03:37.038Z",
+  "guncelleme": "2026-11-29T08:32:48.007Z",
   "giden": [
-   {
-    "no": [
-     "PC1852"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-11-29T08:25:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
-    "durum": "KONTUAR KAPALI",
-    "hat": "dis"
-   },
    {
     "no": [
      "TK2455"
@@ -21705,7 +21710,7 @@
     "planlanan": "2026-11-29T09:00:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "KONTUAR AÇIK",
+    "durum": "SON ÇAĞRI",
     "hat": "dis"
    },
    {
@@ -22271,21 +22276,21 @@
     "kapi": "104",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1852"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-11-30T08:25:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC2084"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-11-29T08:30:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2456"
@@ -22849,11 +22854,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2084"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-11-30T08:30:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-11-29T08:03:37.037Z",
+  "guncelleme": "2026-11-29T08:32:48.007Z",
   "liste": [
    {
     "id": 6386,
