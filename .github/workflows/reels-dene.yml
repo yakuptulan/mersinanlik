@@ -1,0 +1,12 @@
+name: Reels deneme (yayınlamadan)
+on: workflow_dispatch
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node src/reels.js --dene
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
