@@ -1,0 +1,32 @@
+name: Reels kapak görseli üret
+on: workflow_dispatch
+permissions:
+  contents: write
+  id-token: write
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Google girişi (Vertex AI)
+        id: vertex
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/1047223083910/locations/global/workloadIdentityPools/github/providers/github
+          service_account: gorsel-uretici@mersinanlik.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/cloud-platform
+          create_credentials_file: false
+      - run: node scripts/kapak-gorsel.js scripts/kapak-istek.json
+        env:
+          VERTEX_TOKEN: ${{ steps.vertex.outputs.access_token }}
+      - name: Sonuçları kapak-gorsel dalına yaz, harcamayı kaydet
+        run: |
+          git config user.name "mersinanlik-bot"; git config user.email "bot@mersinanlik.com"
+          git add data/harcama.json && git commit -qm "Harcama: kapak görseli" && (git pull -q --rebase -X theirs && git push -q) || true
+          cd kapak-gorsel && git init -q -b kapak-gorsel && git config user.name "bot" && git config user.email "bot@mersinanlik.com"
+          git add -A && git commit -qm "Kapak görselleri" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" kapak-gorsel
