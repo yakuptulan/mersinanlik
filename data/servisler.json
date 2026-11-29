@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T11:02:22.603Z",
+ "guncelleme": "2026-11-29T11:32:13.427Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 20,
@@ -38,13 +38,13 @@
    ]
   },
   "anamur": {
-   "sicaklik": 20,
+   "sicaklik": 19,
    "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
      "min": 13,
-     "max": 20,
+     "max": 19,
      "durum": "Açık"
     },
     {
@@ -62,20 +62,20 @@
     {
      "tarih": "2026-12-02",
      "min": 11,
-     "max": 13,
+     "max": 14,
      "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-03",
-     "min": 10,
-     "max": 15,
-     "durum": "Açık"
+     "min": 9,
+     "max": 12,
+     "durum": "Az bulutlu"
     }
    ]
   },
   "aydincik": {
    "sicaklik": 19,
-   "durum": "Parçalı bulutlu",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -104,19 +104,19 @@
     {
      "tarih": "2026-12-03",
      "min": 10,
-     "max": 16,
-     "durum": "Az bulutlu"
+     "max": 14,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
   "bozyazi": {
-   "sicaklik": 20,
+   "sicaklik": 19,
    "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
      "min": 12,
-     "max": 20,
+     "max": 19,
      "durum": "Açık"
     },
     {
@@ -134,19 +134,19 @@
     {
      "tarih": "2026-12-02",
      "min": 10,
-     "max": 12,
+     "max": 13,
      "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-03",
      "min": 9,
-     "max": 14,
-     "durum": "Açık"
+     "max": 12,
+     "durum": "Az bulutlu"
     }
    ]
   },
   "camliyayla": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -169,8 +169,8 @@
     },
     {
      "tarih": "2026-12-02",
-     "min": 3,
-     "max": 5,
+     "min": 4,
+     "max": 6,
      "durum": "Yağmurlu"
     },
     {
@@ -182,8 +182,8 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 19,
-   "durum": "Bulutlu",
+   "sicaklik": 18,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -205,13 +205,13 @@
     },
     {
      "tarih": "2026-12-02",
-     "min": 11,
+     "min": 12,
      "max": 13,
      "durum": "Hafif sağanak"
     },
     {
      "tarih": "2026-12-03",
-     "min": 10,
+     "min": 8,
      "max": 15,
      "durum": "Açık"
     }
@@ -386,14 +386,14 @@
     {
      "tarih": "2026-12-02",
      "min": 11,
-     "max": 13,
+     "max": 14,
      "durum": "Kuvvetli yağmur"
     },
     {
      "tarih": "2026-12-03",
      "min": 11,
      "max": 17,
-     "durum": "Bulutlu"
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -428,8 +428,8 @@
     {
      "tarih": "2026-12-03",
      "min": 11,
-     "max": 16,
-     "durum": "Bulutlu"
+     "max": 17,
+     "durum": "Açık"
     }
    ]
   },
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-11-29T11:02:25.954Z",
+  "guncelleme": "2026-11-29T11:32:16.618Z",
   "liste": [
    {
     "ad": "Değer Eczanesi",
@@ -774,7 +774,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-11-29T11:02:27.050Z",
+  "guncelleme": "2026-11-29T11:32:17.632Z",
   "liste": [
    {
     "tur": "su",
@@ -868,6 +868,38 @@
       "ad": "Toroslar",
       "mahalleler": [
        "Yalınayak"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Silifke ilçesi Atakent Mahallesi Çankaya mevkiinde meydana gelen arıza nedeniyle saat 17:00'ye kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-11-29T11:15:00.000Z",
+    "bitis": "2026-11-29T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "silifke",
+      "ad": "Silifke",
+      "mahalleler": [
+       "Atakent"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi Kanberhüyüğü Mahallesi pompa istasyonunda meydana gelen motor arızası nedeniyle Kışla Caddesi ve Mühimmat Bölük Komutanlığında su kesintisi yaşanacaktır. Suyun tahmini olarak 30.11.2026 Pazartesi günü saat 16:00'da verilmesi planlanmaktadır.",
+    "baslangic": "2026-11-29T11:20:00.000Z",
+    "bitis": "2026-11-30T13:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Kanberhüyüğü"
       ]
      }
     ]
@@ -1046,7 +1078,7 @@
   "kaynakSaati": "2026-11-29 14:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-11-29T11:02:32.462Z",
+  "guncelleme": "2026-11-29T11:32:22.057Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 70.26,
@@ -1971,7 +2003,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-11-29T11:02:34.952Z",
+  "guncelleme": "2026-11-29T11:32:23.863Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21313,7 +21345,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-11-29T11:03:20.967Z",
+    "guncelleme": "2026-11-29T11:33:04.919Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21395,7 +21427,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-11-29T11:03:22.204Z",
+    "guncelleme": "2026-11-29T11:33:06.144Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21477,7 +21509,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-11-29T11:03:23.449Z",
+    "guncelleme": "2026-11-29T11:33:07.377Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21576,7 +21608,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-11-29T11:02:32.782Z",
+  "guncelleme": "2026-11-29T11:32:22.648Z",
   "liste": [
    {
     "yol": "/haber/buyuksehir-arac-filosunu-33-yeni-arac-ve-is-makinesiyle-guclendirdi-s1g4fj/",
@@ -21599,8 +21631,12 @@
     "sayi": 6
    },
    {
+    "yol": "/haber/kurt-saldirisinda-mahsur-kalan-keci-itfaiye-ekiplerince-kurtarildi-1xeq958/",
+    "sayi": 6
+   },
+   {
     "yol": "/haber/yoruk-turkmenler-festivalde-bulusuyor-1ybcz5x/",
-    "sayi": 5
+    "sayi": 4
    },
    {
     "yol": "/spor/takim/amed-sportif-faaliyetler/",
@@ -21609,10 +21645,6 @@
    {
     "yol": "/haber/mersin-de-yilbasi-pazari-bu-yil-da-kurulacak-mi-1nuv8z7/",
     "sayi": 3
-   },
-   {
-    "yol": "/haber/tarsus-a-iklim-dostu-park-kazandirilacak-zagi5n/",
-    "sayi": 2
    },
    {
     "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
@@ -21689,7 +21721,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-11-29T11:03:24.650Z",
+  "guncelleme": "2026-11-29T11:33:08.578Z",
   "deniz": {
    "sicaklik": 21.1,
    "dalga": 0.54
@@ -22873,7 +22905,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-11-29T11:03:26.627Z",
+  "guncelleme": "2026-11-29T11:33:10.442Z",
   "liste": [
    {
     "id": 6386,
