@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T10:32:56.993Z",
+ "guncelleme": "2026-11-29T11:02:22.603Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 20,
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 13,
-   "durum": "Hafif sağanak",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -254,13 +254,13 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 20,
+   "sicaklik": 19,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
      "min": 13,
-     "max": 20,
+     "max": 19,
      "durum": "Az bulutlu"
     },
     {
@@ -290,8 +290,8 @@
    ]
   },
   "mut": {
-   "sicaklik": 18,
-   "durum": "Açık",
+   "sicaklik": 19,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-11-29",
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-11-29T10:33:01.590Z",
+  "guncelleme": "2026-11-29T11:02:25.954Z",
   "liste": [
    {
     "ad": "Değer Eczanesi",
@@ -774,7 +774,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-11-29T10:33:03.017Z",
+  "guncelleme": "2026-11-29T11:02:27.050Z",
   "liste": [
    {
     "tur": "su",
@@ -788,23 +788,6 @@
       "ad": "Bozyazı",
       "mahalleler": [
        "Akcami"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Erdemli ilçesi Merkez Mahallesi ve Akdeniz Mahallesi genelinde içme suyu şebeke arızasından kaynaklı saat 14:00’e kadar su kesintisi uygulanmaktadır.",
-    "baslangic": "2026-11-29T08:21:00.000Z",
-    "bitis": "2026-11-29T11:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "erdemli",
-      "ad": "Erdemli",
-      "mahalleler": [
-       "Akdeniz",
-       "Merkez"
       ]
      }
     ]
@@ -835,6 +818,23 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Silifke ilçesi Işıklı mahallesi Bucak mevki arızadan kaynaklı olarak sular saat 19:00 a kadar kesinti durumunda olacaktır.",
+    "baslangic": "2026-11-29T10:45:00.000Z",
+    "bitis": "2026-11-29T16:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "silifke",
+      "ad": "Silifke",
+      "mahalleler": [
+       "Dana Adası",
+       "Işıklı"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "Silifke ilçesi Gazi ve Göksu mahallelerinde ana şebeke arızasından kaynaklı olarak sular saat 16:00 'a kadar kesinti durumunda olacaktır.",
     "baslangic": "2026-11-29T09:00:00.000Z",
     "bitis": "2026-11-29T13:00:00.000Z",
@@ -852,15 +852,22 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "Silifke ilçesi Atayurt mahallesi (Bakanlıklar caddesi ve Karadedeli mevki hariç) ana şebeke arızasından kaynaklı olarak saat 14:00' a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-11-29T07:50:00.000Z",
-    "bitis": "2026-11-29T11:00:00.000Z",
+    "aciklama": "Akdeniz ilçesi Şevketsümer mahallesi Hüseyin Okan Merzeci Bulvarı üzerinde 110 pvc içme suyu borusu arızasından kaynaklı olarak sular saat 16:00 a kadar kesinti durumunda olacaktır.",
+    "baslangic": "2026-11-29T11:00:00.000Z",
+    "bitis": "2026-11-29T13:00:00.000Z",
     "ilceler": [
      {
-      "ilce": "silifke",
-      "ad": "Silifke",
+      "ilce": "akdeniz",
+      "ad": "Akdeniz",
       "mahalleler": [
-       "Atayurt"
+       "Şevketsümer"
+      ]
+     },
+     {
+      "ilce": "toroslar",
+      "ad": "Toroslar",
+      "mahalleler": [
+       "Yalınayak"
       ]
      }
     ]
@@ -868,7 +875,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-11-29T10:33:06.008Z",
+  "guncelleme": "2026-11-29T11:02:29.619Z",
   "kalemler": {
    "gram": {
     "alis": 5963.87,
@@ -901,9 +908,9 @@
     "degisim": 2.18
    },
    "btc": {
-    "satis": 2962825,
-    "usd": 58388,
-    "degisim": -1.54
+    "satis": 2973798,
+    "usd": 58604,
+    "degisim": -1.04
    }
   },
   "altinlar": [
@@ -1036,10 +1043,10 @@
     "degisim": -0.03
    }
   ],
-  "kaynakSaati": "2026-11-29 13:33:01"
+  "kaynakSaati": "2026-11-29 14:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-11-29T10:04:56.314Z",
+  "guncelleme": "2026-11-29T11:02:32.462Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 70.26,
@@ -1964,7 +1971,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-11-29T10:33:18.519Z",
+  "guncelleme": "2026-11-29T11:02:34.952Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21306,7 +21313,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-11-29T10:34:01.955Z",
+    "guncelleme": "2026-11-29T11:03:20.967Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21388,7 +21395,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-11-29T10:34:03.251Z",
+    "guncelleme": "2026-11-29T11:03:22.204Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21470,7 +21477,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-11-29T10:34:04.557Z",
+    "guncelleme": "2026-11-29T11:03:23.449Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21569,7 +21576,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-11-29T10:33:16.401Z",
+  "guncelleme": "2026-11-29T11:02:32.782Z",
   "liste": [
    {
     "yol": "/haber/buyuksehir-arac-filosunu-33-yeni-arac-ve-is-makinesiyle-guclendirdi-s1g4fj/",
@@ -21682,15 +21689,15 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-11-29T10:34:05.758Z",
+  "guncelleme": "2026-11-29T11:03:24.650Z",
   "deniz": {
    "sicaklik": 21.1,
-   "dalga": 0.52
+   "dalga": 0.54
   },
   "hava": {
-   "aqi": 34,
-   "pm25": 12.1,
-   "pm10": 20.4,
+   "aqi": 35,
+   "pm25": 12.5,
+   "pm10": 20.8,
    "uvMax": 0.9
   }
  },
@@ -22866,7 +22873,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-11-29T10:34:08.402Z",
+  "guncelleme": "2026-11-29T11:03:26.627Z",
   "liste": [
    {
     "id": 6386,
