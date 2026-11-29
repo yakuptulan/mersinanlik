@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T14:31:33.333Z",
+ "guncelleme": "2026-11-29T14:44:55.530Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 18,
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-11-29T14:31:36.371Z",
+  "guncelleme": "2026-11-29T14:45:01.363Z",
   "liste": [
    {
     "ad": "Değer Eczanesi",
@@ -774,7 +774,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-11-29T14:31:37.296Z",
+  "guncelleme": "2026-11-29T14:45:02.584Z",
   "liste": [
    {
     "tur": "su",
@@ -867,7 +867,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-11-29T14:31:41.214Z",
+  "guncelleme": "2026-11-29T14:45:06.240Z",
   "kalemler": {
    "gram": {
     "alis": 5963.87,
@@ -900,9 +900,9 @@
     "degisim": 2.18
    },
    "btc": {
-    "satis": 3026216,
-    "usd": 59637,
-    "degisim": 0.64
+    "satis": 3046425,
+    "usd": 60035,
+    "degisim": 1.26
    }
   },
   "altinlar": [
@@ -1035,7 +1035,7 @@
     "degisim": -0.03
    }
   ],
-  "kaynakSaati": "2026-11-29 17:31:01"
+  "kaynakSaati": "2026-11-29 17:45:01"
  },
  "akaryakit": {
   "guncelleme": "2026-11-29T14:31:43.660Z",
@@ -1963,7 +1963,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-11-29T14:31:45.749Z",
+  "guncelleme": "2026-11-29T14:45:19.689Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -8527,6 +8527,20 @@
      },
      {
       "sira": 4,
+      "takim": "Güzide Gebze Spor",
+      "ham": "GÜZİDE GEBZE SPOR KULÜBÜ",
+      "o": 14,
+      "g": 9,
+      "b": 3,
+      "m": 2,
+      "a": 31,
+      "y": 19,
+      "av": 12,
+      "p": 30,
+      "mersin": false
+     },
+     {
+      "sira": 5,
       "takim": "Kızılkaya Tarım Şanlıurfaspor",
       "ham": "KIZILKAYA TARIM ŞANLIURFASPOR",
       "o": 14,
@@ -8540,7 +8554,7 @@
       "mersin": false
      },
      {
-      "sira": 5,
+      "sira": 6,
       "takim": "İnegöl Kafkas Spor",
       "ham": "İNEGÖL KAFKAS SPOR KULÜBÜ",
       "o": 14,
@@ -8550,20 +8564,6 @@
       "a": 27,
       "y": 16,
       "av": 11,
-      "p": 27,
-      "mersin": false
-     },
-     {
-      "sira": 6,
-      "takim": "Güzide Gebze Spor",
-      "ham": "GÜZİDE GEBZE SPOR KULÜBÜ",
-      "o": 13,
-      "g": 8,
-      "b": 3,
-      "m": 2,
-      "a": 24,
-      "y": 17,
-      "av": 7,
       "p": 27,
       "mersin": false
      },
@@ -8725,13 +8725,13 @@
       "sira": 18,
       "takim": "Adana Demirspor",
       "ham": "ADANA DEMİRSPOR A.Ş.",
-      "o": 13,
+      "o": 14,
       "g": 2,
       "b": 2,
-      "m": 9,
-      "a": 13,
-      "y": 32,
-      "av": -19,
+      "m": 10,
+      "a": 15,
+      "y": 39,
+      "av": -24,
       "p": -55,
       "mersin": false
      }
@@ -8805,7 +8805,7 @@
       "tarih": "2026-11-29",
       "saat": "15:00",
       "ev": "Güzide Gebze Spor",
-      "skor": null,
+      "skor": "7-2",
       "dep": "Adana Demirspor",
       "mersin": false
      }
@@ -9520,7 +9520,7 @@
       {
        "ev": "Güzide Gebze Spor",
        "dep": "Adana Demirspor",
-       "skor": null
+       "skor": "7-2"
       }
      ],
      "15": [
@@ -10993,6 +10993,13 @@
       "G",
       "G"
      ],
+     "Güzide Gebze Spor": [
+      "G",
+      "M",
+      "G",
+      "M",
+      "G"
+     ],
      "Kızılkaya Tarım Şanlıurfaspor": [
       "M",
       "G",
@@ -11006,13 +11013,6 @@
       "G",
       "G",
       "B"
-     ],
-     "Güzide Gebze Spor": [
-      "G",
-      "G",
-      "M",
-      "G",
-      "M"
      ],
      "Çorlu Spor 1947": [
       "G",
@@ -11094,8 +11094,8 @@
      "Adana Demirspor": [
       "M",
       "M",
-      "M",
       "B",
+      "M",
       "M"
      ]
     }
@@ -12039,12 +12039,12 @@
       {
        "ev": "Fethiyespor",
        "dep": "Ekinciler İskenderunspor",
-       "skor": null
+       "skor": "5-0"
       },
       {
        "ev": "Mke Ankaragücü",
        "dep": "Beyoğlu Yeni Çarşı Spor Faaliyetleri",
-       "skor": null
+       "skor": "2-5"
       }
      ],
      "15": [
@@ -13251,9 +13251,9 @@
       "B"
      ],
      "Beyoğlu Yeni Çarşı Spor Faaliyetleri": [
-      "B",
       "G",
       "B",
+      "G",
       "G",
       "G"
      ],
@@ -13307,11 +13307,11 @@
       "M"
      ],
      "Fethiyespor": [
-      "M",
       "G",
       "M",
       "G",
-      "M"
+      "M",
+      "G"
      ],
      "Kırklarelispor": [
       "B",
@@ -13321,11 +13321,11 @@
       "M"
      ],
      "Mke Ankaragücü": [
-      "B",
       "M",
       "M",
       "B",
-      "G"
+      "G",
+      "M"
      ],
      "Serik Spor": [
       "B",
@@ -13342,8 +13342,8 @@
       "M"
      ],
      "Ekinciler İskenderunspor": [
-      "M",
       "B",
+      "M",
       "M",
       "M",
       "M"
@@ -13415,13 +13415,13 @@
       "sira": 5,
       "takim": "Pazarspor",
       "ham": "PAZARSPOR",
-      "o": 13,
+      "o": 14,
       "g": 6,
       "b": 4,
-      "m": 3,
+      "m": 4,
       "a": 19,
-      "y": 12,
-      "av": 7,
+      "y": 15,
+      "av": 4,
       "p": 22,
       "mersin": false
      },
@@ -13441,6 +13441,20 @@
      },
      {
       "sira": 7,
+      "takim": "Silivrispor",
+      "ham": "SİLİVRİSPOR",
+      "o": 14,
+      "g": 6,
+      "b": 3,
+      "m": 5,
+      "a": 19,
+      "y": 15,
+      "av": 4,
+      "p": 21,
+      "mersin": false
+     },
+     {
+      "sira": 8,
       "takim": "Orduspor 1967",
       "ham": "ORDUSPOR 1967 A.Ş.",
       "o": 14,
@@ -13451,20 +13465,6 @@
       "y": 19,
       "av": 3,
       "p": 20,
-      "mersin": false
-     },
-     {
-      "sira": 8,
-      "takim": "Silivrispor",
-      "ham": "SİLİVRİSPOR",
-      "o": 13,
-      "g": 5,
-      "b": 3,
-      "m": 5,
-      "a": 16,
-      "y": 15,
-      "av": 1,
-      "p": 18,
       "mersin": false
      },
      {
@@ -13527,18 +13527,32 @@
       "sira": 13,
       "takim": "Yalova FK 77 Spor",
       "ham": "YALOVA FK 77 SPOR KULÜBÜ",
-      "o": 13,
+      "o": 14,
       "g": 4,
-      "b": 4,
+      "b": 5,
       "m": 5,
-      "a": 18,
-      "y": 22,
+      "a": 19,
+      "y": 23,
       "av": -4,
-      "p": 16,
+      "p": 17,
       "mersin": false
      },
      {
       "sira": 14,
+      "takim": "Zonguldak Spor",
+      "ham": "ZONGULDAK SPOR FUTBOL KULÜBÜ A.Ş.",
+      "o": 14,
+      "g": 3,
+      "b": 7,
+      "m": 4,
+      "a": 17,
+      "y": 17,
+      "av": 0,
+      "p": 16,
+      "mersin": false
+     },
+     {
+      "sira": 15,
       "takim": "Tokat Belediye Spor",
       "ham": "TOKAT BELEDİYE SPOR KULÜBÜ",
       "o": 14,
@@ -13552,7 +13566,7 @@
       "mersin": false
      },
      {
-      "sira": 15,
+      "sira": 16,
       "takim": "Kdz.ereğli 1980 Spor",
       "ham": "KDZ.EREĞLİ 1980 SPOR KULÜBÜ",
       "o": 14,
@@ -13563,20 +13577,6 @@
       "y": 20,
       "av": -8,
       "p": 16,
-      "mersin": false
-     },
-     {
-      "sira": 16,
-      "takim": "Zonguldak Spor",
-      "ham": "ZONGULDAK SPOR FUTBOL KULÜBÜ A.Ş.",
-      "o": 13,
-      "g": 3,
-      "b": 6,
-      "m": 4,
-      "a": 16,
-      "y": 16,
-      "av": 0,
-      "p": 15,
       "mersin": false
      },
      {
@@ -13669,7 +13669,7 @@
       "tarih": "2026-11-29",
       "saat": "15:00",
       "ev": "Yalova FK 77 Spor",
-      "skor": null,
+      "skor": "1-1",
       "dep": "Zonguldak Spor",
       "mersin": false
      },
@@ -13677,7 +13677,7 @@
       "tarih": "2026-11-29",
       "saat": "15:00",
       "ev": "Silivrispor",
-      "skor": null,
+      "skor": "3-0",
       "dep": "Pazarspor",
       "mersin": false
      }
@@ -14396,12 +14396,12 @@
       {
        "ev": "Yalova FK 77 Spor",
        "dep": "Zonguldak Spor",
-       "skor": null
+       "skor": "1-1"
       },
       {
        "ev": "Silivrispor",
        "dep": "Pazarspor",
-       "skor": null
+       "skor": "3-0"
       }
      ],
      "15": [
@@ -15901,10 +15901,10 @@
       "G"
      ],
      "Pazarspor": [
-      "B",
       "M",
       "B",
       "G",
+      "M",
       "M"
      ],
      "Düzce Cam Düzcespor": [
@@ -15914,19 +15914,19 @@
       "G",
       "B"
      ],
+     "Silivrispor": [
+      "B",
+      "G",
+      "G",
+      "B",
+      "G"
+     ],
      "Orduspor 1967": [
       "B",
       "B",
       "G",
       "M",
       "G"
-     ],
-     "Silivrispor": [
-      "G",
-      "B",
-      "G",
-      "G",
-      "B"
      ],
      "İnkılap": [
       "B",
@@ -15957,11 +15957,18 @@
       "M"
      ],
      "Yalova FK 77 Spor": [
-      "G",
       "B",
       "G",
       "G",
-      "M"
+      "M",
+      "B"
+     ],
+     "Zonguldak Spor": [
+      "M",
+      "G",
+      "B",
+      "B",
+      "B"
      ],
      "Tokat Belediye Spor": [
       "B",
@@ -15975,13 +15982,6 @@
       "M",
       "M",
       "M",
-      "B"
-     ],
-     "Zonguldak Spor": [
-      "B",
-      "M",
-      "G",
-      "B",
       "B"
      ],
      "Gölcükspor": [
@@ -16021,6 +16021,20 @@
      },
      {
       "sira": 2,
+      "takim": "Eskişehirspor",
+      "ham": "ESKİŞEHİRSPOR KULÜBÜ",
+      "o": 14,
+      "g": 9,
+      "b": 4,
+      "m": 1,
+      "a": 42,
+      "y": 13,
+      "av": 29,
+      "p": 31,
+      "mersin": false
+     },
+     {
+      "sira": 3,
       "takim": "Balıkesirspor",
       "ham": "BALIKESİRSPOR",
       "o": 14,
@@ -16034,7 +16048,7 @@
       "mersin": false
      },
      {
-      "sira": 3,
+      "sira": 4,
       "takim": "Karşıyaka",
       "ham": "KARŞIYAKA",
       "o": 14,
@@ -16045,20 +16059,6 @@
       "y": 9,
       "av": 16,
       "p": 30,
-      "mersin": false
-     },
-     {
-      "sira": 4,
-      "takim": "Eskişehirspor",
-      "ham": "ESKİŞEHİRSPOR KULÜBÜ",
-      "o": 13,
-      "g": 8,
-      "b": 4,
-      "m": 1,
-      "a": 36,
-      "y": 13,
-      "av": 23,
-      "p": 28,
       "mersin": false
      },
      {
@@ -16231,20 +16231,6 @@
      },
      {
       "sira": 17,
-      "takim": "Denizli İdmanyurdu 1959 Spor",
-      "ham": "DENİZLİ İDMANYURDU 1959 SPOR KULÜBÜ",
-      "o": 13,
-      "g": 1,
-      "b": 5,
-      "m": 7,
-      "a": 6,
-      "y": 24,
-      "av": -18,
-      "p": 8,
-      "mersin": false
-     },
-     {
-      "sira": 18,
       "takim": "Bucaspor 1928",
       "ham": "BUCASPOR 1928",
       "o": 14,
@@ -16254,6 +16240,20 @@
       "a": 10,
       "y": 29,
       "av": -19,
+      "p": 8,
+      "mersin": false
+     },
+     {
+      "sira": 18,
+      "takim": "Denizli İdmanyurdu 1959 Spor",
+      "ham": "DENİZLİ İDMANYURDU 1959 SPOR KULÜBÜ",
+      "o": 14,
+      "g": 1,
+      "b": 5,
+      "m": 8,
+      "a": 6,
+      "y": 30,
+      "av": -24,
       "p": 8,
       "mersin": false
      }
@@ -16327,7 +16327,7 @@
       "tarih": "2026-11-29",
       "saat": "15:30",
       "ev": "Eskişehirspor",
-      "skor": null,
+      "skor": "6-0",
       "dep": "Denizli İdmanyurdu 1959 Spor",
       "mersin": false
      }
@@ -17036,22 +17036,22 @@
       {
        "ev": "Altay",
        "dep": "Kepez Spor",
-       "skor": null
+       "skor": "0-1"
       },
       {
        "ev": "Bursa Yıldırım Spor",
        "dep": "Gaziemir G.o.g. Spor Yat.",
-       "skor": null
+       "skor": "1-2"
       },
       {
        "ev": "Uşak Spor",
        "dep": "Karşıyaka",
-       "skor": null
+       "skor": "0-2"
       },
       {
        "ev": "Eskişehirspor",
        "dep": "Denizli İdmanyurdu 1959 Spor",
-       "skor": null
+       "skor": "6-0"
       }
      ],
      "15": [
@@ -18529,6 +18529,13 @@
       "G",
       "G"
      ],
+     "Eskişehirspor": [
+      "G",
+      "G",
+      "B",
+      "G",
+      "G"
+     ],
      "Balıkesirspor": [
       "G",
       "G",
@@ -18541,13 +18548,6 @@
       "G",
       "G",
       "G",
-      "G"
-     ],
-     "Eskişehirspor": [
-      "G",
-      "G",
-      "G",
-      "B",
       "G"
      ],
      "Gemlik Sümerbey Futbol Spor": [
@@ -18565,10 +18565,10 @@
       "G"
      ],
      "Bursa Yıldırım Spor": [
-      "B",
       "G",
       "M",
       "G",
+      "M",
       "M"
      ],
      "Eskişehir Anadolu Spor Faaliyetleri": [
@@ -18587,17 +18587,17 @@
      ],
      "Gaziemir G.o.g. Spor Yat.": [
       "M",
+      "G",
+      "M",
+      "G",
+      "G"
+     ],
+     "Kepez Spor": [
+      "M",
       "M",
       "G",
       "M",
       "G"
-     ],
-     "Kepez Spor": [
-      "G",
-      "M",
-      "M",
-      "G",
-      "M"
      ],
      "Alanya 1221": [
       "G",
@@ -18609,12 +18609,12 @@
      "Uşak Spor": [
       "M",
       "M",
-      "M",
       "G",
-      "G"
+      "G",
+      "M"
      ],
      "Altay": [
-      "B",
+      "M",
       "M",
       "M",
       "M",
@@ -18634,14 +18634,14 @@
       "M",
       "M"
      ],
-     "Denizli İdmanyurdu 1959 Spor": [
+     "Bucaspor 1928": [
+      "B",
+      "B",
       "M",
-      "B",
-      "B",
       "M",
       "M"
      ],
-     "Bucaspor 1928": [
+     "Denizli İdmanyurdu 1959 Spor": [
       "B",
       "B",
       "M",
@@ -21305,7 +21305,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-11-29T14:32:29.147Z",
+    "guncelleme": "2026-11-29T14:46:03.573Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21387,7 +21387,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-11-29T14:32:30.360Z",
+    "guncelleme": "2026-11-29T14:46:04.873Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21469,7 +21469,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-11-29T14:32:31.581Z",
+    "guncelleme": "2026-11-29T14:46:06.186Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21532,6 +21532,11 @@
       "gol": 6
      },
      {
+      "ad": "YAKUP ALKAN",
+      "kulup": "Ayos Osmaniyespor",
+      "gol": 6
+     },
+     {
       "ad": "AHMET TEKER",
       "kulup": "Eti Gübre Mazıdağı Fosfat Spor",
       "gol": 5
@@ -21539,11 +21544,6 @@
      {
       "ad": "ARTUN AKÇAKIN",
       "kulup": "Açıkalın Erciyes 38",
-      "gol": 5
-     },
-     {
-      "ad": "BEKİRCAN ÇOBAN",
-      "kulup": "1964 Silifke Spor",
       "gol": 5
      }
     ]
@@ -21568,7 +21568,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-11-29T14:31:44.034Z",
+  "guncelleme": "2026-11-29T14:45:17.392Z",
   "liste": [
    {
     "yol": "/haber/yilin-ogretmeni-dilek-tokhay-24-kasim-da-mersin-i-temsil-etti-sc8mwv/",
@@ -21673,7 +21673,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-11-29T14:32:32.782Z",
+  "guncelleme": "2026-11-29T14:46:07.387Z",
   "deniz": {
    "sicaklik": 21,
    "dalga": 0.56
@@ -21686,7 +21686,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-11-29T14:32:35.415Z",
+  "guncelleme": "2026-11-29T14:46:10.066Z",
   "giden": [
    {
     "no": [
@@ -21697,7 +21697,7 @@
     "planlanan": "2026-11-29T14:55:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "BOARDING",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21721,7 +21721,7 @@
     "planlanan": "2026-11-29T15:25:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21733,7 +21733,7 @@
     "planlanan": "2026-11-29T15:25:00.000Z",
     "tahmini": "2026-11-29T15:35:00.000Z",
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -22275,21 +22275,21 @@
     "kapi": "106",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1858"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-11-30T14:35:00.000Z",
+    "tahmini": null,
+    "kapi": "104",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "TK2462"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-11-29T14:40:00.000Z",
-    "tahmini": "2026-11-29T14:50:00.000Z",
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "XQ9206"
@@ -22299,7 +22299,7 @@
     "planlanan": "2026-11-29T14:55:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -22841,11 +22841,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2462"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-11-30T14:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-11-29T14:32:35.415Z",
+  "guncelleme": "2026-11-29T14:46:10.065Z",
   "liste": [
    {
     "id": 6386,
