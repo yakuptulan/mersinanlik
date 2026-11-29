@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T14:44:55.530Z",
+ "guncelleme": "2026-11-29T14:54:41.531Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 18,
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-11-29T14:45:01.363Z",
+  "guncelleme": "2026-11-29T14:54:45.769Z",
   "liste": [
    {
     "ad": "Değer Eczanesi",
@@ -774,7 +774,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-11-29T14:45:02.584Z",
+  "guncelleme": "2026-11-29T14:54:46.947Z",
   "liste": [
    {
     "tur": "su",
@@ -867,7 +867,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-11-29T14:45:06.240Z",
+  "guncelleme": "2026-11-29T14:54:49.509Z",
   "kalemler": {
    "gram": {
     "alis": 5963.87,
@@ -900,9 +900,9 @@
     "degisim": 2.18
    },
    "btc": {
-    "satis": 3046425,
-    "usd": 60035,
-    "degisim": 1.26
+    "satis": 3039102,
+    "usd": 59891,
+    "degisim": 1.06
    }
   },
   "altinlar": [
@@ -1035,10 +1035,10 @@
     "degisim": -0.03
    }
   ],
-  "kaynakSaati": "2026-11-29 17:45:01"
+  "kaynakSaati": "2026-11-29 17:54:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-11-29T14:31:43.660Z",
+  "guncelleme": "2026-11-29T14:54:51.935Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 70.26,
@@ -1963,7 +1963,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-11-29T14:45:19.689Z",
+  "guncelleme": "2026-11-29T14:54:55.024Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -2754,6 +2754,20 @@
      },
      {
       "sira": 5,
+      "takim": "İstanbul Başakşehir FK",
+      "ham": "İSTANBUL BAŞAKŞEHİR FK",
+      "o": 13,
+      "g": 7,
+      "b": 2,
+      "m": 4,
+      "a": 28,
+      "y": 20,
+      "av": 8,
+      "p": 23,
+      "mersin": false
+     },
+     {
+      "sira": 6,
       "takim": "Kasımpaşa",
       "ham": "KASIMPAŞA A.Ş.",
       "o": 13,
@@ -2767,7 +2781,7 @@
       "mersin": false
      },
      {
-      "sira": 6,
+      "sira": 7,
       "takim": "Kocaelispor",
       "ham": "KOCAELİSPOR",
       "o": 13,
@@ -2781,7 +2795,7 @@
       "mersin": false
      },
      {
-      "sira": 7,
+      "sira": 8,
       "takim": "Fenerbahçe",
       "ham": "FENERBAHÇE A.Ş.",
       "o": 12,
@@ -2791,20 +2805,6 @@
       "a": 31,
       "y": 12,
       "av": 19,
-      "p": 20,
-      "mersin": false
-     },
-     {
-      "sira": 8,
-      "takim": "İstanbul Başakşehir FK",
-      "ham": "İSTANBUL BAŞAKŞEHİR FK",
-      "o": 12,
-      "g": 6,
-      "b": 2,
-      "m": 4,
-      "a": 23,
-      "y": 19,
-      "av": 4,
       "p": 20,
       "mersin": false
      },
@@ -2938,13 +2938,13 @@
       "sira": 18,
       "takim": "Eyüpspor",
       "ham": "EYÜPSPOR",
-      "o": 12,
+      "o": 13,
       "g": 1,
       "b": 0,
-      "m": 11,
-      "a": 3,
-      "y": 31,
-      "av": -28,
+      "m": 12,
+      "a": 4,
+      "y": 36,
+      "av": -32,
       "p": 3,
       "mersin": false
      }
@@ -2994,7 +2994,7 @@
       "tarih": "2026-11-29",
       "saat": "16:00",
       "ev": "Eyüpspor",
-      "skor": null,
+      "skor": "1-5",
       "dep": "İstanbul Başakşehir FK",
       "mersin": false
      },
@@ -3671,7 +3671,7 @@
       {
        "ev": "Eyüpspor",
        "dep": "İstanbul Başakşehir FK",
-       "skor": null
+       "skor": "1-5"
       },
       {
        "ev": "Fenerbahçe",
@@ -5216,6 +5216,13 @@
       "G",
       "G"
      ],
+     "İstanbul Başakşehir FK": [
+      "M",
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
      "Kasımpaşa": [
       "G",
       "B",
@@ -5236,13 +5243,6 @@
       "M",
       "G",
       "B"
-     ],
-     "İstanbul Başakşehir FK": [
-      "G",
-      "M",
-      "G",
-      "G",
-      "G"
      ],
      "Çaykur Rizespor": [
       "M",
@@ -21305,7 +21305,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-11-29T14:46:03.573Z",
+    "guncelleme": "2026-11-29T14:55:41.387Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21387,7 +21387,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-11-29T14:46:04.873Z",
+    "guncelleme": "2026-11-29T14:55:42.680Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21469,7 +21469,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-11-29T14:46:06.186Z",
+    "guncelleme": "2026-11-29T14:55:43.930Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21568,7 +21568,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-11-29T14:45:17.392Z",
+  "guncelleme": "2026-11-29T14:54:53.353Z",
   "liste": [
    {
     "yol": "/haber/yilin-ogretmeni-dilek-tokhay-24-kasim-da-mersin-i-temsil-etti-sc8mwv/",
@@ -21619,10 +21619,6 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
-    "sayi": 2
-   },
-   {
     "yol": "/haber/mersin-de-yilbasi-pazari-bu-yil-da-kurulacak-mi-1nuv8z7/",
     "sayi": 2
    },
@@ -21644,6 +21640,10 @@
    },
    {
     "yol": "/uretilen/11unt0c.webp",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
     "sayi": 1
    },
    {
@@ -21673,7 +21673,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-11-29T14:46:07.387Z",
+  "guncelleme": "2026-11-29T14:55:45.131Z",
   "deniz": {
    "sicaklik": 21,
    "dalga": 0.56
@@ -21686,20 +21686,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-11-29T14:46:10.066Z",
+  "guncelleme": "2026-11-29T14:55:47.022Z",
   "giden": [
-   {
-    "no": [
-     "XQ7631"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Antalya",
-    "planlanan": "2026-11-29T14:55:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1858"
@@ -21745,7 +21733,7 @@
     "planlanan": "2026-11-29T15:45:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -22290,18 +22278,6 @@
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "XQ9206"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
-    "planlanan": "2026-11-29T14:55:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
    {
     "no": [
      "VF4088"
@@ -22857,7 +22833,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-11-29T14:46:10.065Z",
+  "guncelleme": "2026-11-29T14:55:47.022Z",
   "liste": [
    {
     "id": 6386,
