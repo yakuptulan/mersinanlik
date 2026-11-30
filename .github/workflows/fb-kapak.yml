@@ -1,0 +1,16 @@
+name: Facebook video kapağını değiştir
+on:
+  workflow_dispatch:
+    inputs:
+      video: { description: 'FB video id', required: true }
+      kapak: { description: 'Kapak dosyası (repo yolu)', required: true }
+jobs:
+  kapak:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/fb-kapak.js "${{ inputs.video }}" "${{ inputs.kapak }}"
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
