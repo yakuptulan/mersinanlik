@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-30T07:46:11.461Z",
+ "guncelleme": "2026-11-30T08:02:07.221Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 17,
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-11-30T07:46:16.102Z",
+  "guncelleme": "2026-11-30T08:02:11.544Z",
   "liste": [
    {
     "ad": "Akdaş Eczanesi",
@@ -752,8 +752,24 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-11-30T07:46:17.272Z",
+  "guncelleme": "2026-11-30T08:02:12.676Z",
   "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Silifke ilçesi Saray mahallesi, Atik ve Toros Mahallesinin bir kısmı arızadan kaynaklı saat 13:00 a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-11-30T07:57:00.000Z",
+    "bitis": "2026-11-30T10:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "silifke",
+      "ad": "Silifke",
+      "mahalleler": [
+       "Atik"
+      ]
+     }
+    ]
+   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -839,178 +855,178 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-11-30T07:46:19.964Z",
+  "guncelleme": "2026-11-30T08:02:17.799Z",
   "kalemler": {
    "gram": {
-    "alis": 5974.95,
-    "satis": 5975.79,
-    "degisim": 0.18
+    "alis": 5970.84,
+    "satis": 5971.7,
+    "degisim": 0.12
    },
    "ceyrek": {
-    "alis": 9893,
-    "satis": 10148,
-    "degisim": 1.26
+    "alis": 9887,
+    "satis": 10141,
+    "degisim": 1.19
    },
    "gumus": {
     "alis": 72.06,
-    "satis": 72.16,
-    "degisim": 1
+    "satis": 72.14,
+    "degisim": 0.98
    },
    "usd": {
-    "alis": 50.8067,
-    "satis": 50.8185,
+    "alis": 50.8066,
+    "satis": 50.8182,
     "degisim": 0.09
    },
    "eur": {
-    "alis": 55.5083,
-    "satis": 55.515,
-    "degisim": -0.1
+    "alis": 55.4969,
+    "satis": 55.5094,
+    "degisim": -0.11
    },
    "bist": {
     "alis": null,
-    "satis": 11016.23,
-    "degisim": 0.36
+    "satis": 11071.14,
+    "degisim": 0.86
    },
    "btc": {
-    "satis": 3028551,
-    "usd": 59603,
-    "degisim": 0.35
+    "satis": 3031958,
+    "usd": 59664,
+    "degisim": 0.81
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 5974.95,
-    "satis": 5975.79,
-    "degisim": 0.18
+    "alis": 5970.84,
+    "satis": 5971.7,
+    "degisim": 0.12
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9893,
-    "satis": 10148,
-    "degisim": 1.26
+    "alis": 9887,
+    "satis": 10141,
+    "degisim": 1.19
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19786,
-    "satis": 20296,
-    "degisim": 1.26
+    "alis": 19774,
+    "satis": 20282,
+    "degisim": 1.19
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 39451,
-    "satis": 40164,
-    "degisim": 0.95
+    "alis": 39426,
+    "satis": 40136,
+    "degisim": 0.88
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 40544,
-    "satis": 41019,
-    "degisim": 1.26
+    "alis": 40518,
+    "satis": 40991,
+    "degisim": 1.19
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 40544,
-    "satis": 41019,
-    "degisim": 1.26
+    "alis": 40518,
+    "satis": 40991,
+    "degisim": 1.19
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 40544,
-    "satis": 41019,
-    "degisim": 1.26
+    "alis": 40518,
+    "satis": 40991,
+    "degisim": 1.19
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5521.19,
-    "satis": 5723.57,
-    "degisim": 1.27
+    "alis": 5517.71,
+    "satis": 5719.63,
+    "degisim": 1.2
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4177,
-    "satis": 4890,
-    "degisim": 1.14
+    "alis": 4176,
+    "satis": 4885,
+    "degisim": 1.03
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3308.88,
-    "satis": 4471.62,
-    "degisim": 1.12
+    "alis": 3306.74,
+    "satis": 4468.89,
+    "degisim": 1.06
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5945.08,
-    "satis": 5945.91,
-    "degisim": 0.18
+    "alis": 5940.98,
+    "satis": 5941.84,
+    "degisim": 0.12
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
     "alis": 72.06,
-    "satis": 72.16,
-    "degisim": 1
+    "satis": 72.14,
+    "degisim": 0.98
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 50.8067,
-    "satis": 50.8185,
+    "alis": 50.8066,
+    "satis": 50.8182,
     "degisim": 0.09
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.5083,
-    "satis": 55.515,
-    "degisim": -0.1
+    "alis": 55.4969,
+    "satis": 55.5094,
+    "degisim": -0.11
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 66.4936,
-    "satis": 66.5012,
-    "degisim": -0.06
+    "alis": 66.485,
+    "satis": 66.4925,
+    "degisim": -0.07
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 60.5635,
-    "satis": 60.5992,
-    "degisim": -0.2
+    "alis": 60.5446,
+    "satis": 60.5672,
+    "degisim": -0.24
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.5403,
-    "satis": 13.5456,
+    "alis": 13.541,
+    "satis": 13.545,
     "degisim": 0.09
    },
    {
     "k": "RUB",
     "ad": "Rus rublesi",
-    "alis": 0.6162,
-    "satis": 0.6166,
-    "degisim": -0.28
+    "alis": 0.6157,
+    "satis": 0.6173,
+    "degisim": -0.26
    }
   ],
-  "kaynakSaati": "2026-11-30 10:46:01"
+  "kaynakSaati": "2026-11-30 11:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-11-30T07:46:22.344Z",
+  "guncelleme": "2026-11-30T08:02:20.469Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 70.26,
@@ -1835,7 +1851,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-11-30T07:02:36.546Z",
+  "guncelleme": "2026-11-30T08:02:22.895Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -2328,6 +2344,20 @@
     },
     {
      "sira": 12,
+     "takim": "Yozgat Belediyesi Bozok Spor",
+     "ham": "YOZGAT BELEDİYESİ BOZOK SPOR",
+     "o": 14,
+     "g": 4,
+     "b": 3,
+     "m": 7,
+     "a": 11,
+     "y": 27,
+     "av": -16,
+     "p": 15,
+     "mersin": false
+    },
+    {
+     "sira": 13,
      "takim": "Adana Adaletgücü Spor",
      "ham": "ADANA ADALETGÜCÜ SPOR SPORTİF FAALİYETLER A.Ş.",
      "o": 14,
@@ -2338,20 +2368,6 @@
      "y": 31,
      "av": -11,
      "p": 13,
-     "mersin": false
-    },
-    {
-     "sira": 13,
-     "takim": "Yozgat Belediyesi Bozok Spor",
-     "ham": "YOZGAT BELEDİYESİ BOZOK SPOR",
-     "o": 13,
-     "g": 3,
-     "b": 3,
-     "m": 7,
-     "a": 8,
-     "y": 27,
-     "av": -19,
-     "p": 12,
      "mersin": false
     },
     {
@@ -2414,13 +2430,13 @@
      "sira": 18,
      "takim": "Yeni Malatyaspor",
      "ham": "YENİ MALATYASPOR",
-     "o": 13,
+     "o": 14,
      "g": 0,
      "b": 0,
-     "m": 13,
+     "m": 14,
      "a": 0,
-     "y": 39,
-     "av": -39,
+     "y": 42,
+     "av": -42,
      "p": -3,
      "mersin": false
     }
@@ -2462,7 +2478,7 @@
      "tarih": "2026-11-29",
      "saat": null,
      "ev": "Yozgat Belediyesi Bozok Spor",
-     "skor": null,
+     "skor": "3-0",
      "dep": "Yeni Malatyaspor",
      "mersin": false
     },
@@ -4515,7 +4531,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-11-29T07:02:15.134Z",
+      "alindi": "2026-11-30T08:02:33.644Z",
       "maclar": [
        {
         "ev": "Gaziantep",
@@ -4583,7 +4599,7 @@
       ]
      },
      "28": {
-      "alindi": "2026-11-29T07:02:16.373Z",
+      "alindi": "2026-11-30T08:02:34.888Z",
       "maclar": [
        {
         "ev": "Kocaelispor",
@@ -7532,7 +7548,7 @@
       ]
      },
      "30": {
-      "alindi": "2026-11-29T07:02:22.592Z",
+      "alindi": "2026-11-30T08:02:41.125Z",
       "maclar": [
        {
         "ev": "Keçtaş Ankara Keçiörengücü",
@@ -7607,7 +7623,7 @@
       ]
      },
      "31": {
-      "alindi": "2026-11-29T07:02:23.831Z",
+      "alindi": "2026-11-30T08:02:42.369Z",
       "maclar": [
        {
         "ev": "Bursaspor",
@@ -10367,7 +10383,7 @@
       ]
      },
      "28": {
-      "alindi": "2026-11-29T07:02:30.133Z",
+      "alindi": "2026-11-30T08:02:48.628Z",
       "maclar": [
        {
         "ev": "Çorlu Spor 1947",
@@ -10435,7 +10451,7 @@
       ]
      },
      "29": {
-      "alindi": "2026-11-29T07:02:31.383Z",
+      "alindi": "2026-11-30T08:02:49.875Z",
       "maclar": [
        {
         "ev": "Efor Çay Erbaaspor",
@@ -11995,10 +12011,10 @@
      "Çorlu Spor 1947": "5044",
      "Somaspor": "497",
      "68 Aksaray Belediye Spor": "6496",
-     "Seza Çimento Elazığspor": "37",
-     "Sebat Spor": "10300",
      "Efor Çay Erbaaspor": "3641",
-     "Muş Spor": "8722"
+     "Muş Spor": "8722",
+     "Seza Çimento Elazığspor": "37",
+     "Sebat Spor": "10300"
     },
     "fikstur": {
      "15": {
@@ -12795,7 +12811,7 @@
       ]
      },
      "28": {
-      "alindi": "2026-11-29T07:02:37.617Z",
+      "alindi": "2026-11-30T08:02:56.129Z",
       "maclar": [
        {
         "ev": "Mke Ankaragücü",
@@ -12856,7 +12872,7 @@
       ]
      },
      "29": {
-      "alindi": "2026-11-29T07:02:38.859Z",
+      "alindi": "2026-11-30T08:02:57.375Z",
       "maclar": [
        {
         "ev": "Akedaş Kahramanmaraş İstiklal Spor",
@@ -15267,7 +15283,7 @@
       ]
      },
      "28": {
-      "alindi": "2026-11-29T07:02:45.115Z",
+      "alindi": "2026-11-30T08:03:03.652Z",
       "maclar": [
        {
         "ev": "Kartal Bulvar Kartalimen Spor",
@@ -15335,7 +15351,7 @@
       ]
      },
      "29": {
-      "alindi": "2026-11-29T07:02:46.362Z",
+      "alindi": "2026-11-30T08:03:05.112Z",
       "maclar": [
        {
         "ev": "Düzce Cam Düzcespor",
@@ -16993,43 +17009,43 @@
      "Karşıyaka": "3598",
      "Eskişehirspor": "3",
      "Denizli İdmanyurdu 1959 Spor": "384",
-     "İnkılap": "1465",
-     "Zonguldak Spor": "2434",
-     "Beykoz Anadolu Spor": "2744",
-     "Küçükçekmece Sinop Spor": "1092",
      "Orduspor 1967": "4929",
      "Düzce Cam Düzcespor": "98",
-     "Galata Spor": "42",
-     "Pazarspor": "3662",
-     "Yalova FK 77 Spor": "3087",
-     "Tokat Belediye Spor": "11881",
-     "Silivrispor": "44",
-     "Beykoz İshaklı Spor Faaliyetleri": "4485",
+     "Beykoz Anadolu Spor": "2744",
+     "Küçükçekmece Sinop Spor": "1092",
+     "İnkılap": "1465",
+     "Zonguldak Spor": "2434",
      "Amasyaspor FK": "2780",
      "Gölcükspor": "3640",
-     "Kdz.ereğli 1980 Spor": "3690",
-     "Fatsa Belediyespor": "4933",
+     "Galata Spor": "42",
+     "Pazarspor": "3662",
+     "Silivrispor": "44",
+     "Beykoz İshaklı Spor Faaliyetleri": "4485",
      "Karabük İdmanyurdu Spor": "10580",
      "Kartal Bulvar Kartalimen Spor": "4491",
+     "Kdz.ereğli 1980 Spor": "3690",
+     "Fatsa Belediyespor": "4933",
+     "Yalova FK 77 Spor": "3087",
+     "Tokat Belediye Spor": "11881",
      "Büyükçekmece Gücü FK Spor": "4485",
-     "Bitlis 1916": "3840",
-     "1964 Silifke Spor": "3666",
-     "Yozgat Belediyesi Bozok Spor": "7787",
-     "Ejderoğlu Kırşehir": "4499",
-     "Adanaspor": "3605",
-     "Niğde Belediyesi Spor": "9399",
      "Yeni Malatyaspor": "4879",
      "Karaman": "165",
-     "Ayos Osmaniyespor": "3051",
-     "Adana Adaletgücü Spor": "8742",
+     "Bitlis 1916": "3840",
+     "1964 Silifke Spor": "3666",
+     "Ağrı 1970 Spor": "7890",
+     "Açıkalın Erciyes 38": "4398",
+     "Yozgat Belediyesi Bozok Spor": "7787",
+     "Ejderoğlu Kırşehir": "4499",
      "Kırıkkale FK Spor": "186",
      "Halil Bayram İnşaat Karaköprü Belediyespor": "4517",
      "Diyarbekir Spor": "3196",
      "Malatya Yeşilyurt Spor": "4844",
+     "Ayos Osmaniyespor": "3051",
+     "Adana Adaletgücü Spor": "8742",
+     "Adanaspor": "3605",
+     "Niğde Belediyesi Spor": "9399",
      "Yeni Mersin İdmanyurdu": "4228",
-     "Eti Gübre Mazıdağı Fosfat Spor": "10337",
-     "Ağrı 1970 Spor": "7890",
-     "Açıkalın Erciyes 38": "4398"
+     "Eti Gübre Mazıdağı Fosfat Spor": "10337"
     },
     "fikstur": {
      "15": {
@@ -17917,7 +17933,7 @@
       ]
      },
      "28": {
-      "alindi": "2026-11-29T07:02:52.620Z",
+      "alindi": "2026-11-30T08:03:11.483Z",
       "maclar": [
        {
         "ev": "1922 Akşehir Spor",
@@ -17985,7 +18001,7 @@
       ]
      },
      "29": {
-      "alindi": "2026-11-29T07:02:53.864Z",
+      "alindi": "2026-11-30T08:03:12.731Z",
       "maclar": [
        {
         "ev": "Söke 1970 Spor",
@@ -19553,7 +19569,7 @@
       {
        "ev": "Yozgat Belediyesi Bozok Spor",
        "dep": "Yeni Malatyaspor",
-       "skor": null
+       "skor": "3-0"
       },
       {
        "ev": "Açıkalın Erciyes 38",
@@ -20567,7 +20583,7 @@
       ]
      },
      "28": {
-      "alindi": "2026-11-29T07:03:00.251Z",
+      "alindi": "2026-11-30T08:03:19.396Z",
       "maclar": [
        {
         "ev": "Diyarbekir Spor",
@@ -20635,7 +20651,7 @@
       ]
      },
      "29": {
-      "alindi": "2026-11-29T07:03:01.499Z",
+      "alindi": "2026-11-30T08:03:22.617Z",
       "maclar": [
        {
         "ev": "Bitlis 1916",
@@ -21122,10 +21138,10 @@
       "G"
      ],
      "Yozgat Belediyesi Bozok Spor": [
-      "G",
       "M",
       "B",
       "M",
+      "G",
       "G"
      ],
      "Adana Adaletgücü Spor": [
@@ -21177,7 +21193,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-11-30T07:03:39.052Z",
+    "guncelleme": "2026-11-30T08:03:24.458Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -21259,7 +21275,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-11-30T07:03:40.329Z",
+    "guncelleme": "2026-11-30T08:03:25.694Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21341,7 +21357,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-11-30T07:03:41.616Z",
+    "guncelleme": "2026-11-30T08:03:26.938Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21399,6 +21415,11 @@
       "gol": 7
      },
      {
+      "ad": "AHMET TEKER",
+      "kulup": "Eti Gübre Mazıdağı Fosfat Spor",
+      "gol": 6
+     },
+     {
       "ad": "ALİ GÜNDOĞDU",
       "kulup": "Ağrı 1970 Spor",
       "gol": 6
@@ -21411,11 +21432,6 @@
      {
       "ad": "MUHAMMET ARSLANTAŞ",
       "kulup": "Bitlis 1916",
-      "gol": 6
-     },
-     {
-      "ad": "YAKUP ALKAN",
-      "kulup": "Ayos Osmaniyespor",
       "gol": 6
      }
     ]
@@ -21440,7 +21456,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-11-30T07:46:22.780Z",
+  "guncelleme": "2026-11-30T08:02:20.947Z",
   "liste": [
    {
     "yol": "/haber/yilin-ogretmeni-dilek-tokhay-24-kasim-da-mersin-i-temsil-etti-sc8mwv/",
@@ -21549,15 +21565,15 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-11-30T07:46:24.173Z",
+  "guncelleme": "2026-11-30T08:03:28.139Z",
   "deniz": {
-   "sicaklik": 20.8,
+   "sicaklik": 20.9,
    "dalga": 0.32
   },
   "hava": {
-   "aqi": 36,
-   "pm25": 13.2,
-   "pm10": 18.1,
+   "aqi": 31,
+   "pm25": 10.4,
+   "pm10": 13.8,
    "uvMax": 2.2
   }
  },
@@ -22541,7 +22557,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-11-30T07:46:26.110Z",
+  "guncelleme": "2026-11-30T08:03:30.079Z",
   "liste": [
    {
     "id": 6386,
