@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-30T06:20:26.583Z",
+ "guncelleme": "2026-11-30T06:31:58.887Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 13,
@@ -362,12 +362,12 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 9,
-   "durum": "Az bulutlu",
+   "sicaklik": 12,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-11-30",
-     "min": 9,
+     "min": 12,
      "max": 21,
      "durum": "Parçalı bulutlu"
     },
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-11-30T06:20:29.670Z",
+  "guncelleme": "2026-11-30T06:32:01.680Z",
   "liste": [
    {
     "ad": "Akdaş Eczanesi",
@@ -752,7 +752,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-11-30T06:20:30.731Z",
+  "guncelleme": "2026-11-30T06:32:02.637Z",
   "liste": [
    {
     "tur": "su",
@@ -799,6 +799,23 @@
       "mahalleler": [
        "Esenbağlar",
        "Kuyuluk"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "GÜLNAR İLÇESİ,HACIPINAR VE SARAY MAHALLESİNİ BESLEYEN ANA ŞEBEKE HATTINDA YAPILAN ÇALIŞMADAN DOLAYI 15:00 ' A KADAR SU KESİNTİLERİ YAŞANACAKTIR.",
+    "baslangic": "2026-11-30T06:25:00.000Z",
+    "bitis": "2026-11-30T12:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "gulnar",
+      "ad": "Gülnar",
+      "mahalleler": [
+       "Hacıpınar",
+       "Saray"
       ]
      }
     ]
@@ -977,7 +994,7 @@
   "kaynakSaati": "2026-11-30 09:20:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-11-30T06:20:37.467Z",
+  "guncelleme": "2026-11-30T06:32:08.905Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 70.26,
@@ -1698,7 +1715,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-11-30T03:31:57.924Z",
+  "guncelleme": "2026-11-30T06:32:11.892Z",
   "liste": [
    {
     "id": "1ge5f2x",
@@ -21407,7 +21424,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-11-30T06:20:37.940Z",
+  "guncelleme": "2026-11-30T06:32:09.409Z",
   "liste": [
    {
     "yol": "/haber/yilin-ogretmeni-dilek-tokhay-24-kasim-da-mersin-i-temsil-etti-sc8mwv/",
@@ -21478,7 +21495,7 @@
     "sayi": 1
    },
    {
-    "yol": "/bilgi/kutup-isiklari-nedir-gokyuzundeki-bu-doga-olayi-hakkinda-6-bilgi/",
+    "yol": "/is-ilanlari/toroslar/",
     "sayi": 1
    },
    {
@@ -21490,7 +21507,7 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/toroslar/",
+    "yol": "/bilgi/kutup-isiklari-nedir-gokyuzundeki-bu-doga-olayi-hakkinda-6-bilgi/",
     "sayi": 1
    },
    {
@@ -21516,7 +21533,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-11-30T06:20:39.351Z",
+  "guncelleme": "2026-11-30T06:32:11.892Z",
   "deniz": {
    "sicaklik": 20.8,
    "dalga": 0.36
@@ -21529,20 +21546,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-11-30T06:20:41.175Z",
+  "guncelleme": "2026-11-30T06:32:13.740Z",
   "giden": [
-   {
-    "no": [
-     "TK2453"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-11-30T06:25:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3640"
@@ -21564,7 +21569,7 @@
     "planlanan": "2026-11-30T06:45:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "BOARDING",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21576,7 +21581,7 @@
     "planlanan": "2026-11-30T06:50:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR KAPALI",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -22020,6 +22025,18 @@
     "planlanan": "2026-12-01T06:00:00.000Z",
     "tahmini": null,
     "kapi": "104",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2453"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-01T06:25:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
     "durum": "",
     "hat": "ic"
    }
@@ -22520,7 +22537,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-11-30T06:20:41.175Z",
+  "guncelleme": "2026-11-30T06:32:13.740Z",
   "liste": [
    {
     "id": 6386,
