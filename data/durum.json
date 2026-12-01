@@ -12,11 +12,16 @@
   "iha-mersin": {
    "hata": "HTTP 403",
    "zaman": "2026-11-16T18:06:43.248Z"
+  },
+  "haberturk-mersin": {
+   "hata": "fetch failed",
+   "zaman": "2026-12-01T06:31:19.488Z"
   }
  },
  "gorsel": {
   "gun": "2026-12-01",
-  "adet": 0
+  "adet": 3,
+  "premium": 3
  },
  "kurumGorulen": {
   "mersin-buyuksehir": [
@@ -72,7 +77,8 @@
    "https://www.mersin.bel.tr/haber/buyuksehir-2019dan-bu-yana-tarsus-ve-camliyaylanin-ulasim-altyapisini-guclendiriyor-1796025155",
    "https://www.mersin.bel.tr/haber/mersin-buyuksehir-universite-ogrenim-yardiminin-ilk-taksitini-hesaplara-yatirdi-1796049482",
    "https://www.mersin.bel.tr/haber/buyuksehir-halk-kart-kasim-ayi-tutarlari-hesaplara-yatirildi-1796049267",
-   "https://www.mersin.bel.tr/haber/mersin-buyuksehirden-tarsusta-saglikli-yasam-destegi-1796104610"
+   "https://www.mersin.bel.tr/haber/mersin-buyuksehirden-tarsusta-saglikli-yasam-destegi-1796104610",
+   "https://www.mersin.bel.tr/haber/buyuksehirden-8-bin-500-ogrenciye-deneme-sinavi-ve-ucretsiz-kaynak-kitap-destegi-1796105301"
   ],
   "yenisehir-belediyesi": [
    "https://yenisehir.bel.tr/haber/yenisehirde-yesil-seferberlik-suru",
@@ -649,8 +655,32 @@
   ]
  },
  "trendler": {
-  "guncelleme": "2026-12-01T06:01:54.804Z",
+  "guncelleme": "2026-12-01T06:31:47.958Z",
   "liste": [
+   {
+    "baslik": "baraj doluluk oranı",
+    "trafik": 100
+   },
+   {
+    "baslik": "izmir büyükşehir belediyesi.",
+    "trafik": 500
+   },
+   {
+    "baslik": "marco asensio",
+    "trafik": 500
+   },
+   {
+    "baslik": "3 aralık dünya engelliler günü",
+    "trafik": 100
+   },
+   {
+    "baslik": "parke",
+    "trafik": 100
+   },
+   {
+    "baslik": "1 aralık",
+    "trafik": 2000
+   },
    {
     "baslik": "idam",
     "trafik": 200
@@ -665,31 +695,7 @@
    },
    {
     "baslik": "müfettiş",
-    "trafik": 100
-   },
-   {
-    "baslik": "kings - pelicans",
-    "trafik": 100
-   },
-   {
-    "baslik": "pistons - nuggets",
-    "trafik": 100
-   },
-   {
-    "baslik": "kars hava durumu",
     "trafik": 200
-   },
-   {
-    "baslik": "milli eğitim akademisi sözleşmeli personel alımı",
-    "trafik": 200
-   },
-   {
-    "baslik": "siber saldırı",
-    "trafik": 100
-   },
-   {
-    "baslik": "kbs",
-    "trafik": 1000
    }
   ]
  },
