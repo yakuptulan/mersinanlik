@@ -12,10 +12,6 @@
   "iha-mersin": {
    "hata": "HTTP 403",
    "zaman": "2026-11-16T18:06:43.248Z"
-  },
-  "mersin-universitesi": {
-   "hata": "The operation was aborted due to timeout",
-   "zaman": "2026-12-01T05:01:44.540Z"
   }
  },
  "gorsel": {
@@ -652,8 +648,12 @@
   ]
  },
  "trendler": {
-  "guncelleme": "2026-12-01T05:01:59.285Z",
+  "guncelleme": "2026-12-01T05:12:09.850Z",
   "liste": [
+   {
+    "baslik": "su kaynağı",
+    "trafik": 100
+   },
    {
     "baslik": "kredi",
     "trafik": 1000
@@ -661,6 +661,10 @@
    {
     "baslik": "şok",
     "trafik": 200
+   },
+   {
+    "baslik": "tunceli hava durumu",
+    "trafik": 100
    },
    {
     "baslik": "kırşehir hava durumu",
@@ -685,14 +689,6 @@
    {
     "baslik": "hava durumu şanlıurfa",
     "trafik": 500
-   },
-   {
-    "baslik": "kayserispor",
-    "trafik": 2000
-   },
-   {
-    "baslik": "gaziantep hava durumu",
-    "trafik": 1000
    }
   ]
  },
