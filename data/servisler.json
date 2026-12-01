@@ -1,19 +1,19 @@
 {
- "guncelleme": "2026-12-01T13:02:15.576Z",
+ "guncelleme": "2026-12-01T13:32:13.669Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 17,
-   "durum": "Hafif yağmurlu",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-01",
      "min": 13,
      "max": 17,
-     "durum": "Yağmurlu"
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-02",
-     "min": 13,
+     "min": 12,
      "max": 14,
      "durum": "Kuvvetli yağmur"
     },
@@ -21,13 +21,13 @@
      "tarih": "2026-12-03",
      "min": 11,
      "max": 17,
-     "durum": "Az bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-04",
      "min": 10,
      "max": 16,
-     "durum": "Parçalı bulutlu"
+     "durum": "Sağanak"
     },
     {
      "tarih": "2026-12-05",
@@ -38,30 +38,30 @@
    ]
   },
   "anamur": {
-   "sicaklik": 19,
+   "sicaklik": 18,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-01",
-     "min": 14,
-     "max": 19,
-     "durum": "Parçalı bulutlu"
+     "min": 13,
+     "max": 18,
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-02",
      "min": 11,
      "max": 18,
-     "durum": "Sağanak"
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-03",
-     "min": 9,
-     "max": 17,
-     "durum": "Parçalı bulutlu"
+     "min": 8,
+     "max": 18,
+     "durum": "Hafif sağanak"
     },
     {
      "tarih": "2026-12-04",
-     "min": 9,
+     "min": 7,
      "max": 16,
      "durum": "Açık"
     },
@@ -223,21 +223,21 @@
    "gunler": [
     {
      "tarih": "2026-12-01",
-     "min": 6,
+     "min": 5,
      "max": 7,
-     "durum": "Bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-02",
      "min": 4,
-     "max": 9,
-     "durum": "Yağmurlu"
+     "max": 6,
+     "durum": "Sağanak"
     },
     {
      "tarih": "2026-12-03",
      "min": 3,
-     "max": 10,
-     "durum": "Az bulutlu"
+     "max": 11,
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-04",
@@ -326,19 +326,19 @@
    ]
   },
   "silifke": {
-   "sicaklik": 13,
-   "durum": "Kuvvetli yağmur",
+   "sicaklik": 14,
+   "durum": "Kuvvetli sağanak",
    "gunler": [
     {
      "tarih": "2026-12-01",
      "min": 11,
-     "max": 13,
-     "durum": "Yağmurlu"
+     "max": 14,
+     "durum": "Sağanak"
     },
     {
      "tarih": "2026-12-02",
      "min": 9,
-     "max": 14,
+     "max": 13,
      "durum": "Yağmurlu"
     },
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-01T13:02:19.440Z",
+  "guncelleme": "2026-12-01T13:32:16.651Z",
   "liste": [
    {
     "ad": "Ceyhan Eczanesi",
@@ -762,7 +762,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-01T13:02:20.549Z",
+  "guncelleme": "2026-12-01T13:32:17.561Z",
   "liste": [
    {
     "tur": "su",
@@ -776,6 +776,22 @@
       "ad": "Tarsus",
       "mahalleler": [
        "Takbaş"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli İlçesi Akdeniz Mahallesine bağlı Halk Eğitim Sokak ve Ermenek Sokakta şebeke hattı arızası nedeniyle saat 19.00'a kadar zorunlu su kesintisi uygulanacaktır.",
+    "baslangic": "2026-12-01T13:16:29.000Z",
+    "bitis": "2026-12-01T16:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Akdeniz"
       ]
      }
     ]
@@ -809,6 +825,23 @@
       "ad": "Erdemli",
       "mahalleler": [
        "Koyuncu"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Gülnar ilçesi, Saray ve Hacıpınar mahallerinde ana şebeke hattında arıza meydana gelmiştir saat 19:00 kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-01T13:15:00.000Z",
+    "bitis": "2026-12-01T16:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "gulnar",
+      "ad": "Gülnar",
+      "mahalleler": [
+       "Hacıpınar",
+       "Saray"
       ]
      }
     ]
@@ -987,7 +1020,7 @@
   "kaynakSaati": "2026-12-01 16:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-01T13:02:25.631Z",
+  "guncelleme": "2026-12-01T13:32:23.373Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.46,
@@ -21317,7 +21350,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-01T13:02:26.708Z",
+  "guncelleme": "2026-12-01T13:32:23.919Z",
   "liste": [
    {
     "yol": "/haber/milli-sporcu-emre-bulgur-dan-astana-da-gumus-madalya-97fsrl/",
@@ -21344,6 +21377,10 @@
     "sayi": 6
    },
    {
+    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
+    "sayi": 5
+   },
+   {
     "yol": "/is-ilanlari/meslek/muhasebe-elemani/",
     "sayi": 4
    },
@@ -21353,10 +21390,6 @@
    },
    {
     "yol": "/haber/mersin-de-hentbola-55-yeni-hakem-ve-gozlemci-adayi-jnuw60/",
-    "sayi": 4
-   },
-   {
-    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
     "sayi": 4
    },
    {
@@ -21462,7 +21495,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-01T13:03:14.985Z",
+  "guncelleme": "2026-12-01T13:32:25.595Z",
   "deniz": {
    "sicaklik": 20.9,
    "dalga": 0.42
@@ -21475,20 +21508,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-01T13:03:17.077Z",
+  "guncelleme": "2026-12-01T13:32:27.481Z",
   "giden": [
-   {
-    "no": [
-     "TK2461"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-01T13:30:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3013"
@@ -21498,7 +21519,7 @@
     "planlanan": "2026-12-01T13:50:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21510,7 +21531,7 @@
     "planlanan": "2026-12-01T15:25:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21546,7 +21567,7 @@
     "planlanan": "2026-12-01T16:05:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21629,7 +21650,7 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-01T21:20:00.000Z",
     "tahmini": null,
-    "kapi": "109",
+    "kapi": "108",
     "durum": "",
     "hat": "ic"
    },
@@ -21665,7 +21686,7 @@
     "yer": "Trabzon",
     "planlanan": "2026-12-02T02:40:00.000Z",
     "tahmini": null,
-    "kapi": "108",
+    "kapi": "109",
     "durum": "",
     "hat": "ic"
    },
@@ -21677,7 +21698,7 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-02T03:00:00.000Z",
     "tahmini": null,
-    "kapi": "109",
+    "kapi": "108",
     "durum": "",
     "hat": "ic"
    },
@@ -21935,18 +21956,6 @@
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC3012"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-01T13:15:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2100"
@@ -22390,11 +22399,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3012"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-02T13:15:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-01T13:03:17.076Z",
+  "guncelleme": "2026-12-01T13:32:27.481Z",
   "liste": [
    {
     "id": 37571,
