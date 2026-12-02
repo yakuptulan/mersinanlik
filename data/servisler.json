@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-02T16:32:03.598Z",
+ "guncelleme": "2026-12-02T17:02:03.953Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 13,
@@ -75,13 +75,13 @@
   },
   "aydincik": {
    "sicaklik": 10,
-   "durum": "Sağanak",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-02",
      "min": 10,
      "max": 12,
-     "durum": "Hafif yağmurlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-03",
@@ -219,13 +219,13 @@
   },
   "gulnar": {
    "sicaklik": 3,
-   "durum": "Kuvvetli sağanak",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-02",
      "min": 3,
      "max": 4,
-     "durum": "Yağmurlu"
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-03",
@@ -261,7 +261,7 @@
      "tarih": "2026-12-02",
      "min": 12,
      "max": 13,
-     "durum": "Kuvvetli yağmur"
+     "durum": "Kuvvetli sağanak"
     },
     {
      "tarih": "2026-12-03",
@@ -291,13 +291,13 @@
   },
   "mut": {
    "sicaklik": 8,
-   "durum": "Hafif yağmurlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-02",
      "min": 8,
      "max": 8,
-     "durum": "Bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-03",
@@ -327,7 +327,7 @@
   },
   "silifke": {
    "sicaklik": 10,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-02",
@@ -405,7 +405,7 @@
      "tarih": "2026-12-02",
      "min": 13,
      "max": 13,
-     "durum": "Kuvvetli yağmur"
+     "durum": "Kuvvetli sağanak"
     },
     {
      "tarih": "2026-12-03",
@@ -441,7 +441,7 @@
      "tarih": "2026-12-02",
      "min": 13,
      "max": 13,
-     "durum": "Kuvvetli yağmur"
+     "durum": "Kuvvetli sağanak"
     },
     {
      "tarih": "2026-12-03",
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-02T16:02:15.078Z",
+  "guncelleme": "2026-12-02T17:02:07.336Z",
   "liste": [
    {
     "ad": "Ayfer Eczanesi",
@@ -762,7 +762,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-02T16:32:19.580Z",
+  "guncelleme": "2026-12-02T17:02:08.291Z",
   "liste": [
    {
     "tur": "su",
@@ -978,7 +978,7 @@
   "kaynakSaati": "2026-12-02 19:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-02T16:02:22.629Z",
+  "guncelleme": "2026-12-02T17:02:13.649Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -2003,7 +2003,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-02T16:02:27.439Z",
+  "guncelleme": "2026-12-02T17:02:16.347Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21345,7 +21345,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-02T16:03:07.318Z",
+    "guncelleme": "2026-12-02T17:02:56.263Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21427,7 +21427,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-02T16:03:08.528Z",
+    "guncelleme": "2026-12-02T17:02:57.474Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21509,7 +21509,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-02T16:03:09.743Z",
+    "guncelleme": "2026-12-02T17:02:58.693Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21525,6 +21525,11 @@
       "ad": "İBRAHİM KOCA",
       "kulup": "Niğde Belediyesi Spor",
       "gol": 13
+     },
+     {
+      "ad": "KEREM YAŞA",
+      "kulup": "Yeni Mersin İdmanyurdu",
+      "gol": 9
      },
      {
       "ad": "OZAN CAN DURSUN",
@@ -21549,11 +21554,6 @@
      {
       "ad": "EMRULLAH SAYAR",
       "kulup": "Diyarbekir Spor",
-      "gol": 7
-     },
-     {
-      "ad": "KEREM YAŞA",
-      "kulup": "Yeni Mersin İdmanyurdu",
       "gol": 7
      },
      {
@@ -21608,7 +21608,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-02T16:32:33.068Z",
+  "guncelleme": "2026-12-02T17:02:14.722Z",
   "liste": [
    {
     "yol": "/haber/baskan-vekili-genc-3-aralik-dunya-engelliler-gunu-etkinliklerine-katil-clk4nl/",
@@ -21639,10 +21639,6 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
-    "sayi": 2
-   },
-   {
     "yol": "/haber/akdeniz-de-metruk-binalarla-mucadele-suruyor-csxh4a/",
     "sayi": 2
    },
@@ -21655,7 +21651,7 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/yeni-parti-mersin-de-ciftcilerle-bulusacak-5evli8/",
+    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
     "sayi": 2
    },
    {
@@ -21717,20 +21713,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-02T16:32:35.170Z",
+  "guncelleme": "2026-12-02T17:02:59.893Z",
   "deniz": {
    "sicaklik": 20.5,
    "dalga": 0.62
   },
   "hava": {
    "aqi": 26,
-   "pm25": 8,
+   "pm25": 7.9,
    "pm10": 10.2,
    "uvMax": 0.4
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-02T16:32:38.043Z",
+  "guncelleme": "2026-12-02T17:03:01.608Z",
   "giden": [
    {
     "no": [
@@ -21741,7 +21737,7 @@
     "planlanan": "2026-12-02T17:35:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21753,7 +21749,7 @@
     "planlanan": "2026-12-02T17:55:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -22120,30 +22116,6 @@
   "gelen": [
    {
     "no": [
-     "PC2090"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-02T16:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC1857"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-02T16:55:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
      "TK2466"
     ],
     "havayolu": "THY",
@@ -22501,11 +22473,35 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2090"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-03T16:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2466"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-03T17:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-02T16:32:38.042Z",
+  "guncelleme": "2026-12-02T17:03:01.607Z",
   "liste": [
    {
     "id": 37591,
