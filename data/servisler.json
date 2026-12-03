@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-03T04:01:39.584Z",
+ "guncelleme": "2026-12-03T04:31:51.529Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 12,
+   "sicaklik": 13,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -255,7 +255,7 @@
   },
   "mezitli": {
    "sicaklik": 12,
-   "durum": "Parçalı bulutlu",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-03",
@@ -291,7 +291,7 @@
   },
   "mut": {
    "sicaklik": 4,
-   "durum": "Açık",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-03",
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 12,
+   "sicaklik": 13,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -434,7 +434,7 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 12,
+   "sicaklik": 13,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-03T04:01:42.700Z",
+  "guncelleme": "2026-12-03T04:31:56.236Z",
   "liste": [
    {
     "ad": "Ayfer Eczanesi",
@@ -674,7 +674,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-03T03:31:56.269Z",
+  "guncelleme": "2026-12-03T04:31:57.337Z",
   "liste": []
  },
  "piyasa": {
@@ -849,7 +849,7 @@
   "kaynakSaati": "2026-12-03 06:31:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-03T04:01:47.313Z",
+  "guncelleme": "2026-12-03T04:32:03.273Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -21379,7 +21379,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-03T04:01:48.215Z",
+  "guncelleme": "2026-12-03T04:32:03.922Z",
   "liste": [
    {
     "yol": "/haber/baskan-vekili-genc-3-aralik-dunya-engelliler-gunu-etkinliklerine-katil-clk4nl/",
@@ -21488,10 +21488,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-03T04:02:33.220Z",
+  "guncelleme": "2026-12-03T04:32:06.010Z",
   "deniz": {
-   "sicaklik": 20.3,
-   "dalga": 0.76
+   "sicaklik": 20.2,
+   "dalga": 0.72
   },
   "hava": {
    "aqi": 24,
@@ -21501,7 +21501,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-03T04:02:35.320Z",
+  "guncelleme": "2026-12-03T04:32:08.359Z",
   "giden": [
    {
     "no": [
@@ -21512,7 +21512,7 @@
     "planlanan": "2026-12-03T05:10:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21524,7 +21524,7 @@
     "planlanan": "2026-12-03T05:15:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21548,7 +21548,7 @@
     "planlanan": "2026-12-03T06:05:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21560,7 +21560,7 @@
     "planlanan": "2026-12-03T06:25:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21934,33 +21934,21 @@
     "kapi": "108",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1850"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-04T04:30:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC2080"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-03T04:20:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF3142"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-03T04:30:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3010"
@@ -22380,11 +22368,23 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2080"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-04T04:20:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-03T04:02:35.319Z",
+  "guncelleme": "2026-12-03T04:32:08.358Z",
   "liste": [
    {
     "id": 37591,
