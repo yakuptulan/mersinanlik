@@ -12,16 +12,12 @@
   "iha-mersin": {
    "hata": "HTTP 403",
    "zaman": "2026-11-16T18:06:43.248Z"
-  },
-  "haberturk-mersin": {
-   "hata": "fetch failed",
-   "zaman": "2026-12-02T23:31:28.286Z"
   }
  },
  "gorsel": {
   "gun": "2026-12-03",
-  "adet": 2,
-  "premium": 2
+  "adet": 3,
+  "premium": 3
  },
  "kurumGorulen": {
   "mersin-buyuksehir": [
@@ -242,7 +238,6 @@
   ],
   "iha-mersin": [],
   "haberturk-mersin": [
-   "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-500-farkli-deniz-canlisi-turu-muzede-sergileniyor-prof-dr-deniz-ayas-muzemiz-119528372",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinin-yesil-donusum-projeleri-cop31de-tanitildi-119528370",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-su-urunleri-denetimlerinde-445-kilogram-urune-el-konuldu-119528502",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinin-akdeniz-ilcesinde-yollar-yenileniyor-119528549",
@@ -441,7 +436,8 @@
    "https://yerel-haberler.haberturk.com/mersin-haberleri/sertavul-gecidi-tir-ve-cekici-trafigine-kapatildi-119539346",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-uyusturucu-operasyonu-19-kisi-tutuklandi-119539343",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/sertavul-gecidi-agir-tonajli-araclara-kapatildi-119539399",
-   "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-uyusturucu-operasyonu-19-tutuklama-119539471"
+   "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-uyusturucu-operasyonu-19-tutuklama-119539471",
+   "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-devrilen-sut-tankerinin-surucusu-hayatini-kaybetti-119539531"
   ],
   "trt-mersin": [
    "https://www.trthaber.com/haber/turkiye/mersinde-selden-etkilenen-vatandaslara-11-milyon-liralik-kaynak-962068.html",
@@ -719,8 +715,16 @@
   ]
  },
  "trendler": {
-  "guncelleme": "2026-12-02T23:31:52.576Z",
+  "guncelleme": "2026-12-03T00:01:52.630Z",
   "liste": [
+   {
+    "baslik": "tv diziler",
+    "trafik": 100
+   },
+   {
+    "baslik": "boca juniors",
+    "trafik": 100
+   },
    {
     "baslik": "batman hava durumu",
     "trafik": 500
@@ -735,19 +739,15 @@
    },
    {
     "baslik": "spor toto",
-    "trafik": 100
-   },
-   {
-    "baslik": "الدوري الإنجليزي الممتاز",
-    "trafik": 500
-   },
-   {
-    "baslik": "premier lig puan durumu",
-    "trafik": 500
+    "trafik": 200
    },
    {
     "baslik": "eva green",
     "trafik": 200
+   },
+   {
+    "baslik": "premier lig puan durumu",
+    "trafik": 500
    },
    {
     "baslik": "arsenal",
@@ -756,10 +756,6 @@
    {
     "baslik": "como",
     "trafik": 1000
-   },
-   {
-    "baslik": "regaip kandili ne zaman",
-    "trafik": 200
    }
   ]
  },
