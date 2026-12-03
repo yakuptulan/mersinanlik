@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-03T06:02:29.105Z",
+ "guncelleme": "2026-12-03T06:32:17.779Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 12,
-   "durum": "Az bulutlu",
+   "sicaklik": 14,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-03",
@@ -38,12 +38,12 @@
    ]
   },
   "anamur": {
-   "sicaklik": 8,
+   "sicaklik": 11,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-03",
-     "min": 8,
+     "min": 11,
      "max": 17,
      "durum": "Hafif sağanak"
     },
@@ -290,12 +290,12 @@
    ]
   },
   "mut": {
-   "sicaklik": 4,
-   "durum": "Az bulutlu",
+   "sicaklik": 6,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-03",
-     "min": 4,
+     "min": 6,
      "max": 14,
      "durum": "Az bulutlu"
     },
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-03T06:02:33.572Z",
+  "guncelleme": "2026-12-03T06:32:21.883Z",
   "liste": [
    {
     "ad": "Albistan Eczanesi",
@@ -762,7 +762,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-03T06:02:34.860Z",
+  "guncelleme": "2026-12-03T06:32:23.074Z",
   "liste": []
  },
  "piyasa": {
@@ -1758,7 +1758,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-03T03:32:04.319Z",
+  "guncelleme": "2026-12-03T06:32:40.405Z",
   "liste": [
    {
     "id": "umxl78",
@@ -21467,7 +21467,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-03T06:02:39.890Z",
+  "guncelleme": "2026-12-03T06:32:36.459Z",
   "liste": [
    {
     "yol": "/haber/baskan-vekili-genc-3-aralik-dunya-engelliler-gunu-etkinliklerine-katil-clk4nl/",
@@ -21576,10 +21576,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-03T06:03:48.091Z",
+  "guncelleme": "2026-12-03T06:32:40.406Z",
   "deniz": {
    "sicaklik": 20.2,
-   "dalga": 0.62
+   "dalga": 0.6
   },
   "hava": {
    "aqi": 37,
@@ -21589,32 +21589,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-03T06:03:51.279Z",
+  "guncelleme": "2026-12-03T06:32:43.282Z",
   "giden": [
-   {
-    "no": [
-     "PC3640"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Van",
-    "planlanan": "2026-12-03T06:05:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KALKTI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2453"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-03T06:25:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2083"
@@ -22022,21 +21998,45 @@
     "kapi": "106",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3011"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-04T06:05:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2453"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-04T06:25:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3620"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Milas Bodrum",
+    "planlanan": "2026-12-04T06:25:00.000Z",
+    "tahmini": null,
+    "kapi": "109",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC2082"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-03T06:30:00.000Z",
-    "tahmini": "2026-12-03T06:45:00.000Z",
-    "kapi": "",
-    "durum": "GECİKME",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1851"
@@ -22480,11 +22480,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "VF4086"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2026-12-04T06:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-03T06:03:51.279Z",
+  "guncelleme": "2026-12-03T06:32:43.282Z",
   "liste": [
    {
     "id": 37591,
