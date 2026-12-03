@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-03T05:01:56.884Z",
+ "guncelleme": "2026-12-03T05:20:37.798Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 3,
-   "durum": "Açık",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-03",
@@ -327,7 +327,7 @@
   },
   "silifke": {
    "sicaklik": 7,
-   "durum": "Açık",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-03",
@@ -362,8 +362,8 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 11,
-   "durum": "Bulutlu",
+   "sicaklik": 12,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-03",
@@ -398,8 +398,8 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 13,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 12,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-03",
@@ -434,8 +434,8 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 13,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 12,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-03",
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-03T05:02:00.789Z",
+  "guncelleme": "2026-12-03T05:20:42.157Z",
   "liste": [
    {
     "ad": "Albistan Eczanesi",
@@ -762,7 +762,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-03T05:02:02.124Z",
+  "guncelleme": "2026-12-03T05:20:43.221Z",
   "liste": []
  },
  "piyasa": {
@@ -937,7 +937,7 @@
   "kaynakSaati": "2026-12-03 06:31:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-03T05:02:06.975Z",
+  "guncelleme": "2026-12-03T05:20:58.535Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -21467,7 +21467,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-03T05:02:07.896Z",
+  "guncelleme": "2026-12-03T05:20:59.524Z",
   "liste": [
    {
     "yol": "/haber/baskan-vekili-genc-3-aralik-dunya-engelliler-gunu-etkinliklerine-katil-clk4nl/",
@@ -21499,10 +21499,6 @@
    },
    {
     "yol": "/haber/silifke-belediyesi-operasyonunun-iddianamesi-hazirlandi-19-supheli-hak-1c82yst/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/faik-guclu-kis-telasi-ile-kitapseverlerle-bulusuyor-h9pmzk/",
     "sayi": 2
    },
    {
@@ -21576,7 +21572,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-03T05:03:19.121Z",
+  "guncelleme": "2026-12-03T05:21:01.345Z",
   "deniz": {
    "sicaklik": 20.2,
    "dalga": 0.68
@@ -21589,32 +21585,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-03T05:03:22.141Z",
+  "guncelleme": "2026-12-03T05:21:03.593Z",
   "giden": [
-   {
-    "no": [
-     "PC2081"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-03T05:10:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF3143"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-03T05:15:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3011"
@@ -21624,7 +21596,7 @@
     "planlanan": "2026-12-03T05:45:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21636,7 +21608,7 @@
     "planlanan": "2026-12-03T06:05:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21672,7 +21644,7 @@
     "planlanan": "2026-12-03T08:00:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -22034,21 +22006,21 @@
     "kapi": "102",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2081"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-04T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC3010"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-03T05:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3600"
@@ -22058,7 +22030,7 @@
     "planlanan": "2026-12-03T05:25:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -22468,11 +22440,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ9006"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2026-12-04T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-03T05:03:22.140Z",
+  "guncelleme": "2026-12-03T05:21:03.592Z",
   "liste": [
    {
     "id": 37591,
