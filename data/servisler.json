@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T18:32:13.194Z",
+ "guncelleme": "2026-12-04T19:02:10.405Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 10,
@@ -75,7 +75,7 @@
   },
   "aydincik": {
    "sicaklik": 11,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-04",
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-04T18:32:18.315Z",
+  "guncelleme": "2026-12-04T19:02:15.859Z",
   "liste": [
    {
     "ad": "Çağdaşkent Eczanesi",
@@ -762,7 +762,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-04T18:32:19.898Z",
+  "guncelleme": "2026-12-04T19:02:17.248Z",
   "liste": [
    {
     "tur": "su",
@@ -1780,7 +1780,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-04T18:32:32.357Z",
+  "guncelleme": "2026-12-04T19:02:33.629Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -2517,14 +2517,14 @@
       "sira": 1,
       "takim": "Galatasaray",
       "ham": "GALATASARAY A.Ş.",
-      "o": 13,
-      "g": 10,
+      "o": 14,
+      "g": 11,
       "b": 2,
       "m": 1,
-      "a": 30,
-      "y": 17,
-      "av": 13,
-      "p": 32,
+      "a": 33,
+      "y": 19,
+      "av": 14,
+      "p": 35,
       "mersin": false
      },
      {
@@ -2629,13 +2629,13 @@
       "sira": 9,
       "takim": "Çaykur Rizespor",
       "ham": "ÇAYKUR RİZESPOR A.Ş.",
-      "o": 13,
+      "o": 14,
       "g": 6,
       "b": 2,
-      "m": 5,
-      "a": 18,
-      "y": 18,
-      "av": 0,
+      "m": 6,
+      "a": 20,
+      "y": 21,
+      "av": -1,
       "p": 20,
       "mersin": false
      },
@@ -2771,7 +2771,7 @@
       "tarih": "2026-12-04",
       "saat": "20:00",
       "ev": "Galatasaray",
-      "skor": null,
+      "skor": "3-2",
       "dep": "Çaykur Rizespor",
       "mersin": false
      },
@@ -3510,7 +3510,7 @@
       {
        "ev": "Galatasaray",
        "dep": "Çaykur Rizespor",
-       "skor": null
+       "skor": "3-2"
       },
       {
        "ev": "Tümosan Konyaspor",
@@ -3552,6 +3552,53 @@
        "dep": "Göztepe",
        "skor": null
       }
+     ],
+     "15": [
+      {
+       "ev": "Arca Çorum FK",
+       "dep": "Amed Sportif Faaliyetler",
+       "skor": null
+      },
+      {
+       "ev": "Erzurumspor FK",
+       "dep": "Kasımpaşa",
+       "skor": null
+      },
+      {
+       "ev": "Corendon Alanyaspor",
+       "dep": "Samsunspor",
+       "skor": null
+      },
+      {
+       "ev": "Eyüpspor",
+       "dep": "Galatasaray",
+       "skor": null
+      },
+      {
+       "ev": "Kocaelispor",
+       "dep": "Gençlerbirliği",
+       "skor": null
+      },
+      {
+       "ev": "Çaykur Rizespor",
+       "dep": "İstanbul Başakşehir FK",
+       "skor": null
+      },
+      {
+       "ev": "Göztepe",
+       "dep": "Tümosan Konyaspor",
+       "skor": null
+      },
+      {
+       "ev": "Fenerbahçe",
+       "dep": "Trabzonspor",
+       "skor": null
+      },
+      {
+       "ev": "Gaziantep",
+       "dep": "Beşiktaş",
+       "skor": null
+      }
      ]
     },
     "kulup": {
@@ -3575,74 +3622,6 @@
      "Göztepe": "3688"
     },
     "fikstur": {
-     "14": {
-      "alindi": "2026-12-04T01:02:42.530Z",
-      "maclar": [
-       {
-        "ev": "Galatasaray",
-        "dep": "Çaykur Rizespor",
-        "tarih": "2026-12-04",
-        "saat": "20:00",
-        "skor": null
-       },
-       {
-        "ev": "Tümosan Konyaspor",
-        "dep": "Gaziantep",
-        "tarih": "2026-12-05",
-        "saat": "13:30",
-        "skor": null
-       },
-       {
-        "ev": "Amed Sportif Faaliyetler",
-        "dep": "Corendon Alanyaspor",
-        "tarih": "2026-12-05",
-        "saat": "16:00",
-        "skor": null
-       },
-       {
-        "ev": "İstanbul Başakşehir FK",
-        "dep": "Fenerbahçe",
-        "tarih": "2026-12-05",
-        "saat": "19:00",
-        "skor": null
-       },
-       {
-        "ev": "Erzurumspor FK",
-        "dep": "Kocaelispor",
-        "tarih": "2026-12-06",
-        "saat": "13:30",
-        "skor": null
-       },
-       {
-        "ev": "Gençlerbirliği",
-        "dep": "Eyüpspor",
-        "tarih": "2026-12-06",
-        "saat": "16:00",
-        "skor": null
-       },
-       {
-        "ev": "Beşiktaş",
-        "dep": "Samsunspor",
-        "tarih": "2026-12-06",
-        "saat": "16:00",
-        "skor": null
-       },
-       {
-        "ev": "Trabzonspor",
-        "dep": "Arca Çorum FK",
-        "tarih": "2026-12-06",
-        "saat": "19:00",
-        "skor": null
-       },
-       {
-        "ev": "Kasımpaşa",
-        "dep": "Göztepe",
-        "tarih": "2026-12-07",
-        "saat": "20:00",
-        "skor": null
-       }
-      ]
-     },
      "15": {
       "alindi": "2026-12-04T06:02:34.139Z",
       "maclar": [
@@ -5009,8 +4988,8 @@
       "G",
       "G",
       "G",
-      "G",
-      "B"
+      "B",
+      "G"
      ],
      "Trabzonspor": [
       "G",
@@ -5062,11 +5041,11 @@
       "G"
      ],
      "Çaykur Rizespor": [
-      "M",
       "B",
       "G",
       "G",
-      "G"
+      "G",
+      "M"
      ],
      "Göztepe": [
       "G",
@@ -21122,7 +21101,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-04T18:33:15.961Z",
+    "guncelleme": "2026-12-04T19:03:16.729Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21204,7 +21183,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-04T18:33:17.237Z",
+    "guncelleme": "2026-12-04T19:03:18.027Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21286,7 +21265,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-04T18:33:18.523Z",
+    "guncelleme": "2026-12-04T19:03:19.341Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21385,7 +21364,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-04T18:32:26.953Z",
+  "guncelleme": "2026-12-04T19:02:31.452Z",
   "liste": [
    {
     "yol": "/haber/yildizgorer-liman-sorunlari-cozulene-kadar-gorusmeler-surecek-92uoyn/",
@@ -21510,33 +21489,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-04T18:33:19.724Z",
+  "guncelleme": "2026-12-04T19:03:20.542Z",
   "deniz": {
    "sicaklik": 19.8,
-   "dalga": 0.3
+   "dalga": 0.28
   },
   "hava": {
-   "aqi": 51,
-   "pm25": 34.2,
-   "pm10": 41.3,
+   "aqi": 50,
+   "pm25": 33,
+   "pm10": 39.2,
    "uvMax": 2
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-04T18:33:22.044Z",
+  "guncelleme": "2026-12-04T19:03:23.391Z",
   "giden": [
-   {
-    "no": [
-     "PC2091"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-04T18:35:00.000Z",
-    "tahmini": "2026-12-04T19:20:00.000Z",
-    "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
-    "hat": "ic"
-   },
    {
     "no": [
      "XQ7711"
@@ -21546,7 +21513,7 @@
     "planlanan": "2026-12-04T19:15:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21556,9 +21523,9 @@
     "havayolu": "Pegasus",
     "yer": "Antalya",
     "planlanan": "2026-12-04T19:40:00.000Z",
-    "tahmini": "2026-12-04T20:00:00.000Z",
-    "kapi": "109",
-    "durum": "GECİKME",
+    "tahmini": "2026-12-04T20:20:00.000Z",
+    "kapi": "",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21570,7 +21537,7 @@
     "planlanan": "2026-12-04T19:45:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21580,7 +21547,7 @@
     "havayolu": "THY",
     "yer": "İstanbul",
     "planlanan": "2026-12-04T20:00:00.000Z",
-    "tahmini": "2026-12-04T20:25:00.000Z",
+    "tahmini": "2026-12-04T20:50:00.000Z",
     "kapi": "108",
     "durum": "GECİKME",
     "hat": "ic"
@@ -21593,7 +21560,7 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-04T20:05:00.000Z",
     "tahmini": null,
-    "kapi": "104",
+    "kapi": "109",
     "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
@@ -21617,8 +21584,8 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-04T20:55:00.000Z",
     "tahmini": null,
-    "kapi": "107",
-    "durum": "",
+    "kapi": "104",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -22021,48 +21988,12 @@
   "gelen": [
    {
     "no": [
-     "XQ7710"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Antalya",
-    "planlanan": "2026-12-04T18:40:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC1853"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-04T18:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "PC4090"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-04T19:00:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "PC3602"
     ],
     "havayolu": "Pegasus",
     "yer": "Antalya",
     "planlanan": "2026-12-04T19:05:00.000Z",
-    "tahmini": "2026-12-04T19:25:00.000Z",
+    "tahmini": "2026-12-04T19:45:00.000Z",
     "kapi": "",
     "durum": "GECİKME",
     "hat": "ic"
@@ -22076,7 +22007,7 @@
     "planlanan": "2026-12-04T19:10:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -22086,7 +22017,7 @@
     "havayolu": "THY",
     "yer": "İstanbul",
     "planlanan": "2026-12-04T19:15:00.000Z",
-    "tahmini": "2026-12-04T19:40:00.000Z",
+    "tahmini": "2026-12-04T20:05:00.000Z",
     "kapi": "",
     "durum": "GECİKME",
     "hat": "ic"
@@ -22510,11 +22441,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ7710"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Antalya",
+    "planlanan": "2026-12-05T18:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-04T18:33:22.043Z",
+  "guncelleme": "2026-12-04T19:03:23.390Z",
   "liste": [
    {
     "id": 37574,
