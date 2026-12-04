@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T09:02:35.853Z",
+ "guncelleme": "2026-12-04T09:32:34.418Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 15,
@@ -74,7 +74,7 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Açık",
    "gunler": [
     {
@@ -146,7 +146,7 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 7,
+   "sicaklik": 8,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -218,7 +218,7 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 6,
+   "sicaklik": 7,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -255,7 +255,7 @@
   },
   "mezitli": {
    "sicaklik": 15,
-   "durum": "Açık",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-04",
@@ -290,7 +290,7 @@
    ]
   },
   "mut": {
-   "sicaklik": 11,
+   "sicaklik": 12,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -326,8 +326,8 @@
    ]
   },
   "silifke": {
-   "sicaklik": 13,
-   "durum": "Az bulutlu",
+   "sicaklik": 14,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-04",
@@ -362,7 +362,7 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 15,
+   "sicaklik": 16,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-04T09:02:39.897Z",
+  "guncelleme": "2026-12-04T09:32:38.005Z",
   "liste": [
    {
     "ad": "Çağdaşkent Eczanesi",
@@ -762,7 +762,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-04T09:02:41.071Z",
+  "guncelleme": "2026-12-04T09:32:39.187Z",
   "liste": [
    {
     "tur": "su",
@@ -847,6 +847,22 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Bozyazı İlçesi Çubukkoyağı Mahallesinde oluşan arıza nedeniyle saat 15:00’a kadar su kesintisi yaşanacaktır",
+    "baslangic": "2026-12-04T09:05:00.000Z",
+    "bitis": "2026-12-04T12:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "bozyazi",
+      "ad": "Bozyazı",
+      "mahalleler": [
+       "Çubukkoyağı"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "MEZİTL İLÇESİ TECE MAHALLESİNDE ALTYAPI ÇALIŞMALARI SIRASINDA MEYDANA GELEN ŞEBEKE ARIZASI NEDENİYLE TECE VE DENİZ MAHALLELERİNDE SAAT 18:00 A KADAR BİR KISIM SU KESİNTİSİ YAŞANACAKTIR.",
     "baslangic": "2026-12-04T06:32:37.000Z",
     "bitis": "2026-12-04T15:00:00.000Z",
@@ -877,182 +893,198 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Silifke ilçesi Atayurt Mahallesi Taşyol Caddesi ve civarı arızadan kaynaklı saat 16:00 a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-04T09:25:00.000Z",
+    "bitis": "2026-12-04T13:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "silifke",
+      "ad": "Silifke",
+      "mahalleler": [
+       "Atayurt"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-04T09:02:46.280Z",
+  "guncelleme": "2026-12-04T09:32:42.025Z",
   "kalemler": {
    "gram": {
-    "alis": 5973.31,
-    "satis": 5974.18,
-    "degisim": -2.43
+    "alis": 5963.35,
+    "satis": 5964.32,
+    "degisim": -2.59
    },
    "ceyrek": {
     "alis": 9823,
-    "satis": 9951,
-    "degisim": -2.15
+    "satis": 9936,
+    "degisim": -2.3
    },
    "gumus": {
-    "alis": 71.12,
-    "satis": 71.22,
-    "degisim": -5.47
+    "alis": 71.08,
+    "satis": 71.16,
+    "degisim": -5.56
    },
    "usd": {
-    "alis": 50.9918,
-    "satis": 51.003,
+    "alis": 50.991,
+    "satis": 51.0038,
     "degisim": 0.23
    },
    "eur": {
-    "alis": 55.121,
-    "satis": 55.1271,
-    "degisim": -0.07
+    "alis": 55.1337,
+    "satis": 55.1412,
+    "degisim": -0.05
    },
    "bist": {
     "alis": null,
-    "satis": 10886.79,
-    "degisim": -0.01
+    "satis": 10851.29,
+    "degisim": -0.34
    },
    "btc": {
-    "satis": 2603758,
-    "usd": 51057,
-    "degisim": -8.38
+    "satis": 2596309,
+    "usd": 50901,
+    "degisim": -7.7
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 5973.31,
-    "satis": 5974.18,
-    "degisim": -2.43
+    "alis": 5963.35,
+    "satis": 5964.32,
+    "degisim": -2.59
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
     "alis": 9823,
-    "satis": 9951,
-    "degisim": -2.15
+    "satis": 9936,
+    "degisim": -2.3
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19645,
-    "satis": 19841,
-    "degisim": -2.16
+    "alis": 19647,
+    "satis": 19812,
+    "degisim": -2.3
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 39170,
-    "satis": 39530,
-    "degisim": -2.16
+    "alis": 39173,
+    "satis": 39472,
+    "degisim": -2.3
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 40195,
-    "satis": 40561,
-    "degisim": -2.16
+    "alis": 40198,
+    "satis": 40501,
+    "degisim": -2.3
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 40195,
-    "satis": 40561,
-    "degisim": -2.16
+    "alis": 40198,
+    "satis": 40501,
+    "degisim": -2.3
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 40195,
-    "satis": 40561,
-    "degisim": -2.16
+    "alis": 40198,
+    "satis": 40501,
+    "degisim": -2.3
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5481.82,
-    "satis": 5680.66,
-    "degisim": -2.18
+    "alis": 5482.26,
+    "satis": 5672.26,
+    "degisim": -2.33
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4161,
-    "satis": 4865,
-    "degisim": -2.21
+    "alis": 4154,
+    "satis": 4850,
+    "degisim": -2.51
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3284.66,
-    "satis": 4441.95,
-    "degisim": -1.93
+    "alis": 3284.93,
+    "satis": 4436.14,
+    "degisim": -2.06
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5943.44,
-    "satis": 5944.31,
-    "degisim": -2.43
+    "alis": 5933.54,
+    "satis": 5934.5,
+    "degisim": -2.59
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 71.12,
-    "satis": 71.22,
-    "degisim": -5.47
+    "alis": 71.08,
+    "satis": 71.16,
+    "degisim": -5.56
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 50.9918,
-    "satis": 51.003,
+    "alis": 50.991,
+    "satis": 51.0038,
     "degisim": 0.23
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.121,
-    "satis": 55.1271,
-    "degisim": -0.07
+    "alis": 55.1337,
+    "satis": 55.1412,
+    "degisim": -0.05
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 65.9756,
-    "satis": 65.9822,
-    "degisim": -0.25
+    "alis": 65.9749,
+    "satis": 65.9815,
+    "degisim": -0.26
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.6957,
-    "satis": 59.7292,
-    "degisim": 0.06
+    "alis": 59.688,
+    "satis": 59.723,
+    "degisim": 0.05
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.5838,
-    "satis": 13.5894,
+    "alis": 13.584,
+    "satis": 13.5893,
     "degisim": 0.23
    },
    {
     "k": "RUB",
     "ad": "Rus rublesi",
-    "alis": 0.6084,
-    "satis": 0.6161,
-    "degisim": -0.61
+    "alis": 0.6125,
+    "satis": 0.6138,
+    "degisim": -0.47
    }
   ],
-  "kaynakSaati": "2026-12-04 12:02:02"
+  "kaynakSaati": "2026-12-04 12:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-04T09:02:48.184Z",
+  "guncelleme": "2026-12-04T09:32:44.071Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -1773,7 +1805,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-04T06:32:01.752Z",
+  "guncelleme": "2026-12-04T09:32:47.680Z",
   "liste": [
    {
     "id": "7k1hvw",
@@ -21482,7 +21514,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-04T09:02:48.591Z",
+  "guncelleme": "2026-12-04T09:32:44.730Z",
   "liste": [
    {
     "yol": "/haber/baskan-yildiz-engelsiz-bir-yasam-lutuf-degil-hepimizin-hakkidir-ei4bls/",
@@ -21529,27 +21561,7 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/akkuyu-ngs-nin-gelecekteki-muhendislerini-yetistirme-programina-basvur-bpvddf/",
-    "sayi": 2
-   },
-   {
-    "yol": "/hava-durumu/bozyazi/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
-    "sayi": 2
-   },
-   {
     "yol": "/spor/takim/gaziantep/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/mersin-nobetci-eczaneler-29-kasim-pazar-ee5467/",
-    "sayi": 2
-   },
-   {
-    "yol": "/is-ilanlari/meslek/gida-muhendisi/",
     "sayi": 2
    },
    {
@@ -21557,11 +21569,7 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/silahli-kavganin-ortasinda-kaldi-kursunlara-aldirmadan-yoluna-devam-et-jqv9hj/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/yeni-parti-il-baskanligi-binasi-aciliyor-83h496/",
+    "yol": "/haber/mersin-nobetci-eczaneler-29-kasim-pazar-ee5467/",
     "sayi": 2
    },
    {
@@ -21569,15 +21577,43 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/buyuksehir-in-vatan-caddesi-ra8g65/",
-    "sayi": 2
-   },
-   {
     "yol": "/haber/14-yasindaki-yusuf-dezenfektan-patlamasinda-yandi-1gp3fws/",
     "sayi": 2
    },
    {
-    "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u57abf/",
+    "yol": "/haber/akkuyu-ngs-nin-gelecekteki-muhendislerini-yetistirme-programina-basvur-bpvddf/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/buyuksehir-in-vatan-caddesi-ra8g65/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/silahli-kavganin-ortasinda-kaldi-kursunlara-aldirmadan-yoluna-devam-et-jqv9hj/",
+    "sayi": 2
+   },
+   {
+    "yol": "/hava-durumu/bozyazi/",
+    "sayi": 2
+   },
+   {
+    "yol": "/is-ilanlari/meslek/gida-muhendisi/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
+    "sayi": 1
+   },
+   {
+    "yol": "/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/yoruk-turkmenler-festivalde-bulusuyor-1ybcz5x/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/msk-mersin-de-bugra-gurel-sesleri-lne1jh/",
     "sayi": 1
    },
    {
@@ -21597,14 +21633,6 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/msk-mersin-de-bugra-gurel-sesleri-lne1jh/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/dincer-lisans-indirimi-esnafin-komisyonuna-yansisin-xadp7/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/10-mersin-uluslararasi-tiyatro-festivali-kapilarini-aciyor-1nebyyr/",
     "sayi": 1
    },
@@ -21621,17 +21649,13 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/yoruk-turkmenler-festivalde-bulusuyor-1ybcz5x/",
-    "sayi": 1
-   },
-   {
-    "yol": "/",
+    "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u57abf/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-04T09:03:53.465Z",
+  "guncelleme": "2026-12-04T09:32:47.680Z",
   "deniz": {
    "sicaklik": 19.9,
    "dalga": 0.38
@@ -21644,32 +21668,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-04T09:03:55.927Z",
+  "guncelleme": "2026-12-04T09:32:49.771Z",
   "giden": [
-   {
-    "no": [
-     "VF3143"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-04T09:05:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "2S6930"
-    ],
-    "havayolu": "Southwind Airlines",
-    "yer": "Cidde",
-    "planlanan": "2026-12-04T09:10:00.000Z",
-    "tahmini": null,
-    "kapi": "103",
-    "durum": "BOARDING",
-    "hat": "dis"
-   },
    {
     "no": [
      "PC2101"
@@ -21679,7 +21679,7 @@
     "planlanan": "2026-12-04T10:15:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21702,7 +21702,7 @@
     "yer": "Antalya",
     "planlanan": "2026-12-04T10:40:00.000Z",
     "tahmini": null,
-    "kapi": "108",
+    "kapi": "",
     "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
@@ -22233,7 +22233,7 @@
     "planlanan": "2026-12-04T10:05:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İPTAL",
     "hat": "ic"
    },
    {
@@ -22247,6 +22247,18 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC3640"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Batman",
+    "planlanan": "2026-12-04T10:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    },
    {
     "no": [
@@ -22727,11 +22739,35 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3707"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Trabzon",
+    "planlanan": "2026-12-05T09:20:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3641"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Van",
+    "planlanan": "2026-12-05T09:25:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-04T09:03:55.926Z",
+  "guncelleme": "2026-12-04T09:32:49.771Z",
   "liste": [
    {
     "id": 37574,
