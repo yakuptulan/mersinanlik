@@ -1,16 +1,10 @@
 {
- "guncelleme": "2026-12-04T21:02:34.679Z",
+ "guncelleme": "2026-12-04T21:32:59.095Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 9,
    "durum": "Az bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-04",
-     "min": 9,
-     "max": 9,
-     "durum": "Az bulutlu"
-    },
     {
      "tarih": "2026-12-05",
      "min": 6,
@@ -34,6 +28,12 @@
      "min": 1,
      "max": 7,
      "durum": "Açık"
+    },
+    {
+     "tarih": "2026-12-09",
+     "min": 5,
+     "max": 9,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -78,12 +78,6 @@
    "durum": "Az bulutlu",
    "gunler": [
     {
-     "tarih": "2026-12-04",
-     "min": 11,
-     "max": 11,
-     "durum": "Az bulutlu"
-    },
-    {
      "tarih": "2026-12-05",
      "min": 9,
      "max": 15,
@@ -106,6 +100,12 @@
      "min": 3,
      "max": 8,
      "durum": "Az bulutlu"
+    },
+    {
+     "tarih": "2026-12-09",
+     "min": 3,
+     "max": 10,
+     "durum": "Açık"
     }
    ]
   },
@@ -113,12 +113,6 @@
    "sicaklik": 10,
    "durum": "Az bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-04",
-     "min": 10,
-     "max": 10,
-     "durum": "Az bulutlu"
-    },
     {
      "tarih": "2026-12-05",
      "min": 9,
@@ -142,6 +136,12 @@
      "min": 4,
      "max": 8,
      "durum": "Az bulutlu"
+    },
+    {
+     "tarih": "2026-12-09",
+     "min": 1,
+     "max": 11,
+     "durum": "Açık"
     }
    ]
   },
@@ -363,14 +363,8 @@
   },
   "tarsus": {
    "sicaklik": 9,
-   "durum": "Az bulutlu",
+   "durum": "Açık",
    "gunler": [
-    {
-     "tarih": "2026-12-04",
-     "min": 9,
-     "max": 9,
-     "durum": "Az bulutlu"
-    },
     {
      "tarih": "2026-12-05",
      "min": 5,
@@ -394,6 +388,12 @@
      "min": 3,
      "max": 8,
      "durum": "Açık"
+    },
+    {
+     "tarih": "2026-12-09",
+     "min": 4,
+     "max": 9,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-04T21:02:39.349Z",
+  "guncelleme": "2026-12-04T21:33:02.798Z",
   "liste": [
    {
     "ad": "Çağdaşkent Eczanesi",
@@ -685,11 +685,11 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-04T21:02:40.627Z",
+  "guncelleme": "2026-12-04T21:33:03.994Z",
   "liste": []
  },
  "piyasa": {
-  "guncelleme": "2026-12-04T21:02:44.560Z",
+  "guncelleme": "2026-12-04T21:33:06.432Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -722,9 +722,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2476541,
-    "usd": 48575,
-    "degisim": -7.27
+    "satis": 2441302,
+    "usd": 47883,
+    "degisim": -10.98
    }
   },
   "altinlar": [
@@ -838,8 +838,8 @@
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.8105,
-    "satis": 59.8361,
+    "alis": 59.8083,
+    "satis": 59.8366,
     "degisim": 0.24
    },
    {
@@ -857,10 +857,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-05 00:02:01"
+  "kaynakSaati": "2026-12-05 00:33:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-04T21:02:48.403Z",
+  "guncelleme": "2026-12-04T21:33:08.698Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -1481,7 +1481,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-04T18:32:32.356Z",
+  "guncelleme": "2026-12-04T21:33:12.703Z",
   "liste": [
    {
     "id": "1xe77dv",
@@ -1585,7 +1585,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-04T20:32:19.412Z",
+  "guncelleme": "2026-12-04T21:33:12.703Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20906,7 +20906,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-04T20:32:59.714Z",
+    "guncelleme": "2026-12-04T21:33:59.848Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -20988,7 +20988,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-04T20:33:00.928Z",
+    "guncelleme": "2026-12-04T21:34:01.126Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21070,7 +21070,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-04T20:33:02.148Z",
+    "guncelleme": "2026-12-04T21:34:02.416Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21169,7 +21169,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-04T21:02:49.095Z",
+  "guncelleme": "2026-12-04T21:33:09.347Z",
   "liste": [
    {
     "yol": "/haber/yildizgorer-liman-sorunlari-cozulene-kadar-gorusmeler-surecek-92uoyn/",
@@ -21294,7 +21294,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-04T21:03:00.694Z",
+  "guncelleme": "2026-12-04T21:34:03.617Z",
   "deniz": {
    "sicaklik": 19.8,
    "dalga": 0.26
@@ -21307,7 +21307,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-04T21:03:03.120Z",
+  "guncelleme": "2026-12-04T21:34:06.275Z",
   "giden": [
    {
     "no": [
@@ -22234,11 +22234,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3014"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-05T21:20:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-04T21:03:03.120Z",
+  "guncelleme": "2026-12-04T21:34:06.274Z",
   "liste": [
    {
     "id": 37574,
