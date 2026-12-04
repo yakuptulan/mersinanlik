@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T04:31:51.510Z",
+ "guncelleme": "2026-12-04T05:01:45.982Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 8,
@@ -38,8 +38,8 @@
    ]
   },
   "anamur": {
-   "sicaklik": 9,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 8,
+   "durum": "Sisli",
    "gunler": [
     {
      "tarih": "2026-12-04",
@@ -255,7 +255,7 @@
   },
   "mezitli": {
    "sicaklik": 8,
-   "durum": "Parçalı bulutlu",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-04",
@@ -399,7 +399,7 @@
   },
   "toroslar": {
    "sicaklik": 8,
-   "durum": "Az bulutlu",
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-04",
@@ -435,7 +435,7 @@
   },
   "yenisehir": {
    "sicaklik": 8,
-   "durum": "Az bulutlu",
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-04",
@@ -493,217 +493,305 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-04T04:31:56.358Z",
+  "guncelleme": "2026-12-04T05:01:49.508Z",
   "liste": [
    {
-    "ad": "Bahar Eczanesi",
-    "bolge": "AKDENİZ",
-    "ilce": "akdeniz",
-    "adres": "YENİ MAH. 5314 SOK. NO:8/E",
-    "tarif": "TOROS DEVLET HASTANESİ (ESKİ SSK HASTANESİ) POLİKLİNİK GİRİŞİKARŞISI/AKDENİZ",
-    "telefon": "03242324094",
-    "lat": 36.806936,
-    "lon": 34.635434,
-    "saat": "03.12.2026 18:00 / 04.12.2026 08:00 nöbetçidir."
-   },
-   {
-    "ad": "Çiftlikköy Eczanesi",
-    "bolge": "YENİŞEHİR",
-    "ilce": "yenisehir",
-    "adres": "Çiftlikköy Mah. 32133 Sok. Şakir Son Cad. No:6/C",
-    "tarif": "ESKİ ÇİFTLİKKÖY YOLU - A 101 YANI - YENİŞEHİR 3 NOLU ASM KARŞISI",
-    "telefon": "05530976288",
-    "lat": 36.779306,
-    "lon": 34.538781,
-    "saat": "03.12.2026 18:00 / 04.12.2026 08:00 nöbetçidir."
-   },
-   {
-    "ad": "İlayda Doğan Eczanesi",
-    "bolge": "YENİŞEHİR",
-    "ilce": "yenisehir",
-    "adres": "BARBAROS MAH. 2148 SOK. NO:20/A",
-    "tarif": "BARBAROS MAH. YENİŞEHİR KAYMAKAMLIĞI KARŞISI. BARBAROS ÇOCUK PARKI ARKASI. 15 NOLU SAĞLIK OCAĞI KARŞISI",
-    "telefon": "05372167077",
-    "lat": 36.77926,
-    "lon": 34.575089,
-    "saat": "03.12.2026 18:00 / 04.12.2026 08:00 nöbetçidir."
-   },
-   {
-    "ad": "Kansu Eczanesi",
+    "ad": "Çağdaşkent Eczanesi",
     "bolge": "TOROSLAR",
     "ilce": "toroslar",
-    "adres": "SELÇUKLAR MAH. 212. CD. NO:206/B",
-    "tarif": "KURDALİ CAMİİ KARŞISI/TOROSLAR",
-    "telefon": "03243210990",
-    "lat": 36.82499,
-    "lon": 34.631446,
-    "saat": "03.12.2026 18:00 / 04.12.2026 08:00 nöbetçidir."
+    "adres": "ÇAGDASKENT MAH. 229 CAD.NO:10/C",
+    "tarif": "ÇAĞDAŞKENT MH. 229. CD. ERZİNCANLILAR SİTESİ KARŞISI SÜLEYMAN GÖK ASM CİVARI/TOROSLAR",
+    "telefon": "03242233636",
+    "lat": 36.835734,
+    "lon": 34.611018,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Maki Eczanesi",
+    "ad": "Dönmez Eczanesi",
     "bolge": "MEZİTLİ",
     "ilce": "mezitli",
-    "adres": "ATATÜRK MH. 31035 SK. NO:24B",
-    "tarif": "ORTADOĞU HASTANESİ ACİL YANI",
-    "telefon": "05330585108",
-    "lat": 36.763552,
-    "lon": 34.547994,
-    "saat": "03.12.2026 18:00 / 04.12.2026 08:00 nöbetçidir."
+    "adres": "MERKEZ MH. 2030 SK. NO:2/3",
+    "tarif": "ESKİ MEZİTLİ BELEDİYESİ KARŞISI ALDA MARKET ARKASI MERKEZ MH. ASM YANI/MEZİTLİ",
+    "telefon": "03243599385",
+    "lat": 36.7493,
+    "lon": 34.529199,
+    "saat": "04.12.2026 18:00 / 05.12.2026 00:00 nöbetçidir."
    },
    {
-    "ad": "Reyhan Eczanesi",
+    "ad": "Gizem Uygun Eczanesi",
+    "bolge": "YENİŞEHİR",
+    "ilce": "yenisehir",
+    "adres": "FUAT MOREL MH. VALİ HÜSEYİN AKSU CD. NO:47D",
+    "tarif": "FUAT MOREL MH. HEYE KEBAP KUZEYİ BİM MRKET YANI",
+    "telefon": "03243260979",
+    "lat": 36.810524,
+    "lon": 34.585105,
+    "saat": "04.12.2026 18:00 / 05.12.2026 00:00 nöbetçidir."
+   },
+   {
+    "ad": "Günebakan Eczanesi",
+    "bolge": "MEZİTLİ",
+    "ilce": "mezitli",
+    "adres": "Merkez Mh. 52136 Sk. Üçbal sitesi No:1-F",
+    "tarif": "SOLİ CENTER KAVİ-SEAT- PORCHE KARŞISI,ENGLISH HOME YANI MEZİTLİ",
+    "telefon": "03243581414",
+    "lat": 36.738149,
+    "lon": 34.51653,
+    "saat": "04.12.2026 18:00 / 05.12.2026 00:00 nöbetçidir."
+   },
+   {
+    "ad": "İkizler Eczanesi",
+    "bolge": "YENİŞEHİR",
+    "ilce": "yenisehir",
+    "adres": "MENTEŞ MAH. GÖKSU PARK APT. BARBAROS CADDESİ NO: 107/C",
+    "tarif": "MENTEŞ MAH. BARBAROS CADDESİ GÖKSU PARK APT. ÖZEL AKADEMİ HASTANESİ YANI YENİŞEHİR",
+    "telefon": "03249990409",
+    "lat": 36.792651,
+    "lon": 34.58263,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
+   },
+   {
+    "ad": "Kaya Eczanesi",
     "bolge": "AKDENİZ",
     "ilce": "akdeniz",
-    "adres": "Nusratiye Mh. 5026 Sk. No:34/F",
-    "tarif": "ESKİ DEVLET HASTANESİ ARKASI İHSANİYE AİLE SAĞLIĞI MERKEZİ KARŞISI",
-    "telefon": "05525622833",
-    "lat": 36.808997,
-    "lon": 34.622561,
-    "saat": "03.12.2026 18:00 / 04.12.2026 08:00 nöbetçidir."
+    "adres": "YENI MAH. 5334 SOK. NO:6A",
+    "tarif": "YENİ MAH.ASM KARŞISI TOROS DEVLET ACİL GİRİŞİ KARŞI SOKAĞI AKDENİZ/MERSİN",
+    "telefon": "05011792133",
+    "lat": 36.804869,
+    "lon": 34.632383,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Sıla Eczanesi",
+    "ad": "Pınar Eczanesi",
+    "bolge": "AKDENİZ",
+    "ilce": "akdeniz",
+    "adres": "İHSANİYE MH. KUVAİ MİLLİYE CD. NO:177/B",
+    "tarif": "ESKİ DEVLET HASTANESİ KARŞISI HASTANE CADDESİ ÜZERİ",
+    "telefon": "03243575857",
+    "lat": 36.809406,
+    "lon": 34.620755,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
+   },
+   {
+    "ad": "Sağlık Eczanesi",
     "bolge": "TOROSLAR",
     "ilce": "toroslar",
-    "adres": "KORUKENT MH. 96004 SK. NO: 3/B",
-    "tarif": "KORUKENT MH. 96015 SK. MERSİN ŞEHİR HASTANESİ CİVARI TOKİ EVLERİ, KARŞISI TOKİ CAMİİ ÜZERİ",
-    "telefon": "03242233770",
-    "lat": 36.851394,
-    "lon": 34.608133,
-    "saat": "03.12.2026 18:00 / 04.12.2026 08:00 nöbetçidir."
+    "adres": "YALINAYAK MH. 102055 SK. NO:17/A",
+    "tarif": "LALE GIDA - HURDACILAR SİTESİ ARKASI, ÇİFTÇİLER ASM YAKINI.",
+    "telefon": "03242292779",
+    "lat": 36.842292,
+    "lon": 34.641194,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Anadolu Eczanesi",
+    "ad": "Vitamin Eczanesi",
+    "bolge": "YENİŞEHİR",
+    "ilce": "yenisehir",
+    "adres": "Gmk Bulv. Eğriçam Mah. Kılıç Apt Altı No:570/A",
+    "tarif": "GMK BULV. EĞRİÇAM MH. ADNAN ÖZÇELİK ASM YANI - SULTAŞA OTEL KARŞISI - DSİ BİTİŞİĞİ /YENİŞEHİR",
+    "telefon": "03245021112",
+    "lat": 36.770883,
+    "lon": 34.561985,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
+   },
+   {
+    "ad": "Yamaç Eczanesi",
+    "bolge": "AKDENİZ",
+    "ilce": "akdeniz",
+    "adres": "ÇANKAYA MAH. ZEYTİNLİBAHÇE CD. NO:11/B",
+    "tarif": "ZEYTİNLİBAHÇE CD BİTİMİ İSTİKLAL CD KAVŞAĞI/AKDENİZ",
+    "telefon": "03242333656",
+    "lat": 36.79905,
+    "lon": 34.6267,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
+   },
+   {
+    "ad": "Zehra Eczanesi",
+    "bolge": "MEZİTLİ",
+    "ilce": "mezitli",
+    "adres": "ATATÜRK MH. 31118 SK. BUĞRA ÇAT APT. NO:10/B",
+    "tarif": "ATATÜRK MH. MEDİKALPARK HASTANESİ ARKASI - HAL CAD. MEZİTLİ",
+    "telefon": "03243594747",
+    "lat": 36.760351,
+    "lon": 34.544115,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
+   },
+   {
+    "ad": "Berkay Eczanesi",
     "bolge": "TARSUS",
     "ilce": "tarsus",
-    "adres": "82 EVLER MH. 3145 SK. NO:2/1",
-    "tarif": "YENİ DEVLET HASTANESİ ACİL KAPISI KARŞISI",
-    "telefon": "03246240054",
-    "lat": 36.915874,
-    "lon": 34.915118,
-    "saat": "03.12.2026 18:00 / 04.12.2026 08:00 nöbetçidir."
+    "adres": "ALTAYLILAR MH. ŞAMİL BASAYEV CD. NO:36/A",
+    "tarif": "ALTAYLILAR MH. ŞAMİL BASAYEV CD. DİŞ HASTANESİ KARŞISI",
+    "telefon": "03245020585",
+    "lat": 36.923129,
+    "lon": 34.857388,
+    "saat": "04.12.2026 18:00 / 05.12.2026 00:00 nöbetçidir."
    },
    {
-    "ad": "Darende Eczanesi",
+    "ad": "Güleç Eczanesi",
     "bolge": "TARSUS",
     "ilce": "tarsus",
-    "adres": "ÖĞRETMENLER MAH. 2903 SOK. NO:21/A",
-    "tarif": "Ömer Sayar Hast. Maya Göz Hast. Öğretmenler Mahallesi",
-    "telefon": "03246222264",
-    "lat": 36.914573,
-    "lon": 34.883143,
-    "saat": "03.12.2026 18:00 / 04.12.2026 08:00 nöbetçidir."
+    "adres": "Fevzi Çakmak Mh. Mehmet Reşat Karamehmet Sk. No:6",
+    "tarif": "FEVZİ ÇAKMAK MH. MEHMET REŞAT KARAMEHMET SK. FEVZİ ÇAKMAK ASM YANI TARSUS",
+    "telefon": "03246133637",
+    "lat": 36.92432,
+    "lon": 34.904585,
+    "saat": "04.12.2026 18:00 / 05.12.2026 00:00 nöbetçidir."
    },
    {
-    "ad": "Onur Eczanesi",
+    "ad": "Lotus Eczanesi",
+    "bolge": "TARSUS",
+    "ilce": "tarsus",
+    "adres": "ÖĞRETMENLER MH. DUMLUPINAR BULV. NO:2/1E",
+    "tarif": "ÖZEL TARSUS MMT AMERİKAN HASTANESİ KARŞISI",
+    "telefon": "03245042114",
+    "lat": 36.909213,
+    "lon": 34.883185,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
+   },
+   {
+    "ad": "Özer Eczanesi",
+    "bolge": "TARSUS",
+    "ilce": "tarsus",
+    "adres": "TEKKE MH. TÜRKMENİSTAN CD. NO:58BF",
+    "tarif": "YENİ DEVLET HASTANESİ POLİKLİNİKLER KAPISI KARŞISI",
+    "telefon": "03246130255",
+    "lat": 36.914254,
+    "lon": 34.912586,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
+   },
+   {
+    "ad": "Dolunay Eczanesi",
     "bolge": "SİLİFKE",
     "ilce": "silifke",
-    "adres": "GÖKSU MH. ATATÜRK CD. NO:5",
-    "tarif": "",
-    "telefon": "05436881235",
-    "lat": 36.380466,
-    "lon": 33.926986,
-    "saat": "03.12.2026 18:00 / 04.12.2026 08:00 nöbetçidir."
+    "adres": "GÖKSU MAH.CELAL BAYAR CAD.NO:24/C",
+    "tarif": "GÖKSU MH. CELAL BAYAR CD. NO:24/C",
+    "telefon": "03247141424",
+    "lat": 36.380887,
+    "lon": 33.927866,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Derman Eczanesi",
+    "ad": "Fırat Eczanesi",
+    "bolge": "SİLİFKE",
+    "ilce": "silifke",
+    "adres": "Taşucu Mah.İsmet İnönü Cad. 16/H",
+    "tarif": "CUMHURRIYET MAH.MUTLULAR IS HANI NO.16/H",
+    "telefon": "03247412600",
+    "lat": 36.319363,
+    "lon": 33.879895,
+    "saat": "04.12.2026 18:00 / 05.12.2026 00:00 nöbetçidir."
+   },
+   {
+    "ad": "Mutlu Eczanesi",
     "bolge": "MUT",
     "ilce": "mut",
-    "adres": "PINARBAŞI MH. ATATÜRK BULV. NO:11/A",
-    "tarif": "",
-    "telefon": "03247741249",
-    "lat": 36.645422,
-    "lon": 33.437269,
-    "saat": "03.12.2026 18:00 / 04.12.2026 08:00 nöbetçidir."
+    "adres": "PINARBAŞI MH. ATATÜRK BULV. NO:39/B",
+    "tarif": "ZİRAAT BANKASI CİVARI MUT/MERSİN",
+    "telefon": "03247745888",
+    "lat": 36.644304,
+    "lon": 33.438777,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Ateş Eczanesi",
+    "ad": "Nadir Eczanesi",
     "bolge": "GÜLNAR",
     "ilce": "gulnar",
-    "adres": "SARAY MAH.AKKAVAK SOK. B BLOK ZEMİN KAT NO:4A",
-    "tarif": "SARAY MH. AKKAVAK SK. NO:12",
-    "telefon": "03247517170",
-    "lat": 36.338433,
-    "lon": 33.403276,
-    "saat": "03.12.2026 18:00 / 04.12.2026 08:00 nöbetçidir."
+    "adres": "SARAY MAH. AKKAVAK CAD. NO:14/C",
+    "tarif": "SARAY MH. AKKAVAK CD. NO:14/C",
+    "telefon": "03247512116",
+    "lat": 36.338338,
+    "lon": 33.403489,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Coşar Eczanesi",
+    "ad": "Koçak Eczanesi",
     "bolge": "ERDEMLİ",
     "ilce": "erdemli",
-    "adres": "AKDENIZ MAH. KAZIM KARABEKIR CAD. GÜLSEN APT. ZEMIN KAT. NO:59/D",
-    "tarif": "AKDENIZ MH. KAZIM KARABEKIR CD. GÜLSEN AP. ZEMIN KAT. NO:59/D",
-    "telefon": "03245157880",
-    "lat": 36.61004,
-    "lon": 34.302805,
-    "saat": "03.12.2026 18:00 / 04.12.2026 08:00 nöbetçidir."
+    "adres": "MERKEZ MAH.ABDURAHMANSEVK CAD.NO:I29/A",
+    "tarif": "MERKEZ MAHALLESI ABDURAHMANSEVK CADDESI29/A İLÇE MÜFTÜLÜĞÜ YANI",
+    "telefon": "03245153353",
+    "lat": 36.604326,
+    "lon": 34.314169,
+    "saat": "04.12.2026 18:00 / 05.12.2026 00:00 nöbetçidir."
    },
    {
-    "ad": "Atalay Eczanesi",
+    "ad": "Ümit Eczanesi",
+    "bolge": "ERDEMLİ",
+    "ilce": "erdemli",
+    "adres": "Akdeniz Mh. Kazım Karabekir Cd. Annem Evleri Zemin Kat No:49/D",
+    "tarif": "",
+    "telefon": "03245153233",
+    "lat": 36.608911,
+    "lon": 34.303623,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
+   },
+   {
+    "ad": "Birgül Eczanesi",
     "bolge": "BOZYAZI",
     "ilce": "bozyazi",
-    "adres": "MERKEZ MAH. SAĞLIK SK. NO:10/B",
-    "tarif": "MERKEZ MH. SAGLIK OCAGI ÖZCAN ÇETINKAYA AP.NO:10/A",
-    "telefon": "03248513399",
-    "lat": 36.106187,
-    "lon": 32.970492,
-    "saat": "03.12.2026 17:00 / 04.12.2026 08:00 nöbetçidir."
+    "adres": "ÇOPURLU MAH.ŞEHITLER CAD.NO:89/b",
+    "tarif": "ÇOPURLU MAH.SEHITLER CAD.2/1 BOZYAZI",
+    "telefon": "03248514477",
+    "lat": 36.114573,
+    "lon": 32.972049,
+    "saat": "04.12.2026 17:00 / 05.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Ünal Eczanesi",
+    "ad": "Deva Eczanesi",
     "bolge": "AYDINCIK",
     "ilce": "aydincik",
-    "adres": "CUMHURİYET MAH. BARBOROS CD.NO:3/B",
+    "adres": "CUMHURIYET MAH. KENAN EVREN CD. NO:1/C",
     "tarif": "AYDINCIK DEVLET HASTANESİ KARŞISI",
-    "telefon": "05538413084",
-    "lat": 36.152856,
-    "lon": 33.339095,
-    "saat": "03.12.2026 17:00 / 04.12.2026 08:00 nöbetçidir."
+    "telefon": "03248412224",
+    "lat": 36.152833,
+    "lon": 33.338789,
+    "saat": "04.12.2026 17:00 / 05.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Ünal Eczanesi",
+    "ad": "Ferhan Eczanesi",
     "bolge": "ANAMUR",
     "ilce": "anamur",
-    "adres": "SAĞLIK MAH. DR. ABDULLAH ÇELİK CD. NO:17/A",
-    "tarif": "SAGLIK MAH.HASTANE CAD.",
-    "telefon": "03248165789",
-    "lat": 36.080053,
-    "lon": 32.841632,
-    "saat": "03.12.2026 18:00 / 04.12.2026 08:00 nöbetçidir."
+    "adres": "YEŞİLYURT MH. AKDENIZ CAD.NO:50/A",
+    "tarif": "AKDENIZ CAD.50/A",
+    "telefon": "03248148744",
+    "lat": 36.077153,
+    "lon": 32.832812,
+    "saat": "04.12.2026 18:00 / 05.12.2026 08:00 nöbetçidir."
    }
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-04T04:31:57.474Z",
+  "guncelleme": "2026-12-04T05:01:50.394Z",
   "liste": []
  },
  "piyasa": {
-  "guncelleme": "2026-12-04T04:31:59.713Z",
+  "guncelleme": "2026-12-04T05:01:54.865Z",
   "kalemler": {
    "gram": {
-    "alis": 6051.93,
-    "satis": 6052.78,
-    "degisim": -1.14
+    "alis": 6022.62,
+    "satis": 6023.54,
+    "degisim": -1.62
    },
    "ceyrek": {
-    "alis": 9926,
-    "satis": 10055,
-    "degisim": -1.13
+    "alis": 9876,
+    "satis": 10010,
+    "degisim": -1.57
    },
    "gumus": {
-    "alis": 73.03,
-    "satis": 73.11,
-    "degisim": -2.97
+    "alis": 72.52,
+    "satis": 72.62,
+    "degisim": -3.62
    },
    "usd": {
-    "alis": 50.9931,
-    "satis": 51.0012,
+    "alis": 50.9854,
+    "satis": 51.009,
     "degisim": 0.23
    },
    "eur": {
-    "alis": 55.1689,
-    "satis": 55.183,
-    "degisim": 0.02
+    "alis": 55.1725,
+    "satis": 55.2079,
+    "degisim": 0.05
    },
    "bist": {
     "alis": null,
@@ -711,145 +799,145 @@
     "degisim": -1.98
    },
    "btc": {
-    "satis": 2652965,
-    "usd": 52011,
-    "degisim": -11.8
+    "satis": 2632156,
+    "usd": 51615,
+    "degisim": -11.75
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 6051.93,
-    "satis": 6052.78,
-    "degisim": -1.14
+    "alis": 6022.62,
+    "satis": 6023.54,
+    "degisim": -1.62
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9926,
-    "satis": 10055,
-    "degisim": -1.13
+    "alis": 9876,
+    "satis": 10010,
+    "degisim": -1.57
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19852,
-    "satis": 20049,
-    "degisim": -1.13
+    "alis": 19752,
+    "satis": 19960,
+    "degisim": -1.57
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 39583,
-    "satis": 39945,
-    "degisim": -1.13
+    "alis": 39382,
+    "satis": 39767,
+    "degisim": -1.57
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 40618,
-    "satis": 40987,
-    "degisim": -1.13
+    "alis": 40412,
+    "satis": 40804,
+    "degisim": -1.57
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 40618,
-    "satis": 40987,
-    "degisim": -1.13
+    "alis": 40412,
+    "satis": 40804,
+    "degisim": -1.57
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 40618,
-    "satis": 40987,
-    "degisim": -1.13
+    "alis": 40412,
+    "satis": 40804,
+    "degisim": -1.57
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5539.55,
-    "satis": 5740.48,
-    "degisim": -1.15
+    "alis": 5511.39,
+    "satis": 5714.69,
+    "degisim": -1.6
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4194,
-    "satis": 4915,
-    "degisim": -1.21
+    "alis": 4168,
+    "satis": 4885,
+    "degisim": -1.81
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3320.19,
-    "satis": 4483.31,
-    "degisim": -1.02
+    "alis": 3302.85,
+    "satis": 4465.48,
+    "degisim": -1.41
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 6021.67,
-    "satis": 6022.52,
-    "degisim": -1.14
+    "alis": 5992.51,
+    "satis": 5993.42,
+    "degisim": -1.62
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 73.03,
-    "satis": 73.11,
-    "degisim": -2.97
+    "alis": 72.52,
+    "satis": 72.62,
+    "degisim": -3.62
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 50.9931,
-    "satis": 51.0012,
+    "alis": 50.9854,
+    "satis": 51.009,
     "degisim": 0.23
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.1689,
-    "satis": 55.183,
-    "degisim": 0.02
+    "alis": 55.1725,
+    "satis": 55.2079,
+    "degisim": 0.05
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 66.1279,
-    "satis": 66.1364,
-    "degisim": -0.02
+    "alis": 66.1383,
+    "satis": 66.1467,
+    "degisim": -0.01
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.8511,
-    "satis": 59.8746,
-    "degisim": 0.31
+    "alis": 59.8705,
+    "satis": 59.9186,
+    "degisim": 0.36
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.5842,
-    "satis": 13.5897,
+    "alis": 13.5841,
+    "satis": 13.5893,
     "degisim": 0.23
    },
    {
     "k": "RUB",
     "ad": "Rus rublesi",
-    "alis": 0.6165,
+    "alis": 0.6162,
     "satis": 0.6168,
-    "degisim": 0.11
+    "degisim": 0.09
    }
   ],
-  "kaynakSaati": "2026-12-04 07:31:01"
+  "kaynakSaati": "2026-12-04 08:01:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-04T04:32:01.631Z",
+  "guncelleme": "2026-12-04T05:01:56.787Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -1674,7 +1762,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-04T04:02:04.917Z",
+  "guncelleme": "2026-12-04T05:01:58.641Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21016,7 +21104,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-04T04:02:44.972Z",
+    "guncelleme": "2026-12-04T05:02:40.348Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21098,7 +21186,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-04T04:02:46.183Z",
+    "guncelleme": "2026-12-04T05:02:41.572Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21180,7 +21268,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-04T04:02:47.402Z",
+    "guncelleme": "2026-12-04T05:02:42.803Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21279,7 +21367,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-04T04:32:02.578Z",
+  "guncelleme": "2026-12-04T05:01:57.413Z",
   "liste": [
    {
     "yol": "/haber/baskan-yildiz-engelsiz-bir-yasam-lutuf-degil-hepimizin-hakkidir-ei4bls/",
@@ -21384,20 +21472,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-04T04:32:04.238Z",
+  "guncelleme": "2026-12-04T05:02:44.004Z",
   "deniz": {
    "sicaklik": 19.9,
-   "dalga": 0.46
+   "dalga": 0.44
   },
   "hava": {
-   "aqi": 33,
-   "pm25": 8.1,
-   "pm10": 13.5,
+   "aqi": 39,
+   "pm25": 8.8,
+   "pm10": 15,
    "uvMax": 1.95
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-04T04:32:06.552Z",
+  "guncelleme": "2026-12-04T05:02:46.000Z",
   "giden": [
    {
     "no": [
@@ -21408,7 +21496,7 @@
     "planlanan": "2026-12-04T05:10:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR KAPALI",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -21468,7 +21556,7 @@
     "planlanan": "2026-12-04T06:35:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21974,6 +22062,18 @@
     "kapi": "102",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2081"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-05T04:50:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
@@ -22544,7 +22644,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-04T04:32:06.551Z",
+  "guncelleme": "2026-12-04T05:02:46.000Z",
   "liste": [
    {
     "id": 37574,
