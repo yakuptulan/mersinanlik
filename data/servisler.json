@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-05T11:02:10.044Z",
+ "guncelleme": "2026-12-05T11:32:36.018Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Açık",
    "gunler": [
     {
@@ -205,20 +205,20 @@
     },
     {
      "tarih": "2026-12-08",
-     "min": 3,
+     "min": 4,
      "max": 8,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-09",
-     "min": 3,
+     "min": 2,
      "max": 9,
-     "durum": "Bulutlu"
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
   "gulnar": {
-   "sicaklik": 6,
+   "sicaklik": 7,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -249,7 +249,7 @@
      "tarih": "2026-12-09",
      "min": -4,
      "max": 5,
-     "durum": "Parçalı bulutlu"
+     "durum": "Az bulutlu"
     }
    ]
   },
@@ -320,8 +320,8 @@
     {
      "tarih": "2026-12-09",
      "min": -3,
-     "max": 6,
-     "durum": "Açık"
+     "max": 7,
+     "durum": "Az bulutlu"
     }
    ]
   },
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-05T11:02:13.813Z",
+  "guncelleme": "2026-12-05T11:32:39.303Z",
   "liste": [
    {
     "ad": "Anatolia Eczanesi",
@@ -784,7 +784,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-05T11:02:14.730Z",
+  "guncelleme": "2026-12-05T11:32:40.434Z",
   "liste": [
    {
     "tur": "su",
@@ -842,22 +842,6 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "Silifke ilçesi, Atayurt Mahallesi, Bakanlıklar Caddesi üzerinde meydana gelen şebeke arızası nedeniyle saat 14:30'a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-05T07:38:47.000Z",
-    "bitis": "2026-12-05T11:30:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "silifke",
-      "ad": "Silifke",
-      "mahalleler": [
-       "Atayurt"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
     "aciklama": "Mut ilçesi deveci mahallesinde ana hatta oluşan arızadan dolayı 15.00 kadar su kesintisi yaşanacaktır",
     "baslangic": "2026-12-05T08:20:00.000Z",
     "bitis": "2026-12-05T12:00:00.000Z",
@@ -906,7 +890,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-05T11:02:18.187Z",
+  "guncelleme": "2026-12-05T11:32:45.385Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -939,9 +923,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2250985,
-    "usd": 44176,
-    "degisim": -13.74
+    "satis": 2238855,
+    "usd": 43938,
+    "degisim": -13.86
    }
   },
   "altinlar": [
@@ -1074,10 +1058,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-05 14:02:01"
+  "kaynakSaati": "2026-12-05 14:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-05T11:02:19.937Z",
+  "guncelleme": "2026-12-05T11:32:47.533Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -1802,7 +1786,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-05T11:02:21.717Z",
+  "guncelleme": "2026-12-05T11:32:50.122Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -4325,7 +4309,7 @@
       ]
      },
      "25": {
-      "alindi": "2026-12-04T11:03:48.044Z",
+      "alindi": "2026-12-05T11:33:02.215Z",
       "maclar": [
        {
         "ev": "Beşiktaş",
@@ -4393,7 +4377,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-12-04T11:03:49.346Z",
+      "alindi": "2026-12-05T11:33:03.467Z",
       "maclar": [
        {
         "ev": "Kocaelispor",
@@ -7328,7 +7312,7 @@
       ]
      },
      "28": {
-      "alindi": "2026-12-04T11:03:56.009Z",
+      "alindi": "2026-12-05T11:33:09.789Z",
       "maclar": [
        {
         "ev": "Batman Petrol Spor",
@@ -7403,7 +7387,7 @@
       ]
      },
      "29": {
-      "alindi": "2026-12-04T11:03:57.311Z",
+      "alindi": "2026-12-05T11:33:11.041Z",
       "maclar": [
        {
         "ev": "Artı Değer Van Spor",
@@ -10177,7 +10161,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-12-04T11:04:03.897Z",
+      "alindi": "2026-12-05T11:33:17.358Z",
       "maclar": [
        {
         "ev": "Çorlu Spor 1947",
@@ -10245,7 +10229,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-12-04T11:04:05.208Z",
+      "alindi": "2026-12-05T11:33:18.614Z",
       "maclar": [
        {
         "ev": "Kızılkaya Tarım Şanlıurfaspor",
@@ -12619,7 +12603,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-12-04T11:04:13.239Z",
+      "alindi": "2026-12-05T11:33:24.927Z",
       "maclar": [
        {
         "ev": "52 Orduspor FK",
@@ -12680,7 +12664,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-12-04T11:04:14.546Z",
+      "alindi": "2026-12-05T11:33:26.183Z",
       "maclar": [
        {
         "ev": "Akedaş Kahramanmaraş İstiklal Spor",
@@ -15077,7 +15061,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-12-04T11:04:21.156Z",
+      "alindi": "2026-12-05T11:33:32.685Z",
       "maclar": [
        {
         "ev": "Kartal Bulvar Kartalimen Spor",
@@ -15145,7 +15129,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-12-04T11:04:22.469Z",
+      "alindi": "2026-12-05T11:33:33.945Z",
       "maclar": [
        {
         "ev": "Düzce Cam Düzcespor",
@@ -17727,7 +17711,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-12-04T11:04:29.097Z",
+      "alindi": "2026-12-05T11:33:40.292Z",
       "maclar": [
        {
         "ev": "Eskişehirspor",
@@ -17795,7 +17779,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-12-04T11:04:30.410Z",
+      "alindi": "2026-12-05T11:33:41.553Z",
       "maclar": [
        {
         "ev": "Kepez Spor",
@@ -20377,7 +20361,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-12-04T11:04:37.058Z",
+      "alindi": "2026-12-05T11:33:48.818Z",
       "maclar": [
        {
         "ev": "Yeni Mersin İdmanyurdu",
@@ -20445,7 +20429,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-12-04T11:04:38.369Z",
+      "alindi": "2026-12-05T11:33:50.078Z",
       "maclar": [
        {
         "ev": "Yeni Malatyaspor",
@@ -21123,7 +21107,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-05T11:03:03.611Z",
+    "guncelleme": "2026-12-05T11:33:51.335Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21205,7 +21189,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-05T11:03:04.821Z",
+    "guncelleme": "2026-12-05T11:33:52.579Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21287,7 +21271,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-05T11:03:06.038Z",
+    "guncelleme": "2026-12-05T11:33:53.833Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21386,7 +21370,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-05T11:02:20.371Z",
+  "guncelleme": "2026-12-05T11:32:48.297Z",
   "liste": [
    {
     "yol": "/haber/gulnar-da-su-kesintisi-5-aralik-hacipinar-9-saat-surecek-s858b4/",
@@ -21414,10 +21398,6 @@
    },
    {
     "yol": "/haber/mersin-de-gulnar-oteli-gastronomi-konagina-michelin-odulu-1fmhk5y/",
-    "sayi": 6
-   },
-   {
-    "yol": "/haber/akdeniz-e-engelli-merkezi-ve-servis-hizmeti-geliyor-14101nr/",
     "sayi": 6
    },
    {
@@ -21455,18 +21435,14 @@
    {
     "yol": "/kategori/belediye/",
     "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/meslek/gida-muhendisi/",
-    "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-05T11:03:07.238Z",
+  "guncelleme": "2026-12-05T11:33:55.033Z",
   "deniz": {
    "sicaklik": 19.7,
-   "dalga": 0.18
+   "dalga": 0.16
   },
   "hava": {
    "aqi": 33,
@@ -22419,7 +22395,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-05T11:03:08.968Z",
+  "guncelleme": "2026-12-05T11:33:57.191Z",
   "liste": [
    {
     "id": 37574,
