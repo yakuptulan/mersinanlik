@@ -1,15 +1,15 @@
 {
- "guncelleme": "2026-12-05T20:02:16.135Z",
+ "guncelleme": "2026-12-05T20:32:15.250Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 10,
+   "sicaklik": 9,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-05",
      "min": 9,
-     "max": 10,
-     "durum": "Az bulutlu"
+     "max": 9,
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-06",
@@ -146,13 +146,13 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 3,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 2,
+   "durum": "Sisli",
    "gunler": [
     {
      "tarih": "2026-12-05",
      "min": 2,
-     "max": 3,
+     "max": 2,
      "durum": "Sisli"
     },
     {
@@ -254,13 +254,13 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 8,
+   "sicaklik": 7,
    "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
      "min": 7,
-     "max": 8,
+     "max": 7,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -327,7 +327,7 @@
   },
   "silifke": {
    "sicaklik": 9,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-05T20:02:20.911Z",
+  "guncelleme": "2026-12-05T20:32:19.996Z",
   "liste": [
    {
     "ad": "Anatolia Eczanesi",
@@ -773,7 +773,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-05T20:02:22.009Z",
+  "guncelleme": "2026-12-05T20:32:21.293Z",
   "liste": [
    {
     "tur": "su",
@@ -833,7 +833,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-05T20:02:27.320Z",
+  "guncelleme": "2026-12-05T20:32:23.847Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -866,9 +866,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2201226,
-    "usd": 43200,
-    "degisim": -11.3
+    "satis": 2203981,
+    "usd": 43254,
+    "degisim": -9.49
    }
   },
   "altinlar": [
@@ -1001,10 +1001,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-05 23:02:01"
+  "kaynakSaati": "2026-12-05 23:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-05T20:02:29.256Z",
+  "guncelleme": "2026-12-05T20:32:25.936Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -21227,7 +21227,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-05T20:02:29.602Z",
+  "guncelleme": "2026-12-05T20:32:26.303Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-112-calisanlari-icin-sirenli-kortej-duzenlendi-dgygzw/",
@@ -21263,15 +21263,11 @@
    },
    {
     "yol": "/",
-    "sayi": 5
+    "sayi": 4
    },
    {
     "yol": "/haber/tarkan-ozyilmaz-agri-1970-spor-un-yeni-teknik-direktoru-oldu-1hpnhn7/",
     "sayi": 2
-   },
-   {
-    "yol": "/haber/gokboru-insanlari-olasi-afetlere-hazir-hale-getirmek-icin-calisiyor-7icliw/",
-    "sayi": 1
    },
    {
     "yol": "/bilgi/bagdat-nedir-irak-in-baskenti-hakkinda-merak-edilenler/",
@@ -21304,7 +21300,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-05T20:03:20.990Z",
+  "guncelleme": "2026-12-05T20:32:28.176Z",
   "deniz": {
    "sicaklik": 19.7,
    "dalga": 0.14
@@ -21317,32 +21313,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-05T20:03:23.465Z",
+  "guncelleme": "2026-12-05T20:32:30.459Z",
   "giden": [
-   {
-    "no": [
-     "VF3147"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-05T20:05:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC1860"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-05T20:20:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
-    "durum": "BOARDING",
-    "hat": "dis"
-   },
    {
     "no": [
      "XQ1370"
@@ -21846,6 +21818,18 @@
     "kapi": "109",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1860"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-06T20:20:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
@@ -21904,9 +21888,9 @@
     "havayolu": "SunExpress",
     "yer": "Frankfurt",
     "planlanan": "2026-12-05T22:35:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-05T23:00:00.000Z",
     "kapi": "",
-    "durum": "",
+    "durum": "GECİKME",
     "hat": "dis"
    },
    {
@@ -22380,7 +22364,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-05T20:03:23.464Z",
+  "guncelleme": "2026-12-05T20:32:30.459Z",
   "liste": [
    {
     "id": 37574,
