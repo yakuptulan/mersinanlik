@@ -1,14 +1,14 @@
 {
- "guncelleme": "2026-12-05T12:32:28.736Z",
+ "guncelleme": "2026-12-05T13:02:24.351Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 15,
+   "sicaklik": 14,
    "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
      "min": 8,
-     "max": 15,
+     "max": 14,
      "durum": "Açık"
     },
     {
@@ -74,13 +74,13 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 15,
+   "sicaklik": 14,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
      "min": 10,
-     "max": 15,
+     "max": 14,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -110,13 +110,13 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 15,
+   "sicaklik": 13,
    "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
      "min": 9,
-     "max": 15,
+     "max": 13,
      "durum": "Hafif sağanak"
     },
     {
@@ -146,13 +146,13 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 7,
+   "sicaklik": 6,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
      "min": 1,
-     "max": 7,
+     "max": 6,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -398,13 +398,13 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 15,
+   "sicaklik": 14,
    "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
      "min": 8,
-     "max": 15,
+     "max": 14,
      "durum": "Açık"
     },
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-05T12:32:33.502Z",
+  "guncelleme": "2026-12-05T13:02:27.343Z",
   "liste": [
    {
     "ad": "Anatolia Eczanesi",
@@ -784,24 +784,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-05T12:32:34.609Z",
+  "guncelleme": "2026-12-05T13:02:28.237Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Tarsus ilçesi Ballıca Mahallesi ana isale hattında meydana gelen arıza nedeniyle su kesintisi yaşanmaktadır. Çalışmaların tamamlanarak su servisinin yaklaşık olarak saat 16.00 itibarıyla sağlanması öngörülmektedir.",
-    "baslangic": "2026-12-05T10:40:00.000Z",
-    "bitis": "2026-12-05T13:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "tarsus",
-      "ad": "Tarsus",
-      "mahalleler": [
-       "Ballıca"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -842,7 +826,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-05T12:32:39.928Z",
+  "guncelleme": "2026-12-05T13:02:31.996Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -875,9 +859,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2142353,
-    "usd": 42045,
-    "degisim": -19.38
+    "satis": 2109662,
+    "usd": 41403,
+    "degisim": -20.29
    }
   },
   "altinlar": [
@@ -1010,10 +994,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-05 15:32:02"
+  "kaynakSaati": "2026-12-05 16:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-05T12:32:41.854Z",
+  "guncelleme": "2026-12-05T13:02:33.715Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -1738,7 +1722,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-05T12:32:45.160Z",
+  "guncelleme": "2026-12-05T13:02:35.293Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -1899,6 +1883,20 @@
     },
     {
      "sira": 12,
+     "takim": "Tümosan Konyaspor",
+     "ham": "TÜMOSAN KONYASPOR",
+     "o": 14,
+     "g": 4,
+     "b": 2,
+     "m": 8,
+     "a": 12,
+     "y": 19,
+     "av": -7,
+     "p": 14,
+     "mersin": false
+    },
+    {
+     "sira": 13,
      "takim": "Gençlerbirliği",
      "ham": "GENÇLERBİRLİĞİ",
      "o": 13,
@@ -1912,7 +1910,7 @@
      "mersin": false
     },
     {
-     "sira": 13,
+     "sira": 14,
      "takim": "Erzurumspor FK",
      "ham": "ERZURUMSPOR FK",
      "o": 13,
@@ -1926,7 +1924,7 @@
      "mersin": false
     },
     {
-     "sira": 14,
+     "sira": 15,
      "takim": "Corendon Alanyaspor",
      "ham": "CORENDON ALANYASPOR",
      "o": 13,
@@ -1937,20 +1935,6 @@
      "y": 22,
      "av": -11,
      "p": 12,
-     "mersin": false
-    },
-    {
-     "sira": 15,
-     "takim": "Tümosan Konyaspor",
-     "ham": "TÜMOSAN KONYASPOR",
-     "o": 13,
-     "g": 3,
-     "b": 2,
-     "m": 8,
-     "a": 10,
-     "y": 19,
-     "av": -9,
-     "p": 11,
      "mersin": false
     },
     {
@@ -1971,13 +1955,13 @@
      "sira": 17,
      "takim": "Gaziantep",
      "ham": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
-     "o": 13,
+     "o": 14,
      "g": 2,
      "b": 2,
-     "m": 9,
+     "m": 10,
      "a": 10,
-     "y": 22,
-     "av": -12,
+     "y": 24,
+     "av": -14,
      "p": 8,
      "mersin": false
     },
@@ -2009,7 +1993,7 @@
      "tarih": "2026-12-05",
      "saat": "13:30",
      "ev": "Tümosan Konyaspor",
-     "skor": null,
+     "skor": "2-0",
      "dep": "Gaziantep",
      "mersin": false
     },
@@ -11784,7 +11768,7 @@
       {
        "ev": "Beyoğlu Yeni Çarşı Spor Faaliyetleri",
        "dep": "Fethiyespor",
-       "skor": null
+       "skor": "1-0"
       },
       {
        "ev": "Ekinciler İskenderunspor",
@@ -12970,8 +12954,8 @@
       "G"
      ],
      "Beyoğlu Yeni Çarşı Spor Faaliyetleri": [
-      "G",
       "B",
+      "G",
       "G",
       "G",
       "G"
@@ -13040,11 +13024,11 @@
       "M"
      ],
      "Fethiyespor": [
-      "G",
       "M",
       "G",
       "M",
-      "G"
+      "G",
+      "M"
      ],
      "Kırklarelispor": [
       "B",
@@ -14141,7 +14125,7 @@
       {
        "ev": "Düzce Cam Düzcespor",
        "dep": "Amasyaspor FK",
-       "skor": null
+       "skor": "0-2"
       },
       {
        "ev": "Galata Spor",
@@ -15592,9 +15576,9 @@
       "G"
      ],
      "Amasyaspor FK": [
-      "G",
       "M",
       "B",
+      "G",
       "G",
       "G"
      ],
@@ -15627,11 +15611,11 @@
       "G"
      ],
      "Düzce Cam Düzcespor": [
+      "G",
+      "G",
+      "G",
       "B",
-      "G",
-      "G",
-      "G",
-      "B"
+      "M"
      ],
      "Orduspor 1967": [
       "B",
@@ -20996,7 +20980,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-05T12:33:48.862Z",
+    "guncelleme": "2026-12-05T13:03:17.449Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21078,7 +21062,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-05T12:33:50.139Z",
+    "guncelleme": "2026-12-05T13:03:18.659Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21160,7 +21144,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-05T12:33:51.428Z",
+    "guncelleme": "2026-12-05T13:03:19.878Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21259,7 +21243,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-05T12:32:42.302Z",
+  "guncelleme": "2026-12-05T13:02:34.063Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-112-calisanlari-icin-sirenli-kortej-duzenlendi-dgygzw/",
@@ -21288,10 +21272,6 @@
    {
     "yol": "/haber/5-aralik-2026-altin-fiyatlari-gram-altin-ceyrek-altin-bugun-ne-kadar-a68a0a/",
     "sayi": 8
-   },
-   {
-    "yol": "/haber/mersin-de-gulnar-oteli-gastronomi-konagina-michelin-odulu-1fmhk5y/",
-    "sayi": 6
    },
    {
     "yol": "/haber/yildizgorer-mutfagimizin-farkli-yonleri-dunyada-gorunur-oluyor-1ruh8ny/",
@@ -21324,28 +21304,24 @@
    {
     "yol": "/haber/karaman-kirobasi-yolu-kar-ve-tipi-nedeniyle-trafige-kapandi-r1f97d/",
     "sayi": 1
-   },
-   {
-    "yol": "/kategori/belediye/",
-    "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-05T12:33:52.628Z",
+  "guncelleme": "2026-12-05T13:03:21.080Z",
   "deniz": {
    "sicaklik": 19.7,
    "dalga": 0.16
   },
   "hava": {
-   "aqi": 38,
-   "pm25": 11.1,
-   "pm10": 14.8,
+   "aqi": 41,
+   "pm25": 13.4,
+   "pm10": 17.5,
    "uvMax": 2.15
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-05T12:33:54.972Z",
+  "guncelleme": "2026-12-05T13:03:22.797Z",
   "giden": [
    {
     "no": [
@@ -21356,7 +21332,7 @@
     "planlanan": "2026-12-05T13:30:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -21807,18 +21783,6 @@
   "gelen": [
    {
     "no": [
-     "TK2460"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-05T12:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "PC3631"
     ],
     "havayolu": "Pegasus",
@@ -22264,7 +22228,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-05T12:33:54.971Z",
+  "guncelleme": "2026-12-05T13:03:22.797Z",
   "liste": [
    {
     "id": 37574,
