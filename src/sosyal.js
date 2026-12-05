@@ -109,6 +109,9 @@ function siraGeldi(platform, d, simdi = Date.now()) {
   if (bugun >= sinir) return `günlük sınır doldu (${bugun})`;
   const son = gecmis.at(-1);
   if (son && simdi - Date.parse(son.zaman) < a.araDakika * 6e4) return 'iki paylaşım arası bekleme';
+  // Son denemede hata alındıysa bekle: hata verse de gönderi bazen yayına giriyor, hemen tekrar denemek kopya üretir
+  const hata = d.hata?.[platform];
+  if (hata && simdi - Date.parse(hata.zaman) < (/limit|2207051|kod 4\b/i.test(hata.mesaj) ? 6 : 2) * 36e5) return 'hata sonrası bekleme';
   return null;
 }
 
@@ -736,6 +739,35 @@ async function hazirla() {
   durumYaz(d);
 }
 
+// Instagram'daki son gönderileri kayıtla eşleştirir: hata dönüp yine de yayına girmiş gönderiler kayda geçer,
+// böylece aynı haber ikinci kez paylaşılmaz.
+const baslikAnahtar = (t) => (t || '').toLocaleLowerCase('tr').replace(/[^a-zçğıöşü0-9]/g, '').slice(0, 60);
+async function igEsitle(d, ig, tum) {
+  try {
+    const m = await graph(`/${ig.id}/media?fields=id,caption,timestamp&limit=25`);
+    const kayitli = new Set((d.instagram || []).map((x) => x.id));
+    const kayitliGonderi = new Set((d.instagram || []).map((x) => x.gonderi));
+    const haberler_ = Object.values(tum).filter((h) => h.baslik);
+    let eklenen = 0;
+    for (const g of (m.data || []).slice().reverse()) {
+      if (kayitliGonderi.has(g.id) || Date.now() - Date.parse(g.timestamp) > 7 * 864e5) continue;
+      const a = baslikAnahtar(g.caption);
+      // En uzun eşleşen başlık; çok kısa başlıklar (ör. 'Mersin') yanlış eşleşmesin
+      const h = haberler_.filter((x) => baslikAnahtar(x.baslik).length >= 15 && a.startsWith(baslikAnahtar(x.baslik)))
+        .sort((x, y) => baslikAnahtar(y.baslik).length - baslikAnahtar(x.baslik).length)[0];
+      if (!h || kayitli.has(h.id)) continue;
+      (d.instagram ||= []).push({ id: h.id, zaman: new Date(Date.parse(g.timestamp)).toISOString(), gonderi: g.id, tasarim: AYAR.tasarim, sonradanKayit: true });
+      kayitli.add(h.id); eklenen++;
+    }
+    d.instagram?.sort((x, y) => Date.parse(x.zaman) - Date.parse(y.zaman));
+    if (eklenen) console.log(`Instagram: kayıtta olmayan ${eklenen} gönderi bulundu ve kayda eklendi`);
+    return true;
+  } catch (e) {
+    console.log('Instagram eşitleme yapılamadı:', e.message);
+    return false;
+  }
+}
+
 async function paylas() {
   const d = durumOku();
   const kuyruk = d.kuyruk || {};
@@ -769,6 +801,8 @@ async function paylas() {
         console.log('Instagram sabah kartı paylaşıldı');
       } catch (e) {
         console.log('Instagram sabah kartı paylaşılamadı:', e.message);
+        d.sabah.instagram = kuyruk.sabah.gun; // hata dönse de yayına girebiliyor; aynı gün tekrar denenmez
+        (d.hata ||= {}).instagram = { zaman: new Date().toISOString(), mesaj: e.message.slice(0, 200) };
       }
     }
   }
@@ -787,7 +821,15 @@ async function paylas() {
   if (kuyruk.instagram && tum[kuyruk.instagram] && ig) {
     const h = tum[kuyruk.instagram];
     const gorsel = `${SITE.url}/sosyal/${h.id}.jpg`;
-    try {
+    const esit = await igEsitle(d, ig, tum);
+    const neden = siraGeldi('instagram', d);
+    if (!esit) {
+      console.log('Instagram atlandı: eşitleme yapılamadı, kopya riski');
+    } else if ((d.instagram || []).some((x) => x.id === h.id)) {
+      console.log('Instagram atlandı: bu haber zaten paylaşılmış');
+    } else if (neden) {
+      console.log('Instagram atlandı:', neden);
+    } else try {
       const kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { image_url: gorsel, caption: instagramMetni(h) } });
       // Medya hazır olana kadar kısa bekleme
       for (let i = 0; i < 10; i++) {
@@ -799,8 +841,12 @@ async function paylas() {
       const r = await graph(`/${ig.id}/media_publish`, { method: 'POST', govde: { creation_id: kap.id } });
       (d.instagram ||= []).push({ id: h.id, zaman: new Date().toISOString(), gonderi: r.id, tasarim: kuyruk.tasarim || AYAR.tasarim });
       console.log('Instagram paylaşıldı:', h.baslik);
+      if (d.hata) delete d.hata.instagram;
     } catch (e) {
       console.log('Instagram paylaşılamadı:', e.message);
+      (d.hata ||= {}).instagram = { zaman: new Date().toISOString(), mesaj: e.message.slice(0, 200) };
+      await new Promise((r) => setTimeout(r, 8000));
+      await igEsitle(d, ig, tum); // hata dönse de yayına girdiyse kayda geçsin
     }
   }
   d.kuyruk = {};
