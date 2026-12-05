@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T19:05:36.836Z",
+ "guncelleme": "2026-12-05T19:32:35.505Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 10,
@@ -19,15 +19,15 @@
     },
     {
      "tarih": "2026-12-07",
-     "min": 5,
+     "min": 4,
      "max": 10,
      "durum": "Hafif sağanak"
     },
     {
      "tarih": "2026-12-08",
      "min": 0,
-     "max": 8,
-     "durum": "Parçalı bulutlu"
+     "max": 9,
+     "durum": "Hafif sağanak"
     },
     {
      "tarih": "2026-12-09",
@@ -38,19 +38,19 @@
    ]
   },
   "anamur": {
-   "sicaklik": 9,
-   "durum": "Az bulutlu",
+   "sicaklik": 11,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
-     "min": 9,
-     "max": 9,
+     "min": 11,
+     "max": 11,
      "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-06",
-     "min": 9,
-     "max": 12,
+     "min": 7,
+     "max": 13,
      "durum": "Kuvvetli yağmur"
     },
     {
@@ -62,8 +62,8 @@
     {
      "tarih": "2026-12-08",
      "min": 3,
-     "max": 10,
-     "durum": "Az bulutlu"
+     "max": 11,
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-09",
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-05T19:05:40.938Z",
+  "guncelleme": "2026-12-05T19:32:39.768Z",
   "liste": [
    {
     "ad": "Anatolia Eczanesi",
@@ -773,7 +773,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-05T19:05:42.167Z",
+  "guncelleme": "2026-12-05T19:32:41.073Z",
   "liste": [
    {
     "tur": "su",
@@ -833,7 +833,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-05T19:05:47.203Z",
+  "guncelleme": "2026-12-05T19:32:43.818Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -866,9 +866,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2210963,
-    "usd": 43391,
-    "degisim": -11.88
+    "satis": 2206746,
+    "usd": 43308,
+    "degisim": -12.29
    }
   },
   "altinlar": [
@@ -1001,10 +1001,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-05 22:05:01"
+  "kaynakSaati": "2026-12-05 22:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-05T19:05:49.465Z",
+  "guncelleme": "2026-12-05T19:32:46.395Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -21227,7 +21227,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-05T19:05:49.941Z",
+  "guncelleme": "2026-12-05T19:32:46.678Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-112-calisanlari-icin-sirenli-kortej-duzenlendi-dgygzw/",
@@ -21254,16 +21254,16 @@
     "sayi": 8
    },
    {
-    "yol": "/",
-    "sayi": 8
-   },
-   {
     "yol": "/haber/buyuksehir-mersin-in-denizcilik-tarihini-gelecek-kusaklarla-bulusturdu-2nzava/",
     "sayi": 8
    },
    {
     "yol": "/haber/5-aralik-2026-altin-fiyatlari-gram-altin-ceyrek-altin-bugun-ne-kadar-a68a0a/",
     "sayi": 8
+   },
+   {
+    "yol": "/",
+    "sayi": 5
    },
    {
     "yol": "/haber/tarkan-ozyilmaz-agri-1970-spor-un-yeni-teknik-direktoru-oldu-1hpnhn7/",
@@ -21308,7 +21308,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-05T19:05:52.064Z",
+  "guncelleme": "2026-12-05T19:32:48.956Z",
   "deniz": {
    "sicaklik": 19.7,
    "dalga": 0.14
@@ -21321,32 +21321,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-05T19:05:54.771Z",
+  "guncelleme": "2026-12-05T19:32:51.609Z",
   "giden": [
-   {
-    "no": [
-     "XQ7711"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Antalya",
-    "planlanan": "2026-12-05T19:15:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC2093"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-05T19:15:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "XQ9307"
@@ -21356,7 +21332,7 @@
     "planlanan": "2026-12-05T19:45:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21368,7 +21344,7 @@
     "planlanan": "2026-12-05T20:00:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21380,7 +21356,7 @@
     "planlanan": "2026-12-05T20:05:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21392,7 +21368,7 @@
     "planlanan": "2026-12-05T20:20:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -21850,45 +21826,21 @@
     "kapi": "108",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2093"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-06T19:15:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "XQ9306"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
-    "planlanan": "2026-12-05T19:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2470"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-05T19:15:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF3146"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-05T19:20:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1859"
@@ -22368,11 +22320,47 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ9306"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2026-12-06T19:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3146"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-06T19:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2470"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-06T19:15:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-05T19:05:54.770Z",
+  "guncelleme": "2026-12-05T19:32:51.609Z",
   "liste": [
    {
     "id": 37574,
