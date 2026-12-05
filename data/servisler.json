@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T09:33:39.139Z",
+ "guncelleme": "2026-12-05T09:46:55.693Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 14,
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-05T09:33:43.279Z",
+  "guncelleme": "2026-12-05T09:46:59.840Z",
   "liste": [
    {
     "ad": "Anatolia Eczanesi",
@@ -784,8 +784,24 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-05T09:33:44.283Z",
+  "guncelleme": "2026-12-05T09:47:00.895Z",
   "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Anamur ilçesi Yeşilyurt mahallesinde oluşan içme suyu arızasından dolayı saat 14:00a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-05T09:36:00.000Z",
+    "bitis": "2026-12-05T11:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "anamur",
+      "ad": "Anamur",
+      "mahalleler": [
+       "Yeşilyurt"
+      ]
+     }
+    ]
+   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -913,7 +929,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-05T09:33:49.066Z",
+  "guncelleme": "2026-12-05T09:47:05.332Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -946,9 +962,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2266937,
-    "usd": 44490,
-    "degisim": -12.56
+    "satis": 2265080,
+    "usd": 44453,
+    "degisim": -12.24
    }
   },
   "altinlar": [
@@ -1081,10 +1097,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-05 12:33:02"
+  "kaynakSaati": "2026-12-05 12:47:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-05T09:33:51.111Z",
+  "guncelleme": "2026-12-05T09:47:07.313Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -21393,12 +21409,8 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-05T09:33:51.507Z",
+  "guncelleme": "2026-12-05T09:47:07.800Z",
   "liste": [
-   {
-    "yol": "/haber/yildizgorer-liman-sorunlari-cozulene-kadar-gorusmeler-surecek-92uoyn/",
-    "sayi": 14
-   },
    {
     "yol": "/haber/gulnar-da-su-kesintisi-5-aralik-hacipinar-9-saat-surecek-s858b4/",
     "sayi": 12
@@ -21409,7 +21421,7 @@
    },
    {
     "yol": "/",
-    "sayi": 10
+    "sayi": 9
    },
    {
     "yol": "/haber/buyuksehir-mersin-in-denizcilik-tarihini-gelecek-kusaklarla-bulusturdu-2nzava/",
@@ -21466,7 +21478,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-05T09:34:58.455Z",
+  "guncelleme": "2026-12-05T09:47:09.068Z",
   "deniz": {
    "sicaklik": 19.7,
    "dalga": 0.2
@@ -21479,7 +21491,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-05T09:35:00.514Z",
+  "guncelleme": "2026-12-05T09:47:11.011Z",
   "giden": [
    {
     "no": [
@@ -21960,21 +21972,21 @@
     "kapi": "103",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2085"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-06T09:40:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "TK2456"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-05T09:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2084"
@@ -22430,11 +22442,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2456"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-06T09:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-05T09:35:00.514Z",
+  "guncelleme": "2026-12-05T09:47:11.010Z",
   "liste": [
    {
     "id": 37574,
