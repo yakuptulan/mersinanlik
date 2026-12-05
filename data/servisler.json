@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T16:32:03.283Z",
+ "guncelleme": "2026-12-05T17:02:22.669Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
@@ -38,14 +38,14 @@
    ]
   },
   "anamur": {
-   "sicaklik": 11,
-   "durum": "Sağanak",
+   "sicaklik": 10,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
      "min": 9,
-     "max": 11,
-     "durum": "Hafif sağanak"
+     "max": 10,
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-06",
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-05T16:32:07.313Z",
+  "guncelleme": "2026-12-05T17:02:25.790Z",
   "liste": [
    {
     "ad": "Anatolia Eczanesi",
@@ -773,7 +773,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-05T16:32:08.235Z",
+  "guncelleme": "2026-12-05T17:02:26.935Z",
   "liste": [
    {
     "tur": "su",
@@ -796,11 +796,28 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Anamur ilçesi içme suyu arızası sebebiyle; Göktaş mahallesi Tahsin Soylu Caddesinde 6 Aralık (Yarın) Saat 10:00’a kadar zorunlu su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-05T16:33:00.000Z",
+    "bitis": "2026-12-06T07:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "anamur",
+      "ad": "Anamur",
+      "mahalleler": [
+       "Göktaş",
+       "Toroslar"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-05T16:32:10.229Z",
+  "guncelleme": "2026-12-05T17:02:31.236Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -833,9 +850,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2160867,
-    "usd": 42408,
-    "degisim": -16.73
+    "satis": 2208384,
+    "usd": 43340,
+    "degisim": -14.41
    }
   },
   "altinlar": [
@@ -968,10 +985,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-05 19:32:01"
+  "kaynakSaati": "2026-12-05 20:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-05T16:32:12.008Z",
+  "guncelleme": "2026-12-05T17:02:33.285Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -1696,7 +1713,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-05T16:32:14.459Z",
+  "guncelleme": "2026-12-05T17:02:35.271Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -14081,12 +14098,12 @@
       {
        "ev": "Galata Spor",
        "dep": "Karabük İdmanyurdu Spor",
-       "skor": "0-0"
+       "skor": null
       },
       {
        "ev": "İnkılap",
        "dep": "Beykoz Anadolu Spor",
-       "skor": "3-1"
+       "skor": null
       },
       {
        "ev": "Zonguldak Spor",
@@ -15535,10 +15552,10 @@
      ],
      "Karabük İdmanyurdu Spor": [
       "B",
+      "B",
       "G",
       "G",
-      "G",
-      "B"
+      "G"
      ],
      "Küçükçekmece Sinop Spor": [
       "B",
@@ -15569,11 +15586,11 @@
       "M"
      ],
      "İnkılap": [
+      "B",
       "G",
       "M",
       "G",
-      "M",
-      "G"
+      "M"
      ],
      "Orduspor 1967": [
       "B",
@@ -15585,9 +15602,9 @@
      "Galata Spor": [
       "M",
       "M",
-      "G",
       "M",
-      "B"
+      "G",
+      "M"
      ],
      "Kartal Bulvar Kartalimen Spor": [
       "G",
@@ -15597,11 +15614,11 @@
       "M"
      ],
      "Beykoz Anadolu Spor": [
+      "B",
       "M",
       "M",
       "M",
-      "G",
-      "M"
+      "G"
      ],
      "Yalova FK 77 Spor": [
       "B",
@@ -20931,7 +20948,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-05T16:32:59.458Z",
+    "guncelleme": "2026-12-05T17:03:21.851Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21013,7 +21030,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-05T16:33:00.671Z",
+    "guncelleme": "2026-12-05T17:03:23.102Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21095,7 +21112,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-05T16:33:01.890Z",
+    "guncelleme": "2026-12-05T17:03:24.363Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21194,7 +21211,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-05T16:32:12.816Z",
+  "guncelleme": "2026-12-05T17:02:33.831Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-112-calisanlari-icin-sirenli-kortej-duzenlendi-dgygzw/",
@@ -21203,6 +21220,10 @@
    {
     "yol": "/haber/gulnar-da-su-kesintisi-5-aralik-hacipinar-9-saat-surecek-s858b4/",
     "sayi": 12
+   },
+   {
+    "yol": "/haber/mtso-heyeti-palandoken-ekonomi-forumu-na-katildi-1h0z2b4/",
+    "sayi": 10
    },
    {
     "yol": "/haber/mersin-aciklarinda-arizalanan-yelkenli-teknedeki-2-kisi-kurtarildi-4k8pc0/",
@@ -21237,11 +21258,11 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/yeni-parti-il-baskanligi-binasi-aciliyor-83h496/",
+    "yol": "/haber/mersin-1-amator-lig-de-heyecan-devam-ediyor-m63tz2/",
     "sayi": 1
    },
    {
-    "yol": "/hava-durumu/bozyazi/",
+    "yol": "/haber/yeni-parti-il-baskanligi-binasi-aciliyor-83h496/",
     "sayi": 1
    },
    {
@@ -21259,24 +21280,28 @@
    {
     "yol": "/haber/yeni-parti-genel-baskani-ozgur-ozel-5-aralik-ta-mersin-e-geliyor-16b2dne/",
     "sayi": 1
+   },
+   {
+    "yol": "/haber/tarkan-ozyilmaz-agri-1970-spor-un-yeni-teknik-direktoru-oldu-1hpnhn7/",
+    "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-05T16:33:03.090Z",
+  "guncelleme": "2026-12-05T17:03:25.564Z",
   "deniz": {
    "sicaklik": 19.7,
    "dalga": 0.14
   },
   "hava": {
-   "aqi": 48,
-   "pm25": 29.7,
+   "aqi": 49,
+   "pm25": 30,
    "pm10": 38.2,
    "uvMax": 2.15
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-05T16:33:04.843Z",
+  "guncelleme": "2026-12-05T17:03:27.662Z",
   "giden": [
    {
     "no": [
@@ -21287,7 +21312,7 @@
     "planlanan": "2026-12-05T17:35:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -21299,7 +21324,7 @@
     "planlanan": "2026-12-05T17:55:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21798,30 +21823,6 @@
   "gelen": [
    {
     "no": [
-     "PC2090"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-05T16:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2466"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-05T17:00:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "VF3144"
     ],
     "havayolu": "AJet",
@@ -22299,11 +22300,35 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2090"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-06T16:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2466"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-06T17:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-05T16:33:04.843Z",
+  "guncelleme": "2026-12-05T17:03:27.662Z",
   "liste": [
    {
     "id": 37574,
