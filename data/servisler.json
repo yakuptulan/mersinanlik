@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T10:32:04.251Z",
+ "guncelleme": "2026-12-05T11:02:10.044Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 14,
@@ -39,7 +39,7 @@
   },
   "anamur": {
    "sicaklik": 15,
-   "durum": "Sağanak",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
@@ -75,7 +75,7 @@
   },
   "aydincik": {
    "sicaklik": 15,
-   "durum": "Açık",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
@@ -110,13 +110,13 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 16,
-   "durum": "Hafif sağanak",
+   "sicaklik": 15,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
      "min": 9,
-     "max": 16,
+     "max": 15,
      "durum": "Hafif sağanak"
     },
     {
@@ -147,7 +147,7 @@
   },
   "camliyayla": {
    "sicaklik": 8,
-   "durum": "Açık",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Açık",
    "gunler": [
     {
@@ -434,7 +434,7 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Açık",
    "gunler": [
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-05T10:32:08.383Z",
+  "guncelleme": "2026-12-05T11:02:13.813Z",
   "liste": [
    {
     "ad": "Anatolia Eczanesi",
@@ -784,36 +784,20 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-05T10:32:09.464Z",
+  "guncelleme": "2026-12-05T11:02:14.730Z",
   "liste": [
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "Anamur ilçesi Yeşilyurt mahallesinde oluşan içme suyu arızasından dolayı saat 14:00a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-05T09:36:00.000Z",
-    "bitis": "2026-12-05T11:00:00.000Z",
+    "aciklama": "Tarsus ilçesi Ballıca Mahallesi ana isale hattında meydana gelen arıza nedeniyle su kesintisi yaşanmaktadır. Çalışmaların tamamlanarak su servisinin yaklaşık olarak saat 16.00 itibarıyla sağlanması öngörülmektedir.",
+    "baslangic": "2026-12-05T10:40:00.000Z",
+    "bitis": "2026-12-05T13:00:00.000Z",
     "ilceler": [
      {
-      "ilce": "anamur",
-      "ad": "Anamur",
+      "ilce": "tarsus",
+      "ad": "Tarsus",
       "mahalleler": [
-       "Yeşilyurt"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Yenişehir Gökçebelen Mahallesi, Gökçebelen Caddesi 90 PVC arızası onarımı çalışmaları nedeniyle, saat 14:00'e kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-05T10:05:01.000Z",
-    "bitis": "2026-12-05T11:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "yenisehir",
-      "ad": "Yenişehir",
-      "mahalleler": [
-       "Gökçebelen"
+       "Ballıca"
       ]
      }
     ]
@@ -874,29 +858,6 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "Yenişehir Değirmençay Mahallesi Ana Hat arızası nedeni ile saat 13.40'a kadar içme suyu kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-05T07:45:00.000Z",
-    "bitis": "2026-12-05T10:40:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "toroslar",
-      "ad": "Toroslar",
-      "mahalleler": [
-       "Kayrakkeşli"
-      ]
-     },
-     {
-      "ilce": "yenisehir",
-      "ad": "Yenişehir",
-      "mahalleler": [
-       "Değirmençay"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
     "aciklama": "Mut ilçesi deveci mahallesinde ana hatta oluşan arızadan dolayı 15.00 kadar su kesintisi yaşanacaktır",
     "baslangic": "2026-12-05T08:20:00.000Z",
     "bitis": "2026-12-05T12:00:00.000Z",
@@ -945,7 +906,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-05T10:32:12.071Z",
+  "guncelleme": "2026-12-05T11:02:18.187Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -978,9 +939,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2225667,
-    "usd": 43680,
-    "degisim": -15.19
+    "satis": 2250985,
+    "usd": 44176,
+    "degisim": -13.74
    }
   },
   "altinlar": [
@@ -1113,10 +1074,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-05 13:32:01"
+  "kaynakSaati": "2026-12-05 14:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-05T10:32:14.222Z",
+  "guncelleme": "2026-12-05T11:02:19.937Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -1841,7 +1802,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-05T10:32:16.040Z",
+  "guncelleme": "2026-12-05T11:02:21.717Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21162,7 +21123,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-05T10:33:15.373Z",
+    "guncelleme": "2026-12-05T11:03:03.611Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21244,7 +21205,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-05T10:33:16.617Z",
+    "guncelleme": "2026-12-05T11:03:04.821Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21326,7 +21287,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-05T10:33:17.870Z",
+    "guncelleme": "2026-12-05T11:03:06.038Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21425,7 +21386,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-05T10:32:14.841Z",
+  "guncelleme": "2026-12-05T11:02:20.371Z",
   "liste": [
    {
     "yol": "/haber/gulnar-da-su-kesintisi-5-aralik-hacipinar-9-saat-surecek-s858b4/",
@@ -21438,6 +21399,10 @@
    {
     "yol": "/",
     "sayi": 9
+   },
+   {
+    "yol": "/haber/buyuksehir-in-ucretsiz-enstruman-kurslarinda-yeni-donemin-ilk-notalari-6jk2gw/",
+    "sayi": 8
    },
    {
     "yol": "/haber/buyuksehir-mersin-in-denizcilik-tarihini-gelecek-kusaklarla-bulusturdu-2nzava/",
@@ -21468,6 +21433,10 @@
     "sayi": 1
    },
    {
+    "yol": "/bilgi/bagdat-nedir-irak-in-baskenti-hakkinda-merak-edilenler/",
+    "sayi": 1
+   },
+   {
     "yol": "/hava-durumu/bozyazi/",
     "sayi": 1
    },
@@ -21494,45 +21463,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-05T10:33:19.071Z",
+  "guncelleme": "2026-12-05T11:03:07.238Z",
   "deniz": {
    "sicaklik": 19.7,
    "dalga": 0.18
   },
   "hava": {
-   "aqi": 39,
-   "pm25": 11.7,
-   "pm10": 16.6,
+   "aqi": 33,
+   "pm25": 10.8,
+   "pm10": 14.6,
    "uvMax": 2.15
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-05T10:33:21.156Z",
+  "guncelleme": "2026-12-05T11:03:08.969Z",
   "giden": [
-   {
-    "no": [
-     "PC2085"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-05T10:55:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3630"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Dalaman",
-    "planlanan": "2026-12-05T11:00:00.000Z",
-    "tahmini": "2026-12-05T12:00:00.000Z",
-    "kapi": "107",
-    "durum": "KONTUAR AÇIK",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1856"
@@ -21986,6 +21931,18 @@
     "planlanan": "2026-12-06T10:30:00.000Z",
     "tahmini": null,
     "kapi": "106",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2087"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-06T10:35:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
     "durum": "",
     "hat": "ic"
    }
@@ -22462,7 +22419,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-05T10:33:21.155Z",
+  "guncelleme": "2026-12-05T11:03:08.968Z",
   "liste": [
    {
     "id": 37574,
