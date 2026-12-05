@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T15:56:39.792Z",
+ "guncelleme": "2026-12-05T16:02:16.243Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-05T15:56:45.124Z",
+  "guncelleme": "2026-12-05T16:02:21.314Z",
   "liste": [
    {
     "ad": "Anatolia Eczanesi",
@@ -661,17 +661,6 @@
     "saat": "05.12.2026 08:00 / 06.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Atakent Eczanesi",
-    "bolge": "SİLİFKE",
-    "ilce": "silifke",
-    "adres": "ATAKENT MH. ALPARSLAN TÜRKEŞ BULV. NO:86/AB",
-    "tarif": "ATAKENT MH. ALPARSLAN TÜRKEŞ BULV. SUSANOĞLU HALK PLAJI KARŞISI",
-    "telefon": "03247150020",
-    "lat": 36.415828,
-    "lon": 34.081918,
-    "saat": "05.12.2026 08:00 / 05.12.2026 19:00 nöbetçidir."
-   },
-   {
     "ad": "Atlas Eczanesi",
     "bolge": "SİLİFKE",
     "ilce": "silifke",
@@ -784,7 +773,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-05T15:56:46.436Z",
+  "guncelleme": "2026-12-05T16:02:22.649Z",
   "liste": [
    {
     "tur": "su",
@@ -807,32 +796,11 @@
       ]
      }
     ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Akdeniz İlçesi Enerjisa'nın bölgedeki enerji kesintisine bağlı Adanalıoğlu, Adanalıoğlu Limonlu, Akdeniz, Evci, Sariibrahimli ve Toroslar (Gizem-Irmak) Mahallelerinde 19:00 kadar içme su kesintisi ve basınç düşüklüğü yaşanacaktır.",
-    "baslangic": "2026-12-05T06:50:00.000Z",
-    "bitis": "2026-12-05T16:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "akdeniz",
-      "ad": "Akdeniz",
-      "mahalleler": [
-       "Adanalıoğlu",
-       "Adanalıoğlu Limonlu",
-       "Akdeniz",
-       "Evci",
-       "Sarıibrahimli",
-       "Toroslar"
-      ]
-     }
-    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-05T15:56:51.779Z",
+  "guncelleme": "2026-12-05T16:02:25.257Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -865,9 +833,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2149101,
-    "usd": 42177,
-    "degisim": -17.81
+    "satis": 2153570,
+    "usd": 42265,
+    "degisim": -17.4
    }
   },
   "altinlar": [
@@ -1000,10 +968,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-05 18:56:01"
+  "kaynakSaati": "2026-12-05 19:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-05T15:56:53.968Z",
+  "guncelleme": "2026-12-05T16:02:27.473Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -1728,7 +1696,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-05T15:56:57.334Z",
+  "guncelleme": "2026-12-05T16:02:30.448Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -13087,14 +13055,14 @@
       "sira": 3,
       "takim": "Karabük İdmanyurdu Spor",
       "ham": "KARABÜK İDMANYURDU SPOR",
-      "o": 14,
+      "o": 15,
       "g": 7,
-      "b": 3,
+      "b": 4,
       "m": 4,
       "a": 19,
       "y": 17,
       "av": 2,
-      "p": 24,
+      "p": 25,
       "mersin": false
      },
      {
@@ -13183,6 +13151,20 @@
      },
      {
       "sira": 10,
+      "takim": "Galata Spor",
+      "ham": "GALATA SPOR KULÜBÜ",
+      "o": 15,
+      "g": 4,
+      "b": 6,
+      "m": 5,
+      "a": 14,
+      "y": 15,
+      "av": -1,
+      "p": 18,
+      "mersin": false
+     },
+     {
+      "sira": 11,
       "takim": "Kartal Bulvar Kartalimen Spor",
       "ham": "KARTAL BULVAR KARTALİMEN SPOR A.Ş.",
       "o": 14,
@@ -13192,20 +13174,6 @@
       "a": 21,
       "y": 17,
       "av": 4,
-      "p": 17,
-      "mersin": false
-     },
-     {
-      "sira": 11,
-      "takim": "Galata Spor",
-      "ham": "GALATA SPOR KULÜBÜ",
-      "o": 14,
-      "g": 4,
-      "b": 5,
-      "m": 5,
-      "a": 14,
-      "y": 15,
-      "av": -1,
       "p": 17,
       "mersin": false
      },
@@ -13321,7 +13289,7 @@
       "tarih": "2026-12-05",
       "saat": "13:00",
       "ev": "Galata Spor",
-      "skor": null,
+      "skor": "0-0",
       "dep": "Karabük İdmanyurdu Spor",
       "mersin": false
      },
@@ -14118,7 +14086,7 @@
       {
        "ev": "İnkılap",
        "dep": "Beykoz Anadolu Spor",
-       "skor": null
+       "skor": "3-1"
       },
       {
        "ev": "Zonguldak Spor",
@@ -15601,11 +15569,11 @@
       "M"
      ],
      "İnkılap": [
-      "B",
       "G",
       "M",
       "G",
-      "M"
+      "M",
+      "G"
      ],
      "Orduspor 1967": [
       "B",
@@ -15614,13 +15582,6 @@
       "M",
       "G"
      ],
-     "Kartal Bulvar Kartalimen Spor": [
-      "G",
-      "B",
-      "B",
-      "M",
-      "M"
-     ],
      "Galata Spor": [
       "M",
       "M",
@@ -15628,12 +15589,19 @@
       "G",
       "M"
      ],
-     "Beykoz Anadolu Spor": [
+     "Kartal Bulvar Kartalimen Spor": [
+      "G",
+      "B",
       "B",
       "M",
+      "M"
+     ],
+     "Beykoz Anadolu Spor": [
       "M",
       "M",
-      "G"
+      "M",
+      "G",
+      "M"
      ],
      "Yalova FK 77 Spor": [
       "B",
@@ -16747,17 +16715,17 @@
       {
        "ev": "Söke 1970 Spor",
        "dep": "1922 Akşehir Spor",
-       "skor": null
+       "skor": "1-1"
       },
       {
        "ev": "Denizli İdmanyurdu 1959 Spor",
        "dep": "Balıkesirspor",
-       "skor": null
+       "skor": "1-2"
       },
       {
        "ev": "Gaziemir G.o.g. Spor Yat.",
        "dep": "Bigaspor",
-       "skor": null
+       "skor": "5-1"
       },
       {
        "ev": "Eskişehir Anadolu Spor Faaliyetleri",
@@ -18182,8 +18150,8 @@
     "form": {
      "Balıkesirspor": [
       "G",
-      "G",
       "B",
+      "G",
       "G",
       "G"
      ],
@@ -18223,11 +18191,11 @@
       "G"
      ],
      "Bigaspor": [
-      "M",
       "G",
       "M",
       "G",
-      "G"
+      "G",
+      "M"
      ],
      "Eskişehir Anadolu Spor Faaliyetleri": [
       "G",
@@ -18244,9 +18212,9 @@
       "M"
      ],
      "Gaziemir G.o.g. Spor Yat.": [
-      "M",
       "G",
       "M",
+      "G",
       "G",
       "G"
      ],
@@ -18274,16 +18242,16 @@
      "1922 Akşehir Spor": [
       "M",
       "M",
-      "M",
       "G",
-      "G"
+      "G",
+      "B"
      ],
      "Söke 1970 Spor": [
       "B",
-      "B",
       "M",
       "M",
-      "M"
+      "M",
+      "B"
      ],
      "Altay": [
       "M",
@@ -18301,7 +18269,7 @@
      ],
      "Denizli İdmanyurdu 1959 Spor": [
       "B",
-      "B",
+      "M",
       "M",
       "M",
       "M"
@@ -20963,7 +20931,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-05T15:57:55.165Z",
+    "guncelleme": "2026-12-05T16:03:16.898Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21045,7 +21013,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-05T15:57:56.440Z",
+    "guncelleme": "2026-12-05T16:03:18.173Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21127,7 +21095,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-05T15:57:57.728Z",
+    "guncelleme": "2026-12-05T16:03:19.462Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21226,7 +21194,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-05T15:56:54.704Z",
+  "guncelleme": "2026-12-05T16:02:27.802Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-112-calisanlari-icin-sirenli-kortej-duzenlendi-dgygzw/",
@@ -21277,10 +21245,6 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-buyuksehir-belediyesinde-olcay-tok-un-gorevden-resmen-ayrildi-611nvu/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/mezitli-belediyesi-sorusturmasinda-yeni-iddia-itirafcilarin-sayisi-3-e-6y7hgj/",
     "sayi": 1
    },
@@ -21291,20 +21255,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-05T15:57:58.928Z",
+  "guncelleme": "2026-12-05T16:03:20.663Z",
   "deniz": {
    "sicaklik": 19.7,
    "dalga": 0.14
   },
   "hava": {
-   "aqi": 51,
-   "pm25": 24.6,
-   "pm10": 32.1,
+   "aqi": 48,
+   "pm25": 29.7,
+   "pm10": 38.2,
    "uvMax": 2.15
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-05T15:58:01.492Z",
+  "guncelleme": "2026-12-05T16:03:23.261Z",
   "giden": [
    {
     "no": [
@@ -21315,7 +21279,7 @@
     "planlanan": "2026-12-05T16:05:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "SON ÇAĞRI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -22331,7 +22295,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-05T15:58:01.491Z",
+  "guncelleme": "2026-12-05T16:03:23.260Z",
   "liste": [
    {
     "id": 37574,
