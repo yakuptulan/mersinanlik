@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-05T05:32:05.086Z",
+ "guncelleme": "2026-12-05T06:02:05.412Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 6,
+   "sicaklik": 9,
    "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
-     "min": 6,
+     "min": 8,
      "max": 15,
      "durum": "Açık"
     },
@@ -74,7 +74,7 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 9,
+   "sicaklik": 10,
    "durum": "Açık",
    "gunler": [
     {
@@ -110,7 +110,7 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 9,
+   "sicaklik": 10,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -146,8 +146,8 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 1,
-   "durum": "Sisli",
+   "sicaklik": 3,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
@@ -182,7 +182,7 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Sisli",
    "gunler": [
     {
@@ -218,7 +218,7 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 2,
+   "sicaklik": 3,
    "durum": "Açık",
    "gunler": [
     {
@@ -254,8 +254,8 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 7,
-   "durum": "Sisli",
+   "sicaklik": 10,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
@@ -290,7 +290,7 @@
    ]
   },
   "mut": {
-   "sicaklik": 6,
+   "sicaklik": 8,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -326,7 +326,7 @@
    ]
   },
   "silifke": {
-   "sicaklik": 8,
+   "sicaklik": 9,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -398,12 +398,12 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 6,
+   "sicaklik": 9,
    "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
-     "min": 6,
+     "min": 8,
      "max": 15,
      "durum": "Açık"
     },
@@ -434,12 +434,12 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 6,
+   "sicaklik": 9,
    "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-05",
-     "min": 6,
+     "min": 8,
      "max": 15,
      "durum": "Açık"
     },
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-05T05:32:08.905Z",
+  "guncelleme": "2026-12-05T06:02:10.846Z",
   "liste": [
    {
     "ad": "Anatolia Eczanesi",
@@ -784,11 +784,60 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-05T05:32:10.264Z",
-  "liste": []
+  "guncelleme": "2026-12-05T06:02:12.153Z",
+  "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Gülnar İlçesi, Hacıpınar Mahallesi, Şevkibey Caddesi üzerinde yürütülen içme suyu şebeke hattı yenileme çalışmaları nedeniyle, saat 18:00'e kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-05T05:52:12.000Z",
+    "bitis": "2026-12-05T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "gulnar",
+      "ad": "Gülnar",
+      "mahalleler": [
+       "Hacıpınar"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli İlçesi Koyuncu Mahallesine bağlı Şavklar Sokak genelinde içme suyu arızası nedeniyle saat 12:00 kadar su kesintisi uygulanacaktır.",
+    "baslangic": "2026-12-05T06:00:00.000Z",
+    "bitis": "2026-12-05T08:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Koyuncu"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli İlçesi Koyuncu Mahallesine bağlı Şavklar Sokak genelinde içme suyu arızası nedeniyle saat 12:00 kadar su kesintisi uygulanacaktır.",
+    "baslangic": "2026-12-05T06:01:51.000Z",
+    "bitis": "2026-12-05T09:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Koyuncu"
+      ]
+     }
+    ]
+   }
+  ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-05T05:02:25.550Z",
+  "guncelleme": "2026-12-05T06:02:14.850Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -821,9 +870,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2267176,
-    "usd": 44494,
-    "degisim": -13.89
+    "satis": 2254249,
+    "usd": 44241,
+    "degisim": -14.09
    }
   },
   "altinlar": [
@@ -956,10 +1005,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-05 08:02:01"
+  "kaynakSaati": "2026-12-05 09:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-05T05:32:14.366Z",
+  "guncelleme": "2026-12-05T06:02:16.858Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -21268,7 +21317,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-05T05:32:14.829Z",
+  "guncelleme": "2026-12-05T06:02:17.259Z",
   "liste": [
    {
     "yol": "/haber/yildizgorer-liman-sorunlari-cozulene-kadar-gorusmeler-surecek-92uoyn/",
@@ -21389,45 +21438,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-05T05:33:04.334Z",
+  "guncelleme": "2026-12-05T06:02:18.771Z",
   "deniz": {
    "sicaklik": 19.7,
    "dalga": 0.22
   },
   "hava": {
    "aqi": 36,
-   "pm25": 8.5,
-   "pm10": 12.3,
+   "pm25": 9,
+   "pm10": 13.5,
    "uvMax": 2.1
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-05T05:33:16.092Z",
+  "guncelleme": "2026-12-05T06:02:21.714Z",
   "giden": [
-   {
-    "no": [
-     "XQ9007"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
-    "planlanan": "2026-12-05T05:50:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3640"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Van",
-    "planlanan": "2026-12-05T05:55:00.000Z",
-    "tahmini": null,
-    "kapi": "104",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3011"
@@ -21437,7 +21462,7 @@
     "planlanan": "2026-12-05T06:05:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21449,7 +21474,7 @@
     "planlanan": "2026-12-05T06:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21461,7 +21486,7 @@
     "planlanan": "2026-12-05T06:35:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -21473,7 +21498,7 @@
     "planlanan": "2026-12-05T06:50:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21485,7 +21510,7 @@
     "planlanan": "2026-12-05T07:35:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21871,21 +21896,21 @@
     "kapi": "105",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ9007"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2026-12-06T05:50:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "TK2452"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-05T05:40:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
    {
     "no": [
      "VF4086"
@@ -22329,11 +22354,35 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2452"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-06T05:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ7630"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Antalya",
+    "planlanan": "2026-12-06T05:50:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-05T05:02:32.254Z",
+  "guncelleme": "2026-12-05T06:02:21.713Z",
   "liste": [
    {
     "id": 37574,
