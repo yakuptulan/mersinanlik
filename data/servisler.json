@@ -1,14 +1,14 @@
 {
- "guncelleme": "2026-12-06T11:02:38.395Z",
+ "guncelleme": "2026-12-06T11:32:13.872Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 12,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 11,
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-06",
      "min": 9,
-     "max": 12,
+     "max": 11,
      "durum": "Yağmurlu"
     },
     {
@@ -26,7 +26,7 @@
     {
      "tarih": "2026-12-09",
      "min": 4,
-     "max": 9,
+     "max": 8,
      "durum": "Hafif yağmurlu"
     },
     {
@@ -147,7 +147,7 @@
   },
   "camliyayla": {
    "sicaklik": 3,
-   "durum": "Hafif yağmurlu",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -170,12 +170,12 @@
     {
      "tarih": "2026-12-09",
      "min": -6,
-     "max": 2,
+     "max": 1,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-10",
-     "min": -4,
+     "min": -5,
      "max": 2,
      "durum": "Açık"
     }
@@ -362,13 +362,13 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 13,
-   "durum": "Bulutlu",
+   "sicaklik": 12,
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
      "min": 9,
-     "max": 13,
+     "max": 12,
      "durum": "Yağmurlu"
     },
     {
@@ -385,26 +385,26 @@
     },
     {
      "tarih": "2026-12-09",
-     "min": 3,
-     "max": 10,
+     "min": 4,
+     "max": 9,
      "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-10",
-     "min": 1,
+     "min": 3,
      "max": 11,
      "durum": "Açık"
     }
    ]
   },
   "toroslar": {
-   "sicaklik": 12,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 11,
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-06",
      "min": 9,
-     "max": 12,
+     "max": 11,
      "durum": "Yağmurlu"
     },
     {
@@ -422,7 +422,7 @@
     {
      "tarih": "2026-12-09",
      "min": 4,
-     "max": 9,
+     "max": 8,
      "durum": "Hafif yağmurlu"
     },
     {
@@ -434,13 +434,13 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 12,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 11,
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-06",
      "min": 9,
-     "max": 12,
+     "max": 11,
      "durum": "Yağmurlu"
     },
     {
@@ -458,7 +458,7 @@
     {
      "tarih": "2026-12-09",
      "min": 4,
-     "max": 9,
+     "max": 8,
      "durum": "Hafif yağmurlu"
     },
     {
@@ -794,7 +794,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-06T11:02:52.972Z",
+  "guncelleme": "2026-12-06T11:32:27.114Z",
   "liste": [
    {
     "tur": "su",
@@ -830,11 +830,29 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus İlçesi Enerjisa'nın bölgedeki enerji kesintisine bağlı Bahşiş, Kulak ve Yeşiltepe Mahallelerinde 22:00 kadar içme su kesintisi ve basınç düşüklüğü yaşanacaktır.",
+    "baslangic": "2026-12-06T11:30:48.000Z",
+    "bitis": "2026-12-06T19:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Bahşiş",
+       "Kulak",
+       "Yeşiltepe"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-06T11:02:57.076Z",
+  "guncelleme": "2026-12-06T11:32:29.343Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -867,9 +885,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2291722,
-    "usd": 44976,
-    "degisim": 2.01
+    "satis": 2296539,
+    "usd": 45070,
+    "degisim": 2.44
    }
   },
   "altinlar": [
@@ -1002,7 +1020,7 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-06 14:02:01"
+  "kaynakSaati": "2026-12-06 14:32:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-06T10:32:54.111Z",
@@ -2030,7 +2048,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-06T11:03:09.743Z",
+  "guncelleme": "2026-12-06T11:32:41.595Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21265,7 +21283,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-06T11:03:54.388Z",
+    "guncelleme": "2026-12-06T11:33:20.807Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21347,7 +21365,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-06T11:03:55.683Z",
+    "guncelleme": "2026-12-06T11:33:22.015Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21429,7 +21447,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-06T11:03:56.989Z",
+    "guncelleme": "2026-12-06T11:33:23.227Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21528,7 +21546,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-06T11:03:07.491Z",
+  "guncelleme": "2026-12-06T11:32:40.126Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-112-calisanlari-icin-sirenli-kortej-duzenlendi-dgygzw/",
@@ -21547,16 +21565,16 @@
     "sayi": 8
    },
    {
+    "yol": "/",
+    "sayi": 6
+   },
+   {
     "yol": "/haber/8-uluslararasi-mersin-maratonu-nda-3-bin-400-sporcu-yarisacak-10gn494/",
     "sayi": 6
    },
    {
     "yol": "/haber/mersin-buyuksehir-foodgap-projesi-kapsaminda-akdeniz-yerel-gida-politi-vpvbtg/",
     "sayi": 6
-   },
-   {
-    "yol": "/",
-    "sayi": 4
    },
    {
     "yol": "/haber/mersin-buyuksehir-kadin-gonulluleriyle-buyuyor-15uqqf3/",
@@ -21593,7 +21611,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-06T11:03:58.190Z",
+  "guncelleme": "2026-12-06T11:33:24.429Z",
   "deniz": {
    "sicaklik": 19.5,
    "dalga": 0.18
@@ -22669,8 +22687,30 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-06T11:04:01.202Z",
+  "guncelleme": "2026-12-06T11:33:26.067Z",
   "liste": [
+   {
+    "id": 37619,
+    "neden": "Kar ve Tipi (Tır ve Çekici)",
+    "yol": "MUT-SERTAVUL GEÇİDİ",
+    "no": "715-06",
+    "km": "65-70",
+    "aciklama": "(KARAMAN - KONYA) İL SN.   -    (KARAMAN - MERSİN) İL SN.",
+    "baslangic": "2026-12-06T14:10:00",
+    "lat": 36.9417081096483,
+    "lon": 33.27281900056811
+   },
+   {
+    "id": 37620,
+    "neden": "Kar ve Tipi (Tır ve Çekici)",
+    "yol": "MUT-SERTAVUL GEÇİDİ",
+    "no": "715-07",
+    "km": "4-32",
+    "aciklama": "(KARAMAN - MERSİN) İL SN.    -    SARIKAVAK (33-60) İYA",
+    "baslangic": "2026-12-06T14:10:00",
+    "lat": 36.79625526345713,
+    "lon": 33.336708375189914
+   },
    {
     "id": 37574,
     "neden": "Kar ve Tipi",
