@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T00:02:23.640Z",
+ "guncelleme": "2026-12-06T00:32:16.183Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 7,
@@ -38,7 +38,7 @@
    ]
   },
   "anamur": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -75,7 +75,7 @@
   },
   "aydincik": {
    "sicaklik": 10,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -110,7 +110,7 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 9,
+   "sicaklik": 10,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -254,8 +254,8 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 7,
-   "durum": "Sisli",
+   "sicaklik": 6,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -399,7 +399,7 @@
   },
   "toroslar": {
    "sicaklik": 7,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -435,7 +435,7 @@
   },
   "yenisehir": {
    "sicaklik": 7,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-06T00:02:27.942Z",
+  "guncelleme": "2026-12-06T00:32:21.714Z",
   "liste": [
    {
     "ad": "Anatolia Eczanesi",
@@ -707,7 +707,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-06T00:02:29.123Z",
+  "guncelleme": "2026-12-06T00:32:23.044Z",
   "liste": [
    {
     "tur": "su",
@@ -767,7 +767,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-06T00:02:32.966Z",
+  "guncelleme": "2026-12-06T00:32:25.660Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -800,9 +800,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2191739,
-    "usd": 43014,
-    "degisim": -5.32
+    "satis": 2202787,
+    "usd": 43231,
+    "degisim": -4.21
    }
   },
   "altinlar": [
@@ -935,10 +935,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-06 03:02:01"
+  "kaynakSaati": "2026-12-06 03:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-05T23:32:19.247Z",
+  "guncelleme": "2026-12-06T00:32:28.053Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -1859,7 +1859,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-05T21:32:25.818Z",
+  "guncelleme": "2026-12-06T00:32:32.554Z",
   "liste": [
    {
     "id": "1xe77dv",
@@ -21461,7 +21461,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-06T00:02:43.456Z",
+  "guncelleme": "2026-12-06T00:32:28.322Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-112-calisanlari-icin-sirenli-kortej-duzenlendi-dgygzw/",
@@ -21538,7 +21538,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-06T00:03:34.535Z",
+  "guncelleme": "2026-12-06T00:32:32.555Z",
   "deniz": {
    "sicaklik": 19.6,
    "dalga": 0.14
@@ -21551,7 +21551,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-06T00:03:37.473Z",
+  "guncelleme": "2026-12-06T00:32:35.086Z",
   "giden": [
    {
     "no": [
@@ -21562,7 +21562,7 @@
     "planlanan": "2026-12-06T01:20:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "dis"
    },
    {
@@ -21598,7 +21598,7 @@
     "planlanan": "2026-12-06T02:05:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -22574,11 +22574,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2102"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-07T00:05:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-06T00:03:37.473Z",
+  "guncelleme": "2026-12-06T00:32:35.085Z",
   "liste": [
    {
     "id": 37574,
