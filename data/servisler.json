@@ -1,15 +1,15 @@
 {
- "guncelleme": "2026-12-06T20:02:03.958Z",
+ "guncelleme": "2026-12-06T20:32:15.493Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 9,
-   "durum": "Kuvvetli yağmur",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
      "min": 9,
      "max": 9,
-     "durum": "Hafif sağanak"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-07",
@@ -327,7 +327,7 @@
   },
   "silifke": {
    "sicaklik": 6,
-   "durum": "Hafif yağmurlu",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -503,7 +503,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-06T20:02:08.076Z",
+  "guncelleme": "2026-12-06T20:32:18.622Z",
   "liste": [
    {
     "ad": "Aktaş Eczanesi",
@@ -783,11 +783,11 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-06T20:02:09.035Z",
+  "guncelleme": "2026-12-06T20:32:19.597Z",
   "liste": []
  },
  "piyasa": {
-  "guncelleme": "2026-12-06T20:02:10.868Z",
+  "guncelleme": "2026-12-06T20:32:21.397Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -820,9 +820,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2378404,
-    "usd": 46677,
-    "degisim": 8.02
+    "satis": 2376315,
+    "usd": 46636,
+    "degisim": 7.82
    }
   },
   "altinlar": [
@@ -955,10 +955,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-06 23:02:02"
+  "kaynakSaati": "2026-12-06 23:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-06T20:02:12.599Z",
+  "guncelleme": "2026-12-06T20:32:23.230Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -21441,7 +21441,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-06T20:02:12.969Z",
+  "guncelleme": "2026-12-06T20:32:23.648Z",
   "liste": [
    {
     "yol": "/",
@@ -21506,7 +21506,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-06T20:03:03.831Z",
+  "guncelleme": "2026-12-06T20:32:24.905Z",
   "deniz": {
    "sicaklik": 19.4,
    "dalga": 0.22
@@ -21519,20 +21519,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-06T20:03:05.649Z",
+  "guncelleme": "2026-12-06T20:32:26.654Z",
   "giden": [
-   {
-    "no": [
-     "PC1860"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-06T20:20:00.000Z",
-    "tahmini": "2026-12-06T21:05:00.000Z",
-    "kapi": "102",
-    "durum": "KONTUAR AÇIK",
-    "hat": "dis"
-   },
    {
     "no": [
      "PC2089"
@@ -21542,7 +21530,7 @@
     "planlanan": "2026-12-06T20:50:00.000Z",
     "tahmini": "2026-12-06T21:05:00.000Z",
     "kapi": "107",
-    "durum": "GECİKME",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21988,6 +21976,30 @@
     "kapi": "108",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3147"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-07T20:05:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1860"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-07T20:20:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
@@ -22498,7 +22510,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-06T20:03:05.649Z",
+  "guncelleme": "2026-12-06T20:32:26.653Z",
   "liste": [
    {
     "id": 37620,
