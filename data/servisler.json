@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T13:02:14.113Z",
+ "guncelleme": "2026-12-06T13:08:24.131Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
@@ -39,7 +39,7 @@
   },
   "anamur": {
    "sicaklik": 11,
-   "durum": "Hafif yağmurlu",
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -146,14 +146,14 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 2,
-   "durum": "Yağmurlu",
+   "sicaklik": 3,
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
      "min": 2,
      "max": 3,
-     "durum": "Yağmurlu"
+     "durum": "Karla karışık"
     },
     {
      "tarih": "2026-12-07",
@@ -399,13 +399,13 @@
   },
   "toroslar": {
    "sicaklik": 11,
-   "durum": "Kuvvetli yağmur",
+   "durum": "Sağanak",
    "gunler": [
     {
      "tarih": "2026-12-06",
      "min": 9,
      "max": 11,
-     "durum": "Yağmurlu"
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-07",
@@ -435,13 +435,13 @@
   },
   "yenisehir": {
    "sicaklik": 11,
-   "durum": "Kuvvetli yağmur",
+   "durum": "Sağanak",
    "gunler": [
     {
      "tarih": "2026-12-06",
      "min": 9,
      "max": 11,
-     "durum": "Yağmurlu"
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-07",
@@ -503,7 +503,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-06T13:02:17.166Z",
+  "guncelleme": "2026-12-06T13:08:27.112Z",
   "liste": [
    {
     "ad": "Aktaş Eczanesi",
@@ -794,7 +794,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-06T13:02:18.180Z",
+  "guncelleme": "2026-12-06T13:08:27.923Z",
   "liste": [
    {
     "tur": "su",
@@ -853,7 +853,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-06T13:02:22.633Z",
+  "guncelleme": "2026-12-06T13:08:30.097Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -886,9 +886,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2370745,
-    "usd": 46527,
-    "degisim": 12.38
+    "satis": 2377425,
+    "usd": 46658,
+    "degisim": 12.81
    }
   },
   "altinlar": [
@@ -1021,10 +1021,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-06 16:02:01"
+  "kaynakSaati": "2026-12-06 16:08:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-06T13:02:24.473Z",
+  "guncelleme": "2026-12-06T13:08:32.077Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -2049,7 +2049,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-06T13:02:26.096Z",
+  "guncelleme": "2026-12-06T13:08:34.250Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -19688,7 +19688,7 @@
       {
        "ev": "Karaman",
        "dep": "Ayos Osmaniyespor",
-       "skor": null
+       "skor": "0-0"
       },
       {
        "ev": "Niğde Belediyesi Spor",
@@ -21175,11 +21175,11 @@
       "M"
      ],
      "Ayos Osmaniyespor": [
-      "G",
       "B",
       "G",
       "M",
-      "G"
+      "G",
+      "B"
      ],
      "Diyarbekir Spor": [
       "M",
@@ -21221,7 +21221,7 @@
       "M",
       "M",
       "M",
-      "M"
+      "B"
      ],
      "Adanaspor": [
       "M",
@@ -21244,7 +21244,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-06T13:03:26.763Z",
+    "guncelleme": "2026-12-06T13:09:17.222Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21326,7 +21326,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-06T13:03:27.992Z",
+    "guncelleme": "2026-12-06T13:09:18.431Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21408,7 +21408,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-06T13:03:29.232Z",
+    "guncelleme": "2026-12-06T13:09:19.649Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21507,7 +21507,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-06T13:02:24.778Z",
+  "guncelleme": "2026-12-06T13:08:32.766Z",
   "liste": [
    {
     "yol": "/haber/mtso-heyeti-palandoken-ekonomi-forumu-na-katildi-1h0z2b4/",
@@ -21572,7 +21572,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-06T13:03:30.433Z",
+  "guncelleme": "2026-12-06T13:09:20.848Z",
   "deniz": {
    "sicaklik": 19.5,
    "dalga": 0.2
@@ -21585,7 +21585,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-06T13:03:32.347Z",
+  "guncelleme": "2026-12-06T13:09:22.585Z",
   "giden": [
    {
     "no": [
@@ -22138,7 +22138,7 @@
     "planlanan": "2026-12-06T13:15:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -22684,7 +22684,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-06T13:03:32.346Z",
+  "guncelleme": "2026-12-06T13:09:22.584Z",
   "liste": [
    {
     "id": 37623,
