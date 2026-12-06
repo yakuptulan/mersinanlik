@@ -1278,16 +1278,18 @@
    ]
   },
   "2026-12-06": {
-   "guncelleme": "2026-12-06T14:38:44.491Z",
-   "mersinHaber": 38,
-   "kendiYazimiz": 35,
-   "turkiyeDunya": 163,
-   "otomatik": 9,
+   "guncelleme": "2026-12-06T15:04:19.586Z",
+   "mersinHaber": 40,
+   "kendiYazimiz": 37,
+   "turkiyeDunya": 168,
+   "otomatik": 11,
    "otomatikTurler": {
     "su": 3,
     "yol": 3,
     "mac": 2,
-    "eczane": 1
+    "eczane": 1,
+    "okul": 1,
+    "hafta": 1
    },
    "otomatikBasliklar": [
     {
@@ -1334,13 +1336,25 @@
      "baslik": "Mersin nöbetçi eczaneler: 6 Aralık Pazar",
      "tur": "eczane",
      "saat": "17:04"
+    },
+    {
+     "baslik": "Kocaeli'de yarın okullar tatil mi? Valilik kararı açıklandı",
+     "tur": "okul",
+     "saat": "18:04"
+    },
+    {
+     "baslik": "Mersin'de bu hafta: öne çıkan 7 gelişme (30 Kasım – 6 Aralık)",
+     "tur": "hafta",
+     "saat": "18:04"
     }
    ],
    "gorsel": 30,
    "bilgi": 2,
    "gezi": 0,
    "kaynakHatalari": [
-    "akdeniz-belediyesi (fetch failed)"
+    "akdeniz-belediyesi (fetch failed)",
+    "haberturk-mersin (fetch failed)",
+    "mersingundem (fetch failed)"
    ]
   }
  }
