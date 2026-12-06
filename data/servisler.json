@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-06T10:01:12.223Z",
+ "guncelleme": "2026-12-06T10:05:56.119Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
-   "durum": "Bulutlu",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -38,8 +38,8 @@
    ]
   },
   "anamur": {
-   "sicaklik": 11,
-   "durum": "Yağmurlu",
+   "sicaklik": 10,
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -75,7 +75,7 @@
   },
   "aydincik": {
    "sicaklik": 9,
-   "durum": "Kuvvetli yağmur",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -111,7 +111,7 @@
   },
   "bozyazi": {
    "sicaklik": 10,
-   "durum": "Kuvvetli yağmur",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -182,7 +182,7 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Yağmurlu",
    "gunler": [
     {
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 2,
-   "durum": "Karla karışık",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -255,7 +255,7 @@
   },
   "mezitli": {
    "sicaklik": 11,
-   "durum": "Hafif yağmurlu",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -290,13 +290,13 @@
    ]
   },
   "mut": {
-   "sicaklik": 8,
-   "durum": "Yağmurlu",
+   "sicaklik": 7,
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-06",
      "min": 6,
-     "max": 8,
+     "max": 7,
      "durum": "Yağmurlu"
     },
     {
@@ -326,7 +326,7 @@
    ]
   },
   "silifke": {
-   "sicaklik": 10,
+   "sicaklik": 9,
    "durum": "Kuvvetli yağmur",
    "gunler": [
     {
@@ -503,7 +503,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-06T10:01:16.348Z",
+  "guncelleme": "2026-12-06T10:06:01.686Z",
   "liste": [
    {
     "ad": "Aktaş Eczanesi",
@@ -794,7 +794,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-06T10:01:17.355Z",
+  "guncelleme": "2026-12-06T10:06:02.898Z",
   "liste": [
    {
     "tur": "su",
@@ -834,7 +834,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-06T10:01:22.408Z",
+  "guncelleme": "2026-12-06T10:06:07.513Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -867,9 +867,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2269893,
-    "usd": 44548,
-    "degisim": 0.48
+    "satis": 2281687,
+    "usd": 44779,
+    "degisim": 0.26
    }
   },
   "altinlar": [
@@ -1002,10 +1002,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-06 13:01:01"
+  "kaynakSaati": "2026-12-06 13:06:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-06T10:01:24.605Z",
+  "guncelleme": "2026-12-06T10:06:10.140Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -21528,7 +21528,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-06T10:01:25.037Z",
+  "guncelleme": "2026-12-06T10:06:10.512Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-112-calisanlari-icin-sirenli-kortej-duzenlendi-dgygzw/",
@@ -21597,7 +21597,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-06T10:02:31.598Z",
+  "guncelleme": "2026-12-06T10:06:12.173Z",
   "deniz": {
    "sicaklik": 19.5,
    "dalga": 0.14
@@ -21610,7 +21610,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-06T10:02:33.659Z",
+  "guncelleme": "2026-12-06T10:06:14.864Z",
   "giden": [
    {
     "no": [
@@ -22645,11 +22645,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3641"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Van",
+    "planlanan": "2026-12-07T10:05:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-06T10:02:33.658Z",
+  "guncelleme": "2026-12-06T10:06:14.863Z",
   "liste": [
    {
     "id": 37574,
