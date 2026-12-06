@@ -1,14 +1,14 @@
 {
- "guncelleme": "2026-12-06T09:02:28.748Z",
+ "guncelleme": "2026-12-06T09:33:11.056Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 13,
+   "sicaklik": 12,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
      "min": 9,
-     "max": 13,
+     "max": 12,
      "durum": "Yağmurlu"
     },
     {
@@ -39,7 +39,7 @@
   },
   "anamur": {
    "sicaklik": 11,
-   "durum": "Kuvvetli yağmur",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -290,8 +290,8 @@
    ]
   },
   "mut": {
-   "sicaklik": 7,
-   "durum": "Bulutlu",
+   "sicaklik": 8,
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -503,7 +503,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-06T09:02:33.205Z",
+  "guncelleme": "2026-12-06T09:33:15.262Z",
   "liste": [
    {
     "ad": "Aktaş Eczanesi",
@@ -794,7 +794,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-06T09:02:34.627Z",
+  "guncelleme": "2026-12-06T09:33:16.591Z",
   "liste": [
    {
     "tur": "su",
@@ -846,11 +846,27 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Silifke ilçesi Atayurt mahallesi (Bakanlıklar caddesi ve Karadedeli mevki hariç ) ana şebeke arızasından saat 15:30 a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-06T09:15:00.000Z",
+    "bitis": "2026-12-06T12:30:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "silifke",
+      "ad": "Silifke",
+      "mahalleler": [
+       "Atayurt"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-06T09:02:37.954Z",
+  "guncelleme": "2026-12-06T09:33:21.399Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -883,9 +899,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2234546,
-    "usd": 43854,
-    "degisim": -2.78
+    "satis": 2242016,
+    "usd": 44000,
+    "degisim": -1
    }
   },
   "altinlar": [
@@ -1018,10 +1034,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-06 12:02:01"
+  "kaynakSaati": "2026-12-06 12:33:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-06T08:32:43.606Z",
+  "guncelleme": "2026-12-06T09:33:23.403Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -1942,7 +1958,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-06T06:32:35.786Z",
+  "guncelleme": "2026-12-06T09:33:26.903Z",
   "liste": [
    {
     "id": "1xe77dv",
@@ -21544,7 +21560,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-06T09:02:48.257Z",
+  "guncelleme": "2026-12-06T09:33:23.746Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-112-calisanlari-icin-sirenli-kortej-duzenlendi-dgygzw/",
@@ -21564,10 +21580,6 @@
    },
    {
     "yol": "/haber/her-yerde-kis-mersin-de-yaz-havasi-denize-giren-bile-oldu-s8dv75/",
-    "sayi": 8
-   },
-   {
-    "yol": "/haber/buyuksehir-mersin-in-denizcilik-tarihini-gelecek-kusaklarla-bulusturdu-2nzava/",
     "sayi": 8
    },
    {
@@ -21613,10 +21625,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-06T09:03:59.016Z",
+  "guncelleme": "2026-12-06T09:33:26.903Z",
   "deniz": {
-   "sicaklik": 19.6,
-   "dalga": 0.12
+   "sicaklik": 19.5,
+   "dalga": 0.14
   },
   "hava": {
    "aqi": 40,
@@ -21626,7 +21638,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-06T09:04:01.965Z",
+  "guncelleme": "2026-12-06T09:33:29.283Z",
   "giden": [
    {
     "no": [
@@ -21647,9 +21659,9 @@
     "havayolu": "THY",
     "yer": "İstanbul",
     "planlanan": "2026-12-06T10:30:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-06T11:00:00.000Z",
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
@@ -21673,7 +21685,7 @@
     "planlanan": "2026-12-06T12:00:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -22143,6 +22155,18 @@
     "kapi": "103",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2085"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-07T09:20:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
@@ -22153,9 +22177,9 @@
     "havayolu": "THY",
     "yer": "İstanbul",
     "planlanan": "2026-12-06T09:45:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-06T10:15:00.000Z",
     "kapi": "",
-    "durum": "",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
@@ -22665,7 +22689,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-06T09:04:01.965Z",
+  "guncelleme": "2026-12-06T09:33:29.283Z",
   "liste": [
    {
     "id": 37574,
