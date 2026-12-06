@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T06:32:22.793Z",
+ "guncelleme": "2026-12-06T07:02:22.851Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 10,
@@ -146,7 +146,7 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 2,
+   "sicaklik": 3,
    "durum": "Hafif yağmurlu",
    "gunler": [
     {
@@ -183,7 +183,7 @@
   },
   "erdemli": {
    "sicaklik": 9,
-   "durum": "Yağmurlu",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -326,8 +326,8 @@
    ]
   },
   "silifke": {
-   "sicaklik": 7,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 8,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Yağmurlu",
    "gunler": [
     {
@@ -434,7 +434,7 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Yağmurlu",
    "gunler": [
     {
@@ -503,7 +503,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-06T06:32:26.316Z",
+  "guncelleme": "2026-12-06T07:02:25.832Z",
   "liste": [
    {
     "ad": "Aktaş Eczanesi",
@@ -794,8 +794,43 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-06T06:32:27.456Z",
+  "guncelleme": "2026-12-06T07:02:26.811Z",
   "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli ilçesi Karakeşli Mahallesi, Kösbucağı Mahallesi Hacıhocalı Mevkii, Yüksek Mahallesi ve Koyuncu Mahallesi Kuyubeleni ile Cezaevi Sokak genelinde, TEDAŞ kaynaklı elektrik kesintisi nedeniyle saat 17:00’ye kadar su kesintisi uygulanacaktır.",
+    "baslangic": "2026-12-06T06:37:48.000Z",
+    "bitis": "2026-12-06T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Karakeşli",
+       "Kösbucağı",
+       "Koyuncu",
+       "Yüksek"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli ilçesi Çiftepınar Mahallesi genelinde içme suyu şebekesinde meydana gelen arıza nedeniyle saat 13:00’e kadar su kesintisi uygulanacaktır.",
+    "baslangic": "2026-12-06T06:49:19.000Z",
+    "bitis": "2026-12-06T10:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Çiftepınar"
+      ]
+     }
+    ]
+   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -821,32 +856,15 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "Mezitli ilçesi fındıkpınarı mahallesi dengeser sokaktaki ana boru patlağı arızasından kaynaklı 6.12.2026 saat 10.00'a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-05T17:48:00.000Z",
-    "bitis": "2026-12-06T07:00:00.000Z",
+    "aciklama": "Toroslar ilçesi Dalakderesi Mahallesi'nde ana hat arızası nedeniyle bölgesel su kesintisi yaşanacaktır. Tahmini kesinti bitiş saati 13:00'tür.",
+    "baslangic": "2026-12-06T07:00:00.000Z",
+    "bitis": "2026-12-06T10:00:00.000Z",
     "ilceler": [
      {
-      "ilce": "mezitli",
-      "ad": "Mezitli",
+      "ilce": "toroslar",
+      "ad": "Toroslar",
       "mahalleler": [
-       "Fındıkpınarı"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Anamur ilçesi içme suyu arızası sebebiyle; Göktaş mahallesi Tahsin Soylu Caddesinde 6 Aralık (Yarın) Saat 10:00’a kadar zorunlu su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-05T16:33:00.000Z",
-    "bitis": "2026-12-06T07:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "anamur",
-      "ad": "Anamur",
-      "mahalleler": [
-       "Göktaş",
-       "Toroslar"
+       "Dalakdere"
       ]
      }
     ]
@@ -854,7 +872,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-06T06:32:29.819Z",
+  "guncelleme": "2026-12-06T07:02:30.963Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -887,9 +905,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2238212,
-    "usd": 43926,
-    "degisim": -1.79
+    "satis": 2220371,
+    "usd": 43576,
+    "degisim": -2.98
    }
   },
   "altinlar": [
@@ -1022,10 +1040,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-06 09:32:01"
+  "kaynakSaati": "2026-12-06 10:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-06T06:32:32.002Z",
+  "guncelleme": "2026-12-06T07:02:32.664Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -2050,7 +2068,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-06T06:02:35.048Z",
+  "guncelleme": "2026-12-06T07:02:34.504Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -3893,7 +3911,7 @@
     },
     "fikstur": {
      "15": {
-      "alindi": "2026-12-05T06:32:33.198Z",
+      "alindi": "2026-12-06T07:02:44.907Z",
       "maclar": [
        {
         "ev": "Arca Çorum FK",
@@ -3961,7 +3979,7 @@
       ]
      },
      "16": {
-      "alindi": "2026-12-05T06:32:34.415Z",
+      "alindi": "2026-12-06T07:02:46.143Z",
       "maclar": [
        {
         "ev": "Kasımpaşa",
@@ -6803,7 +6821,7 @@
     },
     "fikstur": {
      "18": {
-      "alindi": "2026-12-05T06:32:40.520Z",
+      "alindi": "2026-12-06T07:02:52.352Z",
       "maclar": [
        {
         "ev": "Antalyaspor",
@@ -6878,7 +6896,7 @@
       ]
      },
      "19": {
-      "alindi": "2026-12-05T06:32:41.735Z",
+      "alindi": "2026-12-06T07:02:53.588Z",
       "maclar": [
        {
         "ev": "Alagöz Holding Iğdır",
@@ -9701,7 +9719,7 @@
     },
     "fikstur": {
      "16": {
-      "alindi": "2026-12-05T06:32:49.565Z",
+      "alindi": "2026-12-06T07:02:59.815Z",
       "maclar": [
        {
         "ev": "Hatayspor",
@@ -9769,7 +9787,7 @@
       ]
      },
      "17": {
-      "alindi": "2026-12-05T06:32:50.782Z",
+      "alindi": "2026-12-06T07:03:01.052Z",
       "maclar": [
        {
         "ev": "68 Aksaray Belediye Spor",
@@ -12213,7 +12231,7 @@
       ]
      },
      "16": {
-      "alindi": "2026-12-05T06:32:56.896Z",
+      "alindi": "2026-12-06T07:03:07.272Z",
       "maclar": [
        {
         "ev": "Akedaş Kahramanmaraş İstiklal Spor",
@@ -12274,7 +12292,7 @@
       ]
      },
      "17": {
-      "alindi": "2026-12-05T06:32:58.112Z",
+      "alindi": "2026-12-06T07:03:08.510Z",
       "maclar": [
        {
         "ev": "Ankara Demirspor",
@@ -14580,7 +14598,7 @@
     },
     "fikstur": {
      "16": {
-      "alindi": "2026-12-05T06:33:04.248Z",
+      "alindi": "2026-12-06T07:03:14.749Z",
       "maclar": [
        {
         "ev": "Kdz.ereğli 1980 Spor",
@@ -14648,7 +14666,7 @@
       ]
      },
      "17": {
-      "alindi": "2026-12-05T06:33:05.466Z",
+      "alindi": "2026-12-06T07:03:15.991Z",
       "maclar": [
        {
         "ev": "Zonguldak Spor",
@@ -17209,7 +17227,7 @@
     },
     "fikstur": {
      "16": {
-      "alindi": "2026-12-05T06:33:12.737Z",
+      "alindi": "2026-12-06T07:03:22.235Z",
       "maclar": [
        {
         "ev": "Bursa Yıldırım Spor",
@@ -17277,7 +17295,7 @@
       ]
      },
      "17": {
-      "alindi": "2026-12-05T06:33:13.956Z",
+      "alindi": "2026-12-06T07:03:23.475Z",
       "maclar": [
        {
         "ev": "Kepez Spor",
@@ -19859,7 +19877,7 @@
       ]
      },
      "16": {
-      "alindi": "2026-12-05T06:33:20.260Z",
+      "alindi": "2026-12-06T07:03:29.714Z",
       "maclar": [
        {
         "ev": "Yeni Malatyaspor",
@@ -19927,7 +19945,7 @@
       ]
      },
      "17": {
-      "alindi": "2026-12-05T06:33:21.479Z",
+      "alindi": "2026-12-06T07:03:30.953Z",
       "maclar": [
        {
         "ev": "Adana Adaletgücü Spor",
@@ -21285,7 +21303,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-06T06:03:18.021Z",
+    "guncelleme": "2026-12-06T07:03:32.197Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21367,7 +21385,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-06T06:03:19.298Z",
+    "guncelleme": "2026-12-06T07:03:33.426Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21449,7 +21467,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-06T06:03:20.588Z",
+    "guncelleme": "2026-12-06T07:03:34.663Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21548,7 +21566,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-06T06:32:32.657Z",
+  "guncelleme": "2026-12-06T07:02:33.223Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-112-calisanlari-icin-sirenli-kortej-duzenlendi-dgygzw/",
@@ -21577,6 +21595,10 @@
    {
     "yol": "/haber/5-aralik-2026-altin-fiyatlari-gram-altin-ceyrek-altin-bugun-ne-kadar-a68a0a/",
     "sayi": 8
+   },
+   {
+    "yol": "/haber/mersin-buyuksehir-foodgap-projesi-kapsaminda-akdeniz-yerel-gida-politi-vpvbtg/",
+    "sayi": 6
    },
    {
     "yol": "/",
@@ -21617,15 +21639,15 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-06T06:32:35.786Z",
+  "guncelleme": "2026-12-06T07:03:35.864Z",
   "deniz": {
    "sicaklik": 19.6,
    "dalga": 0.12
   },
   "hava": {
-   "aqi": 38,
+   "aqi": 37,
    "pm25": 9.3,
-   "pm10": 12.8,
+   "pm10": 13.1,
    "uvMax": 1.25
   }
  },
@@ -22669,7 +22691,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-06T06:32:37.762Z",
+  "guncelleme": "2026-12-06T07:03:37.804Z",
   "liste": [
    {
     "id": 37574,
