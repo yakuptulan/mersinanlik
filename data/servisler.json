@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T16:32:16.165Z",
+ "guncelleme": "2026-12-06T17:02:11.584Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 10,
@@ -503,7 +503,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-06T16:32:20.630Z",
+  "guncelleme": "2026-12-06T17:02:15.168Z",
   "liste": [
    {
     "ad": "Aktaş Eczanesi",
@@ -783,7 +783,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-06T16:32:21.816Z",
+  "guncelleme": "2026-12-06T17:02:16.177Z",
   "liste": [
    {
     "tur": "su",
@@ -824,11 +824,27 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli İlçesi, Koyuncu Mahallesi'ne bağlı Güzeloluk Caddesi, Alacaören Mevkii, Börteçine, Huzur, Çoban, Türkmen, 7014, Aybala, Bahçelievler sokaklarında ve Çet Tepesi genelinde depo seviyesinin düşmesi nedeniyle saat 22:00'ye kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-06T16:42:00.000Z",
+    "bitis": "2026-12-06T19:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Koyuncu"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-06T16:32:25.835Z",
+  "guncelleme": "2026-12-06T17:02:19.786Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -861,9 +877,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2383918,
-    "usd": 46785,
-    "degisim": 10.34
+    "satis": 2378109,
+    "usd": 46671,
+    "degisim": 7.51
    }
   },
   "altinlar": [
@@ -996,10 +1012,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-06 19:32:01"
+  "kaynakSaati": "2026-12-06 20:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-06T16:32:27.741Z",
+  "guncelleme": "2026-12-06T17:02:21.628Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -2024,7 +2040,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-06T16:32:30.381Z",
+  "guncelleme": "2026-12-06T17:02:24.079Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -12067,22 +12083,22 @@
       {
        "ev": "Kırklarelispor",
        "dep": "Adana 01 Futbol Kulübü SK",
-       "skor": "1-1"
+       "skor": null
       },
       {
        "ev": "52 Orduspor FK",
        "dep": "Karacabey Belediye Spor",
-       "skor": "1-1"
+       "skor": null
       },
       {
        "ev": "Erzincan Futbol Yatırımları",
        "dep": "Mke Ankaragücü",
-       "skor": "1-2"
+       "skor": null
       },
       {
        "ev": "Sakaryaspor",
        "dep": "Sultan Su İnegölspor",
-       "skor": "0-2"
+       "skor": null
       }
      ],
      "16": [
@@ -13209,9 +13225,9 @@
      "52 Orduspor FK": [
       "G",
       "G",
-      "M",
       "G",
-      "B"
+      "M",
+      "G"
      ],
      "Beyoğlu Yeni Çarşı Spor Faaliyetleri": [
       "B",
@@ -13223,9 +13239,9 @@
      "Erzincan Futbol Yatırımları": [
       "G",
       "G",
-      "M",
       "G",
-      "M"
+      "M",
+      "G"
      ],
      "Ankara Demirspor": [
       "M",
@@ -13236,10 +13252,10 @@
      ],
      "Sakaryaspor": [
       "M",
+      "M",
       "G",
       "G",
-      "B",
-      "M"
+      "B"
      ],
      "Kütahyaspor": [
       "G",
@@ -13263,17 +13279,17 @@
       "M"
      ],
      "Adana 01 Futbol Kulübü SK": [
+      "B",
       "M",
       "G",
       "M",
-      "M",
-      "B"
+      "M"
      ],
      "Karacabey Belediye Spor": [
+      "B",
       "G",
       "M",
       "G",
-      "B",
       "B"
      ],
      "12 Bingöl Spor": [
@@ -13285,17 +13301,17 @@
      ],
      "Mke Ankaragücü": [
       "M",
+      "M",
       "B",
       "G",
-      "M",
-      "G"
+      "M"
      ],
      "Kırklarelispor": [
+      "B",
       "G",
       "B",
       "G",
-      "M",
-      "B"
+      "M"
      ],
      "Fethiyespor": [
       "M",
@@ -13306,10 +13322,10 @@
      ],
      "Sultan Su İnegölspor": [
       "M",
+      "M",
       "G",
       "M",
-      "M",
-      "G"
+      "M"
      ],
      "Serik Spor": [
       "B",
@@ -19643,7 +19659,7 @@
       {
        "ev": "Yeni Malatyaspor",
        "dep": "Ağrı 1970 Spor",
-       "skor": "0-3"
+       "skor": null
       },
       {
        "ev": "Eti Gübre Mazıdağı Fosfat Spor",
@@ -21171,11 +21187,11 @@
       "M"
      ],
      "Ağrı 1970 Spor": [
+      "M",
       "G",
       "M",
       "M",
-      "M",
-      "G"
+      "M"
      ],
      "Adana Adaletgücü Spor": [
       "B",
@@ -21219,7 +21235,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-06T16:33:14.429Z",
+    "guncelleme": "2026-12-06T17:03:07.829Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21301,7 +21317,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-06T16:33:15.665Z",
+    "guncelleme": "2026-12-06T17:03:09.041Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21311,7 +21327,7 @@
      {
       "ad": "DANİEL MORENO MOSQUERA",
       "kulup": "Metro Holding Kayserispor",
-      "gol": 14
+      "gol": 13
      },
      {
       "ad": "TAULAN SULEJMANOV",
@@ -21331,11 +21347,6 @@
      {
       "ad": "CHEICKNE SYLLA",
       "kulup": "Manisa",
-      "gol": 8
-     },
-     {
-      "ad": "FERNANDO ANDRADE DOS SANTOS",
-      "kulup": "Bodrum FK",
       "gol": 8
      },
      {
@@ -21369,13 +21380,18 @@
       "gol": 5
      },
      {
-      "ad": "BENHUR KESER",
-      "kulup": "Metro Holding Kayserispor",
+      "ad": "BERAT YILMAZ",
+      "kulup": "Eminevim Ümraniyespor",
       "gol": 5
      },
      {
-      "ad": "BERAT YILMAZ",
-      "kulup": "Eminevim Ümraniyespor",
+      "ad": "FERNANDO ANDRADE DOS SANTOS",
+      "kulup": "Bodrum FK",
+      "gol": 5
+     },
+     {
+      "ad": "FLORENT HASANİ",
+      "kulup": "Metro Holding Kayserispor",
       "gol": 5
      }
     ]
@@ -21383,7 +21399,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-06T16:33:16.910Z",
+    "guncelleme": "2026-12-06T17:03:10.259Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21482,12 +21498,8 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-06T16:32:28.286Z",
+  "guncelleme": "2026-12-06T17:02:22.222Z",
   "liste": [
-   {
-    "yol": "/haber/mtso-heyeti-palandoken-ekonomi-forumu-na-katildi-1h0z2b4/",
-    "sayi": 10
-   },
    {
     "yol": "/",
     "sayi": 6
@@ -21517,7 +21529,7 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-1-amator-lig-de-heyecan-devam-ediyor-m63tz2/",
+    "yol": "/okullar-tatil-mi/",
     "sayi": 1
    },
    {
@@ -21547,20 +21559,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-06T16:33:18.111Z",
+  "guncelleme": "2026-12-06T17:03:11.459Z",
   "deniz": {
    "sicaklik": 19.4,
    "dalga": 0.22
   },
   "hava": {
-   "aqi": 32,
-   "pm25": 10.9,
-   "pm10": 13.3,
+   "aqi": 35,
+   "pm25": 12.3,
+   "pm10": 14.7,
    "uvMax": 1.25
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-06T16:33:20.185Z",
+  "guncelleme": "2026-12-06T17:03:13.261Z",
   "giden": [
    {
     "no": [
@@ -21571,7 +21583,7 @@
     "planlanan": "2026-12-06T17:35:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21595,7 +21607,7 @@
     "planlanan": "2026-12-06T18:25:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21607,7 +21619,7 @@
     "planlanan": "2026-12-06T18:30:00.000Z",
     "tahmini": "2026-12-06T18:55:00.000Z",
     "kapi": "109",
-    "durum": "GECİKME",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -22068,30 +22080,6 @@
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC2090"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-06T16:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2466"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-06T17:00:00.000Z",
-    "tahmini": "2026-12-06T17:30:00.000Z",
-    "kapi": "",
-    "durum": "GECİKME",
-    "hat": "ic"
-   },
    {
     "no": [
      "VF4090"
@@ -22571,11 +22559,35 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2090"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-07T16:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1857"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-07T16:55:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-06T16:33:20.185Z",
+  "guncelleme": "2026-12-06T17:03:13.261Z",
   "liste": [
    {
     "id": 37623,
