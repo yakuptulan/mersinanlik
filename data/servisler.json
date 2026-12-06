@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T02:32:15.015Z",
+ "guncelleme": "2026-12-06T03:02:13.471Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 7,
@@ -38,8 +38,8 @@
    ]
   },
   "anamur": {
-   "sicaklik": 10,
-   "durum": "Bulutlu",
+   "sicaklik": 11,
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -74,8 +74,8 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 9,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 8,
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -183,7 +183,7 @@
   },
   "erdemli": {
    "sicaklik": 10,
-   "durum": "Bulutlu",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 2,
-   "durum": "Hafif karla karışık",
+   "durum": "Karla karışık",
    "gunler": [
     {
      "tarih": "2026-12-06",
@@ -254,12 +254,12 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 7,
+   "sicaklik": 9,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
-     "min": 7,
+     "min": 9,
      "max": 11,
      "durum": "Yağmurlu"
     },
@@ -362,12 +362,12 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 6,
+   "sicaklik": 7,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
-     "min": 6,
+     "min": 7,
      "max": 13,
      "durum": "Yağmurlu"
     },
@@ -398,12 +398,12 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 7,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 9,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
-     "min": 7,
+     "min": 9,
      "max": 12,
      "durum": "Yağmurlu"
     },
@@ -434,12 +434,12 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 7,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 9,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-06",
-     "min": 7,
+     "min": 9,
      "max": 12,
      "durum": "Yağmurlu"
     },
@@ -472,6 +472,16 @@
  },
  "deprem": [
   {
+   "buyukluk": 2.1,
+   "yer": "Toroslar (Mersin)",
+   "il": "Mersin",
+   "ilce": "Toroslar",
+   "derinlik": 7,
+   "lat": 37.08333,
+   "lon": 34.49167,
+   "tarih": "2026-12-06T02:11:18.000Z"
+  },
+  {
    "buyukluk": 3,
    "yer": "Akdeniz",
    "il": "Hatay",
@@ -493,7 +503,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-06T02:32:20.229Z",
+  "guncelleme": "2026-12-06T03:02:17.651Z",
   "liste": [
    {
     "ad": "Anatolia Eczanesi",
@@ -707,7 +717,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-06T02:32:21.588Z",
+  "guncelleme": "2026-12-06T03:02:18.817Z",
   "liste": [
    {
     "tur": "su",
@@ -767,7 +777,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-06T02:32:24.272Z",
+  "guncelleme": "2026-12-06T03:02:23.586Z",
   "kalemler": {
    "gram": {
     "alis": 6207.42,
@@ -800,9 +810,9 @@
     "degisim": 0.31
    },
    "btc": {
-    "satis": 2223945,
-    "usd": 43646,
-    "degisim": -0.56
+    "satis": 2225125,
+    "usd": 43669,
+    "degisim": -1.02
    }
   },
   "altinlar": [
@@ -935,10 +945,10 @@
     "degisim": -0.69
    }
   ],
-  "kaynakSaati": "2026-12-06 05:32:01"
+  "kaynakSaati": "2026-12-06 06:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-06T02:32:26.464Z",
+  "guncelleme": "2026-12-06T03:02:26.120Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -1963,7 +1973,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-06T02:02:33.473Z",
+  "guncelleme": "2026-12-06T03:02:28.337Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21198,7 +21208,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-06T02:03:23.649Z",
+    "guncelleme": "2026-12-06T03:03:10.400Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21280,7 +21290,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-06T02:03:24.935Z",
+    "guncelleme": "2026-12-06T03:03:11.656Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21338,6 +21348,11 @@
       "gol": 5
      },
      {
+      "ad": "ALIEU CHAM",
+      "kulup": "İstanbulspor",
+      "gol": 5
+     },
+     {
       "ad": "BERAT YILMAZ",
       "kulup": "Eminevim Ümraniyespor",
       "gol": 5
@@ -21351,18 +21366,13 @@
       "ad": "FLORENT HASANİ",
       "kulup": "Metro Holding Kayserispor",
       "gol": 5
-     },
-     {
-      "ad": "GUELOR KANGA KAKU",
-      "kulup": "Turka Esenler Erokspor",
-      "gol": 5
      }
     ]
    },
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-06T02:03:26.236Z",
+    "guncelleme": "2026-12-06T03:03:14.009Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21461,7 +21471,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-06T02:32:26.792Z",
+  "guncelleme": "2026-12-06T03:02:26.565Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-112-calisanlari-icin-sirenli-kortej-duzenlendi-dgygzw/",
@@ -21538,33 +21548,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-06T02:32:28.947Z",
+  "guncelleme": "2026-12-06T03:03:15.210Z",
   "deniz": {
    "sicaklik": 19.6,
    "dalga": 0.14
   },
   "hava": {
-   "aqi": 31,
-   "pm25": 9.9,
-   "pm10": 12.6,
+   "aqi": 32,
+   "pm25": 9.1,
+   "pm10": 11.8,
    "uvMax": 1.25
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-06T02:32:31.564Z",
+  "guncelleme": "2026-12-06T03:03:17.572Z",
   "giden": [
-   {
-    "no": [
-     "PC3706"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Trabzon",
-    "planlanan": "2026-12-06T02:50:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
    {
     "no": [
      "XQ1702"
@@ -21574,7 +21572,7 @@
     "planlanan": "2026-12-06T03:40:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -21586,7 +21584,7 @@
     "planlanan": "2026-12-06T03:45:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -22054,6 +22052,18 @@
     "planlanan": "2026-12-07T01:45:00.000Z",
     "tahmini": null,
     "kapi": "106",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3706"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Trabzon",
+    "planlanan": "2026-12-07T02:50:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
     "durum": "",
     "hat": "ic"
    }
@@ -22566,7 +22576,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-06T02:32:31.563Z",
+  "guncelleme": "2026-12-06T03:03:17.571Z",
   "liste": [
    {
     "id": 37574,
