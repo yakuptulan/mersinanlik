@@ -15,17 +15,17 @@
   },
   "akdeniz-belediyesi": {
    "hata": "fetch failed",
-   "zaman": "2026-12-06T07:01:41.720Z"
+   "zaman": "2026-12-06T07:21:23.497Z"
   },
   "mersingundem": {
    "hata": "fetch failed",
-   "zaman": "2026-12-06T07:01:26.537Z"
+   "zaman": "2026-12-06T07:21:06.207Z"
   }
  },
  "gorsel": {
   "gun": "2026-12-06",
-  "adet": 2,
-  "premium": 2
+  "adet": 5,
+  "premium": 4
  },
  "kurumGorulen": {
   "mersin-buyuksehir": [
@@ -94,7 +94,8 @@
    "https://www.mersin.bel.tr/haber/baskan-vekili-genc-selale-kultur-sanat-ve-sosyal-yasam-merkezi-calismalarini-inceledi-1796452104",
    "https://www.mersin.bel.tr/haber/buyuksehirin-ucretsiz-enstruman-kurslarinda-yeni-donemin-ilk-notalari-duyuldu-1796451753",
    "https://www.mersin.bel.tr/haber/buyuksehir-mersinin-denizcilik-tarihini-gelecek-kusaklarla-bulusturdu-1796451422",
-   "https://www.mersin.bel.tr/haber/mersin-buyuksehir-foodgap-projesi-kapsaminda-akdeniz-yerel-gida-politikalarinin-gelistirilmesine-katki-sundu-1796537954"
+   "https://www.mersin.bel.tr/haber/mersin-buyuksehir-foodgap-projesi-kapsaminda-akdeniz-yerel-gida-politikalarinin-gelistirilmesine-katki-sundu-1796537954",
+   "https://www.mersin.bel.tr/haber/mersin-buyuksehir-kadin-gonulluleriyle-buyuyor-1796540975"
   ],
   "yenisehir-belediyesi": [
    "https://yenisehir.bel.tr/haber/yenisehirde-yesil-seferberlik-suru",
@@ -125,7 +126,8 @@
    "https://www.yenisehir.bel.tr/haber/yenisehirde-kacak-dokume-siki-denetim",
    "https://www.yenisehir.bel.tr/haber/yenisehirde-parklara-modern-dokunus",
    "https://yenisehir.bel.tr/haber/yenisehirde-kadin-haklari-masaya-yatirildi",
-   "https://yenisehir.bel.tr/haber/yenisehirde-parklara-modern-dokunus"
+   "https://yenisehir.bel.tr/haber/yenisehirde-parklara-modern-dokunus",
+   "https://www.yenisehir.bel.tr/haber/yenisehirde-kadin-haklari-masaya-yatirildi"
   ],
   "tarsus-belediyesi": [],
   "erdemli-belediyesi": [
@@ -273,7 +275,6 @@
   ],
   "iha-mersin": [],
   "haberturk-mersin": [
-   "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-tedavi-edilen-5-deniz-kaplumbagasi-denize-birakildi-119532054",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-dijital-bagimlilikla-mucadele-semineri-duzenlendi-119532053",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-evinde-basladigi-seramik-uretimiyle-kendi-isinin-sahibi-oldu-119532045",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-ogretmenler-gunu-konserle-kutlandi-119532109",
@@ -472,7 +473,8 @@
    "https://yerel-haberler.haberturk.com/mersin-haberleri/yeni-parti-mersin-il-baskanliginin-acilisi-yapildi-119542607",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/her-yerde-kis-mersinde-yaz-havasi-denize-giren-bile-oldu-119542602",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/ak-parti-mersin-il-baskanligi-mahalle-ziyaretlerine-devam-edecek-119542651",
-   "https://yerel-haberler.haberturk.com/mersin-haberleri/akdeniz-kaymakami-ve-belediye-baskan-vekili-besikci-vatandaslarla-bulustu-119542804"
+   "https://yerel-haberler.haberturk.com/mersin-haberleri/akdeniz-kaymakami-ve-belediye-baskan-vekili-besikci-vatandaslarla-bulustu-119542804",
+   "https://yerel-haberler.haberturk.com/mersin-haberleri/kabak-uzerine-yaptigi-kartal-figuruyle-dunya-sampiyonu-oldu-119542839"
   ],
   "trt-mersin": [
    "https://www.trthaber.com/haber/turkiye/mersinde-selden-etkilenen-vatandaslara-11-milyon-liralik-kaynak-962068.html",
@@ -796,22 +798,34 @@
   ]
  },
  "trendler": {
-  "guncelleme": "2026-12-06T07:02:10.335Z",
+  "guncelleme": "2026-12-06T07:21:44.309Z",
   "liste": [
+   {
+    "baslik": "baraj",
+    "trafik": 500
+   },
+   {
+    "baslik": "baldıran",
+    "trafik": 100
+   },
    {
     "baslik": "gift orban",
     "trafik": 1000
    },
    {
     "baslik": "halka açık şirket",
+    "trafik": 200
+   },
+   {
+    "baslik": "istihdam",
     "trafik": 100
+   },
+   {
+    "baslik": "6 aralık",
+    "trafik": 10000
    },
    {
     "baslik": "mahfi eğilmez",
-    "trafik": 100
-   },
-   {
-    "baslik": "birce akalay",
     "trafik": 100
    },
    {
@@ -819,24 +833,12 @@
     "trafik": 100
    },
    {
+    "baslik": "birce akalay",
+    "trafik": 100
+   },
+   {
     "baslik": "antalya hava durumu",
     "trafik": 1000
-   },
-   {
-    "baslik": "bugün ne sınavı var",
-    "trafik": 1000
-   },
-   {
-    "baslik": "josé mourinho",
-    "trafik": 200
-   },
-   {
-    "baslik": "bim aktüel",
-    "trafik": 500
-   },
-   {
-    "baslik": "meteoroloji ankara",
-    "trafik": 100
    }
   ]
  },
