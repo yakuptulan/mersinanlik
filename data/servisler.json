@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T20:32:03.786Z",
+ "guncelleme": "2026-12-07T21:02:44.363Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 5,
@@ -42,12 +42,6 @@
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
-     "tarih": "2026-12-07",
-     "min": 6,
-     "max": 6,
-     "durum": "Az bulutlu"
-    },
-    {
      "tarih": "2026-12-08",
      "min": 3,
      "max": 11,
@@ -70,6 +64,12 @@
      "min": 9,
      "max": 12,
      "durum": "Kuvvetli sağanak"
+    },
+    {
+     "tarih": "2026-12-12",
+     "min": 7,
+     "max": 14,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -222,12 +222,6 @@
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
-     "tarih": "2026-12-07",
-     "min": -3,
-     "max": -3,
-     "durum": "Parçalı bulutlu"
-    },
-    {
      "tarih": "2026-12-08",
      "min": -5,
      "max": -2,
@@ -250,6 +244,12 @@
      "min": 3,
      "max": 6,
      "durum": "Yağmurlu"
+    },
+    {
+     "tarih": "2026-12-12",
+     "min": 2,
+     "max": 8,
+     "durum": "Bulutlu"
     }
    ]
   },
@@ -434,15 +434,9 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 5,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 4,
+   "durum": "Az bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-07",
-     "min": 5,
-     "max": 5,
-     "durum": "Az bulutlu"
-    },
     {
      "tarih": "2026-12-08",
      "min": 2,
@@ -466,6 +460,12 @@
      "min": 7,
      "max": 10,
      "durum": "Hafif yağmurlu"
+    },
+    {
+     "tarih": "2026-12-12",
+     "min": 7,
+     "max": 12,
+     "durum": "Az bulutlu"
     }
    ]
   }
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-07T20:32:08.228Z",
+  "guncelleme": "2026-12-07T21:02:49.848Z",
   "liste": [
    {
     "ad": "Birtan Eczanesi",
@@ -517,17 +517,6 @@
     "lat": 36.845686,
     "lon": 34.633815,
     "saat": "07.12.2026 18:00 / 08.12.2026 08:00 nöbetçidir."
-   },
-   {
-    "ad": "Gamze Eczanesi",
-    "bolge": "MEZİTLİ",
-    "ilce": "mezitli",
-    "adres": "MERKEZ MAH. FINDIKPINARI CAD. NO:46/A",
-    "tarif": "KUYULUK YOLU BİM MARKET KARŞISI EMRE KASABI YANI MEZİTLİ",
-    "telefon": "03249996323",
-    "lat": 36.751565,
-    "lon": 34.521907,
-    "saat": "07.12.2026 18:00 / 08.12.2026 00:00 nöbetçidir."
    },
    {
     "ad": "Hekim Eczanesi",
@@ -585,17 +574,6 @@
     "saat": "07.12.2026 18:00 / 08.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Öztürkler Eczanesi",
-    "bolge": "YENİŞEHİR",
-    "ilce": "yenisehir",
-    "adres": "GMK BULVARI PALMIYE MAH.EREN AP.NO.307/C",
-    "tarif": "ESKİ DUYGU TIP MERKEZİ YANI TOPÇULAR DURAĞI/YENİŞEHİR",
-    "telefon": "03243294690",
-    "lat": 36.785865,
-    "lon": 34.604833,
-    "saat": "07.12.2026 18:00 / 08.12.2026 00:00 nöbetçidir."
-   },
-   {
     "ad": "Yaren Eczanesi",
     "bolge": "AKDENİZ",
     "ilce": "akdeniz",
@@ -605,28 +583,6 @@
     "lat": 36.796032,
     "lon": 34.62271,
     "saat": "07.12.2026 18:00 / 08.12.2026 08:00 nöbetçidir."
-   },
-   {
-    "ad": "Aydın Eczanesi",
-    "bolge": "TARSUS",
-    "ilce": "tarsus",
-    "adres": "REŞADİYE MAH. ŞEHİT AYHAN BOZPINAR CAD. NO:9/A",
-    "tarif": "ŞELALE CAD. DEMİRKAPI",
-    "telefon": "03246241068",
-    "lat": 36.921007,
-    "lon": 34.900292,
-    "saat": "07.12.2026 18:00 / 08.12.2026 00:00 nöbetçidir."
-   },
-   {
-    "ad": "Kahyaoglu Eczanesi",
-    "bolge": "TARSUS",
-    "ilce": "tarsus",
-    "adres": "ANIT MAH. 321 SOK.DİDEM APT.NO:20/B",
-    "tarif": "Anıt Mah. Anıt A.S.M karşısı",
-    "telefon": "03246259382",
-    "lat": 36.920726,
-    "lon": 34.877475,
-    "saat": "07.12.2026 18:00 / 08.12.2026 00:00 nöbetçidir."
    },
    {
     "ad": "Majistral Eczanesi",
@@ -649,17 +605,6 @@
     "lat": 36.914494,
     "lon": 34.912114,
     "saat": "07.12.2026 18:00 / 08.12.2026 08:00 nöbetçidir."
-   },
-   {
-    "ad": "Erdal Eczanesi",
-    "bolge": "SİLİFKE",
-    "ilce": "silifke",
-    "adres": "Taşucu Mahallesi Alayalılar Sokak No:10/A",
-    "tarif": "TAŞUCU ASM KARŞISI",
-    "telefon": "03247412997",
-    "lat": 36.319542,
-    "lon": 33.875585,
-    "saat": "07.12.2026 18:00 / 08.12.2026 00:00 nöbetçidir."
    },
    {
     "ad": "Esra Eczanesi",
@@ -706,17 +651,6 @@
     "saat": "07.12.2026 18:00 / 08.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Meyra Eczanesi",
-    "bolge": "ERDEMLİ",
-    "ilce": "erdemli",
-    "adres": "AKDENİZ MH. YUNUS EMRE CD. NO:43/A",
-    "tarif": "AKDENİZ MH. YUNUS EMRE CD. AVGADI YAYLA YOLU OPET ARKASI",
-    "telefon": "05300274004",
-    "lat": 36.602115,
-    "lon": 34.301734,
-    "saat": "07.12.2026 18:00 / 08.12.2026 00:00 nöbetçidir."
-   },
-   {
     "ad": "Güler Eczanesi",
     "bolge": "BOZYAZI",
     "ilce": "bozyazi",
@@ -752,7 +686,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-07T20:32:09.339Z",
+  "guncelleme": "2026-12-07T21:02:50.977Z",
   "liste": [
    {
     "tur": "su",
@@ -781,32 +715,32 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-07T20:32:12.088Z",
+  "guncelleme": "2026-12-07T21:02:56.100Z",
   "kalemler": {
    "gram": {
-    "alis": 6192.94,
-    "satis": 6193.73,
-    "degisim": -0.24
+    "alis": 6199.47,
+    "satis": 6200.49,
+    "degisim": -0.01
    },
    "ceyrek": {
-    "alis": 10124,
-    "satis": 10290,
-    "degisim": 1.18
+    "alis": 10135,
+    "satis": 10301,
+    "degisim": -0.01
    },
    "gumus": {
-    "alis": 74.22,
-    "satis": 74.3,
-    "degisim": -2.03
+    "alis": 74.27,
+    "satis": 74.37,
+    "degisim": 0
    },
    "usd": {
-    "alis": 50.9993,
-    "satis": 51.0135,
+    "alis": 51.0012,
+    "satis": 51.0094,
     "degisim": 0.04
    },
    "eur": {
-    "alis": 55.4868,
-    "satis": 55.5118,
-    "degisim": 0.43
+    "alis": 55.4856,
+    "satis": 55.5022,
+    "degisim": 0.42
    },
    "bist": {
     "alis": null,
@@ -814,132 +748,132 @@
     "degisim": -2.11
    },
    "btc": {
-    "satis": 2432561,
-    "usd": 47693,
-    "degisim": 2.23
+    "satis": 2431081,
+    "usd": 47663,
+    "degisim": 2.22
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 6192.94,
-    "satis": 6193.73,
-    "degisim": -0.24
+    "alis": 6199.47,
+    "satis": 6200.49,
+    "degisim": -0.01
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 10124,
-    "satis": 10290,
-    "degisim": 1.18
+    "alis": 10135,
+    "satis": 10301,
+    "degisim": -0.01
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 20248,
-    "satis": 20456,
-    "degisim": 0.88
+    "alis": 20270,
+    "satis": 20478,
+    "degisim": -0.01
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 40371,
-    "satis": 40849,
-    "degisim": 1.11
+    "alis": 40415,
+    "satis": 40893,
+    "degisim": -0.01
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 41427,
-    "satis": 41818,
-    "degisim": 0.87
+    "alis": 41472,
+    "satis": 41863,
+    "degisim": -0.01
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 41427,
-    "satis": 41818,
-    "degisim": 0.87
+    "alis": 41472,
+    "satis": 41863,
+    "degisim": -0.01
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 41427,
-    "satis": 41818,
-    "degisim": 0.87
+    "alis": 41472,
+    "satis": 41863,
+    "degisim": -0.01
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5649.95,
-    "satis": 5857.29,
-    "degisim": 0.86
+    "alis": 5656.18,
+    "satis": 5863.75,
+    "degisim": -0.01
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4296,
-    "satis": 5010,
-    "degisim": 0.7
+    "alis": 4301,
+    "satis": 5015,
+    "degisim": 0
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3388.12,
-    "satis": 4564.08,
-    "degisim": 0.76
+    "alis": 3391.95,
+    "satis": 4568.55,
+    "degisim": 0
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 6161.98,
-    "satis": 6162.76,
-    "degisim": -0.24
+    "alis": 6168.47,
+    "satis": 6169.49,
+    "degisim": -0.01
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 74.22,
-    "satis": 74.3,
-    "degisim": -2.03
+    "alis": 74.27,
+    "satis": 74.37,
+    "degisim": 0
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 50.9993,
-    "satis": 51.0135,
+    "alis": 51.0012,
+    "satis": 51.0094,
     "degisim": 0.04
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.4868,
-    "satis": 55.5118,
-    "degisim": 0.43
+    "alis": 55.4856,
+    "satis": 55.5022,
+    "degisim": 0.42
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 66.3402,
-    "satis": 66.3646,
-    "degisim": 0.1
+    "alis": 66.3346,
+    "satis": 66.3583,
+    "degisim": 0.09
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.8093,
-    "satis": 59.8469,
-    "degisim": 0.01
+    "alis": 59.8044,
+    "satis": 59.8351,
+    "degisim": 0
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.585,
-    "satis": 13.5878,
-    "degisim": 0.03
+    "alis": 13.5833,
+    "satis": 13.5879,
+    "degisim": 0.02
    },
    {
     "k": "RUB",
@@ -949,10 +883,10 @@
     "degisim": 0.13
    }
   ],
-  "kaynakSaati": "2026-12-07 23:32:01"
+  "kaynakSaati": "2026-12-08 00:02:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-07T20:32:14.003Z",
+  "guncelleme": "2026-12-07T21:03:06.197Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -1047,19 +981,9 @@
   "degisim": "2026-12-02T22:02:05.101Z"
  },
  "namaz": {
-  "guncelleme": "2026-12-06T21:02:38.533Z",
+  "guncelleme": "2026-12-07T21:02:56.100Z",
   "bolgeler": {
    "9731": [
-    {
-     "tarih": "2026-12-07",
-     "imsak": "06:14",
-     "gunes": "07:39",
-     "ogle": "12:45",
-     "ikindi": "15:20",
-     "aksam": "17:41",
-     "yatsi": "19:00",
-     "hicri": "28 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-08",
      "imsak": "06:15",
@@ -1123,16 +1047,6 @@
    ],
    "9732": [
     {
-     "tarih": "2026-12-07",
-     "imsak": "06:13",
-     "gunes": "07:37",
-     "ogle": "12:43",
-     "ikindi": "15:18",
-     "aksam": "17:39",
-     "yatsi": "18:58",
-     "hicri": "28 Cemaziyelahir 1448"
-    },
-    {
      "tarih": "2026-12-08",
      "imsak": "06:13",
      "gunes": "07:38",
@@ -1194,16 +1108,6 @@
     }
    ],
    "9733": [
-    {
-     "tarih": "2026-12-07",
-     "imsak": "06:14",
-     "gunes": "07:38",
-     "ogle": "12:44",
-     "ikindi": "15:19",
-     "aksam": "17:40",
-     "yatsi": "19:00",
-     "hicri": "28 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-08",
      "imsak": "06:15",
@@ -1267,16 +1171,6 @@
    ],
    "9734": [
     {
-     "tarih": "2026-12-07",
-     "imsak": "06:09",
-     "gunes": "07:35",
-     "ogle": "12:38",
-     "ikindi": "15:10",
-     "aksam": "17:31",
-     "yatsi": "18:52",
-     "hicri": "28 Cemaziyelahir 1448"
-    },
-    {
      "tarih": "2026-12-08",
      "imsak": "06:10",
      "gunes": "07:35",
@@ -1338,16 +1232,6 @@
     }
    ],
    "9735": [
-    {
-     "tarih": "2026-12-07",
-     "imsak": "06:09",
-     "gunes": "07:34",
-     "ogle": "12:39",
-     "ikindi": "15:13",
-     "aksam": "17:34",
-     "yatsi": "18:54",
-     "hicri": "28 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-08",
      "imsak": "06:10",
@@ -1411,16 +1295,6 @@
    ],
    "9736": [
     {
-     "tarih": "2026-12-07",
-     "imsak": "06:13",
-     "gunes": "07:37",
-     "ogle": "12:43",
-     "ikindi": "15:17",
-     "aksam": "17:38",
-     "yatsi": "18:58",
-     "hicri": "28 Cemaziyelahir 1448"
-    },
-    {
      "tarih": "2026-12-08",
      "imsak": "06:13",
      "gunes": "07:38",
@@ -1482,16 +1356,6 @@
     }
    ],
    "9737": [
-    {
-     "tarih": "2026-12-07",
-     "imsak": "06:08",
-     "gunes": "07:34",
-     "ogle": "12:38",
-     "ikindi": "15:11",
-     "aksam": "17:32",
-     "yatsi": "18:52",
-     "hicri": "28 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-08",
      "imsak": "06:09",
@@ -1555,16 +1419,6 @@
    ],
    "9738": [
     {
-     "tarih": "2026-12-07",
-     "imsak": "06:13",
-     "gunes": "07:38",
-     "ogle": "12:42",
-     "ikindi": "15:16",
-     "aksam": "17:37",
-     "yatsi": "18:57",
-     "hicri": "28 Cemaziyelahir 1448"
-    },
-    {
      "tarih": "2026-12-08",
      "imsak": "06:13",
      "gunes": "07:39",
@@ -1627,16 +1481,6 @@
    ],
    "9739": [
     {
-     "tarih": "2026-12-07",
-     "imsak": "06:10",
-     "gunes": "07:35",
-     "ogle": "12:41",
-     "ikindi": "15:15",
-     "aksam": "17:36",
-     "yatsi": "18:56",
-     "hicri": "28 Cemaziyelahir 1448"
-    },
-    {
      "tarih": "2026-12-08",
      "imsak": "06:11",
      "gunes": "07:36",
@@ -1698,16 +1542,6 @@
     }
    ],
    "9740": [
-    {
-     "tarih": "2026-12-07",
-     "imsak": "06:07",
-     "gunes": "07:33",
-     "ogle": "12:37",
-     "ikindi": "15:09",
-     "aksam": "17:31",
-     "yatsi": "18:51",
-     "hicri": "28 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-08",
      "imsak": "06:08",
@@ -1877,7 +1711,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-07T20:02:18.121Z",
+  "guncelleme": "2026-12-07T21:03:24.218Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -2865,75 +2699,75 @@
     ],
     "maclar": [
      {
-      "tarih": "2026-12-04",
+      "tarih": "2026-12-11",
       "saat": "20:00",
-      "ev": "Galatasaray",
-      "skor": "3-2",
-      "dep": "Çaykur Rizespor",
+      "ev": "Arca Çorum FK",
+      "skor": null,
+      "dep": "Amed Sportif Faaliyetler",
       "mersin": false
      },
      {
-      "tarih": "2026-12-05",
-      "saat": "13:30",
-      "ev": "Tümosan Konyaspor",
-      "skor": "2-0",
-      "dep": "Gaziantep",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-05",
-      "saat": "16:00",
-      "ev": "Amed Sportif Faaliyetler",
-      "skor": "1-1",
-      "dep": "Corendon Alanyaspor",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-05",
-      "saat": "19:00",
-      "ev": "İstanbul Başakşehir FK",
-      "skor": "2-2",
-      "dep": "Fenerbahçe",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-06",
+      "tarih": "2026-12-12",
       "saat": "13:30",
       "ev": "Erzurumspor FK",
-      "skor": "2-2",
-      "dep": "Kocaelispor",
+      "skor": null,
+      "dep": "Kasımpaşa",
       "mersin": false
      },
      {
-      "tarih": "2026-12-06",
+      "tarih": "2026-12-12",
       "saat": "16:00",
-      "ev": "Gençlerbirliği",
-      "skor": "0-0",
-      "dep": "Eyüpspor",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-06",
-      "saat": "16:00",
-      "ev": "Beşiktaş",
-      "skor": "6-2",
+      "ev": "Corendon Alanyaspor",
+      "skor": null,
       "dep": "Samsunspor",
       "mersin": false
      },
      {
-      "tarih": "2026-12-06",
+      "tarih": "2026-12-12",
       "saat": "19:00",
-      "ev": "Trabzonspor",
-      "skor": "3-0",
-      "dep": "Arca Çorum FK",
+      "ev": "Eyüpspor",
+      "skor": null,
+      "dep": "Galatasaray",
       "mersin": false
      },
      {
-      "tarih": "2026-12-07",
+      "tarih": "2026-12-13",
+      "saat": "13:30",
+      "ev": "Kocaelispor",
+      "skor": null,
+      "dep": "Gençlerbirliği",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-13",
+      "saat": "16:00",
+      "ev": "Çaykur Rizespor",
+      "skor": null,
+      "dep": "İstanbul Başakşehir FK",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-13",
+      "saat": "16:00",
+      "ev": "Göztepe",
+      "skor": null,
+      "dep": "Tümosan Konyaspor",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-13",
+      "saat": "19:00",
+      "ev": "Fenerbahçe",
+      "skor": null,
+      "dep": "Trabzonspor",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-14",
       "saat": "20:00",
-      "ev": "Kasımpaşa",
-      "skor": "1-1",
-      "dep": "Göztepe",
+      "ev": "Gaziantep",
+      "skor": null,
+      "dep": "Beşiktaş",
       "mersin": false
      }
     ],
@@ -3699,24 +3533,24 @@
      ]
     },
     "kulup": {
-     "Galatasaray": "3604",
-     "Çaykur Rizespor": "3631",
-     "Tümosan Konyaspor": "3600",
-     "Gaziantep": "3672",
+     "Arca Çorum FK": "3199",
      "Amed Sportif Faaliyetler": "3678",
-     "Corendon Alanyaspor": "51",
-     "İstanbul Başakşehir FK": "3665",
-     "Fenerbahçe": "3592",
      "Erzurumspor FK": "4123",
+     "Kasımpaşa": "39",
+     "Corendon Alanyaspor": "51",
+     "Samsunspor": "3597",
+     "Eyüpspor": "3610",
+     "Galatasaray": "3604",
      "Kocaelispor": "132",
      "Gençlerbirliği": "3606",
-     "Eyüpspor": "3610",
-     "Beşiktaş": "3590",
-     "Samsunspor": "3597",
+     "Çaykur Rizespor": "3631",
+     "İstanbul Başakşehir FK": "3665",
+     "Göztepe": "3688",
+     "Tümosan Konyaspor": "3600",
+     "Fenerbahçe": "3592",
      "Trabzonspor": "3596",
-     "Arca Çorum FK": "3199",
-     "Kasımpaşa": "39",
-     "Göztepe": "3688"
+     "Gaziantep": "3672",
+     "Beşiktaş": "3590"
     },
     "fikstur": {
      "15": {
@@ -21072,7 +20906,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-07T20:03:01.742Z",
+    "guncelleme": "2026-12-07T21:04:07.963Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21154,7 +20988,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-07T20:03:02.995Z",
+    "guncelleme": "2026-12-07T21:04:09.245Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21236,7 +21070,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-07T20:03:04.256Z",
+    "guncelleme": "2026-12-07T21:04:10.540Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21279,11 +21113,6 @@
       "gol": 8
      },
      {
-      "ad": "ARTUN AKÇAKIN",
-      "kulup": "Açıkalın Erciyes 38",
-      "gol": 7
-     },
-     {
       "ad": "AYKUT SARIDOĞAN",
       "kulup": "Malatya Yeşilyurt Spor",
       "gol": 7
@@ -21312,30 +21141,35 @@
       "ad": "ALİ GÜNDOĞDU",
       "kulup": "Ağrı 1970 Spor",
       "gol": 6
+     },
+     {
+      "ad": "ARTUN AKÇAKIN",
+      "kulup": "Açıkalın Erciyes 38",
+      "gol": 6
      }
     ]
    }
   }
  },
  "burc": {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-08",
   "yorumlar": {
-   "koc": "Sevgili Koç, yeni haftaya enerjik bir başlangıç yapıyorsun ve iş yerindeki liderliğinle herkesin takdirini kazanabilirsin. Bugün uzun zamandır ertelediğin yaratıcı projeleri hayata geçirmek için harika bir gün olabilir. Kendine olan inancın seni her zamankinden daha da ileriye taşıyacaktır.",
-   "boga": "Sevgili Boğa, bugün evinde yapacağın küçük dekoratif değişiklikler ruhuna çok iyi gelecektir. Yaşam alanını tazelemek, zihnini de dinlendirmen için harika bir fırsat sunuyor. Akşam saatlerinde sevdiğin bir yemeği hazırlayarak huzurlu anların tadını çıkarabilirsin.",
-   "ikizler": "Sevgili İkizler, iletişim becerilerinin zirvesinde olduğun bu Pazartesi günü yeni insanlarla tanışabilirsin. Yakın arkadaşlarından alacağın tatlı bir sürpriz gününün neşeyle dolmasını sağlayabilir. Sosyal ortamlarda parlamak ve fikirlerini paylaşmak sana çok iyi gelecek.",
-   "yengec": "Sevgili Yengeç, aile ilişkilerine odaklanmak ve sevdiklerinle kaliteli zaman geçirmek bugün seni çok mutlu edebilir. Ev ortamındaki sıcak ve samimi atmosfer, tüm haftanın yorgunluğunu unutturabilir. Birlikte yenecek lezzetli bir akşam yemeği bağlarınızı daha da güçlendirecektir.",
-   "aslan": "Sevgili Aslan, bugün kişisel bakımına ve dış görünüşüne zaman ayırmak kendine olan güvenini iki katına çıkarabilir. Girdiği ortamlarda enerjinle tüm dikkatleri üzerine çekmen mümkün görünüyor. Kendini şımartmak ve küçük ödüller vermek için harika bir gün.",
-   "basak": "Sevgili Başak, iş ve günlük rutinlerinde yapacağın ufak düzenlemeler hayatını oldukça kolaylaştırabilir. Detaylara gösterdiğin özen sayesinde günün sonunda büyük bir başarı hissi yaşayabilirsin. Akşam saatlerini tamamen kendine ayırıp kafa dinlemek sana çok iyi gelecektir.",
-   "terazi": "Sevgili Terazi, sanatla ilgilenmek, müzik dinlemek veya yeni bir estetik hobiye başlamak için bugünü değerlendirebilirsin. İçindeki yaratıcı kıvılcım çevrendeki insanları da pozitif yönde etkileyecektir. Estetik zevkini konuşturacağın keyifli anlar seni bekliyor.",
-   "akrep": "Sevgili Akrep, bugün içsel dünyana dönmek ve kendi kabuğunda dinlenmek sana huzur verebilir. Meditasyon yapmak ya da uzun zamandır okumak istediğin bir kitaba başlamak zihnini dinlendirecektir. Sezgilerinin sesini dinleyerek doğru kararlar alabilirsin.",
-   "yay": "Sevgili Yay, yeni bir seyahat planı yapmak veya yakın çevrendeki keşfedilmemiş yerleri gezmek ruhuna çok iyi gelebilir. Macera dolu ruhun bugün seni farklı ve keyifli aktivitelere yönlendirebilir. Öğrendiğin yeni bilgiler gününü unutulmaz kılacak.",
-   "oglak": "Sevgili Oğlak, kariyerinde attığın adımların meyvelerini toplarken yeni hedefler belirlemek için harika bir gün. Planlı ve disiplinli yapın sayesinde işlerini kolaylıkla yoluna koyabilirsin. Akşam saatlerinde kendini ödüllendirmeyi ihmal etme.",
-   "kova": "Sevgili Kova, yenilikçi fikirlerinle sosyal çevrende ilgi odağı olabilir ve ilham verebilirsin. Uzun zamandır hayalini kurduğun teknolojik veya dijital bir projeye adım atmak için doğru zaman olabilir. Arkadaşlarınla yapacağın derin sohbetler ufkunu açacaktır.",
-   "balik": "Sevgili Balık, hayal gücünün en yüksek olduğu bugün, sanatsal faaliyetlerle ilgilenmek ruhunu besleyebilir. Sevdiklerine karşı göstereceğin şefkatli yaklaşım aranızdaki bağları daha da anlamlı kılacaktır. Akşamı huzurlu müzikler eşliğinde dinlenerek geçirebilirsin."
+   "koc": "Güne enerjik bir başlangıç yaparak uzun süredir ertelediğin işlerin üstesinden kolayca gelebilirsin. Günün ilerleyen saatlerinde yakın bir arkadaşınla yapacağın kısa bir yürüyüş, zihnini boşaltmana ve harika fikirler geliştirmeni sağlayabilir.",
+   "boga": "Bugün evinde küçük değişiklikler yapmak ve yaşam alanını tazelemek ruhuna çok iyi gelebilir. Akşam saatlerinde mutfakta yeni bir tarif denemek, günün yorgunluğunu atarken sana keyifli anlar yaşatabilir.",
+   "ikizler": "İletişim trafiğinin yoğun olacağı bu günde, yeni insanlarla tanışmak sana ilham verebilir. Öğleden sonra katılacağın ufak bir sohbet veya etkinlik, gününü neşelendirecek sürpriz gelişmelere kapı aralayabilir.",
+   "yengec": "Sevdiklerinle ev ortamında vakit geçirmek ve onlarla derin sohbetler etmek bugün sana huzur verecek. Kendine seçeceğin sıcak bir içecek ve güzel bir kitap ile akşamı huzurlu bir şekilde tamamlayabilirsin.",
+   "aslan": "Yaratıcılığının zirvesinde olduğun bu gün, sanatsal veya estetik konulara odaklanmak için harika bir fırsat sunuyor. Kendini ifade ederken parlayacağın ortamlarda, etrafındakilerin hayran dolu bakışlarını üzer फी toplayabilirsin.",
+   "basak": "Günlük rutinine küçük ama neşeli dokunuşlar eklemek enerjini hızla yükseltebilir. Akşam saatlerinde çalışma masanı veya odanı yeniden düzenlemek, zihinsel olarak da ferahlamanı sağlayabilir.",
+   "terazi": "Estetik ve sanatla ilgili konular bugün tüm dikkatini çekebilir, yeni bir sergi veya müzik keşfi yapabilirsin. Dostlarınla paylaşacağın keyifli bir akşam yemeği, aranızdaki bağları daha da güçlendirebilir.",
+   "akrep": "İç sesine kulak vermek ve kendi kabuğuna çekilmek bugün sana çok iyi gelebilir. Uzun süredir merak ettiğin gizemli veya psikolojik bir konuyu araştırmak, zihnini tatmin edici bir yolculuğa çıkarabilir.",
+   "yay": "Yeni kültürler keşfetmek ve seyahat planları yapmak bugün en favori aktiviten olabilir. Arkadaş grubunla yapacağın heyecan verici bir plan, önümüzdeki günler için şimdiden yüzünü güldürebilir.",
+   "oglak": "Kariyerinde attığın adımların takdir edilmesi motivasyonunu gün boyunca yüksek tutabilir. Akşamüstü kendine ayıracağın sakin bir zaman dilimi, tüm günün yorgunluğunu unutturacak bir dinlenme fırsatı sunabilir.",
+   "kova": "Geleceğe dair yepyeni projeler ve sıra dışı fikirler zihninde adeta havada uçuşabilir. Bu harika fikirleri yakın arkadaşlarınla paylaşarak ortak bir yaratıcı çalışma başlatabilirsin.",
+   "balik": "Hayal gücünün çok aktif olduğu bugün, yazmak, resmetmek veya müzik dinlemek ruhunu besleyebilir. Duygusal anlamda kendini huzurlu ve akışta hissedeceğin, dingin bir gün geçirebilirsin."
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-07T20:32:14.652Z",
+  "guncelleme": "2026-12-07T21:03:06.729Z",
   "liste": [
    {
     "yol": "/haber/mut-ta-bugun-okullar-tatil-o0ff4f/",
@@ -21350,15 +21184,11 @@
     "sayi": 7
    },
    {
-    "yol": "/haber/mezitli-belediyesi-yeni-yil-oncesi-denetimlerini-siklastirdi-1isoujm/",
-    "sayi": 6
-   },
-   {
     "yol": "/haber/mersin-de-bitki-koruma-urunlerine-yonelik-capraz-denetim-1e34oqk/",
     "sayi": 6
    },
    {
-    "yol": "/haber/mersin-buyuksehir-ile-kilikya-nin-binlerce-yillik-tarihine-kesif-yolcu-1nktaum/",
+    "yol": "/haber/mezitli-belediyesi-yeni-yil-oncesi-denetimlerini-siklastirdi-1isoujm/",
     "sayi": 6
    },
    {
@@ -21367,6 +21197,10 @@
    },
    {
     "yol": "/haber/mersin-mem-den-gelecegin-izinde-motivasyon-dolu-bir-kamp-11i416n/",
+    "sayi": 6
+   },
+   {
+    "yol": "/haber/mersin-buyuksehir-ile-kilikya-nin-binlerce-yillik-tarihine-kesif-yolcu-1nktaum/",
     "sayi": 6
    },
    {
@@ -21382,6 +21216,14 @@
     "sayi": 3
    },
    {
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o5afdd/",
+    "sayi": 3
+   },
+   {
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-oebc3e/",
+    "sayi": 3
+   },
+   {
     "yol": "/haber/mut-ta-bugun-okullar-tatil-ofaeb5/",
     "sayi": 3
    },
@@ -21390,19 +21232,11 @@
     "sayi": 3
    },
    {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-oebc3e/",
-    "sayi": 3
-   },
-   {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-o5afdd/",
-    "sayi": 3
-   },
-   {
-    "yol": "/haber/mut-ta-tasimali-egitime-kar-engeli-169cwvg/",
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o1cf6c/",
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-in-yesil-sehir-yol-haritasi-ortak-akilla-sekilleniyor-1jul380/",
+    "yol": "/haber/mut-ta-tasimali-egitime-kar-engeli-169cwvg/",
     "sayi": 2
    },
    {
@@ -21410,7 +21244,7 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-o1cf6c/",
+    "yol": "/haber/mersin-in-yesil-sehir-yol-haritasi-ortak-akilla-sekilleniyor-1jul380/",
     "sayi": 2
    },
    {
@@ -21418,7 +21252,39 @@
     "sayi": 2
    },
    {
+    "yol": "/haber/karaman-mut-sertavul-gecidi-yolu-kar-ve-tipi-tir-ve-cekici-nedeniyle-t-r7ef31/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/parilti-gonulluluk-iyiligi-buyuten-en-guclu-dayanismadir-oddgvw/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-nobetci-eczaneler-5-aralik-cumartesi-e68a0a/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/gulnar-da-bugun-okullar-tatil-o3dab7/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o6d924/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o9052e/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-oef3a6/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o52160/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o76e60/",
     "sayi": 1
    },
    {
@@ -21430,35 +21296,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-o76e60/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-oef3a6/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-o9052e/",
-    "sayi": 1
-   },
-   {
     "yol": "/okullar-tatil-mi/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/parilti-gonulluluk-iyiligi-buyuten-en-guclu-dayanismadir-oddgvw/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-o16afe/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/karaman-mut-sertavul-gecidi-yolu-kar-ve-tipi-tir-ve-cekici-nedeniyle-t-r7ef31/",
-    "sayi": 1
-   },
-   {
-    "yol": "/kar-tatili/",
     "sayi": 1
    },
    {
@@ -21466,11 +21304,19 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/otomotiv-sektorunun-onde-gelen-isimleri-ogrencilerimizle-bulustu-er4nbp/",
+    "yol": "/hakkimizda/",
     "sayi": 1
    },
    {
-    "yol": "/haber/gulnar-da-yarin-okullar-tatil-o89050/",
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o63699/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/gulnar-da-bugun-okullar-tatil-o3016b/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o16afe/",
     "sayi": 1
    },
    {
@@ -21478,55 +21324,31 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-nobetci-eczaneler-5-aralik-cumartesi-e68a0a/",
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o9532b/",
     "sayi": 1
    },
    {
     "yol": "/haber/mut-ta-bugun-okullar-tatil-o491b8/",
     "sayi": 1
-   },
-   {
-    "yol": "/hakkimizda/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-o62018/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-o63699/",
-    "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-07T20:32:16.408Z",
+  "guncelleme": "2026-12-07T21:04:11.740Z",
   "deniz": {
    "sicaklik": 19.3,
    "dalga": 0.26
   },
   "hava": {
-   "aqi": 48,
-   "pm25": 28.9,
-   "pm10": 33.1,
-   "uvMax": 1
+   "aqi": 44,
+   "pm25": 22,
+   "pm10": 25.1,
+   "uvMax": 1.7
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-07T20:32:18.544Z",
+  "guncelleme": "2026-12-07T21:04:14.101Z",
   "giden": [
-   {
-    "no": [
-     "PC2093"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-07T20:50:00.000Z",
-    "tahmini": "2026-12-07T20:55:00.000Z",
-    "kapi": "106",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2475"
@@ -22300,7 +22122,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-07T20:32:18.544Z",
+  "guncelleme": "2026-12-07T21:04:14.100Z",
   "liste": [
    {
     "id": 37223,
