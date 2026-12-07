@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T12:38:04.026Z",
+ "guncelleme": "2026-12-07T13:04:01.170Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 9,
@@ -110,13 +110,13 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 10,
+   "sicaklik": 9,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-07",
      "min": 5,
-     "max": 10,
+     "max": 9,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-07T12:38:08.970Z",
+  "guncelleme": "2026-12-07T13:04:07.068Z",
   "liste": [
    {
     "ad": "Birtan Eczanesi",
@@ -762,8 +762,24 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-07T12:38:10.287Z",
+  "guncelleme": "2026-12-07T13:04:08.483Z",
   "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "ERDEMLİ İLÇESİ,TABİYE MAHALLESİNE BAĞLI ALATA CADDESİ ARIZA NEDENİ İLE SAAT 17:00 E KADAR SU KESİNTİSİ YAŞANACAKTIR",
+    "baslangic": "2026-12-07T13:00:00.000Z",
+    "bitis": "2026-12-07T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Tabiye"
+      ]
+     }
+    ]
+   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -994,7 +1010,7 @@
   "kaynakSaati": "2026-12-07 15:38:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-07T12:38:15.274Z",
+  "guncelleme": "2026-12-07T13:04:14.001Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -1919,7 +1935,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-07T12:03:49.156Z",
+  "guncelleme": "2026-12-07T13:04:15.995Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -2272,6 +2288,20 @@
     },
     {
      "sira": 2,
+     "takim": "Açıkalın Erciyes 38",
+     "ham": "AÇIKALIN ERCİYES 38 FUTBOL SPOR KULÜBÜ",
+     "o": 15,
+     "g": 11,
+     "b": 2,
+     "m": 2,
+     "a": 38,
+     "y": 17,
+     "av": 21,
+     "p": 35,
+     "mersin": false
+    },
+    {
+     "sira": 3,
      "takim": "Eti Gübre Mazıdağı Fosfat Spor",
      "ham": "ETİ GÜBRE MAZIDAĞI FOSFAT SPOR",
      "o": 15,
@@ -2285,7 +2315,7 @@
      "mersin": false
     },
     {
-     "sira": 3,
+     "sira": 4,
      "takim": "Bitlis 1916",
      "ham": "BİTLİS 1916 FUTBOL SPOR KULÜBÜ",
      "o": 15,
@@ -2295,20 +2325,6 @@
      "a": 35,
      "y": 11,
      "av": 24,
-     "p": 32,
-     "mersin": false
-    },
-    {
-     "sira": 4,
-     "takim": "Açıkalın Erciyes 38",
-     "ham": "AÇIKALIN ERCİYES 38 FUTBOL SPOR KULÜBÜ",
-     "o": 14,
-     "g": 10,
-     "b": 2,
-     "m": 2,
-     "a": 33,
-     "y": 15,
-     "av": 18,
      "p": 32,
      "mersin": false
     },
@@ -2372,13 +2388,13 @@
      "sira": 9,
      "takim": "Halil Bayram İnşaat Karaköprü Belediyespor",
      "ham": "HALİL BAYRAM İNŞAAT KARAKÖPRÜ BELEDİYESPOR",
-     "o": 14,
+     "o": 15,
      "g": 8,
      "b": 2,
-     "m": 4,
-     "a": 30,
-     "y": 18,
-     "av": 12,
+     "m": 5,
+     "a": 32,
+     "y": 23,
+     "av": 9,
      "p": 26,
      "mersin": false
     },
@@ -2578,7 +2594,7 @@
      "tarih": "2026-12-07",
      "saat": "13:00",
      "ev": "Halil Bayram İnşaat Karaköprü Belediyespor",
-     "skor": null,
+     "skor": "2-5",
      "dep": "Açıkalın Erciyes 38",
      "mersin": false
     }
@@ -4442,7 +4458,7 @@
       ]
      },
      "25": {
-      "alindi": "2026-12-06T12:02:33.244Z",
+      "alindi": "2026-12-07T13:04:27.417Z",
       "maclar": [
        {
         "ev": "Beşiktaş",
@@ -4510,7 +4526,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-12-06T12:02:34.461Z",
+      "alindi": "2026-12-07T13:04:28.707Z",
       "maclar": [
        {
         "ev": "Kocaelispor",
@@ -7422,7 +7438,7 @@
       ]
      },
      "28": {
-      "alindi": "2026-12-06T12:02:40.594Z",
+      "alindi": "2026-12-07T13:04:35.311Z",
       "maclar": [
        {
         "ev": "Batman Petrol Spor",
@@ -7497,7 +7513,7 @@
       ]
      },
      "29": {
-      "alindi": "2026-12-06T12:02:41.965Z",
+      "alindi": "2026-12-07T13:04:36.600Z",
       "maclar": [
        {
         "ev": "Artı Değer Van Spor",
@@ -10250,7 +10266,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-12-06T12:02:49.005Z",
+      "alindi": "2026-12-07T13:04:43.113Z",
       "maclar": [
        {
         "ev": "Çorlu Spor 1947",
@@ -10318,7 +10334,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-12-06T12:02:50.224Z",
+      "alindi": "2026-12-07T13:04:44.408Z",
       "maclar": [
        {
         "ev": "Kızılkaya Tarım Şanlıurfaspor",
@@ -12673,7 +12689,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-12-06T12:02:56.449Z",
+      "alindi": "2026-12-07T13:04:50.916Z",
       "maclar": [
        {
         "ev": "52 Orduspor FK",
@@ -12734,7 +12750,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-12-06T12:02:57.668Z",
+      "alindi": "2026-12-07T13:04:52.217Z",
       "maclar": [
        {
         "ev": "Akedaş Kahramanmaraş İstiklal Spor",
@@ -15110,7 +15126,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-12-06T12:03:03.830Z",
+      "alindi": "2026-12-07T13:04:59.204Z",
       "maclar": [
        {
         "ev": "Kartal Bulvar Kartalimen Spor",
@@ -15178,7 +15194,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-12-06T12:03:05.054Z",
+      "alindi": "2026-12-07T13:05:00.504Z",
       "maclar": [
        {
         "ev": "Düzce Cam Düzcespor",
@@ -17739,7 +17755,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-12-06T12:03:14.023Z",
+      "alindi": "2026-12-07T13:05:07.110Z",
       "maclar": [
        {
         "ev": "Eskişehirspor",
@@ -17807,7 +17823,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-12-06T12:03:15.244Z",
+      "alindi": "2026-12-07T13:05:08.408Z",
       "maclar": [
        {
         "ev": "Kepez Spor",
@@ -20368,7 +20384,7 @@
       ]
      },
      "26": {
-      "alindi": "2026-12-06T12:03:22.340Z",
+      "alindi": "2026-12-07T13:05:14.940Z",
       "maclar": [
        {
         "ev": "Yeni Mersin İdmanyurdu",
@@ -20436,7 +20452,7 @@
       ]
      },
      "27": {
-      "alindi": "2026-12-06T12:03:23.601Z",
+      "alindi": "2026-12-07T13:05:16.725Z",
       "maclar": [
        {
         "ev": "Yeni Malatyaspor",
@@ -21114,7 +21130,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-07T12:04:52.786Z",
+    "guncelleme": "2026-12-07T13:05:18.021Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21196,12 +21212,12 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-07T12:04:54.069Z",
+    "guncelleme": "2026-12-07T13:05:19.297Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
       "kulup": "Bursaspor",
-      "gol": 19
+      "gol": 21
      },
      {
       "ad": "DANİEL MORENO MOSQUERA",
@@ -21278,7 +21294,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-07T12:04:55.367Z",
+    "guncelleme": "2026-12-07T13:05:20.587Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21377,7 +21393,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-07T12:38:15.782Z",
+  "guncelleme": "2026-12-07T13:04:14.614Z",
   "liste": [
    {
     "yol": "/haber/mut-ta-bugun-okullar-tatil-o0ff4f/",
@@ -21388,7 +21404,7 @@
     "sayi": 8
    },
    {
-    "yol": "/haber/mut-sertavul-gecidi-yolu-kar-ve-tipi-tir-ve-cekici-nedeniyle-trafige-k-r6fe8d/",
+    "yol": "/haber/akdeniz-de-park-ve-yesil-alanlar-yenileniyor-zu5pch/",
     "sayi": 6
    },
    {
@@ -21428,11 +21444,11 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/yeni-parti-il-baskanligi-binasi-aciliyor-83h496/",
+    "yol": "/haber/mersin-e-kar-erken-geldi-kirsal-mahalleler-ve-yaylalar-beyaza-burundu-14d1nrm/",
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-e-kar-erken-geldi-kirsal-mahalleler-ve-yaylalar-beyaza-burundu-14d1nrm/",
+    "yol": "/haber/yeni-parti-il-baskanligi-binasi-aciliyor-83h496/",
     "sayi": 2
    },
    {
@@ -21456,11 +21472,11 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/copluk-krali-ve-icatci-aralik-ta-da-mersin-de-opera-sahnesinde-15dwzot/",
+    "yol": "/hakkimizda/",
     "sayi": 1
    },
    {
-    "yol": "/hakkimizda/",
+    "yol": "/haber/copluk-krali-ve-icatci-aralik-ta-da-mersin-de-opera-sahnesinde-15dwzot/",
     "sayi": 1
    },
    {
@@ -21490,20 +21506,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-07T12:38:19.109Z",
+  "guncelleme": "2026-12-07T13:05:21.788Z",
   "deniz": {
    "sicaklik": 19.3,
    "dalga": 0.32
   },
   "hava": {
-   "aqi": 35,
-   "pm25": 3.8,
-   "pm10": 6.3,
+   "aqi": 39,
+   "pm25": 4.6,
+   "pm10": 6.8,
    "uvMax": 1
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-07T12:38:21.506Z",
+  "guncelleme": "2026-12-07T13:05:24.410Z",
   "giden": [
    {
     "no": [
@@ -21514,7 +21530,7 @@
     "planlanan": "2026-12-07T13:30:00.000Z",
     "tahmini": "2026-12-07T13:40:00.000Z",
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21915,18 +21931,6 @@
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "TK2460"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-07T12:45:00.000Z",
-    "tahmini": "2026-12-07T12:55:00.000Z",
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3012"
@@ -22334,11 +22338,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2460"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-08T12:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-07T12:38:21.506Z",
+  "guncelleme": "2026-12-07T13:05:24.409Z",
   "liste": [
    {
     "id": 37223,
