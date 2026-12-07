@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T23:02:01.536Z",
+ "guncelleme": "2026-12-07T23:32:08.296Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 2,
@@ -25,15 +25,15 @@
     },
     {
      "tarih": "2026-12-11",
-     "min": 7,
-     "max": 10,
-     "durum": "Hafif yağmurlu"
+     "min": 9,
+     "max": 11,
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-12",
-     "min": 7,
+     "min": 10,
      "max": 12,
-     "durum": "Az bulutlu"
+     "durum": "Bulutlu"
     }
    ]
   },
@@ -63,19 +63,19 @@
      "tarih": "2026-12-11",
      "min": 9,
      "max": 12,
-     "durum": "Kuvvetli sağanak"
+     "durum": "Sağanak"
     },
     {
      "tarih": "2026-12-12",
-     "min": 7,
-     "max": 14,
-     "durum": "Parçalı bulutlu"
+     "min": 11,
+     "max": 13,
+     "durum": "Yağmurlu"
     }
    ]
   },
   "aydincik": {
    "sicaklik": 4,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-08",
@@ -98,14 +98,14 @@
     {
      "tarih": "2026-12-11",
      "min": 9,
-     "max": 13,
-     "durum": "Sağanak"
+     "max": 11,
+     "durum": "Hafif sağanak"
     },
     {
      "tarih": "2026-12-12",
-     "min": 7,
-     "max": 14,
-     "durum": "Parçalı bulutlu"
+     "min": 11,
+     "max": 15,
+     "durum": "Kuvvetli yağmur"
     }
    ]
   },
@@ -350,19 +350,19 @@
     {
      "tarih": "2026-12-11",
      "min": 9,
-     "max": 11,
-     "durum": "Hafif yağmurlu"
+     "max": 12,
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-12",
-     "min": 6,
+     "min": 10,
      "max": 13,
-     "durum": "Parçalı bulutlu"
+     "durum": "Hafif yağmurlu"
     }
    ]
   },
   "tarsus": {
-   "sicaklik": 4,
+   "sicaklik": 3,
    "durum": "Açık",
    "gunler": [
     {
@@ -385,15 +385,15 @@
     },
     {
      "tarih": "2026-12-11",
-     "min": 7,
+     "min": 8,
      "max": 10,
-     "durum": "Yağmurlu"
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-12",
-     "min": 9,
-     "max": 12,
-     "durum": "Parçalı bulutlu"
+     "min": 10,
+     "max": 11,
+     "durum": "Bulutlu"
     }
    ]
   },
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-07T23:02:06.395Z",
+  "guncelleme": "2026-12-07T23:32:11.831Z",
   "liste": [
    {
     "ad": "Birtan Eczanesi",
@@ -686,7 +686,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-07T23:02:08.017Z",
+  "guncelleme": "2026-12-07T23:32:12.982Z",
   "liste": [
    {
     "tur": "su",
@@ -715,32 +715,32 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-07T23:02:13.432Z",
+  "guncelleme": "2026-12-07T23:32:17.756Z",
   "kalemler": {
    "gram": {
-    "alis": 6198.48,
-    "satis": 6199.56,
-    "degisim": -0.02
+    "alis": 6225.9,
+    "satis": 6226.98,
+    "degisim": 0.42
    },
    "ceyrek": {
-    "alis": 10131,
-    "satis": 10306,
-    "degisim": 0.04
+    "alis": 10174,
+    "satis": 10349,
+    "degisim": 0.46
    },
    "gumus": {
-    "alis": 74.18,
-    "satis": 74.31,
-    "degisim": -0.07
+    "alis": 74.76,
+    "satis": 74.88,
+    "degisim": 0.69
    },
    "usd": {
-    "alis": 50.9953,
-    "satis": 51.0587,
-    "degisim": 0.04
+    "alis": 51.0087,
+    "satis": 51.054,
+    "degisim": 0.05
    },
    "eur": {
-    "alis": 55.4186,
-    "satis": 55.5491,
-    "degisim": -0.01
+    "alis": 55.4723,
+    "satis": 55.5443,
+    "degisim": 0.03
    },
    "bist": {
     "alis": null,
@@ -748,132 +748,132 @@
     "degisim": -2.11
    },
    "btc": {
-    "satis": 2433083,
-    "usd": 47683,
-    "degisim": 4.13
+    "satis": 2448341,
+    "usd": 47981,
+    "degisim": 3.69
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 6198.48,
-    "satis": 6199.56,
-    "degisim": -0.02
+    "alis": 6225.9,
+    "satis": 6226.98,
+    "degisim": 0.42
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 10131,
-    "satis": 10306,
-    "degisim": 0.04
+    "alis": 10174,
+    "satis": 10349,
+    "degisim": 0.46
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 20262,
-    "satis": 20486,
-    "degisim": 0.03
+    "alis": 20347,
+    "satis": 20572,
+    "degisim": 0.45
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 40400,
-    "satis": 40910,
-    "degisim": 0.03
+    "alis": 40570,
+    "satis": 41081,
+    "degisim": 0.45
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 41456,
-    "satis": 41881,
-    "degisim": 0.03
+    "alis": 41631,
+    "satis": 42056,
+    "degisim": 0.45
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 41456,
-    "satis": 41881,
-    "degisim": 0.03
+    "alis": 41631,
+    "satis": 42056,
+    "degisim": 0.45
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 41456,
-    "satis": 41881,
-    "degisim": 0.03
+    "alis": 41631,
+    "satis": 42056,
+    "degisim": 0.45
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5653.95,
-    "satis": 5866.18,
-    "degisim": 0.04
+    "alis": 5677.81,
+    "satis": 5891.15,
+    "degisim": 0.46
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4297,
-    "satis": 5020,
-    "degisim": 0.1
+    "alis": 4314,
+    "satis": 5040,
+    "degisim": 0.5
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3390.58,
-    "satis": 4570.23,
-    "degisim": 0.03
+    "alis": 3405.27,
+    "satis": 4587.49,
+    "degisim": 0.41
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 6167.49,
-    "satis": 6168.56,
-    "degisim": -0.02
+    "alis": 6194.77,
+    "satis": 6195.85,
+    "degisim": 0.42
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 74.18,
-    "satis": 74.31,
-    "degisim": -0.07
+    "alis": 74.76,
+    "satis": 74.88,
+    "degisim": 0.69
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 50.9953,
-    "satis": 51.0587,
-    "degisim": 0.04
+    "alis": 51.0087,
+    "satis": 51.054,
+    "degisim": 0.05
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.4186,
-    "satis": 55.5491,
-    "degisim": -0.01
+    "alis": 55.4723,
+    "satis": 55.5443,
+    "degisim": 0.03
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 66.2769,
-    "satis": 66.4276,
-    "degisim": 0.01
+    "alis": 66.3216,
+    "satis": 66.4227,
+    "degisim": 0.04
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.7905,
-    "satis": 59.9281,
-    "degisim": 0.07
+    "alis": 59.8118,
+    "satis": 59.8794,
+    "degisim": 0.05
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.5818,
-    "satis": 13.6036,
-    "degisim": 0.05
+    "alis": 13.5839,
+    "satis": 13.6035,
+    "degisim": 0.06
    },
    {
     "k": "RUB",
@@ -883,10 +883,10 @@
     "degisim": 0.04
    }
   ],
-  "kaynakSaati": "2026-12-08 02:02:01"
+  "kaynakSaati": "2026-12-08 02:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-07T23:02:15.424Z",
+  "guncelleme": "2026-12-07T23:32:19.847Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.57,
@@ -21169,7 +21169,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-07T23:02:15.889Z",
+  "guncelleme": "2026-12-07T23:32:20.392Z",
   "liste": [
    {
     "yol": "/haber/mut-ta-bugun-okullar-tatil-o0ff4f/",
@@ -21334,7 +21334,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-07T23:03:06.146Z",
+  "guncelleme": "2026-12-07T23:32:22.129Z",
   "deniz": {
    "sicaklik": 19.3,
    "dalga": 0.26
@@ -21347,7 +21347,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-07T23:03:08.468Z",
+  "guncelleme": "2026-12-07T23:32:24.123Z",
   "giden": [
    {
     "no": [
@@ -21732,7 +21732,7 @@
     "planlanan": "2026-12-07T23:45:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -22118,11 +22118,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3148"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-08T23:30:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-07T23:03:08.468Z",
+  "guncelleme": "2026-12-07T23:32:24.123Z",
   "liste": [
    {
     "id": 37223,
