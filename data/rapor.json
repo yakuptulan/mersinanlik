@@ -1387,15 +1387,18 @@
    ]
   },
   "2026-12-07": {
-   "guncelleme": "2026-12-07T06:35:37.616Z",
-   "mersinHaber": 37,
-   "kendiYazimiz": 34,
-   "turkiyeDunya": 31,
-   "otomatik": 25,
+   "guncelleme": "2026-12-07T07:08:50.039Z",
+   "mersinHaber": 43,
+   "kendiYazimiz": 39,
+   "turkiyeDunya": 43,
+   "otomatik": 30,
    "otomatikTurler": {
     "ucus": 1,
-    "okul": 23,
-    "su": 1
+    "okul": 25,
+    "su": 1,
+    "bulten": 1,
+    "piyasa": 1,
+    "is": 1
    },
    "otomatikBasliklar": [
     {
@@ -1522,14 +1525,38 @@
      "baslik": "Mut'ta bugün okullar tatil",
      "tur": "okul",
      "saat": "09:35"
+    },
+    {
+     "baslik": "Yeni Mersin İdmanyurduspor Altıncı Sıraya Yükseldi",
+     "tur": "bulten",
+     "saat": "10:08"
+    },
+    {
+     "baslik": "7 Aralık 2026 altın fiyatları: Gram altın, çeyrek altın bugün ne kadar?",
+     "tur": "piyasa",
+     "saat": "10:08"
+    },
+    {
+     "baslik": "Mut'ta bugün okullar tatil",
+     "tur": "okul",
+     "saat": "10:08"
+    },
+    {
+     "baslik": "Gülnar'da bugün okullar tatil",
+     "tur": "okul",
+     "saat": "10:08"
+    },
+    {
+     "baslik": "Mersin iş ilanları: İŞKUR'da bu hafta 333 açık ilan, 677 kişilik pozisyon",
+     "tur": "is",
+     "saat": "10:08"
     }
    ],
-   "gorsel": 14,
+   "gorsel": 15,
    "bilgi": 0,
    "gezi": 0,
    "kaynakHatalari": [
-    "akdeniz-belediyesi (fetch failed)",
-    "mersingundem (fetch failed)"
+    "akdeniz-belediyesi (fetch failed)"
    ]
   }
  }
