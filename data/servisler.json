@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T18:31:59.205Z",
+ "guncelleme": "2026-12-07T19:02:41.509Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 6,
@@ -146,13 +146,13 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": -3,
+   "sicaklik": -4,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-07",
      "min": -4,
-     "max": -3,
+     "max": -4,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": -3,
-   "durum": "Parçalı bulutlu",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-07",
@@ -326,13 +326,13 @@
    ]
   },
   "silifke": {
-   "sicaklik": 5,
+   "sicaklik": 4,
    "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-07",
      "min": 4,
-     "max": 5,
+     "max": 4,
      "durum": "Az bulutlu"
     },
     {
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-07T18:32:03.380Z",
+  "guncelleme": "2026-12-07T19:02:45.751Z",
   "liste": [
    {
     "ad": "Birtan Eczanesi",
@@ -952,7 +952,7 @@
   "kaynakSaati": "2026-12-07 21:32:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-07T18:32:11.457Z",
+  "guncelleme": "2026-12-07T19:02:59.975Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.47,
@@ -1877,7 +1877,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-07T18:32:15.860Z",
+  "guncelleme": "2026-12-07T19:03:03.256Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -1968,6 +1968,20 @@
     },
     {
      "sira": 7,
+     "takim": "Kasımpaşa",
+     "ham": "KASIMPAŞA A.Ş.",
+     "o": 14,
+     "g": 6,
+     "b": 6,
+     "m": 2,
+     "a": 22,
+     "y": 16,
+     "av": 6,
+     "p": 24,
+     "mersin": false
+    },
+    {
+     "sira": 8,
      "takim": "Kocaelispor",
      "ham": "KOCAELİSPOR",
      "o": 14,
@@ -1978,20 +1992,6 @@
      "y": 13,
      "av": 5,
      "p": 24,
-     "mersin": false
-    },
-    {
-     "sira": 8,
-     "takim": "Kasımpaşa",
-     "ham": "KASIMPAŞA A.Ş.",
-     "o": 13,
-     "g": 6,
-     "b": 5,
-     "m": 2,
-     "a": 21,
-     "y": 15,
-     "av": 6,
-     "p": 23,
      "mersin": false
     },
     {
@@ -2012,14 +2012,14 @@
      "sira": 10,
      "takim": "Göztepe",
      "ham": "GÖZTEPE A.Ş.",
-     "o": 13,
+     "o": 14,
      "g": 5,
-     "b": 3,
+     "b": 4,
      "m": 5,
-     "a": 23,
-     "y": 20,
+     "a": 24,
+     "y": 21,
      "av": 3,
-     "p": 18,
+     "p": 19,
      "mersin": false
     },
     {
@@ -2204,7 +2204,7 @@
      "tarih": "2026-12-07",
      "saat": "20:00",
      "ev": "Kasımpaşa",
-     "skor": null,
+     "skor": "1-1",
      "dep": "Göztepe",
      "mersin": false
     }
@@ -2696,6 +2696,20 @@
      },
      {
       "sira": 7,
+      "takim": "Kasımpaşa",
+      "ham": "KASIMPAŞA A.Ş.",
+      "o": 14,
+      "g": 6,
+      "b": 6,
+      "m": 2,
+      "a": 22,
+      "y": 16,
+      "av": 6,
+      "p": 24,
+      "mersin": false
+     },
+     {
+      "sira": 8,
       "takim": "Kocaelispor",
       "ham": "KOCAELİSPOR",
       "o": 14,
@@ -2706,20 +2720,6 @@
       "y": 13,
       "av": 5,
       "p": 24,
-      "mersin": false
-     },
-     {
-      "sira": 8,
-      "takim": "Kasımpaşa",
-      "ham": "KASIMPAŞA A.Ş.",
-      "o": 13,
-      "g": 6,
-      "b": 5,
-      "m": 2,
-      "a": 21,
-      "y": 15,
-      "av": 6,
-      "p": 23,
       "mersin": false
      },
      {
@@ -2740,14 +2740,14 @@
       "sira": 10,
       "takim": "Göztepe",
       "ham": "GÖZTEPE A.Ş.",
-      "o": 13,
+      "o": 14,
       "g": 5,
-      "b": 3,
+      "b": 4,
       "m": 5,
-      "a": 23,
-      "y": 20,
+      "a": 24,
+      "y": 21,
       "av": 3,
-      "p": 18,
+      "p": 19,
       "mersin": false
      },
      {
@@ -2932,7 +2932,7 @@
       "tarih": "2026-12-07",
       "saat": "20:00",
       "ev": "Kasımpaşa",
-      "skor": null,
+      "skor": "1-1",
       "dep": "Göztepe",
       "mersin": false
      }
@@ -3647,7 +3647,7 @@
       {
        "ev": "Kasımpaşa",
        "dep": "Göztepe",
-       "skor": null
+       "skor": "1-1"
       }
      ],
      "15": [
@@ -5123,19 +5123,19 @@
       "G",
       "B"
      ],
+     "Kasımpaşa": [
+      "B",
+      "G",
+      "G",
+      "M",
+      "B"
+     ],
      "Kocaelispor": [
       "B",
       "G",
       "B",
       "G",
       "B"
-     ],
-     "Kasımpaşa": [
-      "G",
-      "B",
-      "G",
-      "G",
-      "M"
      ],
      "Çaykur Rizespor": [
       "B",
@@ -5146,10 +5146,10 @@
      ],
      "Göztepe": [
       "G",
-      "G",
       "M",
       "G",
-      "M"
+      "M",
+      "B"
      ],
      "Arca Çorum FK": [
       "G",
@@ -5300,6 +5300,20 @@
      },
      {
       "sira": 7,
+      "takim": "Turka Esenler Erokspor",
+      "ham": "TURKA ESENLER EROKSPOR",
+      "o": 17,
+      "g": 7,
+      "b": 6,
+      "m": 4,
+      "a": 25,
+      "y": 19,
+      "av": 6,
+      "p": 27,
+      "mersin": false
+     },
+     {
+      "sira": 8,
       "takim": "Mardin 1969 Spor",
       "ham": "MARDİN 1969 SPOR",
       "o": 16,
@@ -5310,20 +5324,6 @@
       "y": 18,
       "av": 2,
       "p": 25,
-      "mersin": false
-     },
-     {
-      "sira": 8,
-      "takim": "Turka Esenler Erokspor",
-      "ham": "TURKA ESENLER EROKSPOR",
-      "o": 16,
-      "g": 6,
-      "b": 6,
-      "m": 4,
-      "a": 24,
-      "y": 19,
-      "av": 5,
-      "p": 24,
       "mersin": false
      },
      {
@@ -5342,6 +5342,20 @@
      },
      {
       "sira": 10,
+      "takim": "Mısırlıcomtr Fatih Karagümrük",
+      "ham": "MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.",
+      "o": 17,
+      "g": 6,
+      "b": 5,
+      "m": 6,
+      "a": 23,
+      "y": 20,
+      "av": 3,
+      "p": 23,
+      "mersin": false
+     },
+     {
+      "sira": 11,
       "takim": "Muğlaspor",
       "ham": "MUĞLASPOR KULÜBÜ",
       "o": 17,
@@ -5352,20 +5366,6 @@
       "y": 28,
       "av": -6,
       "p": 22,
-      "mersin": false
-     },
-     {
-      "sira": 11,
-      "takim": "Mısırlıcomtr Fatih Karagümrük",
-      "ham": "MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.",
-      "o": 16,
-      "g": 5,
-      "b": 5,
-      "m": 6,
-      "a": 20,
-      "y": 19,
-      "av": 1,
-      "p": 20,
       "mersin": false
      },
      {
@@ -5428,13 +5428,13 @@
       "sira": 16,
       "takim": "Artı Değer Van Spor",
       "ham": "ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ",
-      "o": 16,
+      "o": 17,
       "g": 5,
       "b": 4,
-      "m": 7,
-      "a": 19,
-      "y": 26,
-      "av": -7,
+      "m": 8,
+      "a": 20,
+      "y": 29,
+      "av": -9,
       "p": 17,
       "mersin": false
      },
@@ -5442,13 +5442,13 @@
       "sira": 17,
       "takim": "Orfa Yapı Pendikspor",
       "ham": "ORFA YAPI PENDİKSPOR FUTBOL A.Ş.",
-      "o": 16,
+      "o": 17,
       "g": 4,
       "b": 5,
-      "m": 7,
+      "m": 8,
       "a": 18,
-      "y": 27,
-      "av": -9,
+      "y": 28,
+      "av": -10,
       "p": 17,
       "mersin": false
      },
@@ -5554,17 +5554,9 @@
      },
      {
       "tarih": "2026-12-07",
-      "saat": "17:00",
-      "ev": "Mardin 1969 Spor",
-      "skor": null,
-      "dep": "Sms Grup Sarıyer",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-07",
       "saat": "20:00",
       "ev": "Mısırlıcomtr Fatih Karagümrük",
-      "skor": null,
+      "skor": "3-1",
       "dep": "Artı Değer Van Spor",
       "mersin": false
      },
@@ -5572,8 +5564,16 @@
       "tarih": "2026-12-07",
       "saat": "20:00",
       "ev": "Turka Esenler Erokspor",
-      "skor": null,
+      "skor": "1-0",
       "dep": "Orfa Yapı Pendikspor",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-17",
+      "saat": "17:00",
+      "ev": "Mardin 1969 Spor",
+      "skor": null,
+      "dep": "Sms Grup Sarıyer",
       "mersin": false
      }
     ],
@@ -6537,19 +6537,14 @@
        "skor": "1-0"
       },
       {
-       "ev": "Mardin 1969 Spor",
-       "dep": "Sms Grup Sarıyer",
-       "skor": null
-      },
-      {
        "ev": "Mısırlıcomtr Fatih Karagümrük",
        "dep": "Artı Değer Van Spor",
-       "skor": null
+       "skor": "3-1"
       },
       {
        "ev": "Turka Esenler Erokspor",
        "dep": "Orfa Yapı Pendikspor",
-       "skor": null
+       "skor": "1-0"
       }
      ],
      "18": [
@@ -6620,12 +6615,12 @@
      "Boluspor": "3593",
      "Alagöz Holding Iğdır": "9387",
      "Ekenler Beton Sivasspor": "74",
-     "Mardin 1969 Spor": "8758",
-     "Sms Grup Sarıyer": "3602",
      "Mısırlıcomtr Fatih Karagümrük": "3611",
      "Artı Değer Van Spor": "2020",
      "Turka Esenler Erokspor": "964",
      "Orfa Yapı Pendikspor": "3623",
+     "Mardin 1969 Spor": "8758",
+     "Sms Grup Sarıyer": "3602",
      "Van Spor": "2020"
     },
     "fikstur": {
@@ -8248,19 +8243,19 @@
       "B",
       "M"
      ],
+     "Turka Esenler Erokspor": [
+      "G",
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
      "Mardin 1969 Spor": [
       "G",
       "G",
       "B",
       "M",
       "M"
-     ],
-     "Turka Esenler Erokspor": [
-      "M",
-      "G",
-      "G",
-      "G",
-      "G"
      ],
      "Antalyaspor": [
       "B",
@@ -8269,19 +8264,19 @@
       "G",
       "B"
      ],
+     "Mısırlıcomtr Fatih Karagümrük": [
+      "M",
+      "G",
+      "B",
+      "M",
+      "G"
+     ],
      "Muğlaspor": [
       "M",
       "M",
       "M",
       "G",
       "B"
-     ],
-     "Mısırlıcomtr Fatih Karagümrük": [
-      "G",
-      "M",
-      "G",
-      "B",
-      "M"
      ],
      "Sms Grup Sarıyer": [
       "M",
@@ -8314,16 +8309,16 @@
      "Artı Değer Van Spor": [
       "G",
       "G",
-      "G",
       "M",
-      "B"
+      "B",
+      "M"
      ],
      "Orfa Yapı Pendikspor": [
-      "B",
       "G",
       "M",
       "M",
-      "G"
+      "G",
+      "M"
      ],
      "Ekenler Beton Sivasspor": [
       "M",
@@ -21072,7 +21067,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-07T18:33:06.099Z",
+    "guncelleme": "2026-12-07T19:03:46.985Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21154,7 +21149,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-07T18:33:07.354Z",
+    "guncelleme": "2026-12-07T19:03:48.269Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21236,7 +21231,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-07T18:33:08.619Z",
+    "guncelleme": "2026-12-07T19:03:49.568Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21335,7 +21330,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-07T18:32:12.073Z",
+  "guncelleme": "2026-12-07T19:03:01.818Z",
   "liste": [
    {
     "yol": "/haber/mut-ta-bugun-okullar-tatil-o0ff4f/",
@@ -21354,11 +21349,11 @@
     "sayi": 6
    },
    {
-    "yol": "/haber/mezitli-belediyesi-yeni-yil-oncesi-denetimlerini-siklastirdi-1isoujm/",
+    "yol": "/haber/mersin-buyuksehir-ile-kilikya-nin-binlerce-yillik-tarihine-kesif-yolcu-1nktaum/",
     "sayi": 6
    },
    {
-    "yol": "/haber/mersin-buyuksehir-ile-kilikya-nin-binlerce-yillik-tarihine-kesif-yolcu-1nktaum/",
+    "yol": "/haber/mezitli-belediyesi-yeni-yil-oncesi-denetimlerini-siklastirdi-1isoujm/",
     "sayi": 6
    },
    {
@@ -21378,10 +21373,6 @@
     "sayi": 4
    },
    {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-o5afdd/",
-    "sayi": 3
-   },
-   {
     "yol": "/haber/mut-ta-bugun-okullar-tatil-ofaeb5/",
     "sayi": 3
    },
@@ -21394,7 +21385,19 @@
     "sayi": 3
    },
    {
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o5afdd/",
+    "sayi": 3
+   },
+   {
+    "yol": "/haber/mut-ta-tasimali-egitime-kar-engeli-169cwvg/",
+    "sayi": 2
+   },
+   {
     "yol": "/haber/mersin-in-yesil-sehir-yol-haritasi-ortak-akilla-sekilleniyor-1jul380/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o306de/",
     "sayi": 2
    },
    {
@@ -21414,23 +21417,15 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o62018/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/gulnar-da-bugun-okullar-tatil-o3016b/",
     "sayi": 1
    },
    {
     "yol": "/haber/mut-ta-bugun-okullar-tatil-o63699/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-o62018/",
-    "sayi": 1
-   },
-   {
-    "yol": "/hakkimizda/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-nobetci-eczaneler-5-aralik-cumartesi-e68a0a/",
     "sayi": 1
    },
    {
@@ -21442,11 +21437,15 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/gulnar-da-yarin-okullar-tatil-o211c1/",
+    "yol": "/hakkimizda/",
     "sayi": 1
    },
    {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-o45db6/",
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o16afe/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-nobetci-eczaneler-5-aralik-cumartesi-e68a0a/",
     "sayi": 1
    },
    {
@@ -21454,7 +21453,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/gulnar-da-yarin-okullar-tatil-o89050/",
+    "yol": "/haber/gulnar-da-yarin-okullar-tatil-o211c1/",
     "sayi": 1
    },
    {
@@ -21466,7 +21465,11 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-o306de/",
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o45db6/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-oef3a6/",
     "sayi": 1
    },
    {
@@ -21474,11 +21477,11 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-kitap-fuari-ni-geri-istiyoruz-cagrisi-14p3tb9/",
+    "yol": "/haber/gulnar-da-yarin-okullar-tatil-o89050/",
     "sayi": 1
    },
    {
-    "yol": "/haber/mut-ta-tasimali-egitime-kar-engeli-169cwvg/",
+    "yol": "/haber/mersin-kitap-fuari-ni-geri-istiyoruz-cagrisi-14p3tb9/",
     "sayi": 1
    },
    {
@@ -21492,20 +21495,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-07T18:33:09.820Z",
+  "guncelleme": "2026-12-07T19:03:50.769Z",
   "deniz": {
    "sicaklik": 19.3,
    "dalga": 0.26
   },
   "hava": {
-   "aqi": 48,
-   "pm25": 29,
-   "pm10": 33.9,
+   "aqi": 49,
+   "pm25": 31.1,
+   "pm10": 35.8,
    "uvMax": 1
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-07T18:33:12.512Z",
+  "guncelleme": "2026-12-07T19:03:59.662Z",
   "giden": [
    {
     "no": [
@@ -21516,7 +21519,7 @@
     "planlanan": "2026-12-07T19:05:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21564,7 +21567,7 @@
     "planlanan": "2026-12-07T20:50:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21878,6 +21881,18 @@
     "kapi": "106",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3015"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-08T18:50:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
@@ -21890,7 +21905,7 @@
     "planlanan": "2026-12-07T19:10:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -22304,7 +22319,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-07T18:33:12.511Z",
+  "guncelleme": "2026-12-07T19:03:59.662Z",
   "liste": [
    {
     "id": 37223,
