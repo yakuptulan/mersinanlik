@@ -1,16 +1,10 @@
 {
- "guncelleme": "2026-12-08T21:03:44.341Z",
+ "guncelleme": "2026-12-08T21:32:21.561Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 6,
+   "sicaklik": 5,
    "durum": "Bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-08",
-     "min": 6,
-     "max": 6,
-     "durum": "Parçalı bulutlu"
-    },
     {
      "tarih": "2026-12-09",
      "min": 2,
@@ -34,19 +28,19 @@
      "min": 11,
      "max": 12,
      "durum": "Hafif yağmurlu"
+    },
+    {
+     "tarih": "2026-12-13",
+     "min": 10,
+     "max": 11,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
   "anamur": {
-   "sicaklik": 4,
+   "sicaklik": 3,
    "durum": "Az bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-08",
-     "min": 4,
-     "max": 4,
-     "durum": "Az bulutlu"
-    },
     {
      "tarih": "2026-12-09",
      "min": 3,
@@ -70,6 +64,12 @@
      "min": 10,
      "max": 13,
      "durum": "Kuvvetli yağmur"
+    },
+    {
+     "tarih": "2026-12-13",
+     "min": 10,
+     "max": 13,
+     "durum": "Yağmurlu"
     }
    ]
   },
@@ -290,15 +290,9 @@
    ]
   },
   "mut": {
-   "sicaklik": -1,
+   "sicaklik": -2,
    "durum": "Açık",
    "gunler": [
-    {
-     "tarih": "2026-12-08",
-     "min": -1,
-     "max": -1,
-     "durum": "Az bulutlu"
-    },
     {
      "tarih": "2026-12-09",
      "min": -4,
@@ -322,6 +316,12 @@
      "min": 10,
      "max": 14,
      "durum": "Bulutlu"
+    },
+    {
+     "tarih": "2026-12-13",
+     "min": 7,
+     "max": 12,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -329,12 +329,6 @@
    "sicaklik": 2,
    "durum": "Parçalı bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-08",
-     "min": 2,
-     "max": 2,
-     "durum": "Parçalı bulutlu"
-    },
     {
      "tarih": "2026-12-09",
      "min": 0,
@@ -358,6 +352,12 @@
      "min": 11,
      "max": 13,
      "durum": "Yağmurlu"
+    },
+    {
+     "tarih": "2026-12-13",
+     "min": 11,
+     "max": 11,
+     "durum": "Hafif sağanak"
     }
    ]
   },
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-08T20:32:40.874Z",
+  "guncelleme": "2026-12-08T21:32:25.154Z",
   "liste": [
    {
     "ad": "Ahu Eczanesi",
@@ -497,28 +497,6 @@
     "saat": "08.12.2026 18:00 / 09.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Akdeniz Eczanesi",
-    "bolge": "YENİŞEHİR",
-    "ilce": "yenisehir",
-    "adres": "CUMHURİYET MH. 16. CD. NO:28C",
-    "tarif": "45 EVLER YOLU ÜZERİ EYFEL PASTANESİ CİVARI / YENİŞEHİR",
-    "telefon": "03243260631",
-    "lat": 36.787815,
-    "lon": 34.598906,
-    "saat": "08.12.2026 18:00 / 09.12.2026 00:00 nöbetçidir."
-   },
-   {
-    "ad": "Göksu Eczanesi",
-    "bolge": "MEZİTLİ",
-    "ilce": "mezitli",
-    "adres": "AKDENİZ MH. YAŞAR DOĞU CD. NO:38/C",
-    "tarif": "MEZİTLİ BELEDİYESİ BALIK PAZARI YANI",
-    "telefon": "03242384226",
-    "lat": 36.732161,
-    "lon": 34.506216,
-    "saat": "08.12.2026 18:00 / 09.12.2026 00:00 nöbetçidir."
-   },
-   {
     "ad": "Gülnar Eczanesi",
     "bolge": "AKDENİZ",
     "ilce": "akdeniz",
@@ -528,17 +506,6 @@
     "lat": 36.808702,
     "lon": 34.620334,
     "saat": "08.12.2026 18:00 / 09.12.2026 08:00 nöbetçidir."
-   },
-   {
-    "ad": "Güneş Eczanesi",
-    "bolge": "AKDENİZ",
-    "ilce": "akdeniz",
-    "adres": "ŞEVKET SÜMER MAH. 156. CAD. NO:21/A",
-    "tarif": "SİTELER POLİS KARAKOLU KARŞISI",
-    "telefon": "03242355581",
-    "lat": 36.825364,
-    "lon": 34.641874,
-    "saat": "08.12.2026 18:00 / 09.12.2026 00:00 nöbetçidir."
    },
    {
     "ad": "Kemal Eczanesi",
@@ -572,17 +539,6 @@
     "lat": 36.784839,
     "lon": 34.579881,
     "saat": "08.12.2026 18:00 / 09.12.2026 08:00 nöbetçidir."
-   },
-   {
-    "ad": "Önder Eczanesi",
-    "bolge": "MEZİTLİ",
-    "ilce": "mezitli",
-    "adres": "MERKEZ MH. 52030 SK. NO:6 Z11",
-    "tarif": "ESKİ MEZİTLİ BELEDİYESİ KARŞISI ALDA MARKET ARKASI MERKEZ ASM YANI - MEZİTLİ/MEZİTLİ",
-    "telefon": "03245020016",
-    "lat": 36.749933,
-    "lon": 34.528774,
-    "saat": "08.12.2026 18:00 / 09.12.2026 00:00 nöbetçidir."
    },
    {
     "ad": "Tolga Eczanesi",
@@ -629,28 +585,6 @@
     "saat": "08.12.2026 18:00 / 09.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Önder Güner Eczanesi",
-    "bolge": "TARSUS",
-    "ilce": "tarsus",
-    "adres": "ALTAYLILAR MAH.TURAN CAD.FESLİ APT.NO:2",
-    "tarif": "ALTAYLILAR MAH. ÜLKÜKÖY ASM YANI BAYRAKLI KAVŞAK CİVARI",
-    "telefon": "03246263301",
-    "lat": 36.926877,
-    "lon": 34.859713,
-    "saat": "08.12.2026 18:00 / 09.12.2026 00:00 nöbetçidir."
-   },
-   {
-    "ad": "Veysel Eczanesi",
-    "bolge": "TARSUS",
-    "ilce": "tarsus",
-    "adres": "FAHRETTİNPAŞA MH. 1427 SK. NO:8/A",
-    "tarif": "FAHRETTTİNPAŞA MH. FAHRETTİNPAŞA ASM KARŞISI",
-    "telefon": "03246136626",
-    "lat": 36.940359,
-    "lon": 34.897765,
-    "saat": "08.12.2026 18:00 / 09.12.2026 00:00 nöbetçidir."
-   },
-   {
     "ad": "Deva Eczanesi",
     "bolge": "SİLİFKE",
     "ilce": "silifke",
@@ -660,17 +594,6 @@
     "lat": 36.38087,
     "lon": 33.926801,
     "saat": "08.12.2026 18:00 / 09.12.2026 08:00 nöbetçidir."
-   },
-   {
-    "ad": "Mira Eczanesi",
-    "bolge": "SİLİFKE",
-    "ilce": "silifke",
-    "adres": "TAŞUCU MH. ATATÜRK_15 SK. NO:31/A",
-    "tarif": "TAŞUCU KAPALI PAZAR YERİ KARŞISI",
-    "telefon": "03247413020",
-    "lat": 36.322618,
-    "lon": 33.884339,
-    "saat": "08.12.2026 18:00 / 09.12.2026 00:00 nöbetçidir."
    },
    {
     "ad": "Çerekçi Eczanesi",
@@ -693,17 +616,6 @@
     "lat": 36.338377,
     "lon": 33.40094,
     "saat": "08.12.2026 18:00 / 09.12.2026 08:00 nöbetçidir."
-   },
-   {
-    "ad": "Şenel Eczanesi",
-    "bolge": "ERDEMLİ",
-    "ilce": "erdemli",
-    "adres": "MERKEZ MAH ABDURRAHMAN ŞEVK CD. ŞAHİN KALAY APT. NO:9/C",
-    "tarif": "MERKEZ MH. ABDURRAHMAN ŞEVK CD. ŞAHİN KALAY APT. NO:9/C - ERDEMLİ",
-    "telefon": "03245152915",
-    "lat": 36.60581,
-    "lon": 34.313251,
-    "saat": "08.12.2026 18:00 / 09.12.2026 00:00 nöbetçidir."
    },
    {
     "ad": "Zeynel Eczanesi",
@@ -752,7 +664,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-08T21:03:59.800Z",
+  "guncelleme": "2026-12-08T21:32:26.071Z",
   "liste": [
    {
     "tur": "su",
@@ -774,32 +686,32 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-08T20:32:44.619Z",
+  "guncelleme": "2026-12-08T21:32:30.152Z",
   "kalemler": {
    "gram": {
-    "alis": 6177.68,
-    "satis": 6178.59,
-    "degisim": -0.36
+    "alis": 6161.69,
+    "satis": 6162.36,
+    "degisim": -0.2
    },
    "ceyrek": {
-    "alis": 10108,
-    "satis": 10256,
-    "degisim": -0.45
+    "alis": 10075,
+    "satis": 10236,
+    "degisim": -0.13
    },
    "gumus": {
-    "alis": 74.16,
-    "satis": 74.26,
-    "degisim": -0.14
+    "alis": 73.88,
+    "satis": 73.96,
+    "degisim": -0.24
    },
    "usd": {
-    "alis": 51.0406,
-    "satis": 51.0485,
-    "degisim": 0.08
+    "alis": 51.0185,
+    "satis": 51.0378,
+    "degisim": -0.02
    },
    "eur": {
-    "alis": 55.5097,
-    "satis": 55.5324,
-    "degisim": 0.05
+    "alis": 55.4628,
+    "satis": 55.5105,
+    "degisim": -0.05
    },
    "bist": {
     "alis": null,
@@ -807,145 +719,145 @@
     "degisim": -0.25
    },
    "btc": {
-    "satis": 2434198,
-    "usd": 47692,
-    "degisim": 0.35
+    "satis": 2420560,
+    "usd": 47428,
+    "degisim": -0.31
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 6177.68,
-    "satis": 6178.59,
-    "degisim": -0.36
+    "alis": 6161.69,
+    "satis": 6162.36,
+    "degisim": -0.2
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 10108,
-    "satis": 10256,
-    "degisim": -0.45
+    "alis": 10075,
+    "satis": 10236,
+    "degisim": -0.13
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 20215,
-    "satis": 20449,
-    "degisim": -0.15
+    "alis": 20149,
+    "satis": 20411,
+    "degisim": -0.12
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 40306,
-    "satis": 40711,
-    "degisim": -0.45
+    "alis": 40175,
+    "satis": 40635,
+    "degisim": -0.12
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 41360,
-    "satis": 41708,
-    "degisim": -0.38
+    "alis": 41226,
+    "satis": 41630,
+    "degisim": -0.12
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 41360,
-    "satis": 41708,
-    "degisim": -0.38
+    "alis": 41226,
+    "satis": 41630,
+    "degisim": -0.12
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 41360,
-    "satis": 41708,
-    "degisim": -0.38
+    "alis": 41226,
+    "satis": 41630,
+    "degisim": -0.12
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5640.91,
-    "satis": 5837.61,
-    "degisim": -0.45
+    "alis": 5622.48,
+    "satis": 5826.56,
+    "degisim": -0.12
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4280,
-    "satis": 5000,
-    "degisim": -0.3
+    "alis": 4261,
+    "satis": 4990,
+    "degisim": -0.2
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3382.56,
-    "satis": 4550.47,
-    "degisim": -0.4
+    "alis": 3371.22,
+    "satis": 4542.83,
+    "degisim": -0.11
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 6146.8,
-    "satis": 6147.69,
-    "degisim": -0.36
+    "alis": 6130.88,
+    "satis": 6131.55,
+    "degisim": -0.2
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 74.16,
-    "satis": 74.26,
-    "degisim": -0.14
+    "alis": 73.88,
+    "satis": 73.96,
+    "degisim": -0.24
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.0406,
-    "satis": 51.0485,
-    "degisim": 0.08
+    "alis": 51.0185,
+    "satis": 51.0378,
+    "degisim": -0.02
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.5097,
-    "satis": 55.5324,
-    "degisim": 0.05
+    "alis": 55.4628,
+    "satis": 55.5105,
+    "degisim": -0.05
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 66.4757,
-    "satis": 66.5115,
-    "degisim": 0.22
+    "alis": 66.4543,
+    "satis": 66.506,
+    "degisim": -0.03
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.6478,
-    "satis": 59.6779,
-    "degisim": -0.26
+    "alis": 59.5941,
+    "satis": 59.6375,
+    "degisim": -0.05
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.5938,
-    "satis": 13.5982,
-    "degisim": 0.08
+    "alis": 13.5937,
+    "satis": 13.5977,
+    "degisim": 0
    },
    {
     "k": "RUB",
     "ad": "Rus rublesi",
-    "alis": 0.6213,
-    "satis": 0.6228,
-    "degisim": 1.55
+    "alis": 0.619,
+    "satis": 0.6199,
+    "degisim": 1.13
    }
   ],
-  "kaynakSaati": "2026-12-08 23:32:01"
+  "kaynakSaati": "2026-12-09 00:32:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-08T20:32:46.807Z",
+  "guncelleme": "2026-12-08T21:32:31.748Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.57,
@@ -1566,7 +1478,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-08T18:32:26.953Z",
+  "guncelleme": "2026-12-08T21:32:35.176Z",
   "liste": [
    {
     "id": "1tic6dk",
@@ -21128,11 +21040,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-08T21:04:13.832Z",
+  "guncelleme": "2026-12-08T21:32:32.264Z",
   "liste": [
    {
     "yol": "/",
-    "sayi": 13
+    "sayi": 15
    },
    {
     "yol": "/haber/sadik-eliyesil-ortaokulu-nda-kantin-sorunu-ogrencilerin-ihtiyaci-kimin-4vmmk3/",
@@ -21197,7 +21109,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-08T21:05:06.619Z",
+  "guncelleme": "2026-12-08T21:32:35.177Z",
   "deniz": {
    "sicaklik": 19.2,
    "dalga": 0.22
@@ -21210,20 +21122,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-08T21:05:09.613Z",
+  "guncelleme": "2026-12-08T21:32:36.968Z",
   "giden": [
-   {
-    "no": [
-     "PC2099"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-08T21:20:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2475"
@@ -22029,11 +21929,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3014"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-09T21:20:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-08T21:05:09.612Z",
+  "guncelleme": "2026-12-08T21:32:36.967Z",
   "liste": [
    {
     "id": 37223,
