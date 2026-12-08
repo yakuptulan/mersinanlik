@@ -12,10 +12,6 @@
   "iha-mersin": {
    "hata": "HTTP 403",
    "zaman": "2026-11-16T18:06:43.248Z"
-  },
-  "haberturk-mersin": {
-   "hata": "fetch failed",
-   "zaman": "2026-12-08T02:31:34.257Z"
   }
  },
  "gorsel": {
@@ -812,8 +808,12 @@
   ]
  },
  "trendler": {
-  "guncelleme": "2026-12-08T02:32:06.941Z",
+  "guncelleme": "2026-12-08T03:02:10.458Z",
   "liste": [
+   {
+    "baslik": "almanya",
+    "trafik": 100
+   },
    {
     "baslik": "sağlık bakanlığı personel alımı",
     "trafik": 100
@@ -821,10 +821,6 @@
    {
     "baslik": "necati akpınar",
     "trafik": 2000
-   },
-   {
-    "baslik": "karaman hava durumu",
-    "trafik": 200
    },
    {
     "baslik": "güncel",
@@ -836,23 +832,23 @@
    },
    {
     "baslik": "van hava durumu",
-    "trafik": 2000
+    "trafik": 5000
+   },
+   {
+    "baslik": "van haber",
+    "trafik": 200
    },
    {
     "baslik": "diyarbakır hava durumu",
     "trafik": 2000
    },
    {
+    "baslik": "altı üstü istanbul son bölüm",
+    "trafik": 50000
+   },
+   {
     "baslik": "batman hava durumu",
     "trafik": 1000
-   },
-   {
-    "baslik": "rize son dakika",
-    "trafik": 500
-   },
-   {
-    "baslik": "gediz elektrik kesintisi",
-    "trafik": 500
    }
   ]
  },
