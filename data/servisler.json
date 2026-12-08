@@ -1,14 +1,14 @@
 {
- "guncelleme": "2026-12-08T13:29:48.238Z",
+ "guncelleme": "2026-12-08T13:36:23.398Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 8,
-   "durum": "Bulutlu",
+   "sicaklik": 9,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-08",
      "min": 6,
-     "max": 8,
+     "max": 9,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -20,7 +20,7 @@
     {
      "tarih": "2026-12-10",
      "min": 2,
-     "max": 13,
+     "max": 12,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-08T13:29:52.029Z",
+  "guncelleme": "2026-12-08T13:36:27.978Z",
   "liste": [
    {
     "ad": "Ahu Eczanesi",
@@ -752,7 +752,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-08T13:29:52.942Z",
+  "guncelleme": "2026-12-08T13:36:29.260Z",
   "liste": [
    {
     "tur": "su",
@@ -820,182 +820,199 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "MUT İLÇESİ YALNIZCABAĞ MAHALLESİ DEĞİRMENLİK MEVKİİNDE BULUNAN İÇMESUYU KAYNAĞINDA KAR YAĞIŞI SEBEBİYLE DON OLAYI YAŞANMIŞTIR. EKİPLER HAVA ŞARTLARINDAN KAYNAKLI 09.12.2026 TARİHİNDE MÜDAHALE SAĞLAYACAKTIR.",
+    "baslangic": "2026-12-08T14:00:00.000Z",
+    "bitis": "2026-12-09T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mut",
+      "ad": "Mut",
+      "mahalleler": [
+       "Ilıca",
+       "Yalnızcabağ"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-08T13:29:57.284Z",
+  "guncelleme": "2026-12-08T13:36:32.232Z",
   "kalemler": {
    "gram": {
-    "alis": 6175.45,
-    "satis": 6176.27,
-    "degisim": -0.4
+    "alis": 6170.33,
+    "satis": 6171.33,
+    "degisim": -0.48
    },
    "ceyrek": {
-    "alis": 10117,
-    "satis": 10261,
-    "degisim": -0.4
+    "alis": 10111,
+    "satis": 10256,
+    "degisim": -0.45
    },
    "gumus": {
-    "alis": 74.08,
-    "satis": 74.2,
-    "degisim": -0.23
+    "alis": 73.89,
+    "satis": 73.95,
+    "degisim": -0.56
    },
    "usd": {
-    "alis": 51.043,
-    "satis": 51.0517,
+    "alis": 51.041,
+    "satis": 51.0535,
     "degisim": 0.08
    },
    "eur": {
-    "alis": 55.4085,
-    "satis": 55.4173,
-    "degisim": -0.14
+    "alis": 55.4147,
+    "satis": 55.4223,
+    "degisim": -0.13
    },
    "bist": {
     "alis": null,
-    "satis": 10674.66,
-    "degisim": -0.17
+    "satis": 10673.19,
+    "degisim": -0.18
    },
    "btc": {
-    "satis": 2421386,
-    "usd": 47434,
-    "degisim": 1.86
+    "satis": 2421684,
+    "usd": 47440,
+    "degisim": 1.6
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 6175.45,
-    "satis": 6176.27,
-    "degisim": -0.4
+    "alis": 6170.33,
+    "satis": 6171.33,
+    "degisim": -0.48
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 10117,
-    "satis": 10261,
-    "degisim": -0.4
+    "alis": 10111,
+    "satis": 10256,
+    "degisim": -0.45
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 20234,
-    "satis": 20460,
-    "degisim": -0.1
+    "alis": 20223,
+    "satis": 20449,
+    "degisim": -0.15
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 40343,
-    "satis": 40733,
-    "degisim": -0.4
+    "alis": 40321,
+    "satis": 40711,
+    "degisim": -0.45
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 41398,
-    "satis": 41731,
-    "degisim": -0.32
+    "alis": 41376,
+    "satis": 41708,
+    "degisim": -0.38
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 41398,
-    "satis": 41731,
-    "degisim": -0.32
+    "alis": 41376,
+    "satis": 41708,
+    "degisim": -0.38
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 41398,
-    "satis": 41731,
-    "degisim": -0.32
+    "alis": 41376,
+    "satis": 41708,
+    "degisim": -0.38
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5646.02,
-    "satis": 5840.74,
-    "degisim": -0.4
+    "alis": 5642.95,
+    "satis": 5837.57,
+    "degisim": -0.45
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4278,
+    "alis": 4276,
     "satis": 4995,
     "degisim": -0.4
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3385.7,
-    "satis": 4552.64,
-    "degisim": -0.35
+    "alis": 3383.82,
+    "satis": 4550.45,
+    "degisim": -0.4
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 6144.57,
-    "satis": 6145.39,
-    "degisim": -0.4
+    "alis": 6139.48,
+    "satis": 6140.48,
+    "degisim": -0.48
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 74.08,
-    "satis": 74.2,
-    "degisim": -0.23
+    "alis": 73.89,
+    "satis": 73.95,
+    "degisim": -0.56
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.043,
-    "satis": 51.0517,
+    "alis": 51.041,
+    "satis": 51.0535,
     "degisim": 0.08
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.4085,
-    "satis": 55.4173,
-    "degisim": -0.14
+    "alis": 55.4147,
+    "satis": 55.4223,
+    "degisim": -0.13
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 66.3538,
-    "satis": 66.3655,
+    "alis": 66.3531,
+    "satis": 66.364,
     "degisim": 0.02
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.6576,
-    "satis": 59.6886,
-    "degisim": -0.24
+    "alis": 59.6622,
+    "satis": 59.6977,
+    "degisim": -0.23
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.5955,
-    "satis": 13.5983,
+    "alis": 13.5953,
+    "satis": 13.5984,
     "degisim": 0.08
    },
    {
     "k": "RUB",
     "ad": "Rus rublesi",
-    "alis": 0.6112,
-    "satis": 0.6197,
-    "degisim": 0.48
+    "alis": 0.6117,
+    "satis": 0.6251,
+    "degisim": 0.96
    }
   ],
-  "kaynakSaati": "2026-12-08 16:29:01"
+  "kaynakSaati": "2026-12-08 16:36:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-08T13:29:59.173Z",
+  "guncelleme": "2026-12-08T13:36:34.396Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.57,
@@ -21278,7 +21295,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-08T13:29:59.729Z",
+  "guncelleme": "2026-12-08T13:36:35.866Z",
   "liste": [
    {
     "yol": "/",
@@ -21295,6 +21312,10 @@
    {
     "yol": "/haber/mersin-buyuksehir-belediyesi-ne-cocuk-kampusleri-ile-bel-sey-odulu-3prauk/",
     "sayi": 9
+   },
+   {
+    "yol": "/haber/yildizgorer-karadeniz-deki-deniz-guvenligi-dis-ticaret-krizine-donusme-sxe4f5/",
+    "sayi": 8
    },
    {
     "yol": "/haber/gencler-fiziki-yeterlilik-sinavina-buyuksehirle-hazirlaniyor-1174k1w/",
@@ -21349,11 +21370,11 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/gulnar-da-bugun-okullar-tatil-o3016b/",
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o62018/",
     "sayi": 1
    },
    {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-o62018/",
+    "yol": "/haber/gulnar-da-bugun-okullar-tatil-o3016b/",
     "sayi": 1
    },
    {
@@ -21431,7 +21452,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-08T13:30:01.319Z",
+  "guncelleme": "2026-12-08T13:36:37.437Z",
   "deniz": {
    "sicaklik": 19.3,
    "dalga": 0.18
@@ -21444,7 +21465,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-08T13:30:03.072Z",
+  "guncelleme": "2026-12-08T13:36:39.981Z",
   "giden": [
    {
     "no": [
@@ -22267,7 +22288,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-08T13:30:03.071Z",
+  "guncelleme": "2026-12-08T13:36:39.981Z",
   "liste": [
    {
     "id": 37223,
