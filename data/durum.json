@@ -12,12 +12,16 @@
   "iha-mersin": {
    "hata": "HTTP 403",
    "zaman": "2026-11-16T18:06:43.248Z"
+  },
+  "haberturk-mersin": {
+   "hata": "fetch failed",
+   "zaman": "2026-12-08T14:01:35.286Z"
   }
  },
  "gorsel": {
   "gun": "2026-12-08",
-  "adet": 48,
-  "premium": 46
+  "adet": 51,
+  "premium": 49
  },
  "kurumGorulen": {
   "mersin-buyuksehir": [
@@ -820,15 +824,23 @@
   ]
  },
  "trendler": {
-  "guncelleme": "2026-12-08T13:35:38.590Z",
+  "guncelleme": "2026-12-08T14:02:33.776Z",
   "liste": [
+   {
+    "baslik": "aracı kurum",
+    "trafik": 100
+   },
+   {
+    "baslik": "abdulkadir selvi",
+    "trafik": 200
+   },
    {
     "baslik": "ht spor canlı",
     "trafik": 200
    },
    {
     "baslik": "kevin de bruyne",
-    "trafik": 200
+    "trafik": 500
    },
    {
     "baslik": "ömer çelik",
@@ -839,12 +851,8 @@
     "trafik": 200
    },
    {
-    "baslik": "stephen curry",
-    "trafik": 1000
-   },
-   {
     "baslik": "sakaryaspor",
-    "trafik": 2000
+    "trafik": 5000
    },
    {
     "baslik": "nuri aslan",
@@ -852,15 +860,11 @@
    },
    {
     "baslik": "atina",
-    "trafik": 500
+    "trafik": 1000
    },
    {
     "baslik": "sendikasyon kredisi",
     "trafik": 500
-   },
-   {
-    "baslik": "mctominay",
-    "trafik": 200
    }
   ]
  },
