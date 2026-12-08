@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-08T09:32:36.685Z",
+ "guncelleme": "2026-12-08T10:02:57.045Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 8,
+   "sicaklik": 9,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -39,7 +39,7 @@
   },
   "anamur": {
    "sicaklik": 11,
-   "durum": "Açık",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-08",
@@ -75,7 +75,7 @@
   },
   "aydincik": {
    "sicaklik": 6,
-   "durum": "Az bulutlu",
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-08",
@@ -146,7 +146,7 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": -1,
+   "sicaklik": 0,
    "durum": "Açık",
    "gunler": [
     {
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 8,
+   "sicaklik": 9,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -483,14 +483,14 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-08T09:32:41.451Z",
+  "guncelleme": "2026-12-08T10:03:02.715Z",
   "liste": [
    {
     "ad": "Ahu Eczanesi",
     "bolge": "TOROSLAR",
     "ilce": "toroslar",
     "adres": "ÇAGDAŞKENT MAH. 229_1 CAD. NO:12AC",
-    "tarif": "",
+    "tarif": "ÇAĞDAŞKENT MAH. SÜLEYMAN GÖK ASM KARŞISI ERZİNCANLILAR SİTESİ YANI/TOROSLAR",
     "telefon": "03242241600",
     "lat": 36.836292,
     "lon": 34.610516,
@@ -752,7 +752,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-08T09:32:42.558Z",
+  "guncelleme": "2026-12-08T10:03:03.908Z",
   "liste": [
    {
     "tur": "su",
@@ -767,6 +767,22 @@
       "mahalleler": [
        "Dana Adası",
        "Işıklı"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi Gazipaşa Mahallesi'nde ana isale hattında meydana gelen arızadan kaynaklı saat 15.00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-08T09:38:00.000Z",
+    "bitis": "2026-12-08T12:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Gazipaşa"
       ]
      }
     ]
@@ -962,7 +978,7 @@
   "kaynakSaati": "2026-12-08 12:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-08T09:32:48.217Z",
+  "guncelleme": "2026-12-08T10:03:11.452Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.57,
@@ -1787,7 +1803,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-08T09:02:54.239Z",
+  "guncelleme": "2026-12-08T10:03:14.930Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -3766,7 +3782,7 @@
       ]
      },
      "17": {
-      "alindi": "2026-12-07T09:03:07.814Z",
+      "alindi": "2026-12-08T10:03:26.072Z",
       "maclar": [
        {
         "ev": "Gaziantep",
@@ -3834,7 +3850,7 @@
       ]
      },
      "18": {
-      "alindi": "2026-12-07T09:03:09.106Z",
+      "alindi": "2026-12-08T10:03:27.361Z",
       "maclar": [
        {
         "ev": "Corendon Alanyaspor",
@@ -6690,7 +6706,7 @@
       ]
      },
      "20": {
-      "alindi": "2026-12-07T09:03:15.599Z",
+      "alindi": "2026-12-08T10:03:35.147Z",
       "maclar": [
        {
         "ev": "Mısırlıcomtr Fatih Karagümrük",
@@ -6765,7 +6781,7 @@
       ]
      },
      "21": {
-      "alindi": "2026-12-07T09:03:16.891Z",
+      "alindi": "2026-12-08T10:03:36.441Z",
       "maclar": [
        {
         "ev": "Ekenler Beton Sivasspor",
@@ -9574,7 +9590,7 @@
       ]
      },
      "18": {
-      "alindi": "2026-12-07T09:03:24.171Z",
+      "alindi": "2026-12-08T10:03:45.175Z",
       "maclar": [
        {
         "ev": "Çorlu Spor 1947",
@@ -9642,7 +9658,7 @@
       ]
      },
      "19": {
-      "alindi": "2026-12-07T09:03:25.467Z",
+      "alindi": "2026-12-08T10:03:46.470Z",
       "maclar": [
        {
         "ev": "Efor Çay Erbaaspor",
@@ -11912,22 +11928,22 @@
      "İskenderunspor": "4258",
      "Hatayspor": "121",
      "Güzide Gebze Spor": "746",
-     "Arkent Arnavutköy Belediyesi Futbol SK": "6039",
-     "Aliağa": "2720",
      "Menemen": "1120",
      "İnegöl Kafkas Spor": "3276",
      "Isbaş Isparta 32 Spor": "1484",
      "Adana Demirspor": "3603",
-     "Kızılkaya Tarım Şanlıurfaspor": "31",
-     "Ankaraspor": "4355",
      "Gmg Kastamonuspor": "4342",
      "Çorlu Spor 1947": "5044",
+     "Arkent Arnavutköy Belediyesi Futbol SK": "6039",
+     "Aliağa": "2720",
+     "Kızılkaya Tarım Şanlıurfaspor": "31",
+     "Ankaraspor": "4355",
+     "Seza Çimento Elazığspor": "37",
+     "Sebat Spor": "10300",
      "Somaspor": "497",
      "68 Aksaray Belediye Spor": "6496",
      "Efor Çay Erbaaspor": "3641",
-     "Muş Spor": "8722",
-     "Seza Çimento Elazığspor": "37",
-     "Sebat Spor": "10300"
+     "Muş Spor": "8722"
     },
     "fikstur": {
      "16": {
@@ -12053,7 +12069,7 @@
       ]
      },
      "18": {
-      "alindi": "2026-12-07T09:03:32.274Z",
+      "alindi": "2026-12-08T10:03:52.997Z",
       "maclar": [
        {
         "ev": "52 Orduspor FK",
@@ -12114,7 +12130,7 @@
       ]
      },
      "19": {
-      "alindi": "2026-12-07T09:03:33.570Z",
+      "alindi": "2026-12-08T10:03:54.292Z",
       "maclar": [
        {
         "ev": "Akedaş Kahramanmaraş İstiklal Spor",
@@ -14434,7 +14450,7 @@
       ]
      },
      "18": {
-      "alindi": "2026-12-07T09:03:41.577Z",
+      "alindi": "2026-12-08T10:04:03.031Z",
       "maclar": [
        {
         "ev": "Düzce Cam Düzcespor",
@@ -14502,7 +14518,7 @@
       ]
      },
      "19": {
-      "alindi": "2026-12-07T09:03:42.879Z",
+      "alindi": "2026-12-08T10:04:04.332Z",
       "maclar": [
        {
         "ev": "Galata Spor",
@@ -17063,7 +17079,7 @@
       ]
      },
      "18": {
-      "alindi": "2026-12-07T09:03:51.315Z",
+      "alindi": "2026-12-08T10:04:10.904Z",
       "maclar": [
        {
         "ev": "Alanya 1221",
@@ -17131,7 +17147,7 @@
       ]
      },
      "19": {
-      "alindi": "2026-12-07T09:03:52.615Z",
+      "alindi": "2026-12-08T10:04:12.206Z",
       "maclar": [
        {
         "ev": "1922 Akşehir Spor",
@@ -19692,7 +19708,7 @@
       ]
      },
      "18": {
-      "alindi": "2026-12-07T09:04:04.159Z",
+      "alindi": "2026-12-08T10:04:18.766Z",
       "maclar": [
        {
         "ev": "Karaman",
@@ -19760,7 +19776,7 @@
       ]
      },
      "19": {
-      "alindi": "2026-12-07T09:04:05.801Z",
+      "alindi": "2026-12-08T10:04:20.065Z",
       "maclar": [
        {
         "ev": "Yeni Malatyaspor",
@@ -20982,7 +20998,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-08T09:03:39.939Z",
+    "guncelleme": "2026-12-08T10:04:21.367Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21064,7 +21080,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-08T09:03:41.225Z",
+    "guncelleme": "2026-12-08T10:04:22.644Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21146,7 +21162,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-08T09:03:42.524Z",
+    "guncelleme": "2026-12-08T10:04:23.937Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21245,11 +21261,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-08T09:32:48.730Z",
+  "guncelleme": "2026-12-08T10:03:12.223Z",
   "liste": [
    {
     "yol": "/",
-    "sayi": 13
+    "sayi": 14
    },
    {
     "yol": "/haber/buyuksehir-in-antik-mersin-projesi-gecmisi-bugunle-bulusturdu-16bhr1m/",
@@ -21258,10 +21274,6 @@
    {
     "yol": "/haber/mut-ta-bugun-okullar-tatil-o38ebe/",
     "sayi": 10
-   },
-   {
-    "yol": "/haber/mersin-de-bitki-koruma-urunlerine-yonelik-capraz-denetim-1e34oqk/",
-    "sayi": 6
    },
    {
     "yol": "/haber/akdeniz-de-hos-geldin-bebek-hediyesi-1q9j5ch/",
@@ -21320,11 +21332,15 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o9532b/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/mut-ta-bugun-okullar-tatil-o62018/",
     "sayi": 1
    },
    {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-o9532b/",
+    "yol": "/haber/gulnar-da-bugun-okullar-tatil-o3016b/",
     "sayi": 1
    },
    {
@@ -21340,7 +21356,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/gulnar-da-bugun-okullar-tatil-o3016b/",
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-ofaeb5/",
     "sayi": 1
    },
    {
@@ -21348,11 +21364,11 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-ofaeb5/",
+    "yol": "/haber/mersin-nobetci-eczaneler-5-aralik-cumartesi-e68a0a/",
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-nobetci-eczaneler-5-aralik-cumartesi-e68a0a/",
+    "yol": "/haber/gulnar-da-yarin-okullar-tatil-o211c1/",
     "sayi": 1
    },
    {
@@ -21368,7 +21384,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/gulnar-da-yarin-okullar-tatil-o211c1/",
+    "yol": "/haber/gulnar-da-yarin-okullar-tatil-o89050/",
     "sayi": 1
    },
    {
@@ -21381,10 +21397,6 @@
    },
    {
     "yol": "/haber/mut-ta-bugun-okullar-tatil-o6d924/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/gulnar-da-yarin-okullar-tatil-o89050/",
     "sayi": 1
    },
    {
@@ -21406,33 +21418,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-08T09:32:51.850Z",
+  "guncelleme": "2026-12-08T10:04:25.138Z",
   "deniz": {
    "sicaklik": 19.3,
    "dalga": 0.22
   },
   "hava": {
-   "aqi": 38,
-   "pm25": 8,
-   "pm10": 11.1,
-   "uvMax": 1.75
+   "aqi": 30,
+   "pm25": 5.3,
+   "pm10": 8.2,
+   "uvMax": 1.5
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-08T09:32:54.000Z",
+  "guncelleme": "2026-12-08T10:04:28.113Z",
   "giden": [
-   {
-    "no": [
-     "PC2101"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-08T09:40:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2457"
@@ -21442,7 +21442,7 @@
     "planlanan": "2026-12-08T10:30:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21454,7 +21454,7 @@
     "planlanan": "2026-12-08T11:00:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21831,18 +21831,6 @@
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "TK2456"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-08T09:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2084"
@@ -22226,11 +22214,47 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2456"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-09T09:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2084"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-09T10:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3621"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Milas Bodrum",
+    "planlanan": "2026-12-09T10:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-08T09:32:53.999Z",
+  "guncelleme": "2026-12-08T10:04:28.113Z",
   "liste": [
    {
     "id": 37223,
