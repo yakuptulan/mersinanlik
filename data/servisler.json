@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T18:02:28.243Z",
+ "guncelleme": "2026-12-09T18:31:57.205Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 5,
@@ -38,13 +38,13 @@
    ]
   },
   "anamur": {
-   "sicaklik": 7,
+   "sicaklik": 5,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-09",
      "min": 4,
-     "max": 7,
+     "max": 5,
      "durum": "Açık"
     },
     {
@@ -110,13 +110,13 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 5,
+   "sicaklik": 4,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-09",
      "min": 3,
-     "max": 5,
+     "max": 4,
      "durum": "Açık"
     },
     {
@@ -218,12 +218,12 @@
    ]
   },
   "gulnar": {
-   "sicaklik": -2,
+   "sicaklik": -1,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-09",
-     "min": -2,
+     "min": -1,
      "max": -1,
      "durum": "Açık"
     },
@@ -290,13 +290,13 @@
    ]
   },
   "mut": {
-   "sicaklik": 3,
+   "sicaklik": 2,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-09",
      "min": 1,
-     "max": 3,
+     "max": 2,
      "durum": "Açık"
     },
     {
@@ -362,13 +362,13 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 5,
+   "sicaklik": 4,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-09",
      "min": 3,
-     "max": 5,
+     "max": 4,
      "durum": "Az bulutlu"
     },
     {
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-09T18:02:32.798Z",
+  "guncelleme": "2026-12-09T18:32:01.181Z",
   "liste": [
    {
     "ad": "Arzu Eczanesi",
@@ -752,7 +752,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-09T18:02:34.179Z",
+  "guncelleme": "2026-12-09T18:32:02.252Z",
   "liste": [
    {
     "tur": "su",
@@ -767,6 +767,23 @@
       "mahalleler": [
        "Gözne",
        "Güzelyayla"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Çamlıyayla Kale ve Çayırekinliği mahalleleri genelinde 10.12.2026 saat 12:00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-09T18:25:58.000Z",
+    "bitis": "2026-12-10T09:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "camliyayla",
+      "ad": "Çamlıyayla",
+      "mahalleler": [
+       "Çayırekinliği",
+       "Kale"
       ]
      }
     ]
@@ -945,7 +962,7 @@
   "kaynakSaati": "2026-12-09 20:04:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-09T18:02:41.639Z",
+  "guncelleme": "2026-12-09T18:32:07.989Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.57,
@@ -1566,7 +1583,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-09T15:32:17.066Z",
+  "guncelleme": "2026-12-09T18:32:11.863Z",
   "liste": [
    {
     "id": "1tic6dk",
@@ -21128,15 +21145,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-09T18:02:42.640Z",
+  "guncelleme": "2026-12-09T18:32:08.901Z",
   "liste": [
    {
     "yol": "/",
     "sayi": 13
-   },
-   {
-    "yol": "/haber/sadik-eliyesil-ortaokulu-nda-kantin-sorunu-ogrencilerin-ihtiyaci-kimin-4vmmk3/",
-    "sayi": 11
    },
    {
     "yol": "/haber/sicaklik-sifirin-altina-indi-sobalar-yakildi-zirai-don-nobeti-basladi-1xam5yq/",
@@ -21205,7 +21218,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-09T18:03:51.179Z",
+  "guncelleme": "2026-12-09T18:32:11.864Z",
   "deniz": {
    "sicaklik": 19,
    "dalga": 0.08
@@ -21218,32 +21231,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-09T18:03:54.228Z",
+  "guncelleme": "2026-12-09T18:32:13.860Z",
   "giden": [
-   {
-    "no": [
-     "TK2467"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-09T18:20:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF4089"
-    ],
-    "havayolu": "AJet",
-    "yer": "Ankara",
-    "planlanan": "2026-12-09T18:25:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3603"
@@ -21251,9 +21240,9 @@
     "havayolu": "Pegasus",
     "yer": "Antalya",
     "planlanan": "2026-12-09T19:05:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-09T19:30:00.000Z",
     "kapi": "107",
-    "durum": "KONTUAR AÇIK",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
@@ -21265,7 +21254,7 @@
     "planlanan": "2026-12-09T19:25:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21277,7 +21266,7 @@
     "planlanan": "2026-12-09T20:00:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21289,7 +21278,7 @@
     "planlanan": "2026-12-09T20:05:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21567,21 +21556,45 @@
     "kapi": "106",
     "durum": "",
     "hat": "ic"
-   }
-  ],
-  "gelen": [
+   },
    {
     "no": [
-     "PC3602"
+     "PC3015"
     ],
     "havayolu": "Pegasus",
-    "yer": "Antalya",
-    "planlanan": "2026-12-09T18:25:00.000Z",
+    "yer": "İzmir",
+    "planlanan": "2026-12-10T18:05:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "105",
     "durum": "",
     "hat": "ic"
    },
+   {
+    "no": [
+     "TK2467"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-10T18:20:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF4091"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2026-12-10T18:25:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "PC2092"
@@ -21591,7 +21604,7 @@
     "planlanan": "2026-12-09T18:35:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -21933,7 +21946,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-09T18:03:54.228Z",
+  "guncelleme": "2026-12-09T18:32:13.860Z",
   "liste": [
    {
     "id": 37223,
