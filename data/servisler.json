@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-09T04:01:53.156Z",
+ "guncelleme": "2026-12-09T04:31:56.159Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 3,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-09",
@@ -39,7 +39,7 @@
   },
   "anamur": {
    "sicaklik": 4,
-   "durum": "Az bulutlu",
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-09",
@@ -254,7 +254,7 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 4,
+   "sicaklik": 3,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -290,7 +290,7 @@
    ]
   },
   "mut": {
-   "sicaklik": -3,
+   "sicaklik": -4,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -435,7 +435,7 @@
   },
   "yenisehir": {
    "sicaklik": 3,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-09",
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-09T04:01:56.572Z",
+  "guncelleme": "2026-12-09T04:31:59.789Z",
   "liste": [
    {
     "ad": "Ahu Eczanesi",
@@ -664,7 +664,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-09T04:01:57.536Z",
+  "guncelleme": "2026-12-09T04:32:00.701Z",
   "liste": [
    {
     "tur": "su",
@@ -857,7 +857,7 @@
   "kaynakSaati": "2026-12-09 06:32:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-09T04:02:03.808Z",
+  "guncelleme": "2026-12-09T04:32:15.267Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.57,
@@ -21040,7 +21040,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-09T04:02:04.356Z",
+  "guncelleme": "2026-12-09T04:32:15.686Z",
   "liste": [
    {
     "yol": "/",
@@ -21113,7 +21113,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-09T04:02:50.234Z",
+  "guncelleme": "2026-12-09T04:32:17.152Z",
   "deniz": {
    "sicaklik": 19.1,
    "dalga": 0.18
@@ -21126,7 +21126,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-09T04:02:52.066Z",
+  "guncelleme": "2026-12-09T04:32:28.255Z",
   "giden": [
    {
     "no": [
@@ -21137,7 +21137,7 @@
     "planlanan": "2026-12-09T05:00:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21161,7 +21161,7 @@
     "planlanan": "2026-12-09T05:50:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "23 KONTUAR AÇIK",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21173,7 +21173,7 @@
     "planlanan": "2026-12-09T06:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21292,7 +21292,7 @@
     "yer": "Antalya",
     "planlanan": "2026-12-09T10:40:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "108",
     "durum": "",
     "hat": "ic"
    },
@@ -21364,7 +21364,7 @@
     "yer": "Ercan",
     "planlanan": "2026-12-09T14:35:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "103",
     "durum": "",
     "hat": "dis"
    },
@@ -21540,18 +21540,6 @@
   "gelen": [
    {
     "no": [
-     "PC2080"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-09T04:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "XQ7630"
     ],
     "havayolu": "SunExpress",
@@ -21559,7 +21547,7 @@
     "planlanan": "2026-12-09T04:40:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -21905,6 +21893,30 @@
     "havayolu": "THY",
     "yer": "İstanbul",
     "planlanan": "2026-12-10T00:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2080"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-10T04:20:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3142"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-10T04:30:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
