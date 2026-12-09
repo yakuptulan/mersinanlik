@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T05:31:51.454Z",
+ "guncelleme": "2026-12-09T06:02:13.312Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 3,
@@ -38,12 +38,12 @@
    ]
   },
   "anamur": {
-   "sicaklik": 3,
+   "sicaklik": 6,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-09",
-     "min": 3,
+     "min": 5,
      "max": 14,
      "durum": "Açık"
     },
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-09T05:31:55.414Z",
+  "guncelleme": "2026-12-09T06:02:16.910Z",
   "liste": [
    {
     "ad": "Arzu Eczanesi",
@@ -752,7 +752,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-09T05:31:56.304Z",
+  "guncelleme": "2026-12-09T06:02:18.299Z",
   "liste": [
    {
     "tur": "su",
@@ -767,6 +767,22 @@
       "mahalleler": [
        "Ilıca",
        "Yalnızcabağ"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Mut ilçesi Meydan mahallesi içmesuyu arızası kaynaklı sular kesilmiş olup arızanın giderilip suların verilmesi 11:00 olarak planlanmaktadır.",
+    "baslangic": "2026-12-09T06:00:00.000Z",
+    "bitis": "2026-12-09T08:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mut",
+      "ad": "Mut",
+      "mahalleler": [
+       "Meydan"
       ]
      }
     ]
@@ -961,7 +977,7 @@
   "kaynakSaati": "2026-12-09 06:32:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-09T05:32:00.478Z",
+  "guncelleme": "2026-12-09T06:02:25.440Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.57,
@@ -1686,7 +1702,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-09T05:02:08.578Z",
+  "guncelleme": "2026-12-09T06:02:28.444Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20881,7 +20897,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-09T05:02:52.251Z",
+    "guncelleme": "2026-12-09T06:03:10.756Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -20963,7 +20979,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-09T05:02:53.496Z",
+    "guncelleme": "2026-12-09T06:03:12.032Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21045,7 +21061,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-09T05:02:54.751Z",
+    "guncelleme": "2026-12-09T06:03:13.322Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21144,12 +21160,8 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-09T05:32:01.203Z",
+  "guncelleme": "2026-12-09T06:02:25.903Z",
   "liste": [
-   {
-    "yol": "/",
-    "sayi": 16
-   },
    {
     "yol": "/haber/sadik-eliyesil-ortaokulu-nda-kantin-sorunu-ogrencilerin-ihtiyaci-kimin-4vmmk3/",
     "sayi": 11
@@ -21191,6 +21203,10 @@
     "sayi": 6
    },
    {
+    "yol": "/",
+    "sayi": 6
+   },
+   {
     "yol": "/is-ilanlari/meslek/sofor-yuk-tasima/",
     "sayi": 2
    },
@@ -21201,10 +21217,6 @@
    {
     "yol": "/haber/mersin-de-13-yasindaki-yusuf-un-vucudunda-dezenfektan-patlamasi-sonras-9z2g65/",
     "sayi": 2
-   },
-   {
-    "yol": "/haber/gulnar-da-bugun-okullar-tatil-o9a099/",
-    "sayi": 1
    },
    {
     "yol": "/haber/mersin-in-gelismislik-haritasi-aciklandi-mvcv3e/",
@@ -21221,33 +21233,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-09T05:32:02.596Z",
+  "guncelleme": "2026-12-09T06:03:14.524Z",
   "deniz": {
    "sicaklik": 19.1,
    "dalga": 0.16
   },
   "hava": {
    "aqi": 40,
-   "pm25": 12.2,
-   "pm10": 15.3,
+   "pm25": 11.7,
+   "pm10": 14.9,
    "uvMax": 1.8
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-09T05:32:04.348Z",
+  "guncelleme": "2026-12-09T06:03:17.101Z",
   "giden": [
-   {
-    "no": [
-     "XQ9007"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
-    "planlanan": "2026-12-09T05:50:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2453"
@@ -21257,7 +21257,7 @@
     "planlanan": "2026-12-09T06:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21267,9 +21267,9 @@
     "havayolu": "Pegasus",
     "yer": "Van",
     "planlanan": "2026-12-09T06:35:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-09T07:30:00.000Z",
     "kapi": "109",
-    "durum": "KONTUAR AÇIK",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
@@ -21281,7 +21281,7 @@
     "planlanan": "2026-12-09T06:45:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21293,7 +21293,7 @@
     "planlanan": "2026-12-09T06:50:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21305,7 +21305,7 @@
     "planlanan": "2026-12-09T07:15:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -21317,7 +21317,7 @@
     "planlanan": "2026-12-09T07:35:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21643,33 +21643,21 @@
     "kapi": "109",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3011"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-10T05:45:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "TK2452"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-09T05:40:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3600"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Antalya",
-    "planlanan": "2026-12-09T06:00:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "VF4086"
@@ -21679,7 +21667,7 @@
     "planlanan": "2026-12-09T06:10:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -22029,11 +22017,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2452"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-10T05:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-09T05:32:04.348Z",
+  "guncelleme": "2026-12-09T06:03:17.100Z",
   "liste": [
    {
     "id": 37223,
