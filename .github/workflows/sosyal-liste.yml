@@ -13,8 +13,8 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/sosyal-liste.js
-      - run: node scripts/reels-istatistik.js
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
+      - run: node scripts/reels-istatistik.js
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
