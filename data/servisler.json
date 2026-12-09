@@ -1,14 +1,14 @@
 {
- "guncelleme": "2026-12-09T17:04:22.485Z",
+ "guncelleme": "2026-12-09T17:32:18.788Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 6,
-   "durum": "Açık",
+   "sicaklik": 5,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-09",
      "min": 4,
-     "max": 6,
+     "max": 5,
      "durum": "Az bulutlu"
     },
     {
@@ -38,13 +38,13 @@
    ]
   },
   "anamur": {
-   "sicaklik": 8,
+   "sicaklik": 7,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-09",
      "min": 4,
-     "max": 8,
+     "max": 7,
      "durum": "Açık"
     },
     {
@@ -74,13 +74,13 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 7,
+   "sicaklik": 5,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-09",
      "min": 4,
-     "max": 7,
+     "max": 5,
      "durum": "Açık"
     },
     {
@@ -110,13 +110,13 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 7,
+   "sicaklik": 5,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-09",
      "min": 3,
-     "max": 7,
+     "max": 5,
      "durum": "Açık"
     },
     {
@@ -147,7 +147,7 @@
   },
   "camliyayla": {
    "sicaklik": -3,
-   "durum": "Açık",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-09",
@@ -218,7 +218,7 @@
    ]
   },
   "gulnar": {
-   "sicaklik": -1,
+   "sicaklik": -2,
    "durum": "Açık",
    "gunler": [
     {
@@ -254,13 +254,13 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 5,
-   "durum": "Açık",
+   "sicaklik": 4,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-09",
      "min": 4,
-     "max": 5,
+     "max": 4,
      "durum": "Az bulutlu"
     },
     {
@@ -326,13 +326,13 @@
    ]
   },
   "silifke": {
-   "sicaklik": 4,
+   "sicaklik": 3,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-09",
      "min": 2,
-     "max": 4,
+     "max": 3,
      "durum": "Açık"
     },
     {
@@ -362,13 +362,13 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 6,
+   "sicaklik": 5,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-09",
      "min": 3,
-     "max": 6,
+     "max": 5,
      "durum": "Az bulutlu"
     },
     {
@@ -398,13 +398,13 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 6,
-   "durum": "Açık",
+   "sicaklik": 5,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-09",
      "min": 4,
-     "max": 6,
+     "max": 5,
      "durum": "Az bulutlu"
     },
     {
@@ -434,13 +434,13 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 6,
-   "durum": "Açık",
+   "sicaklik": 5,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-09",
      "min": 4,
-     "max": 6,
+     "max": 5,
      "durum": "Az bulutlu"
     },
     {
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-09T17:04:25.785Z",
+  "guncelleme": "2026-12-09T17:32:23.814Z",
   "liste": [
    {
     "ad": "Arzu Eczanesi",
@@ -752,7 +752,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-09T17:04:26.800Z",
+  "guncelleme": "2026-12-09T17:32:25.073Z",
   "liste": [
    {
     "tur": "su",
@@ -782,6 +782,23 @@
       "ad": "Tarsus",
       "mahalleler": [
        "Yeni"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Toroslar Gözne mahallesi genelinde ana hatta oluşan arıza nedeniyle 22:30'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-09T17:16:11.000Z",
+    "bitis": "2026-12-09T19:30:21.000Z",
+    "ilceler": [
+     {
+      "ilce": "toroslar",
+      "ad": "Toroslar",
+      "mahalleler": [
+       "Gözne",
+       "Güzelyayla"
       ]
      }
     ]
@@ -21143,7 +21160,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-09T17:04:33.600Z",
+  "guncelleme": "2026-12-09T17:32:39.143Z",
   "liste": [
    {
     "yol": "/",
@@ -21182,10 +21199,6 @@
     "sayi": 4
    },
    {
-    "yol": "/haber/oyuncu-leya-kirsan-tuluk-basina-gecip-ayran-yapti-1os6n5u/",
-    "sayi": 4
-   },
-   {
     "yol": "/haber/mersin-in-gelismislik-haritasi-aciklandi-mvcv3e/",
     "sayi": 2
    },
@@ -21210,10 +21223,6 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-of93f1/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/mut-ta-bugun-okullar-tatil-o0ff4f/",
     "sayi": 1
    },
@@ -21228,11 +21237,15 @@
    {
     "yol": "/kategori/asayis/",
     "sayi": 1
+   },
+   {
+    "yol": "/haber/oyuncu-leya-kirsan-tuluk-basina-gecip-ayran-yapti-1os6n5u/",
+    "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-09T17:05:41.403Z",
+  "guncelleme": "2026-12-09T17:32:41.304Z",
   "deniz": {
    "sicaklik": 19,
    "dalga": 0.08
@@ -21245,7 +21258,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-09T17:05:43.322Z",
+  "guncelleme": "2026-12-09T17:32:44.268Z",
   "giden": [
    {
     "no": [
@@ -21256,7 +21269,7 @@
     "planlanan": "2026-12-09T17:35:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21268,7 +21281,7 @@
     "planlanan": "2026-12-09T17:55:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21280,7 +21293,7 @@
     "planlanan": "2026-12-09T18:20:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21292,7 +21305,7 @@
     "planlanan": "2026-12-09T18:25:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21304,7 +21317,7 @@
     "planlanan": "2026-12-09T19:05:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21316,7 +21329,7 @@
     "planlanan": "2026-12-09T19:25:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21630,7 +21643,7 @@
     "planlanan": "2026-12-09T17:45:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -21984,7 +21997,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-09T17:05:43.322Z",
+  "guncelleme": "2026-12-09T17:32:44.267Z",
   "liste": [
    {
     "id": 37223,
