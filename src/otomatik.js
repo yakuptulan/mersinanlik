@@ -12,6 +12,7 @@ import { DIYANET_ILCE } from './lib/namaz.js';
 import { guncelEtkinlikler } from './lib/etkinlik.js';
 import { arsivYukle } from './lib/arsiv.js';
 import { KGM_SAYFA } from './lib/yollar.js';
+import { haberYolu } from './templates/parcalar.js';
 
 const TZ = 'Europe/Istanbul';
 import { ilBulunma } from './templates/ulusal.js';
@@ -48,6 +49,12 @@ function haber({ id, baslik, ozet, metin, kategori, ilceler = [], kaynak, gecici
       Object.assign(var_, { baslik, ozet, metin, sonGuncelleme: new Date(simdi).toISOString() });
       yeniler.push(`(güncellendi) ${baslik}`);
     }
+    return;
+  }
+  // Sigorta: aynı gün aynı başlıkla ikinci otomatik haber açılmaz (kopya/döngü koruması)
+  const bugunGun = new Date(simdi).toLocaleDateString('sv-SE', { timeZone: TZ });
+  if (veri.hikayeler.some((x) => x.otomatik && x.baslik === baslik && new Date(x.ilkGorulme).toLocaleDateString('sv-SE', { timeZone: TZ }) === bugunGun)) {
+    console.log(`Otomatik haber: aynı başlık bugün zaten var, atlandı → ${baslik}`);
     return;
   }
   const zaman = new Date(simdi).toISOString();
@@ -522,6 +529,33 @@ if (haftaGunu === 1 && trSaat >= 10 && durum.isHaftalik !== bugunISO) {
       `Tüm ilanların listesine, ilçe ve meslek ayrımıyla Mersin Anlık'ın iş ilanları sayfasından (mersinanlik.com/is-ilanlari/) ulaşılabilir. Başvurular İŞKUR e-Şube üzerinden e-Devlet ile ücretsiz yapılıyor; iş karşılığında para isteyenlere itibar edilmemesi gerekiyor.`,
     ].join('\n\n');
     haber({ id: kimlik('j', bugunISO), baslik: `Mersin iş ilanları: İŞKUR'da bu hafta ${acik.length} açık ilan, ${kisi} kişilik pozisyon`, ozet: metin.split('\n\n')[0], metin, kategori: 'ekonomi', kaynak: { ad: 'İŞKUR', link: 'https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx' }, kapak: 'is' });
+  }
+}
+
+// ---------- Kendini onarma: aynı gün aynı başlıklı otomatik haberleri birleştir ----------
+// İlk (en eski) haber kalır; kopyaların adresi 301 ile ona yönlenir (Google'da 404 / kopya içerik kalmaz).
+{
+  const gruplar = new Map();
+  for (const x of veri.hikayeler) {
+    if (!x.otomatik) continue;
+    const k = `${x.baslik}|${new Date(x.ilkGorulme).toLocaleDateString('sv-SE', { timeZone: TZ })}`;
+    if (!gruplar.has(k)) gruplar.set(k, []);
+    gruplar.get(k).push(x);
+  }
+  let birlesen = 0;
+  for (const uyeler of gruplar.values()) {
+    if (uyeler.length < 2) continue;
+    uyeler.sort((a, b) => new Date(a.ilkGorulme) - new Date(b.ilkGorulme));
+    const [ana, ...kopyalar] = uyeler;
+    for (const d of kopyalar) {
+      ana.eskiYollar = [...new Set([...(ana.eskiYollar || []), ...(d.eskiYollar || []), d.yol || haberYolu(d)])];
+      veri.hikayeler.splice(veri.hikayeler.indexOf(d), 1);
+      birlesen++;
+    }
+  }
+  if (birlesen) {
+    yeniler.push(`(kopya temizliği) ${birlesen} kopya otomatik haber birleştirildi`);
+    console.log(`Otomatik haber: ${birlesen} kopya birleştirildi, eski adresler 301 ile yönlendirilecek.`);
   }
 }
 

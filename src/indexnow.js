@@ -20,6 +20,12 @@ for (const { url, lastmod } of kayitlar) {
   if (onceki === undefined) gonder.add(url);
   else if (yol.startsWith('/haber/') && onceki !== lastmod) gonder.add(url);
 }
+// Kopya/birleşen haberlerin eski adresleri (301): bir kez bildir ki arama motorları yönlendirmeyi hemen görsün
+try {
+  const yonKaynak = new Set(fs.readFileSync('dist/_redirects', 'utf8').split('\n').map((s) => s.split(' ')[0]).filter(Boolean));
+  const haritada = new Set(kayitlar.map((k) => k.url));
+  for (const u of Object.keys(durum.gonderilen)) if (!haritada.has(u) && yonKaynak.has(new URL(u).pathname)) gonder.add(u);
+} catch {}
 if (!durum.hubSon || Date.now() - new Date(durum.hubSon) > 6 * 36e5) {
   for (const y of HUBLAR) gonder.add(`https://${HOST}${y}`);
   durum.hubSon = new Date().toISOString();
