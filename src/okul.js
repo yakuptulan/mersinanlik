@@ -35,7 +35,7 @@ async function main() {
   const { hikayeler } = JSON.parse(fs.readFileSync(path.resolve('data/haberler.json'), 'utf8'));
   const bakilan = new Set(veri.bakilan);
   const adaylar = hikayeler.filter((x) => {
-    if (bakilan.has(x.id) || x.durum !== 'yayinda') return false;
+    if (bakilan.has(x.id) || x.durum !== 'yayinda' || x.otomatik) return false; // kendi otomatik haberlerimiz yeniden karar sayılmasın (döngü)
     if (simdi - new Date(x.ilkGorulme).getTime() > 48 * 36e5) return false;
     const metin = `${x.baslik} ${x.ozet || ''}`;
     if (!ADAY.test(metin) || OLAGAN.test(x.baslik)) return false;

@@ -402,8 +402,9 @@ try {
 } catch {}
 durum.okul ||= [];
 for (const k of okul.kararlar || []) {
-  const anahtar = `${k.haberId}|${k.gunler.join(',')}`;
-  if (durum.okul.includes(anahtar)) continue;
+  // Aynı karar (yer + günler) farklı kaynaklardan gelse de tek haber olsun
+  const anahtar = `${k.kapsam === 'tum' || !k.ilceler?.length ? 'tum' : [...k.ilceler].sort().join('+')}|${[...k.gunler].sort().join(',')}`;
+  if (durum.okul.includes(anahtar) || durum.okul.some((a) => a.startsWith(`${k.haberId}|`))) continue;
   durum.okul.push(anahtar);
   const ileri = k.gunler.filter((g) => g >= bugunISO).sort();
   if (ilkKurulum || !ileri.length) continue;
