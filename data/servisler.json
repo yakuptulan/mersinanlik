@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T16:32:18.628Z",
+ "guncelleme": "2026-12-09T16:58:01.437Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 6,
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-09T16:32:22.367Z",
+  "guncelleme": "2026-12-09T16:58:05.371Z",
   "liste": [
    {
     "ad": "Arzu Eczanesi",
@@ -752,7 +752,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-09T16:32:23.360Z",
+  "guncelleme": "2026-12-09T16:58:06.366Z",
   "liste": [
    {
     "tur": "su",
@@ -766,6 +766,22 @@
       "ad": "Akdeniz",
       "mahalleler": [
        "Anadolu"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi yeni mahalle ana isale hattında meydana gelen arıza sebebiyle su kesintisi yaşanmaktadır. Suların saat 21.00 da verilmesi planlanmaktadır.",
+    "baslangic": "2026-12-09T16:53:23.000Z",
+    "bitis": "2026-12-09T18:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Yeni"
       ]
      }
     ]
@@ -961,7 +977,7 @@
   "kaynakSaati": "2026-12-09 19:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-09T16:32:29.140Z",
+  "guncelleme": "2026-12-09T16:58:12.282Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.57,
@@ -21144,7 +21160,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-09T16:32:29.922Z",
+  "guncelleme": "2026-12-09T16:58:13.417Z",
   "liste": [
    {
     "yol": "/",
@@ -21153,10 +21169,6 @@
    {
     "yol": "/haber/sadik-eliyesil-ortaokulu-nda-kantin-sorunu-ogrencilerin-ihtiyaci-kimin-4vmmk3/",
     "sayi": 11
-   },
-   {
-    "yol": "/haber/oyuncu-leya-kirsan-tuluk-basina-gecip-ayran-yapti-1os6n5u/",
-    "sayi": 10
    },
    {
     "yol": "/haber/sicaklik-sifirin-altina-indi-sobalar-yakildi-zirai-don-nobeti-basladi-1xam5yq/",
@@ -21184,6 +21196,10 @@
    },
    {
     "yol": "/haber/yildizgorer-hedefimiz-yuksek-teknolojili-ve-katma-degerli-uretim-1ga1no5/",
+    "sayi": 4
+   },
+   {
+    "yol": "/haber/oyuncu-leya-kirsan-tuluk-basina-gecip-ayran-yapti-1os6n5u/",
     "sayi": 4
    },
    {
@@ -21233,7 +21249,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-09T16:32:31.749Z",
+  "guncelleme": "2026-12-09T16:58:15.014Z",
   "deniz": {
    "sicaklik": 19.1,
    "dalga": 0.08
@@ -21246,7 +21262,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-09T16:32:33.771Z",
+  "guncelleme": "2026-12-09T16:58:17.003Z",
   "giden": [
    {
     "no": [
@@ -21257,7 +21273,7 @@
     "planlanan": "2026-12-09T17:35:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21612,30 +21628,6 @@
   "gelen": [
    {
     "no": [
-     "PC2090"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-09T16:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC1857"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-09T16:55:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
      "TK2466"
     ],
     "havayolu": "THY",
@@ -21981,11 +21973,23 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2090"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-10T16:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-09T16:32:33.771Z",
+  "guncelleme": "2026-12-09T16:58:17.003Z",
   "liste": [
    {
     "id": 37223,
