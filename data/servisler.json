@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T20:32:05.108Z",
+ "guncelleme": "2026-12-09T21:02:30.272Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 4,
@@ -114,12 +114,6 @@
    "durum": "Açık",
    "gunler": [
     {
-     "tarih": "2026-12-09",
-     "min": 3,
-     "max": 3,
-     "durum": "Açık"
-    },
-    {
      "tarih": "2026-12-10",
      "min": 3,
      "max": 14,
@@ -142,19 +136,19 @@
      "min": 9,
      "max": 12,
      "durum": "Sağanak"
+    },
+    {
+     "tarih": "2026-12-14",
+     "min": 8,
+     "max": 14,
+     "durum": "Az bulutlu"
     }
    ]
   },
   "camliyayla": {
-   "sicaklik": -3,
+   "sicaklik": -4,
    "durum": "Az bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-09",
-     "min": -3,
-     "max": -3,
-     "durum": "Az bulutlu"
-    },
     {
      "tarih": "2026-12-10",
      "min": -7,
@@ -178,19 +172,19 @@
      "min": 2,
      "max": 3,
      "durum": "Bulutlu"
+    },
+    {
+     "tarih": "2026-12-14",
+     "min": 0,
+     "max": 5,
+     "durum": "Az bulutlu"
     }
    ]
   },
   "erdemli": {
    "sicaklik": 6,
-   "durum": "Açık",
+   "durum": "Az bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-09",
-     "min": 6,
-     "max": 6,
-     "durum": "Açık"
-    },
     {
      "tarih": "2026-12-10",
      "min": 2,
@@ -214,6 +208,12 @@
      "min": 10,
      "max": 11,
      "durum": "Parçalı bulutlu"
+    },
+    {
+     "tarih": "2026-12-14",
+     "min": 8,
+     "max": 15,
+     "durum": "Bulutlu"
     }
    ]
   },
@@ -221,12 +221,6 @@
    "sicaklik": -1,
    "durum": "Açık",
    "gunler": [
-    {
-     "tarih": "2026-12-09",
-     "min": -1,
-     "max": -1,
-     "durum": "Açık"
-    },
     {
      "tarih": "2026-12-10",
      "min": -3,
@@ -250,6 +244,12 @@
      "min": 4,
      "max": 6,
      "durum": "Bulutlu"
+    },
+    {
+     "tarih": "2026-12-14",
+     "min": 2,
+     "max": 8,
+     "durum": "Az bulutlu"
     }
    ]
   },
@@ -257,12 +257,6 @@
    "sicaklik": 4,
    "durum": "Parçalı bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-09",
-     "min": 4,
-     "max": 4,
-     "durum": "Az bulutlu"
-    },
     {
      "tarih": "2026-12-10",
      "min": 2,
@@ -285,6 +279,12 @@
      "tarih": "2026-12-13",
      "min": 10,
      "max": 11,
+     "durum": "Parçalı bulutlu"
+    },
+    {
+     "tarih": "2026-12-14",
+     "min": 7,
+     "max": 14,
      "durum": "Parçalı bulutlu"
     }
    ]
@@ -363,14 +363,8 @@
   },
   "tarsus": {
    "sicaklik": 3,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-09",
-     "min": 3,
-     "max": 3,
-     "durum": "Az bulutlu"
-    },
     {
      "tarih": "2026-12-10",
      "min": 1,
@@ -394,6 +388,12 @@
      "min": 10,
      "max": 11,
      "durum": "Hafif yağmurlu"
+    },
+    {
+     "tarih": "2026-12-14",
+     "min": 8,
+     "max": 15,
+     "durum": "Bulutlu"
     }
    ]
   },
@@ -401,12 +401,6 @@
    "sicaklik": 4,
    "durum": "Parçalı bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-09",
-     "min": 4,
-     "max": 4,
-     "durum": "Az bulutlu"
-    },
     {
      "tarih": "2026-12-10",
      "min": 2,
@@ -429,6 +423,12 @@
      "tarih": "2026-12-13",
      "min": 10,
      "max": 11,
+     "durum": "Bulutlu"
+    },
+    {
+     "tarih": "2026-12-14",
+     "min": 7,
+     "max": 15,
      "durum": "Bulutlu"
     }
    ]
@@ -438,12 +438,6 @@
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
-     "tarih": "2026-12-09",
-     "min": 4,
-     "max": 4,
-     "durum": "Az bulutlu"
-    },
-    {
      "tarih": "2026-12-10",
      "min": 2,
      "max": 12,
@@ -465,6 +459,12 @@
      "tarih": "2026-12-13",
      "min": 10,
      "max": 11,
+     "durum": "Bulutlu"
+    },
+    {
+     "tarih": "2026-12-14",
+     "min": 7,
+     "max": 15,
      "durum": "Bulutlu"
     }
    ]
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-09T20:32:08.369Z",
+  "guncelleme": "2026-12-09T21:02:34.907Z",
   "liste": [
    {
     "ad": "Arzu Eczanesi",
@@ -506,28 +506,6 @@
     "lat": 36.78561,
     "lon": 34.592384,
     "saat": "09.12.2026 18:00 / 10.12.2026 08:00 nöbetçidir."
-   },
-   {
-    "ad": "Esin Eczanesi",
-    "bolge": "MEZİTLİ",
-    "ilce": "mezitli",
-    "adres": "ÇANKAYA MAH. 37202 SK. NO:17/A",
-    "tarif": "FINDIKPINARI CADDESİ KUYULUK ASM KARŞISI KUYULUK/ MEZİTLİ/MERSİN",
-    "telefon": "03243588451",
-    "lat": 36.760026,
-    "lon": 34.511904,
-    "saat": "09.12.2026 18:00 / 10.12.2026 00:00 nöbetçidir."
-   },
-   {
-    "ad": "Jiyan Eczanesi",
-    "bolge": "AKDENİZ",
-    "ilce": "akdeniz",
-    "adres": "ŞEVKET SÜMER MAH. 5975 SOK. NO:59/A",
-    "tarif": "ŞEVKET SÜMER MH. SİTELER KARAKOLU YANI/AKDENİZ",
-    "telefon": "03242342078",
-    "lat": 36.825434,
-    "lon": 34.64218,
-    "saat": "09.12.2026 18:00 / 10.12.2026 00:00 nöbetçidir."
    },
    {
     "ad": "Kübra Eczanesi",
@@ -585,17 +563,6 @@
     "saat": "09.12.2026 18:00 / 10.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Yenişehir Eczanesi",
-    "bolge": "YENİŞEHİR",
-    "ilce": "yenisehir",
-    "adres": "GAZİ MH. 1304 SK. NO:12B",
-    "tarif": "MUĞDAT CAMİİ CİVARI BİM ARKASI",
-    "telefon": "03243265004",
-    "lat": 36.783504,
-    "lon": 34.604005,
-    "saat": "09.12.2026 18:00 / 10.12.2026 00:00 nöbetçidir."
-   },
-   {
     "ad": "Zümrüt Eczanesi",
     "bolge": "AKDENİZ",
     "ilce": "akdeniz",
@@ -629,39 +596,6 @@
     "saat": "09.12.2026 18:00 / 10.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Gülşah Eczanesi",
-    "bolge": "TARSUS",
-    "ilce": "tarsus",
-    "adres": "KIRKLARSIRTI MAH.CELAL BAYAR CAD.NO:31",
-    "tarif": "Kırıklarsırtı Mh. Kırklarsırtı A.S.M civarı",
-    "telefon": "03246271355",
-    "lat": 36.940593,
-    "lon": 34.87238,
-    "saat": "09.12.2026 18:00 / 10.12.2026 00:00 nöbetçidir."
-   },
-   {
-    "ad": "Mavi Eczanesi",
-    "bolge": "TARSUS",
-    "ilce": "tarsus",
-    "adres": "GAZİPAŞA MH. 1913 SK. NO:5B",
-    "tarif": "",
-    "telefon": "03245040744",
-    "lat": 36.912445,
-    "lon": 34.867293,
-    "saat": "09.12.2026 18:00 / 10.12.2026 00:00 nöbetçidir."
-   },
-   {
-    "ad": "Atlas Eczanesi",
-    "bolge": "SİLİFKE",
-    "ilce": "silifke",
-    "adres": "TAŞUCU MH. ATATÜRK BULV. NO:55B",
-    "tarif": "Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
-    "telefon": "03247412368",
-    "lat": 36.317974,
-    "lon": 33.877737,
-    "saat": "09.12.2026 18:00 / 10.12.2026 00:00 nöbetçidir."
-   },
-   {
     "ad": "Gazneli Eczanesi",
     "bolge": "SİLİFKE",
     "ilce": "silifke",
@@ -693,17 +627,6 @@
     "lat": 36.323313,
     "lon": 33.411885,
     "saat": "09.12.2026 18:00 / 10.12.2026 08:00 nöbetçidir."
-   },
-   {
-    "ad": "Esen Eczanesi",
-    "bolge": "ERDEMLİ",
-    "ilce": "erdemli",
-    "adres": "Merkez Mh. İbni Sina Cd. No:13/B",
-    "tarif": "İBNİ SİNA CD. ÖZEL YENİŞEHİR HASTANESİ YANI",
-    "telefon": "03245161700",
-    "lat": 36.605539,
-    "lon": 34.312688,
-    "saat": "09.12.2026 18:00 / 10.12.2026 00:00 nöbetçidir."
    },
    {
     "ad": "Şahman Eczanesi",
@@ -752,7 +675,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-09T20:32:09.438Z",
+  "guncelleme": "2026-12-09T21:02:35.911Z",
   "liste": [
    {
     "tur": "su",
@@ -774,32 +697,32 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-09T19:13:34.567Z",
+  "guncelleme": "2026-12-09T21:02:40.407Z",
   "kalemler": {
    "gram": {
-    "alis": 6115.09,
-    "satis": 6115.84,
-    "degisim": -0.95
+    "alis": 6322.73,
+    "satis": 6323.78,
+    "degisim": 0.03
    },
    "ceyrek": {
-    "alis": 9994,
-    "satis": 10123,
-    "degisim": -1.23
+    "alis": 10321,
+    "satis": 10486,
+    "degisim": 0.06
    },
    "gumus": {
-    "alis": 73.42,
-    "satis": 73.5,
-    "degisim": -0.86
+    "alis": 77.49,
+    "satis": 77.57,
+    "degisim": 0.21
    },
    "usd": {
-    "alis": 51.0613,
-    "satis": 51.071,
-    "degisim": 0.05
+    "alis": 51.0432,
+    "satis": 51.0615,
+    "degisim": 0.02
    },
    "eur": {
-    "alis": 55.2741,
-    "satis": 55.3027,
-    "degisim": -0.4
+    "alis": 55.6148,
+    "satis": 55.6787,
+    "degisim": 0.24
    },
    "bist": {
     "alis": null,
@@ -807,145 +730,145 @@
     "degisim": 1.38
    },
    "btc": {
-    "satis": 2543738,
-    "usd": 49811,
-    "degisim": 4.76
+    "satis": 2563370,
+    "usd": 50217,
+    "degisim": 5.87
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 6115.09,
-    "satis": 6115.84,
-    "degisim": -0.95
+    "alis": 6322.73,
+    "satis": 6323.78,
+    "degisim": 0.03
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9994,
-    "satis": 10123,
-    "degisim": -1.23
+    "alis": 10321,
+    "satis": 10486,
+    "degisim": 0.06
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19988,
-    "satis": 20214,
-    "degisim": -1.09
+    "alis": 20642,
+    "satis": 20941,
+    "degisim": 0.06
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 39854,
-    "satis": 40243,
-    "degisim": -1.09
+    "alis": 41158,
+    "satis": 41690,
+    "degisim": 0.06
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 40897,
-    "satis": 41292,
-    "degisim": -0.93
+    "alis": 42234,
+    "satis": 42777,
+    "degisim": 0.06
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 40897,
-    "satis": 41292,
-    "degisim": -0.93
+    "alis": 42234,
+    "satis": 42777,
+    "degisim": 0.06
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 40897,
-    "satis": 41292,
-    "degisim": -0.93
+    "alis": 42234,
+    "satis": 42777,
+    "degisim": 0.06
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5578.5,
-    "satis": 5780.02,
-    "degisim": -0.92
+    "alis": 5760.07,
+    "satis": 5987.65,
+    "degisim": 0.06
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4212,
-    "satis": 4935,
-    "degisim": -1.3
+    "alis": 4352,
+    "satis": 5105,
+    "degisim": 0
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3344.16,
-    "satis": 4510.65,
-    "degisim": -0.82
+    "alis": 3455.89,
+    "satis": 4654.23,
+    "degisim": 0.05
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 6084.51,
-    "satis": 6085.26,
-    "degisim": -0.95
+    "alis": 6291.12,
+    "satis": 6292.16,
+    "degisim": 0.03
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 73.42,
-    "satis": 73.5,
-    "degisim": -0.86
+    "alis": 77.49,
+    "satis": 77.57,
+    "degisim": 0.21
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.0613,
-    "satis": 51.071,
-    "degisim": 0.05
+    "alis": 51.0432,
+    "satis": 51.0615,
+    "degisim": 0.02
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.2741,
-    "satis": 55.3027,
-    "degisim": -0.4
+    "alis": 55.6148,
+    "satis": 55.6787,
+    "degisim": 0.24
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 66.3157,
-    "satis": 66.3477,
-    "degisim": -0.25
+    "alis": 66.6311,
+    "satis": 66.7857,
+    "degisim": 0.32
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.4321,
-    "satis": 59.4638,
-    "degisim": -0.33
+    "alis": 59.8047,
+    "satis": 59.8463,
+    "degisim": 0.3
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.5979,
-    "satis": 13.6026,
-    "degisim": 0.03
+    "alis": 13.5985,
+    "satis": 13.6037,
+    "degisim": 0.04
    },
    {
     "k": "RUB",
     "ad": "Rus rublesi",
     "alis": 0.6222,
-    "satis": 0.6241,
-    "degisim": 0.6
+    "satis": 0.6232,
+    "degisim": 0.53
    }
   ],
-  "kaynakSaati": "2026-12-09 22:13:01"
+  "kaynakSaati": "2026-12-10 00:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-09T20:32:15.296Z",
+  "guncelleme": "2026-12-09T21:03:35.959Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.57,
@@ -1040,19 +963,9 @@
   "degisim": "2026-12-07T21:32:14.006Z"
  },
  "namaz": {
-  "guncelleme": "2026-12-08T21:04:02.706Z",
+  "guncelleme": "2026-12-09T21:03:33.731Z",
   "bolgeler": {
    "9731": [
-    {
-     "tarih": "2026-12-09",
-     "imsak": "06:16",
-     "gunes": "07:40",
-     "ogle": "12:46",
-     "ikindi": "15:20",
-     "aksam": "17:41",
-     "yatsi": "19:01",
-     "hicri": "30 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-10",
      "imsak": "06:17",
@@ -1092,19 +1005,49 @@
      "aksam": "17:42",
      "yatsi": "19:02",
      "hicri": "4 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-14",
+     "imsak": "06:19",
+     "gunes": "07:44",
+     "ogle": "12:48",
+     "ikindi": "15:21",
+     "aksam": "17:42",
+     "yatsi": "19:02",
+     "hicri": "5 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-15",
+     "imsak": "06:20",
+     "gunes": "07:45",
+     "ogle": "12:49",
+     "ikindi": "15:22",
+     "aksam": "17:42",
+     "yatsi": "19:02",
+     "hicri": "6 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-16",
+     "imsak": "06:21",
+     "gunes": "07:46",
+     "ogle": "12:49",
+     "ikindi": "15:22",
+     "aksam": "17:43",
+     "yatsi": "19:02",
+     "hicri": "7 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-17",
+     "imsak": "06:21",
+     "gunes": "07:46",
+     "ogle": "12:50",
+     "ikindi": "15:22",
+     "aksam": "17:43",
+     "yatsi": "19:03",
+     "hicri": "8 Recep 1448"
     }
    ],
    "9732": [
-    {
-     "tarih": "2026-12-09",
-     "imsak": "06:14",
-     "gunes": "07:39",
-     "ogle": "12:44",
-     "ikindi": "15:18",
-     "aksam": "17:39",
-     "yatsi": "18:59",
-     "hicri": "30 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-10",
      "imsak": "06:15",
@@ -1144,19 +1087,49 @@
      "aksam": "17:40",
      "yatsi": "18:59",
      "hicri": "4 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-14",
+     "imsak": "06:17",
+     "gunes": "07:42",
+     "ogle": "12:46",
+     "ikindi": "15:19",
+     "aksam": "17:40",
+     "yatsi": "19:00",
+     "hicri": "5 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-15",
+     "imsak": "06:18",
+     "gunes": "07:43",
+     "ogle": "12:47",
+     "ikindi": "15:19",
+     "aksam": "17:40",
+     "yatsi": "19:00",
+     "hicri": "6 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-16",
+     "imsak": "06:19",
+     "gunes": "07:44",
+     "ogle": "12:47",
+     "ikindi": "15:20",
+     "aksam": "17:40",
+     "yatsi": "19:00",
+     "hicri": "7 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-17",
+     "imsak": "06:19",
+     "gunes": "07:44",
+     "ogle": "12:48",
+     "ikindi": "15:20",
+     "aksam": "17:41",
+     "yatsi": "19:01",
+     "hicri": "8 Recep 1448"
     }
    ],
    "9733": [
-    {
-     "tarih": "2026-12-09",
-     "imsak": "06:15",
-     "gunes": "07:40",
-     "ogle": "12:45",
-     "ikindi": "15:20",
-     "aksam": "17:41",
-     "yatsi": "19:00",
-     "hicri": "30 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-10",
      "imsak": "06:16",
@@ -1196,19 +1169,49 @@
      "aksam": "17:41",
      "yatsi": "19:01",
      "hicri": "4 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-14",
+     "imsak": "06:19",
+     "gunes": "07:44",
+     "ogle": "12:48",
+     "ikindi": "15:21",
+     "aksam": "17:41",
+     "yatsi": "19:01",
+     "hicri": "5 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-15",
+     "imsak": "06:19",
+     "gunes": "07:44",
+     "ogle": "12:48",
+     "ikindi": "15:21",
+     "aksam": "17:42",
+     "yatsi": "19:02",
+     "hicri": "6 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-16",
+     "imsak": "06:20",
+     "gunes": "07:45",
+     "ogle": "12:48",
+     "ikindi": "15:21",
+     "aksam": "17:42",
+     "yatsi": "19:02",
+     "hicri": "7 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-17",
+     "imsak": "06:21",
+     "gunes": "07:46",
+     "ogle": "12:49",
+     "ikindi": "15:22",
+     "aksam": "17:42",
+     "yatsi": "19:02",
+     "hicri": "8 Recep 1448"
     }
    ],
    "9734": [
-    {
-     "tarih": "2026-12-09",
-     "imsak": "06:10",
-     "gunes": "07:36",
-     "ogle": "12:39",
-     "ikindi": "15:10",
-     "aksam": "17:31",
-     "yatsi": "18:52",
-     "hicri": "30 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-10",
      "imsak": "06:11",
@@ -1248,19 +1251,49 @@
      "aksam": "17:32",
      "yatsi": "18:53",
      "hicri": "4 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-14",
+     "imsak": "06:14",
+     "gunes": "07:40",
+     "ogle": "12:41",
+     "ikindi": "15:11",
+     "aksam": "17:32",
+     "yatsi": "18:53",
+     "hicri": "5 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-15",
+     "imsak": "06:14",
+     "gunes": "07:41",
+     "ogle": "12:42",
+     "ikindi": "15:12",
+     "aksam": "17:32",
+     "yatsi": "18:53",
+     "hicri": "6 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-16",
+     "imsak": "06:15",
+     "gunes": "07:41",
+     "ogle": "12:42",
+     "ikindi": "15:12",
+     "aksam": "17:33",
+     "yatsi": "18:54",
+     "hicri": "7 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-17",
+     "imsak": "06:16",
+     "gunes": "07:42",
+     "ogle": "12:42",
+     "ikindi": "15:12",
+     "aksam": "17:33",
+     "yatsi": "18:54",
+     "hicri": "8 Recep 1448"
     }
    ],
    "9735": [
-    {
-     "tarih": "2026-12-09",
-     "imsak": "06:11",
-     "gunes": "07:36",
-     "ogle": "12:40",
-     "ikindi": "15:13",
-     "aksam": "17:34",
-     "yatsi": "18:54",
-     "hicri": "30 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-10",
      "imsak": "06:11",
@@ -1300,19 +1333,49 @@
      "aksam": "17:34",
      "yatsi": "18:55",
      "hicri": "4 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-14",
+     "imsak": "06:14",
+     "gunes": "07:40",
+     "ogle": "12:42",
+     "ikindi": "15:14",
+     "aksam": "17:35",
+     "yatsi": "18:55",
+     "hicri": "5 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-15",
+     "imsak": "06:15",
+     "gunes": "07:40",
+     "ogle": "12:43",
+     "ikindi": "15:14",
+     "aksam": "17:35",
+     "yatsi": "18:55",
+     "hicri": "6 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-16",
+     "imsak": "06:15",
+     "gunes": "07:41",
+     "ogle": "12:43",
+     "ikindi": "15:15",
+     "aksam": "17:35",
+     "yatsi": "18:56",
+     "hicri": "7 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-17",
+     "imsak": "06:16",
+     "gunes": "07:42",
+     "ogle": "12:44",
+     "ikindi": "15:15",
+     "aksam": "17:36",
+     "yatsi": "18:56",
+     "hicri": "8 Recep 1448"
     }
    ],
    "9736": [
-    {
-     "tarih": "2026-12-09",
-     "imsak": "06:14",
-     "gunes": "07:39",
-     "ogle": "12:44",
-     "ikindi": "15:17",
-     "aksam": "17:38",
-     "yatsi": "18:58",
-     "hicri": "30 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-10",
      "imsak": "06:15",
@@ -1352,19 +1415,49 @@
      "aksam": "17:39",
      "yatsi": "18:59",
      "hicri": "4 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-14",
+     "imsak": "06:17",
+     "gunes": "07:43",
+     "ogle": "12:46",
+     "ikindi": "15:18",
+     "aksam": "17:39",
+     "yatsi": "18:59",
+     "hicri": "5 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-15",
+     "imsak": "06:18",
+     "gunes": "07:43",
+     "ogle": "12:46",
+     "ikindi": "15:19",
+     "aksam": "17:39",
+     "yatsi": "18:59",
+     "hicri": "6 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-16",
+     "imsak": "06:19",
+     "gunes": "07:44",
+     "ogle": "12:47",
+     "ikindi": "15:19",
+     "aksam": "17:40",
+     "yatsi": "19:00",
+     "hicri": "7 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-17",
+     "imsak": "06:19",
+     "gunes": "07:45",
+     "ogle": "12:47",
+     "ikindi": "15:19",
+     "aksam": "17:40",
+     "yatsi": "19:00",
+     "hicri": "8 Recep 1448"
     }
    ],
    "9737": [
-    {
-     "tarih": "2026-12-09",
-     "imsak": "06:10",
-     "gunes": "07:35",
-     "ogle": "12:39",
-     "ikindi": "15:11",
-     "aksam": "17:32",
-     "yatsi": "18:52",
-     "hicri": "30 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-10",
      "imsak": "06:10",
@@ -1404,19 +1497,49 @@
      "aksam": "17:33",
      "yatsi": "18:53",
      "hicri": "4 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-14",
+     "imsak": "06:13",
+     "gunes": "07:39",
+     "ogle": "12:41",
+     "ikindi": "15:12",
+     "aksam": "17:33",
+     "yatsi": "18:54",
+     "hicri": "5 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-15",
+     "imsak": "06:14",
+     "gunes": "07:40",
+     "ogle": "12:41",
+     "ikindi": "15:12",
+     "aksam": "17:33",
+     "yatsi": "18:54",
+     "hicri": "6 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-16",
+     "imsak": "06:14",
+     "gunes": "07:40",
+     "ogle": "12:42",
+     "ikindi": "15:13",
+     "aksam": "17:33",
+     "yatsi": "18:54",
+     "hicri": "7 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-17",
+     "imsak": "06:15",
+     "gunes": "07:41",
+     "ogle": "12:42",
+     "ikindi": "15:13",
+     "aksam": "17:34",
+     "yatsi": "18:55",
+     "hicri": "8 Recep 1448"
     }
    ],
    "9738": [
-    {
-     "tarih": "2026-12-09",
-     "imsak": "06:14",
-     "gunes": "07:40",
-     "ogle": "12:43",
-     "ikindi": "15:16",
-     "aksam": "17:37",
-     "yatsi": "18:57",
-     "hicri": "30 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-10",
      "imsak": "06:15",
@@ -1456,19 +1579,49 @@
      "aksam": "17:38",
      "yatsi": "18:58",
      "hicri": "4 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-14",
+     "imsak": "06:18",
+     "gunes": "07:43",
+     "ogle": "12:46",
+     "ikindi": "15:17",
+     "aksam": "17:38",
+     "yatsi": "18:59",
+     "hicri": "5 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-15",
+     "imsak": "06:18",
+     "gunes": "07:44",
+     "ogle": "12:46",
+     "ikindi": "15:18",
+     "aksam": "17:38",
+     "yatsi": "18:59",
+     "hicri": "6 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-16",
+     "imsak": "06:19",
+     "gunes": "07:45",
+     "ogle": "12:47",
+     "ikindi": "15:18",
+     "aksam": "17:39",
+     "yatsi": "18:59",
+     "hicri": "7 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-17",
+     "imsak": "06:20",
+     "gunes": "07:45",
+     "ogle": "12:47",
+     "ikindi": "15:18",
+     "aksam": "17:39",
+     "yatsi": "19:00",
+     "hicri": "8 Recep 1448"
     }
    ],
    "9739": [
-    {
-     "tarih": "2026-12-09",
-     "imsak": "06:12",
-     "gunes": "07:37",
-     "ogle": "12:41",
-     "ikindi": "15:15",
-     "aksam": "17:36",
-     "yatsi": "18:56",
-     "hicri": "30 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-10",
      "imsak": "06:13",
@@ -1508,19 +1661,49 @@
      "aksam": "17:37",
      "yatsi": "18:57",
      "hicri": "4 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-14",
+     "imsak": "06:15",
+     "gunes": "07:41",
+     "ogle": "12:44",
+     "ikindi": "15:16",
+     "aksam": "17:37",
+     "yatsi": "18:57",
+     "hicri": "5 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-15",
+     "imsak": "06:16",
+     "gunes": "07:41",
+     "ogle": "12:44",
+     "ikindi": "15:16",
+     "aksam": "17:37",
+     "yatsi": "18:57",
+     "hicri": "6 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-16",
+     "imsak": "06:17",
+     "gunes": "07:42",
+     "ogle": "12:45",
+     "ikindi": "15:17",
+     "aksam": "17:37",
+     "yatsi": "18:58",
+     "hicri": "7 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-17",
+     "imsak": "06:17",
+     "gunes": "07:43",
+     "ogle": "12:45",
+     "ikindi": "15:17",
+     "aksam": "17:38",
+     "yatsi": "18:58",
+     "hicri": "8 Recep 1448"
     }
    ],
    "9740": [
-    {
-     "tarih": "2026-12-09",
-     "imsak": "06:09",
-     "gunes": "07:34",
-     "ogle": "12:38",
-     "ikindi": "15:10",
-     "aksam": "17:31",
-     "yatsi": "18:51",
-     "hicri": "30 Cemaziyelahir 1448"
-    },
     {
      "tarih": "2026-12-10",
      "imsak": "06:10",
@@ -1560,6 +1743,46 @@
      "aksam": "17:31",
      "yatsi": "18:52",
      "hicri": "4 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-14",
+     "imsak": "06:12",
+     "gunes": "07:38",
+     "ogle": "12:40",
+     "ikindi": "15:11",
+     "aksam": "17:32",
+     "yatsi": "18:52",
+     "hicri": "5 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-15",
+     "imsak": "06:13",
+     "gunes": "07:39",
+     "ogle": "12:40",
+     "ikindi": "15:11",
+     "aksam": "17:32",
+     "yatsi": "18:53",
+     "hicri": "6 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-16",
+     "imsak": "06:14",
+     "gunes": "07:40",
+     "ogle": "12:41",
+     "ikindi": "15:11",
+     "aksam": "17:32",
+     "yatsi": "18:53",
+     "hicri": "7 Recep 1448"
+    },
+    {
+     "tarih": "2026-12-17",
+     "imsak": "06:14",
+     "gunes": "07:40",
+     "ogle": "12:41",
+     "ikindi": "15:12",
+     "aksam": "17:32",
+     "yatsi": "18:53",
+     "hicri": "8 Recep 1448"
     }
    ]
   },
@@ -1670,7 +1893,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-09T20:02:27.150Z",
+  "guncelleme": "2026-12-09T21:03:41.508Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20865,7 +21088,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-09T20:03:12.215Z",
+    "guncelleme": "2026-12-09T21:04:25.682Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -20947,7 +21170,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-09T20:03:13.495Z",
+    "guncelleme": "2026-12-09T21:04:26.930Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21029,7 +21252,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-09T20:03:14.789Z",
+    "guncelleme": "2026-12-09T21:04:28.189Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21111,24 +21334,24 @@
   }
  },
  "burc": {
-  "tarih": "2026-12-09",
+  "tarih": "2026-12-10",
   "yorumlar": {
-   "koc": "Sevgili Koç, bugün enerjini uzun zamandır ertelediğin yaratıcı projelere yönlendirmek sana çok iyi gelebilir. Günün ilerleyen saatlerinde yakın arkadaşlarınla yapacağın keyifli bir sohbet, tüm yorgunluğunu unutturacak harika bir motivasyon kaynağı olabilir.",
-   "boga": "Sevgili Boğa, evindeki küçük değişiklikler ve düzenlemeler ruhuna huzur verebilir. Kendine demleyeceğin güzel bir bitki çayı eşliğinde favori kitabını okumak, günün stresini geride bırakman için mükemmel bir fırsat sunuyor.",
-   "ikizler": "Sevgili İkizler, sosyal çevrenden alacağın sürpriz bir haber yüzünü güldürebilir ve yeni planlar yapman için sana ilham verebilir. Kısa bir yürüyüş yapmak zihnini boşaltmana ve taze fikirler üretmene yardımcı olabilir.",
-   "yengec": "Sevgili Yengeç, aile üyeleriyle birlikte geçireceğin kaliteli zaman aranızdaki bağları daha da güçlendirebilir. Mutfakta deneyeceğin yeni ve nefis bir tarif, hem senin hem de sevdiklerinin gününü tatlandırabilir.",
-   "aslan": "Sevgili Aslan, bugün liderlik özelliklerini ön plana çıkaran keyifli bir sorumluluk alabilir ve etrafındakilere ilham verebilirsin. Akşam saatlerinde kendine biraz zaman ayırarak sevdiğin müzikleri dinlemek enerjini tazeleyecektir.",
-   "basak": "Sevgili Başak, kişisel gelişimine katkı sağlayacak ilginç bir makale okumak veya yeni bir çevrim içi eğitime göz atmak zihnini besleyebilir. Düzenli ve planlı yapın sayesinde günün tadını huzurla çıkarabilirsin.",
-   "terazi": "Sevgili Terazi, estetik zevkini konuşturabileceğin küçük dokunuşlar gününü güzelleştirebilir; belki de yeni bir hobiye adım atmak için harika bir gündesin. Sevdiklerinle paylaşacağın tatlı anlar neşeni artıracak.",
-   "akrep": "Sevgili Akrep, iç sesini dinlemek ve kendi kabuğuna çekilmek ruhuna şifa gibi gelebilir. Eski bir fotoğraf albümünü karıştırmak, geçmişin güzel hatıralarıyla bugüne tatlı bir gülümseme taşıyabilir.",
-   "yay": "Sevgili Yay, yeni kültürler keşfetmek veya uzun zamandır görmek istediğin bir yer hakkında araştırma yapmak seni heyecanlandırabilir. Pozitif enerjinle çevrendeki herkese neşe saçacağın harika bir gün seni bekliyor.",
-   "oglak": "Sevgili Oğlak, kariyerindeki hedeflerine ulaşmak için attığın küçük adımlar uzun vadede sana büyük mutluluklar getirebilir. Akşam saatlerinde doğayla iç içe olabileceğiniz sakin bir yürüyüş günün yorgunluğunu alabilir.",
-   "kova": "Sevgili Kova, yenilikçi fikirlerini hayata geçirmek için harika bir gün, dostlarınla yapacağın beyin fırtınaları sana çok ilham verebilir. Teknolojiden biraz uzaklaşıp hayal kurmaya vakit ayırmak zihnine iyi gelecektir.",
-   "balik": "Sevgili Balık, sanatla ya da müzikle ilgilenmek içindeki yaratıcı potansiyeli serbest bırakman için harika bir kapı aralayabilir. Hayal gücünün rehberliğinde geçireceğin bu gün, ruhunu dinlendirip sana huzur verecek."
+   "koc": "Sevgili Koç, bugün iş yerindeki projelerinde liderliğini konuşturabilir, harika fikirlerinle çevrendekilere ilham verebilirsin. Akşam saatlerinde kendine zaman ayırıp enerjini tazelemek sana çok iyi gelecektir.",
+   "boga": "Sevgili Boğa, evinde yapacağın ufak ama şık değişiklikler ruhuna çok iyi gelebilir. Yaşam alanını güzelleştirmek günün yorgunluğunu unutturacak ve sana huzur verecek.",
+   "ikizler": "Sevgili İkizler, iletişim becerilerinin zirvesinde olduğun bir gün seni bekliyor. Yeni insanlarla tanışabilir, eski dostlarınla keyifli sohbetler edebilirsin.",
+   "yengec": "Sevgili Yengeç, aile ilişkilerine odaklanmak ve sevdiklerinle sıcak vakit geçirmek için harika bir gün. Birlikte yeneceğiniz keyifli bir akşam yemeği tüm stresini alıp götürebilir.",
+   "aslan": "Sevgili Aslan, yaratıcılığını ön plana çıkaran çalışmalarla gününe renk katabilirsin. Sanatsal faaliyetlerle ilgilenmek veya yeni bir hobiye adım atmak ruhunu besleyebilir.",
+   "basak": "Sevgili Başak, gününü daha verimli kılmak için küçük planlamalar yapabilirsin. Düzenli ve organize olmak, hem işlerini kolaylaştıracak hem de zihnini ferahlatacak.",
+   "terazi": "Sevgili Terazi, estetik ve sanat dolu ortamlarda bulunmak gününü güzelleştirebilir. Sevdiğin bir sergiyi gezip yeni tatlar denemek sana ilham verecek.",
+   "akrep": "Sevgili Akrep, kişisel gelişimine odaklanmak ve yeni şeyler öğrenmek için harika bir gündesin. Merak ettiğin bir konuda araştırma yapmak keyifli vakit geçirmeni sağlayabilir.",
+   "yay": "Sevgili Yay, macera dolu planlar yapmak ve doğayla iç içe vakit geçirmek isteyebilirsin. Açık havada yapacağın kısa bir yürüyüş enerjini doruklara çıkarabilir.",
+   "oglak": "Sevgili Oğlak, kariyerinde attığın adımların meyvesini toplamaya başlayabilirsin. Disiplinli çalışmanın getirdiği başarı, uzun vadeli hedeflerine bir adım daha yaklaşmanı sağlayabilir.",
+   "kova": "Sevgili Kova, teknoloji ve inovasyon odaklı konularla ilgilenmek gününe heyecan katabilir. Sosyal projelerde yer almak veya topluluklarla bir araya gelmek seni mutlu edecek.",
+   "balik": "Sevgili Balık, içsel dünyana dönmek ve meditasyon gibi sakinleştirici aktiviteler yapmak gününü güzelleştirebilir. Ruhunu dinlendirmek için harika bir gün."
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-09T20:32:15.811Z",
+  "guncelleme": "2026-12-09T21:03:36.804Z",
   "liste": [
    {
     "yol": "/",
@@ -21193,20 +21416,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-09T20:32:17.183Z",
+  "guncelleme": "2026-12-09T21:04:29.390Z",
   "deniz": {
    "sicaklik": 19,
    "dalga": 0.1
   },
   "hava": {
-   "aqi": 45,
-   "pm25": 24.6,
-   "pm10": 28.6,
-   "uvMax": 1.85
+   "aqi": 44,
+   "pm25": 21.6,
+   "pm10": 25.4,
+   "uvMax": 2.25
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-09T20:32:19.332Z",
+  "guncelleme": "2026-12-09T21:04:31.523Z",
   "giden": [
    {
     "no": [
@@ -21993,7 +22216,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-09T20:32:19.331Z",
+  "guncelleme": "2026-12-09T21:04:31.523Z",
   "liste": [
    {
     "id": 37223,
