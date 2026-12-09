@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T05:01:56.310Z",
+ "guncelleme": "2026-12-09T05:31:51.454Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 3,
@@ -74,7 +74,7 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 3,
+   "sicaklik": 2,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -110,7 +110,7 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 4,
+   "sicaklik": 3,
    "durum": "Açık",
    "gunler": [
     {
@@ -218,8 +218,8 @@
    ]
   },
   "gulnar": {
-   "sicaklik": -4,
-   "durum": "Az bulutlu",
+   "sicaklik": -5,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-09",
@@ -254,7 +254,7 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 3,
+   "sicaklik": 2,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -326,8 +326,8 @@
    ]
   },
   "silifke": {
-   "sicaklik": 1,
-   "durum": "Az bulutlu",
+   "sicaklik": 0,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-09",
@@ -363,7 +363,7 @@
   },
   "tarsus": {
    "sicaklik": 3,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-09",
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-09T05:01:59.229Z",
+  "guncelleme": "2026-12-09T05:31:55.414Z",
   "liste": [
    {
     "ad": "Arzu Eczanesi",
@@ -752,7 +752,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-09T05:02:00.185Z",
+  "guncelleme": "2026-12-09T05:31:56.304Z",
   "liste": [
    {
     "tur": "su",
@@ -767,6 +767,22 @@
       "mahalleler": [
        "Ilıca",
        "Yalnızcabağ"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Bozyazı İlçesi Merkez Mahallesinde yapılacak olan ana şebeke vana değişim çalışması nedeniyle saat 17:00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-09T05:21:57.000Z",
+    "bitis": "2026-12-09T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "bozyazi",
+      "ad": "Bozyazı",
+      "mahalleler": [
+       "Merkez"
       ]
      }
     ]
@@ -945,7 +961,7 @@
   "kaynakSaati": "2026-12-09 06:32:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-09T05:02:06.050Z",
+  "guncelleme": "2026-12-09T05:32:00.478Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.57,
@@ -21128,7 +21144,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-09T05:02:07.132Z",
+  "guncelleme": "2026-12-09T05:32:01.203Z",
   "liste": [
    {
     "yol": "/",
@@ -21156,6 +21172,10 @@
    },
    {
     "yol": "/haber/mersin-buyuksehir-belediyesi-ne-cocuk-kampusleri-ile-bel-sey-odulu-3prauk/",
+    "sayi": 9
+   },
+   {
+    "yol": "/haber/sicaklik-sifirin-altina-indi-sobalar-yakildi-zirai-don-nobeti-basladi-1xam5yq/",
     "sayi": 9
    },
    {
@@ -21201,7 +21221,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-09T05:02:55.952Z",
+  "guncelleme": "2026-12-09T05:32:02.596Z",
   "deniz": {
    "sicaklik": 19.1,
    "dalga": 0.16
@@ -21214,20 +21234,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-09T05:02:58.055Z",
+  "guncelleme": "2026-12-09T05:32:04.348Z",
   "giden": [
-   {
-    "no": [
-     "XQ7631"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Antalya",
-    "planlanan": "2026-12-09T05:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "BOARDING",
-    "hat": "ic"
-   },
    {
     "no": [
      "XQ9007"
@@ -21237,7 +21245,7 @@
     "planlanan": "2026-12-09T05:50:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21249,7 +21257,7 @@
     "planlanan": "2026-12-09T06:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21308,7 +21316,7 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-09T07:35:00.000Z",
     "tahmini": null,
-    "kapi": "106",
+    "kapi": "108",
     "durum": "",
     "hat": "ic"
    },
@@ -21321,7 +21329,7 @@
     "planlanan": "2026-12-09T08:25:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21332,7 +21340,7 @@
     "yer": "İstanbul",
     "planlanan": "2026-12-09T08:45:00.000Z",
     "tahmini": null,
-    "kapi": "108",
+    "kapi": "106",
     "durum": "",
     "hat": "ic"
    },
@@ -21611,21 +21619,33 @@
     "kapi": "107",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2081"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-10T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3143"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-10T05:15:00.000Z",
+    "tahmini": null,
+    "kapi": "109",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "XQ9006"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
-    "planlanan": "2026-12-09T05:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2452"
@@ -21985,11 +22005,35 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3010"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-10T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3600"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Antalya",
+    "planlanan": "2026-12-10T05:25:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-09T05:02:58.055Z",
+  "guncelleme": "2026-12-09T05:32:04.348Z",
   "liste": [
    {
     "id": 37223,
