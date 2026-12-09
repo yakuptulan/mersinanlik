@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T19:13:24.776Z",
+ "guncelleme": "2026-12-09T19:31:58.859Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 5,
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-09T19:13:28.561Z",
+  "guncelleme": "2026-12-09T19:32:02.013Z",
   "liste": [
    {
     "ad": "Arzu Eczanesi",
@@ -752,25 +752,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-09T19:13:29.691Z",
+  "guncelleme": "2026-12-09T19:32:02.982Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Toroslar Gözne mahallesi genelinde ana hatta oluşan arıza nedeniyle 22:30'a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-09T17:16:11.000Z",
-    "bitis": "2026-12-09T19:30:21.000Z",
-    "ilceler": [
-     {
-      "ilce": "toroslar",
-      "ad": "Toroslar",
-      "mahalleler": [
-       "Gözne",
-       "Güzelyayla"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -962,7 +945,7 @@
   "kaynakSaati": "2026-12-09 22:13:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-09T19:13:37.068Z",
+  "guncelleme": "2026-12-09T19:32:07.096Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.57,
@@ -21145,7 +21128,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-09T19:13:37.907Z",
+  "guncelleme": "2026-12-09T19:32:07.905Z",
   "liste": [
    {
     "yol": "/",
@@ -21218,10 +21201,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-09T19:13:39.652Z",
+  "guncelleme": "2026-12-09T19:32:09.448Z",
   "deniz": {
    "sicaklik": 19,
-   "dalga": 0.08
+   "dalga": 0.1
   },
   "hava": {
    "aqi": 46,
@@ -21231,20 +21214,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-09T19:13:41.878Z",
+  "guncelleme": "2026-12-09T19:32:11.498Z",
   "giden": [
-   {
-    "no": [
-     "PC2093"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-09T19:25:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2471"
@@ -21254,7 +21225,7 @@
     "planlanan": "2026-12-09T20:00:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21266,7 +21237,7 @@
     "planlanan": "2026-12-09T20:05:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -21580,21 +21551,21 @@
     "kapi": "107",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ7711"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Antalya",
+    "planlanan": "2026-12-10T19:15:00.000Z",
+    "tahmini": null,
+    "kapi": "109",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "TK2470"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-09T19:15:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3014"
@@ -21942,11 +21913,35 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2470"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-10T19:15:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1859"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-10T19:15:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-09T19:13:41.877Z",
+  "guncelleme": "2026-12-09T19:32:11.497Z",
   "liste": [
    {
     "id": 37223,
