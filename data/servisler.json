@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-10T05:02:15.286Z",
+ "guncelleme": "2026-12-10T05:31:56.063Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 2,
+   "sicaklik": 1,
    "durum": "Açık",
    "gunler": [
     {
@@ -326,7 +326,7 @@
    ]
   },
   "silifke": {
-   "sicaklik": 2,
+   "sicaklik": 1,
    "durum": "Açık",
    "gunler": [
     {
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 2,
+   "sicaklik": 1,
    "durum": "Açık",
    "gunler": [
     {
@@ -434,7 +434,7 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 2,
+   "sicaklik": 1,
    "durum": "Açık",
    "gunler": [
     {
@@ -483,7 +483,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-10T05:02:19.134Z",
+  "guncelleme": "2026-12-10T05:32:00.121Z",
   "liste": [
    {
     "ad": "Akdeniz Güneş Eczanesi",
@@ -752,8 +752,27 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-10T05:02:20.121Z",
+  "guncelleme": "2026-12-10T05:32:01.248Z",
   "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Silifke ilçesi İmamlı, Demirçili, Yenibahçe Mahalleleri ve Ovacık Deveini Mevki ana isale hattı arızasından kaynaklı tahmini 16:00 a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-10T05:09:00.000Z",
+    "bitis": "2026-12-10T13:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "silifke",
+      "ad": "Silifke",
+      "mahalleler": [
+       "Demircili",
+       "İmamlı",
+       "Ovacık",
+       "Yenibahçe"
+      ]
+     }
+    ]
+   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -774,7 +793,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-10T05:02:22.609Z",
+  "guncelleme": "2026-12-10T05:32:03.655Z",
   "kalemler": {
    "gram": {
     "alis": 6215.37,
@@ -807,9 +826,9 @@
     "degisim": 1.38
    },
    "btc": {
-    "satis": 2492714,
-    "usd": 48787,
-    "degisim": 2.68
+    "satis": 2484535,
+    "usd": 48610,
+    "degisim": 2.21
    }
   },
   "altinlar": [
@@ -945,7 +964,7 @@
   "kaynakSaati": "2026-12-10 09:08:04"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-10T05:02:24.676Z",
+  "guncelleme": "2026-12-10T05:32:05.515Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.57,
@@ -21428,15 +21447,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-10T05:02:25.121Z",
+  "guncelleme": "2026-12-10T05:32:06.247Z",
   "liste": [
    {
     "yol": "/",
     "sayi": 10
-   },
-   {
-    "yol": "/haber/sicaklik-sifirin-altina-indi-sobalar-yakildi-zirai-don-nobeti-basladi-1xam5yq/",
-    "sayi": 9
    },
    {
     "yol": "/haber/erdemli-ye-892-6-milyon-tl-lik-enerji-yatirimi-1tgo9eu/",
@@ -21493,7 +21508,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-10T05:02:26.298Z",
+  "guncelleme": "2026-12-10T05:32:07.798Z",
   "deniz": {
    "sicaklik": 18.7,
    "dalga": 0.2
@@ -21506,32 +21521,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-10T05:02:28.465Z",
+  "guncelleme": "2026-12-10T05:32:09.943Z",
   "giden": [
-   {
-    "no": [
-     "PC2081"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-10T05:10:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF3143"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-10T05:15:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "BOARDING",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3011"
@@ -21541,7 +21532,7 @@
     "planlanan": "2026-12-10T05:45:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21553,7 +21544,7 @@
     "planlanan": "2026-12-10T06:05:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21565,7 +21556,7 @@
     "planlanan": "2026-12-10T06:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21589,7 +21580,7 @@
     "planlanan": "2026-12-10T08:00:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21636,7 +21627,7 @@
     "yer": "İstanbul",
     "planlanan": "2026-12-10T10:30:00.000Z",
     "tahmini": null,
-    "kapi": "106",
+    "kapi": "109",
     "durum": "",
     "hat": "ic"
    },
@@ -21927,33 +21918,33 @@
     "kapi": "102",
     "durum": "",
     "hat": "dis"
-   }
-  ],
-  "gelen": [
-   {
-    "no": [
-     "PC3010"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-10T05:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
    },
    {
     "no": [
-     "PC3600"
+     "XQ7631"
     ],
-    "havayolu": "Pegasus",
+    "havayolu": "SunExpress",
     "yer": "Antalya",
-    "planlanan": "2026-12-10T05:25:00.000Z",
+    "planlanan": "2026-12-11T05:10:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "106",
     "durum": "",
     "hat": "ic"
    },
+   {
+    "no": [
+     "PC2081"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-11T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "TK2452"
@@ -22361,11 +22352,35 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ9006"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2026-12-11T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3010"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-11T05:30:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-10T05:02:28.465Z",
+  "guncelleme": "2026-12-10T05:32:09.943Z",
   "liste": [
    {
     "id": 37223,
