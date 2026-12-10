@@ -2367,19 +2367,27 @@
    ]
   },
   "2026-12-11": {
-   "guncelleme": "2026-12-10T21:05:38.565Z",
-   "mersinHaber": 1,
-   "kendiYazimiz": 1,
-   "turkiyeDunya": 1,
-   "otomatik": 0,
-   "otomatikTurler": {},
-   "otomatikBasliklar": [],
+   "guncelleme": "2026-12-10T21:33:57.945Z",
+   "mersinHaber": 2,
+   "kendiYazimiz": 2,
+   "turkiyeDunya": 4,
+   "otomatik": 1,
+   "otomatikTurler": {
+    "yakit": 1
+   },
+   "otomatikBasliklar": [
+    {
+     "baslik": "Benzine 207 kuruş zam geldi: İstanbul, Ankara, İzmir ve Mersin'de güncel akaryakıt fiyatları",
+     "tur": "yakit",
+     "saat": "00:33"
+    }
+   ],
    "gorsel": 1,
    "bilgi": 0,
    "gezi": 0,
    "kaynakHatalari": [
     "tarim-mersin (fetch failed)",
-    "mersingundem (HTTP 500)"
+    "mersingundem (HTTP 404)"
    ]
   }
  }
