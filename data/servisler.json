@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-10T20:02:23.760Z",
+ "guncelleme": "2026-12-10T20:32:24.922Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 5,
+   "sicaklik": 8,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-10",
-     "min": 5,
+     "min": 8,
      "max": 8,
      "durum": "Bulutlu"
     },
@@ -39,7 +39,7 @@
   },
   "anamur": {
    "sicaklik": 10,
-   "durum": "Parçalı bulutlu",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-10",
@@ -153,7 +153,7 @@
      "tarih": "2026-12-10",
      "min": -2,
      "max": -2,
-     "durum": "Bulutlu"
+     "durum": "Hafif kar"
     },
     {
      "tarih": "2026-12-11",
@@ -254,12 +254,12 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 6,
+   "sicaklik": 8,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-10",
-     "min": 6,
+     "min": 8,
      "max": 8,
      "durum": "Bulutlu"
     },
@@ -362,12 +362,12 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 6,
+   "sicaklik": 7,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-10",
-     "min": 6,
+     "min": 7,
      "max": 7,
      "durum": "Bulutlu"
     },
@@ -398,12 +398,12 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 5,
+   "sicaklik": 8,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-10",
-     "min": 5,
+     "min": 8,
      "max": 8,
      "durum": "Bulutlu"
     },
@@ -434,12 +434,12 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 5,
+   "sicaklik": 8,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-10",
-     "min": 5,
+     "min": 8,
      "max": 8,
      "durum": "Bulutlu"
     },
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-10T20:02:28.202Z",
+  "guncelleme": "2026-12-10T20:32:28.951Z",
   "liste": [
    {
     "ad": "Akdeniz Güneş Eczanesi",
@@ -762,7 +762,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-10T20:02:29.126Z",
+  "guncelleme": "2026-12-10T20:32:29.899Z",
   "liste": []
  },
  "piyasa": {
@@ -937,7 +937,7 @@
   "kaynakSaati": "2026-12-10 22:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-10T20:02:34.192Z",
+  "guncelleme": "2026-12-10T20:32:38.043Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.57,
@@ -21420,7 +21420,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-10T20:02:34.794Z",
+  "guncelleme": "2026-12-10T20:32:38.627Z",
   "liste": [
    {
     "yol": "/haber/kktc-deki-gemi-kazasinda-olen-2-kisinin-cenazeleri-karismis-jb9kut/",
@@ -21489,7 +21489,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-10T20:03:33.096Z",
+  "guncelleme": "2026-12-10T20:32:40.410Z",
   "deniz": {
    "sicaklik": 18.4,
    "dalga": 0.18
@@ -21502,20 +21502,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-10T20:03:35.129Z",
+  "guncelleme": "2026-12-10T20:32:42.400Z",
   "giden": [
-   {
-    "no": [
-     "PC3603"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Antalya",
-    "planlanan": "2026-12-10T20:25:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2095"
@@ -22019,21 +22007,33 @@
     "kapi": "107",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3147"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-11T20:05:00.000Z",
+    "tahmini": null,
+    "kapi": "104",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1860"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-11T20:20:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC2092"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-10T20:15:00.000Z",
-    "tahmini": "2026-12-10T20:55:00.000Z",
-    "kapi": "",
-    "durum": "GECİKME",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3014"
@@ -22585,11 +22585,23 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2094"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-11T20:20:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-10T20:03:35.129Z",
+  "guncelleme": "2026-12-10T20:32:42.399Z",
   "liste": [
    {
     "id": 37223,
