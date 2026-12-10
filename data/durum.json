@@ -12,12 +12,20 @@
   "iha-mersin": {
    "hata": "HTTP 403",
    "zaman": "2026-11-16T18:06:43.248Z"
+  },
+  "haberturk-mersin": {
+   "hata": "fetch failed",
+   "zaman": "2026-12-10T06:31:20.263Z"
+  },
+  "tarim-mersin": {
+   "hata": "fetch failed",
+   "zaman": "2026-12-10T06:31:47.745Z"
   }
  },
  "gorsel": {
   "gun": "2026-12-10",
-  "adet": 5,
-  "premium": 5
+  "adet": 8,
+  "premium": 8
  },
  "kurumGorulen": {
   "mersin-buyuksehir": [
@@ -97,7 +105,9 @@
    "https://www.mersin.bel.tr/haber/gencler-fiziki-yeterlilik-sinavina-buyuksehirle-hazirlaniyor-1796710400",
    "https://www.mersin.bel.tr/haber/mersin-buyuksehirden-amator-spor-kuluplerine-ve-basarili-sporculara-destek-1796740273",
    "https://www.mersin.bel.tr/haber/mersin-buyuksehirden-kadin-akademisi-projesi-kapsaminda-egitim-ve-atolye-calismalari-basladi-1796797374",
-   "https://www.mersin.bel.tr/haber/mersin-buyuksehirden-cocuklara-6-milyon-paket-sut-900-bin-pakete-yakin-kuruyemis-destegi-1796797200"
+   "https://www.mersin.bel.tr/haber/mersin-buyuksehirden-cocuklara-6-milyon-paket-sut-900-bin-pakete-yakin-kuruyemis-destegi-1796797200",
+   "https://www.mersin.bel.tr/haber/kurs-merkezlerinde-cocuklarin-gelisimi-de-gelecegi-de-mersin-buyuksehire-emanet-1796883548",
+   "https://www.mersin.bel.tr/haber/sehir-tiyatrosu-yeni-sezonda-da-sanati-kentin-dort-bir-yanina-tasiyor-1796883379"
   ],
   "yenisehir-belediyesi": [
    "https://yenisehir.bel.tr/haber/yenisehirde-yesil-seferberlik-suru",
@@ -514,8 +524,6 @@
    "https://www.trthaber.com/haber/gundem/mersin-sifir-atik-hedef-belgesi-aciklandi-7-stratejik-hedef-belirlendi-960342.html"
   ],
   "mersingundem": [
-   "https://mersingundem.com/haber/13672/kaybolan-mumine-kilici-arama-calismalari-suruyor.html",
-   "https://mersingundem.com/haber/13673/tarsusta-kirsal-mahalle-yollarinda-sathi-kaplama-calismasi.html",
    "https://mersingundem.com/haber/13675/mutta-pazar-yerinde-tuik-kapsaminda-saha-calismasi-yapildi.html",
    "https://mersingundem.com/haber/13674/toroslar-fotograf-sanatinin-uluslararasi-bulusmasina-ev-sahipligi-yapti.html",
    "https://mersingundem.com/haber/13677/komsular-arasindaki-tartisma-kanli-bitti-1-olu.html",
@@ -713,7 +721,9 @@
    "https://mersingundem.com/haber/13882/bulgaristan-ispanya-ve-ukraynaya-ihracatta-uc-haneli-artis.html",
    "https://mersingundem.com/haber/13884/yesil-vatan-tiri-cocuklarla-bulustu.html",
    "https://mersingundem.com/haber/13886/toroslarda-kadin-ureticilere-yerel-pazarda-guc-katacak-egitim.html",
-   "https://mersingundem.com/haber/13885/akdenizli-cocuklar-bu-merkezde-bilim-ve-teknolojiyle-bulusuyor.html"
+   "https://mersingundem.com/haber/13885/akdenizli-cocuklar-bu-merkezde-bilim-ve-teknolojiyle-bulusuyor.html",
+   "https://mersingundem.com/haber/13888/kurs-merkezlerinde-cocuklarin-gelisimi-de-gelecegi-de-mersin-buyuksehire-emanet.html",
+   "https://mersingundem.com/haber/13887/sehir-tiyatrosu-yeni-sezonda-da-sanati-kentin-dort-bir-yanina-tasiyor.html"
   ],
   "mersin-universitesi": [
    "https://www.mersin.edu.tr/tr/haberler/yuksek-impakt-faktorlu-dergilerde-yayin-stratejileri-2-programi-universitemizde-gerceklestirildi-n-10001908",
@@ -836,14 +846,26 @@
   ]
  },
  "trendler": {
-  "guncelleme": "2026-12-10T06:01:56.213Z",
+  "guncelleme": "2026-12-10T06:32:00.332Z",
   "liste": [
    {
+    "baslik": "tümer metin",
+    "trafik": 200
+   },
+   {
+    "baslik": "talisca",
+    "trafik": 500
+   },
+   {
     "baslik": "galatasaray üniversitesi",
-    "trafik": 100
+    "trafik": 200
    },
    {
     "baslik": "bellek",
+    "trafik": 100
+   },
+   {
+    "baslik": "made in europe",
     "trafik": 100
    },
    {
@@ -852,6 +874,10 @@
    },
    {
     "baslik": "teşvik",
+    "trafik": 200
+   },
+   {
+    "baslik": "bim aktüel ürünler",
     "trafik": 100
    },
    {
@@ -861,22 +887,6 @@
    {
     "baslik": "bodrum hava durumu",
     "trafik": 100
-   },
-   {
-    "baslik": "2027 sömestr tatili ne zaman",
-    "trafik": 1000
-   },
-   {
-    "baslik": "t",
-    "trafik": 100
-   },
-   {
-    "baslik": "fitch ratings",
-    "trafik": 200
-   },
-   {
-    "baslik": "арсенал – реал мадрид турнирная таблица",
-    "trafik": 1000
    }
   ]
  },
