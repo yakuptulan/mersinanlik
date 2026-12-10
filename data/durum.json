@@ -15,13 +15,17 @@
   },
   "tarim-mersin": {
    "hata": "fetch failed",
-   "zaman": "2026-12-10T10:01:57.641Z"
+   "zaman": "2026-12-10T10:31:58.779Z"
+  },
+  "haberturk-mersin": {
+   "hata": "fetch failed",
+   "zaman": "2026-12-10T10:31:26.252Z"
   }
  },
  "gorsel": {
   "gun": "2026-12-10",
-  "adet": 27,
-  "premium": 26
+  "adet": 30,
+  "premium": 28
  },
  "kurumGorulen": {
   "mersin-buyuksehir": [
@@ -307,7 +311,8 @@
    "https://www.dha.com.tr/yerel-haberler/mersin/mezitli/mersinde-cocuklara-sut-ve-kuruyemis-destegi-2997305",
    "https://www.dha.com.tr/yerel-haberler/mersin/toroslar/toroslarda-kadinlarin-uretimdeki-emegi-gucleni-2997984",
    "https://www.dha.com.tr/yerel-haberler/mersin/toroslar/mersinde-cocuklarin-egitim-yolculuguna-ucretsi-2997978",
-   "https://www.dha.com.tr/yerel-haberler/mersin/yenisehir/mersinde-her-yastan-vatandas-sanatla-bulusturu-2998012"
+   "https://www.dha.com.tr/yerel-haberler/mersin/yenisehir/mersinde-her-yastan-vatandas-sanatla-bulusturu-2998012",
+   "https://www.dha.com.tr/yerel-haberler/mersin/toroslar/toroslarda-yagmur-suyu-sorununa-kalici-cozum-2998224"
   ],
   "iha-mersin": [],
   "haberturk-mersin": [
@@ -846,19 +851,35 @@
   ]
  },
  "trendler": {
-  "guncelleme": "2026-12-10T10:02:11.750Z",
+  "guncelleme": "2026-12-10T10:32:20.214Z",
   "liste": [
    {
-    "baslik": "rıza çalımbay",
+    "baslik": "adalet bakanlığı",
+    "trafik": 500
+   },
+   {
+    "baslik": "murat gülibrahimoğlu",
     "trafik": 200
+   },
+   {
+    "baslik": "yılbaşı",
+    "trafik": 100
+   },
+   {
+    "baslik": "rıza çalımbay",
+    "trafik": 500
    },
    {
     "baslik": "openai",
     "trafik": 200
    },
    {
+    "baslik": "öğle namazı saat kaçta",
+    "trafik": 10000
+   },
+   {
     "baslik": "sağlık bakanlığı personel alımı başvuru",
-    "trafik": 200
+    "trafik": 500
    },
    {
     "baslik": "merkez bankası faiz kararı ne zaman",
@@ -870,23 +891,7 @@
    },
    {
     "baslik": "atina",
-    "trafik": 500
-   },
-   {
-    "baslik": "subay",
-    "trafik": 200
-   },
-   {
-    "baslik": "turkish airlines",
-    "trafik": 200
-   },
-   {
-    "baslik": "jandarma",
-    "trafik": 2000
-   },
-   {
-    "baslik": "enerji",
-    "trafik": 200
+    "trafik": 1000
    }
   ]
  },

@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-10T10:02:50.479Z",
+ "guncelleme": "2026-12-10T10:32:55.292Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 11,
+   "sicaklik": 12,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -38,8 +38,8 @@
    ]
   },
   "anamur": {
-   "sicaklik": 13,
-   "durum": "Az bulutlu",
+   "sicaklik": 14,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-10",
@@ -290,7 +290,7 @@
    ]
   },
   "mut": {
-   "sicaklik": 8,
+   "sicaklik": 9,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-10T10:02:55.649Z",
+  "guncelleme": "2026-12-10T10:32:59.870Z",
   "liste": [
    {
     "ad": "Akdeniz Güneş Eczanesi",
@@ -762,7 +762,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-10T10:02:57.059Z",
+  "guncelleme": "2026-12-10T10:33:00.998Z",
   "liste": [
    {
     "tur": "su",
@@ -779,6 +779,22 @@
        "İmamlı",
        "Ovacık",
        "Yenibahçe"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "ERDEMLİ İLÇESİNE BAĞLI ALATA MAHALLESİ GENELİ ARIZA NEDENİ SAAT 17:00 E KADAR SU KESİNTİSİ YAŞANACAKTIR.",
+    "baslangic": "2026-12-10T06:16:00.000Z",
+    "bitis": "2026-12-10T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Alata"
       ]
      }
     ]
@@ -1028,7 +1044,7 @@
   "kaynakSaati": "2026-12-10 12:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-10T10:03:05.015Z",
+  "guncelleme": "2026-12-10T10:33:07.194Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 74.57,
@@ -21511,12 +21527,8 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-10T10:03:05.551Z",
+  "guncelleme": "2026-12-10T10:33:08.171Z",
   "liste": [
-   {
-    "yol": "/",
-    "sayi": 9
-   },
    {
     "yol": "/haber/erdemli-ye-892-6-milyon-tl-lik-enerji-yatirimi-1tgo9eu/",
     "sayi": 7
@@ -21550,25 +21562,21 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/mut-ta-bugun-okullar-tatil-o17c89/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-vatandaslar-umudu-yilbasi-biletlerinde-ariyor-yjwzi1/",
-    "sayi": 1
+    "yol": "/",
+    "sayi": 2
    },
    {
     "yol": "/haber/mezitli-belediyesi-sorusturmasinda-yeni-iddia-itirafcilarin-sayisi-3-e-6y7hgj/",
-    "sayi": 1
+    "sayi": 2
    },
    {
-    "yol": "/kategori/asayis/",
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o17c89/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-10T10:03:55.748Z",
+  "guncelleme": "2026-12-10T10:33:09.753Z",
   "deniz": {
    "sicaklik": 18.7,
    "dalga": 0.22
@@ -21581,32 +21589,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-10T10:03:58.351Z",
+  "guncelleme": "2026-12-10T10:33:12.209Z",
   "giden": [
-   {
-    "no": [
-     "PC3601"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Antalya",
-    "planlanan": "2026-12-10T10:10:00.000Z",
-    "tahmini": "2026-12-10T10:35:00.000Z",
-    "kapi": "105",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2457"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-10T10:30:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "BOARDING",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2085"
@@ -21616,7 +21600,7 @@
     "planlanan": "2026-12-10T10:40:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "BOARDING",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21640,7 +21624,7 @@
     "planlanan": "2026-12-10T12:15:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -22048,6 +22032,30 @@
     "planlanan": "2026-12-11T09:05:00.000Z",
     "tahmini": null,
     "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2101"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-11T10:15:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2457"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-11T10:30:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
     "durum": "",
     "hat": "ic"
    }
@@ -22520,11 +22528,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3641"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Van",
+    "planlanan": "2026-12-11T10:05:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-10T10:03:58.350Z",
+  "guncelleme": "2026-12-10T10:33:12.208Z",
   "liste": [
    {
     "id": 37223,
