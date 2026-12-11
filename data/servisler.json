@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T22:02:49.633Z",
+ "guncelleme": "2026-12-11T22:16:46.469Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 9,
@@ -39,7 +39,7 @@
   },
   "anamur": {
    "sicaklik": 10,
-   "durum": "Yağmurlu",
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-12",
@@ -74,12 +74,12 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 10,
-   "durum": "Bulutlu",
+   "sicaklik": 11,
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-12",
-     "min": 10,
+     "min": 11,
      "max": 14,
      "durum": "Kuvvetli yağmur"
     },
@@ -182,7 +182,7 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 9,
+   "sicaklik": 8,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 5,
-   "durum": "Bulutlu",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-12",
@@ -327,7 +327,7 @@
   },
   "silifke": {
    "sicaklik": 9,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-12",
@@ -503,7 +503,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-11T22:02:53.896Z",
+  "guncelleme": "2026-12-11T22:16:50.423Z",
   "liste": [
    {
     "ad": "Abay Eczanesi",
@@ -706,11 +706,11 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-11T22:02:55.036Z",
+  "guncelleme": "2026-12-11T22:16:51.355Z",
   "liste": []
  },
  "piyasa": {
-  "guncelleme": "2026-12-11T22:02:57.578Z",
+  "guncelleme": "2026-12-11T22:16:53.355Z",
   "kalemler": {
    "gram": {
     "alis": 6123.95,
@@ -743,9 +743,9 @@
     "degisim": -0.59
    },
    "btc": {
-    "satis": 2389595,
-    "usd": 46677,
-    "degisim": -1.35
+    "satis": 2383385,
+    "usd": 46593,
+    "degisim": -1.7
    }
   },
   "altinlar": [
@@ -878,10 +878,10 @@
     "degisim": -0.17
    }
   ],
-  "kaynakSaati": "2026-12-12 01:02:01"
+  "kaynakSaati": "2026-12-12 01:16:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-11T21:32:55.084Z",
+  "guncelleme": "2026-12-11T22:16:55.230Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -21164,7 +21164,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-11T22:03:08.107Z",
+  "guncelleme": "2026-12-11T22:16:55.617Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-zehir-tacirlerine-gecit-yok-16-tutuklama-y48607/",
@@ -21257,7 +21257,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-11T22:03:58.256Z",
+  "guncelleme": "2026-12-11T22:16:57.088Z",
   "deniz": {
    "sicaklik": 18,
    "dalga": 0.78
@@ -21270,7 +21270,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-11T21:37:35.853Z",
+  "guncelleme": "2026-12-11T22:17:08.214Z",
   "giden": [
    {
     "no": [
@@ -21744,30 +21744,6 @@
   "gelen": [
    {
     "no": [
-     "PC3014"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-11T21:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC2096"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-11T22:05:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "PC1592"
     ],
     "havayolu": "Pegasus",
@@ -22209,6 +22185,30 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2096"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-12T22:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ1703"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Stuttgart",
+    "planlanan": "2026-12-12T22:05:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
    }
   ]
  },
