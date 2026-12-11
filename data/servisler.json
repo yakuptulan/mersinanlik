@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T10:08:09.485Z",
+ "guncelleme": "2026-12-11T10:33:26.663Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 9,
@@ -147,7 +147,7 @@
   },
   "camliyayla": {
    "sicaklik": 2,
-   "durum": "Değişken",
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-11",
@@ -326,8 +326,8 @@
    ]
   },
   "silifke": {
-   "sicaklik": 10,
-   "durum": "Yağmurlu",
+   "sicaklik": 11,
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-11",
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 10,
+   "sicaklik": 9,
    "durum": "Yağmurlu",
    "gunler": [
     {
@@ -434,7 +434,7 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 10,
+   "sicaklik": 9,
    "durum": "Yağmurlu",
    "gunler": [
     {
@@ -503,7 +503,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-11T10:03:04.295Z",
+  "guncelleme": "2026-12-11T10:33:30.578Z",
   "liste": [
    {
     "ad": "Abay Eczanesi",
@@ -609,7 +609,7 @@
     "bolge": "YENİŞEHİR",
     "ilce": "yenisehir",
     "adres": "BAHÇELİEVLER MH. 16. CD. NO:55E",
-    "tarif": "TÜRK TELEKOM YUKARISI",
+    "tarif": "BAHÇELİEVLER TÜRK TELEKOM YUKARISI",
     "telefon": "03249998133",
     "lat": 36.790204,
     "lon": 34.596995,
@@ -772,25 +772,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-11T10:08:22.184Z",
+  "guncelleme": "2026-12-11T10:33:31.677Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Silifke ilçesi Gazi Mahallesi ve Göksu Mahallesi Celal Bayar Caddesi ana şebeke arızasından saat 13:30 a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-11T06:31:00.000Z",
-    "bitis": "2026-12-11T10:30:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "silifke",
-      "ad": "Silifke",
-      "mahalleler": [
-       "Gazi",
-       "Göksu"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -981,7 +964,7 @@
   "kaynakSaati": "2026-12-11 13:03:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-11T10:03:12.763Z",
+  "guncelleme": "2026-12-11T10:33:37.396Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -21364,7 +21347,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-11T10:08:34.823Z",
+  "guncelleme": "2026-12-11T10:33:37.962Z",
   "liste": [
    {
     "yol": "/haber/kktc-deki-gemi-kazasinda-olen-2-kisinin-cenazeleri-karismis-jb9kut/",
@@ -21451,6 +21434,10 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/universitemiz-iletisim-fakultesi-akademisyenleri-turkiye-nin-gastrodip-1f2xinv/",
+    "sayi": 1
+   },
+   {
     "yol": "/ilce/mezitli/",
     "sayi": 1
    },
@@ -21465,10 +21452,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-11T10:08:36.240Z",
+  "guncelleme": "2026-12-11T10:33:39.883Z",
   "deniz": {
    "sicaklik": 18.2,
-   "dalga": 0.46
+   "dalga": 0.48
   },
   "hava": {
    "aqi": 31,
@@ -21478,32 +21465,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-11T10:08:47.000Z",
+  "guncelleme": "2026-12-11T10:33:51.119Z",
   "giden": [
-   {
-    "no": [
-     "PC2101"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-11T10:15:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2457"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-11T10:30:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3601"
@@ -21513,7 +21476,7 @@
     "planlanan": "2026-12-11T10:40:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR KAPALI",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21523,9 +21486,9 @@
     "havayolu": "Pegasus",
     "yer": "Ercan",
     "planlanan": "2026-12-11T11:40:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-11T12:30:00.000Z",
     "kapi": "102",
-    "durum": "KONTUAR AÇIK",
+    "durum": "GECİKME",
     "hat": "dis"
    },
    {
@@ -21542,18 +21505,6 @@
    },
    {
     "no": [
-     "PC2085"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-11T12:10:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "TK2459"
     ],
     "havayolu": "THY",
@@ -21561,7 +21512,19 @@
     "planlanan": "2026-12-11T12:10:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2085"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-11T12:10:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -22031,6 +21994,18 @@
     "kapi": "106",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2457"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-12T10:30:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
@@ -22043,7 +22018,7 @@
     "planlanan": "2026-12-11T10:40:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "dis"
    },
    {
@@ -22053,9 +22028,9 @@
     "havayolu": "Pegasus",
     "yer": "Ercan",
     "planlanan": "2026-12-11T11:05:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-11T11:55:00.000Z",
     "kapi": "",
-    "durum": "",
+    "durum": "GECİKME",
     "hat": "dis"
    },
    {
