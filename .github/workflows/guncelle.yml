@@ -208,7 +208,7 @@ jobs:
         run: |
           sleep 15
           node src/sosyal.js --paylas || true
-          node src/reels.js || true
+          node src/reels.js --ana || true
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
 

@@ -71,6 +71,9 @@ async function main() {
     console.log('Sonuç:', await dene(sayfa.instagram_business_account, kuyruk[0]));
     return;
   }
+  // 16.15–16.40 UTC arası Reels'i hızlı iş akışı (reels-yayin.yml) paylaşır; ana güncelleme aynı anda paylaşıp çift gönderi yapmasın.
+  const dk = new Date().getUTCHours() * 60 + new Date().getUTCMinutes();
+  if (process.argv.includes('--ana') && dk >= 16 * 60 + 15 && dk <= 16 * 60 + 40) return console.log('Reels: bu saatte hızlı iş akışı paylaşıyor, atlandı.');
   const kuyruk = JSON.parse(fs.readFileSync(DOSYA, 'utf8'));
   const simdi = Date.now();
   const sirada = kuyruk.filter((x) => Date.parse(x.zaman) <= simdi && x.platformlar.some((p) => !x.durum?.[p]));

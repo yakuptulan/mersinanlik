@@ -1,6 +1,6 @@
 name: Zamanlayıcıyı kur (Cloudflare)
 
-# Cloudflare'de her 30 dakikada güncellemeyi başlatan küçük bir Worker kurar.
+# Cloudflare'de her 30 dakikada güncellemeyi, her gün 16.21 UTC'de (19.21 TR) Reels paylaşımını başlatan küçük bir Worker kurar.
 # Sadece zamanlayici/ klasörü değişince ya da elle çalıştırılınca çalışır.
 on:
   workflow_dispatch: {}
@@ -39,7 +39,7 @@ jobs:
           jq -e '.success' /tmp/r1.json > /dev/null
           echo "2) Zamanlama ayarlanıyor"
           curl -sS -X PUT "$API/schedules" -H "Authorization: Bearer $CF_TOKEN" \
-            -H "Content-Type: application/json" --data '[{"cron":"*/30 * * * *"}]' > /tmp/r2.json
+            -H "Content-Type: application/json" --data '[{"cron":"*/30 * * * *"},{"cron":"21 16 * * *"}]' > /tmp/r2.json
           jq '{success, errors, result}' /tmp/r2.json
           jq -e '.success' /tmp/r2.json > /dev/null
           rm -f /tmp/meta.json

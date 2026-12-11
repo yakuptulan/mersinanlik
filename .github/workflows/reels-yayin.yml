@@ -1,0 +1,38 @@
+name: Reels paylaş (hızlı)
+
+# Cloudflare zamanlayıcısı her gün 19.21'de (TR) başlatır; haber güncellemesini beklemeden
+# yalnızca zamanı gelmiş Reels'i paylaşır, böylece video 19.30'dan önce yayında olur.
+on:
+  workflow_dispatch: {}
+
+concurrency:
+  group: reels-yayin
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  paylas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Reels paylaş
+        run: node src/reels.js || true
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+      - name: Durumu kaydet
+        run: |
+          git config user.name "mersinanlik-bot"
+          git config user.email "bot@mersinanlik.com"
+          git add data/reels-kuyruk.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Reels paylaşım durumu"
+            for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; sleep 5; done
+          fi
