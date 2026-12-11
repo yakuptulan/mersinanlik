@@ -5,7 +5,8 @@ import { SITE, ILCELER } from './config.js';
 import { yukle, yayindakiler, VERI_KLASORU } from './lib/store.js';
 import { ilceAdi, uyarilariAyarla } from './templates/layout.js';
 import { depremUyarisi, okulUyarisi } from './lib/uyarilar.js';
-import { okulSayfasi } from './templates/okul.js';
+import { okulSayfasi, okulIlceSayfasi } from './templates/okul.js';
+import { kaliciYol } from './lib/kalici.js';
 import { KONULAR, konuBul } from './konular.js';
 import * as S from './templates/sayfalar.js';
 import * as IS from './templates/ilceServis.js';
@@ -245,6 +246,7 @@ export function insaEt({ simdi = Date.now() } = {}) {
   ekle('/trafik/', S.trafikSayfasi({ servis }));
   ekle('/ulasim/', ulasimSayfasi({ servis, simdi }));
   ekle('/okullar-tatil-mi/', okulSayfasi({ okul, servis, simdi }));
+  for (const ilce of ILCELER) ekle(`/okullar-tatil-mi/mersin/${ilce.slug}/`, okulIlceSayfasi({ ilce, okul, servis, simdi }));
   ekle('/gundemim/', gundemimSayfasi({ servis, simdi }));
   let rapor = null;
   try {
@@ -333,7 +335,8 @@ export function insaEt({ simdi = Date.now() } = {}) {
   );
 
   const bugun = new Date(simdi).toISOString().slice(0, 10);
-  const haberUrlleri = tumKendi.filter((x) => !x.genel || x.kalici).map((x) => `<url><loc>${SITE.url}${x.yol}</loc><lastmod>${(x.sonGuncelleme || x.ilkGorulme).slice(0, 10)}</lastmod></url>`);
+  // Günlük tekrar eden haberler (okul tatili, eczane, su kesintisi...) haritaya girmez; asıl sayfaları kalıcı sayfalar
+  const haberUrlleri = tumKendi.filter((x) => (!x.genel || x.kalici) && !kaliciYol(x)).map((x) => `<url><loc>${SITE.url}${x.yol}</loc><lastmod>${(x.sonGuncelleme || x.ilkGorulme).slice(0, 10)}</lastmod></url>`);
   yaz(
     '/sitemap.xml',
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[
@@ -342,7 +345,7 @@ export function insaEt({ simdi = Date.now() } = {}) {
     ].join('\n')}\n</urlset>\n`
   );
   // Google Haberler site haritası: son 48 saatte yayımlanan kendi haberlerimiz
-  const son48 = kendiHaberler.filter((x) => !x.genel || x.kalici).filter((x) => simdi - new Date(x.ilkGorulme).getTime() < 48 * 3600e3);
+  const son48 = kendiHaberler.filter((x) => (!x.genel || x.kalici) && !kaliciYol(x)).filter((x) => simdi - new Date(x.ilkGorulme).getTime() < 48 * 3600e3);
   yaz(
     '/haber-sitemap.xml',
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n${son48

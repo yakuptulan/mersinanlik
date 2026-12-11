@@ -103,10 +103,10 @@ function uyariBantlari() {
 const REKLAMSIZ = ['/ara/', '/menu/', '/durum/', '/404', '/gizlilik/', '/cerez-politikasi/', '/kunye/', '/iletisim/', '/duzeltme-politikasi/', '/yayin-ilkeleri/', '/yapay-zeka-ilkeleri/', '/hakkimizda/', '/kaynaklarimiz/', '/gundemim/', '/reklam/'];
 const reklamliSayfa = (yol, noindex) => !noindex && !REKLAMSIZ.some((y) => yol.startsWith(y));
 
-export function sayfa({ baslik, aciklama = SITE.description, yol = '/', aktif = yol, ust = '', icerik, noindex = false, jsonLd = null, hava = null, ekVeri = null, gorsel = null, tur = 'website', tema = undefined }) {
+export function sayfa({ kanonikYol = null, baslik, aciklama = SITE.description, yol = '/', aktif = yol, ust = '', icerik, noindex = false, jsonLd = null, hava = null, ekVeri = null, gorsel = null, tur = 'website', tema = undefined }) {
   const t = temaSahnesi(tema === undefined ? temaBul(yol) : tema);
   const tamBaslik = baslik ? `${baslik} | ${SITE.name}` : `Mersin Haber – Son Dakika Mersin Haberleri | ${SITE.name}`;
-  const kanonik = SITE.url + yol;
+  const kanonik = SITE.url + (kanonikYol || yol);
   return `<!doctype html>
 <html lang="tr">
 <head>

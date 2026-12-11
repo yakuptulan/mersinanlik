@@ -1,3 +1,4 @@
+import { kaliciYol, kaliciEtiket } from '../lib/kalici.js';
 import { piyasaIkon } from './piyasaIkon.js';
 import { gundemimKarti } from './gundemim.js';
 import { isIlanlariKutusu, isIlanlariBandi, isIlanlariWidget, haberIsKutusu } from './isIlanlari.js';
@@ -447,6 +448,7 @@ ${yanKutular(servis, ilce)}
 export function haberSayfasi({ hikaye, ilgili, servis, tumHaberler = null }) {
   const kat = katBilgi(hikaye);
   const yol = haberYolu(hikaye);
+  const kalici = kaliciYol(hikaye);
   const kurumKayit = hikaye.kaynaklar.find((k) => k.ad === (hikaye.kurum || hikaye.yaziKaynak)) || hikaye.kaynaklar[0];
   const goruldu = new Set([kurumKayit.ad]);
   const digerleri = hikaye.kaynaklar.filter((k) => !goruldu.has(k.ad) && goruldu.add(k.ad));
@@ -480,6 +482,7 @@ export function haberSayfasi({ hikaye, ilgili, servis, tumHaberler = null }) {
   const icerik = `<main class="kap govde">
 <div class="ana">
 <article class="haber-yazi" style="--kat:${kat.renk}">
+${kalici ? `<a class="kalici-kutu" href="${kalici}"><b>${h(kaliciEtiket(kalici))}</b><span>Güncel durumu gör →</span></a>` : ''}
 ${yerFoto ? `<figure class="haber-gorsel"><img src="/foto/${yerFoto.id}-800.webp" alt="${h(hikaye.baslik)}" width="800" height="500" decoding="async"><figcaption>Arşiv fotoğrafı · ${h(fotoKunye(yerFoto).replace(/^Foto: /, ''))}</figcaption></figure>` : ''}
 ${!yerFoto && !hikaye.gorsel && hikaye.kapak ? `<figure class="haber-gorsel"><img src="/kapak/${h(hikaye.kapak)}.webp" alt="${h(hikaye.baslik)}" width="1200" height="675" decoding="async"></figure>` : ''}
 ${gorselVar ? `<figure class="haber-gorsel"><img src="/uretilen/${h(hikaye.gorsel)}" alt="${kurumFoto ? h(hikaye.baslik) : 'Temsili görsel (yapay zekâ ile üretildi)'}" width="800" height="450" decoding="async"><figcaption>${kurumFoto ? `Fotoğraf: ${h(kurumFoto)}` : 'Temsili görsel · yapay zekâ ile üretilmiştir'}</figcaption></figure>` : ''}
@@ -516,6 +519,7 @@ ${kat.slug === 'spor' ? sporYan(servis, tumHaberler || ilgili) : kategoriYan(kat
     jsonLd,
     gorsel: gorselUrl,
     tur: 'article',
+    kanonikYol: kalici,
   });
 }
 

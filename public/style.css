@@ -1896,3 +1896,7 @@ img.kr-foto { object-fit: cover; background: #1f2937; padding: 0; }
 .okul-gunler .okul-durum b { font-size: 21px; }
 .okul-gunler .okul-durum small { display: block; margin-top: 4px; }
 @media (max-width: 760px) { .okul-gunler { grid-template-columns: 1fr; } }
+/* Günlük haberden kalıcı sayfaya yönlendirme kutusu */
+.kalici-kutu { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin: 0 0 18px; padding: 14px 18px; border-radius: 16px; background: color-mix(in srgb, var(--kat, #2563eb) 10%, transparent); border: 1px solid color-mix(in srgb, var(--kat, #2563eb) 35%, transparent); text-decoration: none; color: inherit; }
+.kalici-kutu b { font-size: 16px; line-height: 1.35; }
+.kalici-kutu span { font-weight: 700; color: var(--kat, #2563eb); white-space: nowrap; }
