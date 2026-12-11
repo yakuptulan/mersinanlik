@@ -9,6 +9,8 @@ const parser = new XMLParser({
   textNodeName: '#text',
   cdataPropName: false,
   trimValues: true,
+  // Kurum akışları (ör. MEB) çok sayıda &ouml; gibi karakter kodu içeriyor; varsayılan 1000 sınırı yetmiyor
+  processEntities: { enabled: true, maxTotalExpansions: 200000, maxExpandedLength: 5000000 },
 });
 
 function metin(v) {
@@ -79,7 +81,7 @@ export async function kaynakOku(kaynak, { zamanAsimi = 15000 } = {}) {
     const xml = await res.text();
     return akisiCoz(xml, kaynak.ad).filter((h) => h.baslik && h.link && !(kaynak.haricDesen && new RegExp(kaynak.haricDesen).test(h.link))
       // icerDesen: karışık (ulusal) akışlardan yalnızca başlığında/özetinde Mersin geçenleri al
-      && (!kaynak.icerDesen || new RegExp(kaynak.icerDesen, 'i').test(`${h.baslik} ${h.aciklama || ''}`)));
+      && (!kaynak.icerDesen || new RegExp(kaynak.icerDesen, 'i').test(`${h.baslik} ${(h.aciklama || '').slice(0, 200)}`)));
   } finally {
     clearTimeout(t);
   }
