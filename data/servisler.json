@@ -1,14 +1,14 @@
 {
- "guncelleme": "2026-12-11T01:02:04.361Z",
+ "guncelleme": "2026-12-11T01:32:23.490Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 9,
-   "durum": "Bulutlu",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-11",
-     "min": 9,
-     "max": 11,
+     "min": 8,
+     "max": 10,
      "durum": "Bulutlu"
     },
     {
@@ -20,8 +20,8 @@
     {
      "tarih": "2026-12-13",
      "min": 10,
-     "max": 12,
-     "durum": "Yağmurlu"
+     "max": 11,
+     "durum": "Kuvvetli yağmur"
     },
     {
      "tarih": "2026-12-14",
@@ -110,14 +110,14 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 9,
-   "durum": "Hafif sağanak",
+   "sicaklik": 10,
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-11",
-     "min": 8,
+     "min": 9,
      "max": 12,
-     "durum": "Kuvvetli sağanak"
+     "durum": "Kuvvetli yağmur"
     },
     {
      "tarih": "2026-12-12",
@@ -127,8 +127,8 @@
     },
     {
      "tarih": "2026-12-13",
-     "min": 9,
-     "max": 13,
+     "min": 10,
+     "max": 12,
      "durum": "Kuvvetli yağmur"
     },
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-11T01:02:07.299Z",
+  "guncelleme": "2026-12-11T01:32:27.378Z",
   "liste": [
    {
     "ad": "Baran Eczanesi",
@@ -685,7 +685,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-11T01:02:08.237Z",
+  "guncelleme": "2026-12-11T01:32:28.452Z",
   "liste": []
  },
  "piyasa": {
@@ -860,7 +860,7 @@
   "kaynakSaati": "2026-12-11 03:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-11T00:32:26.622Z",
+  "guncelleme": "2026-12-11T01:32:35.174Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -21243,7 +21243,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-11T01:02:21.325Z",
+  "guncelleme": "2026-12-11T01:32:35.822Z",
   "liste": [
    {
     "yol": "/haber/kktc-deki-gemi-kazasinda-olen-2-kisinin-cenazeleri-karismis-jb9kut/",
@@ -21324,7 +21324,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-11T01:03:22.745Z",
+  "guncelleme": "2026-12-11T01:32:37.270Z",
   "deniz": {
    "sicaklik": 18.4,
    "dalga": 0.32
@@ -21337,32 +21337,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-11T00:32:31.584Z",
+  "guncelleme": "2026-12-11T01:32:39.654Z",
   "giden": [
-   {
-    "no": [
-     "VF3149"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-11T01:10:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2475"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-11T01:30:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KONTUAR AÇIK",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2097"
@@ -21372,7 +21348,7 @@
     "planlanan": "2026-12-11T02:00:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR AÇIK",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21384,7 +21360,7 @@
     "planlanan": "2026-12-11T02:30:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21878,21 +21854,45 @@
     "kapi": "104",
     "durum": "",
     "hat": "ic"
-   }
-  ],
-  "gelen": [
+   },
    {
     "no": [
-     "TK2474"
+     "VF3149"
     ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-11T00:45:00.000Z",
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-12T01:10:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "106",
     "durum": "",
     "hat": "ic"
    },
+   {
+    "no": [
+     "PC1591"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Düsseldorf",
+    "planlanan": "2026-12-12T01:10:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2475"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-12T01:30:00.000Z",
+    "tahmini": null,
+    "kapi": "109",
+    "durum": "",
+    "hat": "ic"
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "PC1849"
@@ -22456,11 +22456,23 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2474"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-12T00:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-11T01:03:24.436Z",
+  "guncelleme": "2026-12-11T01:32:39.653Z",
   "liste": [
    {
     "id": 37223,
