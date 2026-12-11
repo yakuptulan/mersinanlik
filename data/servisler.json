@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-11T02:02:33.834Z",
+ "guncelleme": "2026-12-11T02:32:07.313Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 9,
+   "sicaklik": 8,
    "durum": "Hafif yağmurlu",
    "gunler": [
     {
@@ -38,8 +38,8 @@
    ]
   },
   "anamur": {
-   "sicaklik": 10,
-   "durum": "Kuvvetli yağmur",
+   "sicaklik": 9,
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-11",
@@ -75,7 +75,7 @@
   },
   "aydincik": {
    "sicaklik": 10,
-   "durum": "Yağmurlu",
+   "durum": "Sağanak",
    "gunler": [
     {
      "tarih": "2026-12-11",
@@ -110,8 +110,8 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 10,
-   "durum": "Yağmurlu",
+   "sicaklik": 9,
+   "durum": "Hafif sağanak",
    "gunler": [
     {
      "tarih": "2026-12-11",
@@ -147,7 +147,7 @@
   },
   "camliyayla": {
    "sicaklik": 1,
-   "durum": "Hafif karla karışık",
+   "durum": "Karla karışık",
    "gunler": [
     {
      "tarih": "2026-12-11",
@@ -183,7 +183,7 @@
   },
   "erdemli": {
    "sicaklik": 8,
-   "durum": "Yağmurlu",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-11",
@@ -254,8 +254,8 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 9,
-   "durum": "Yağmurlu",
+   "sicaklik": 8,
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-11",
@@ -291,7 +291,7 @@
   },
   "mut": {
    "sicaklik": 8,
-   "durum": "Hafif yağmurlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-11",
@@ -326,8 +326,8 @@
    ]
   },
   "silifke": {
-   "sicaklik": 9,
-   "durum": "Yağmurlu",
+   "sicaklik": 8,
+   "durum": "Hafif sağanak",
    "gunler": [
     {
      "tarih": "2026-12-11",
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 9,
+   "sicaklik": 8,
    "durum": "Hafif yağmurlu",
    "gunler": [
     {
@@ -434,7 +434,7 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 9,
+   "sicaklik": 8,
    "durum": "Hafif yağmurlu",
    "gunler": [
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-11T02:02:37.950Z",
+  "guncelleme": "2026-12-11T02:32:11.700Z",
   "liste": [
    {
     "ad": "Baran Eczanesi",
@@ -685,7 +685,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-11T02:02:39.096Z",
+  "guncelleme": "2026-12-11T02:32:12.686Z",
   "liste": []
  },
  "piyasa": {
@@ -860,7 +860,7 @@
   "kaynakSaati": "2026-12-11 04:49:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-11T02:02:45.080Z",
+  "guncelleme": "2026-12-11T02:32:16.581Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -21243,7 +21243,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-11T02:02:45.572Z",
+  "guncelleme": "2026-12-11T02:32:17.077Z",
   "liste": [
    {
     "yol": "/haber/kktc-deki-gemi-kazasinda-olen-2-kisinin-cenazeleri-karismis-jb9kut/",
@@ -21324,10 +21324,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-11T02:03:34.343Z",
+  "guncelleme": "2026-12-11T02:32:18.808Z",
   "deniz": {
    "sicaklik": 18.3,
-   "dalga": 0.32
+   "dalga": 0.34
   },
   "hava": {
    "aqi": 26,
@@ -21337,20 +21337,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-11T02:03:36.910Z",
+  "guncelleme": "2026-12-11T02:32:20.873Z",
   "giden": [
-   {
-    "no": [
-     "PC3706"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Trabzon",
-    "planlanan": "2026-12-11T02:30:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "BOARDING",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1850"
@@ -21876,6 +21864,18 @@
     "planlanan": "2026-12-12T01:30:00.000Z",
     "tahmini": null,
     "kapi": "109",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3706"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Trabzon",
+    "planlanan": "2026-12-12T02:30:00.000Z",
+    "tahmini": null,
+    "kapi": "",
     "durum": "",
     "hat": "ic"
    }
@@ -22460,7 +22460,7 @@
   ]
  },
  "yollar": {
-  "guncelleme": "2026-12-11T02:03:36.910Z",
+  "guncelleme": "2026-12-11T02:32:20.873Z",
   "liste": [
    {
     "id": 37223,
