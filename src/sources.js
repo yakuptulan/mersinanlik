@@ -328,6 +328,10 @@ export const KAYNAKLAR = [
   { id: 'mersinhabermerkezi', ad: 'Mersin Haber Merkezi', url: 'https://www.mersinhabermerkezi.com/rss', tur: 'rss', kapsam: 'karma', yapayZekaOzeti: false, aktif: true },
 
   // --- Ulusal (sadece başlıkta/özette Mersin geçenler) ---
+  // Aralık 2026: Sabah'ın Mersin akışı karışık geliyor; yalnızca Mersin ve ilçeleri geçen haberler alınır
+  { id: 'sabah-mersin', ad: 'Sabah', url: 'https://www.sabah.com.tr/rss/mersin.xml', tur: 'rss', kapsam: 'yerel', icerDesen: 'Mersin|Tarsus|Erdemli|Silifke|Anamur|Mezitli|Toroslar|Yenişehir|Akdeniz ilçe|Gülnar|Bozyazı|Aydıncık|Çamlıyayla|\\bMut\\b', yapayZekaOzeti: false, aktif: true },
+  // Aralık 2026: Mersin İl Milli Eğitim duyuruları (okul tatili, sınav, kayıt)
+  { id: 'meb-mersin', ad: 'Mersin İl Milli Eğitim Müdürlüğü', url: 'https://mersin.meb.gov.tr/meb_iys_dosyalar/xml/rss_duyurular.xml', tur: 'rss', kapsam: 'kurum', yapayZekaOzeti: true, aktif: true },
   { id: 'aa-guncel', ad: 'Anadolu Ajansı', url: 'https://www.aa.com.tr/tr/rss/default?cat=guncel', tur: 'rss', kapsam: 'ulusal', yapayZekaOzeti: false, aktif: true },
   { id: 'aa-yasam', ad: 'Anadolu Ajansı', url: 'https://www.aa.com.tr/tr/rss/default?cat=yasam', tur: 'rss', kapsam: 'ulusal', yapayZekaOzeti: false, aktif: true },
 
