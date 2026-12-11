@@ -15,17 +15,17 @@
   },
   "tarim-mersin": {
    "hata": "fetch failed",
-   "zaman": "2026-12-11T07:01:57.403Z"
+   "zaman": "2026-12-11T07:31:56.153Z"
   },
   "mersingundem": {
-   "hata": "HTTP 404",
-   "zaman": "2026-12-11T07:01:28.194Z"
+   "hata": "fetch failed",
+   "zaman": "2026-12-11T07:31:29.854Z"
   }
  },
  "gorsel": {
   "gun": "2026-12-11",
-  "adet": 5,
-  "premium": 5
+  "adet": 8,
+  "premium": 8
  },
  "kurumGorulen": {
   "mersin-buyuksehir": [
@@ -317,7 +317,10 @@
    "https://www.dha.com.tr/yerel-haberler/mersin/yenisehir/mersinde-her-yastan-vatandas-sanatla-bulusturu-2998012",
    "https://www.dha.com.tr/yerel-haberler/mersin/toroslar/toroslarda-yagmur-suyu-sorununa-kalici-cozum-2998224",
    "https://www.dha.com.tr/yerel-haberler/mersin/tarsus/kktcdeki-gemi-kazasinda-olen-2-kisinin-cenazel-2998372",
-   "https://www.dha.com.tr/yerel-haberler/mersin/anamur/eyup-canin-cinayet-sanigina-agirlastirilmis-mu-2998409"
+   "https://www.dha.com.tr/yerel-haberler/mersin/anamur/eyup-canin-cinayet-sanigina-agirlastirilmis-mu-2998409",
+   "https://www.dha.com.tr/yerel-haberler/mersin/yenisehir/mersinde-vatandaslara-15-bin-kandil-simidi-ikr-2998656",
+   "https://www.dha.com.tr/yerel-haberler/mersin/akdeniz/akdenizde-mahalle-sohbetleri-basladi-2998657",
+   "https://www.dha.com.tr/yerel-haberler/mersin/mezitli/mersinde-hizmet-kalitesi-artiyor-2998647"
   ],
   "iha-mersin": [],
   "haberturk-mersin": [
@@ -856,23 +859,35 @@
   ]
  },
  "trendler": {
-  "guncelleme": "2026-12-11T07:02:12.102Z",
+  "guncelleme": "2026-12-11T07:32:11.121Z",
   "liste": [
+   {
+    "baslik": "kasko",
+    "trafik": 2000
+   },
+   {
+    "baslik": "lululemon",
+    "trafik": 100
+   },
+   {
+    "baslik": "ev hapsi",
+    "trafik": 100
+   },
    {
     "baslik": "hava durumu antalya",
     "trafik": 200
    },
    {
     "baslik": "süleyman demirel vefat",
-    "trafik": 200
+    "trafik": 500
+   },
+   {
+    "baslik": "tasarruf mevduatı sigorta fonu",
+    "trafik": 500
    },
    {
     "baslik": "elazığ hava durumu",
     "trafik": 1000
-   },
-   {
-    "baslik": "tasarruf mevduatı sigorta fonu",
-    "trafik": 200
    },
    {
     "baslik": "noa lang",
@@ -885,18 +900,6 @@
    {
     "baslik": "kalehaber",
     "trafik": 100
-   },
-   {
-    "baslik": "fındık",
-    "trafik": 200
-   },
-   {
-    "baslik": "manni l. perez",
-    "trafik": 100
-   },
-   {
-    "baslik": "şehir",
-    "trafik": 200
    }
   ]
  },
