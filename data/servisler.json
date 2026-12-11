@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-11T13:32:52.534Z",
+ "guncelleme": "2026-12-11T13:50:35.720Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 10,
+   "sicaklik": 9,
    "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-11",
      "min": 9,
-     "max": 10,
-     "durum": "Bulutlu"
+     "max": 9,
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-12",
      "min": 9,
-     "max": 12,
+     "max": 13,
      "durum": "Kuvvetli yağmur"
     },
     {
@@ -27,7 +27,7 @@
      "tarih": "2026-12-14",
      "min": 10,
      "max": 15,
-     "durum": "Yağmurlu"
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-15",
@@ -117,7 +117,7 @@
      "tarih": "2026-12-11",
      "min": 10,
      "max": 12,
-     "durum": "Kuvvetli yağmur"
+     "durum": "Kuvvetli sağanak"
     },
     {
      "tarih": "2026-12-12",
@@ -127,15 +127,15 @@
     },
     {
      "tarih": "2026-12-13",
-     "min": 10,
-     "max": 13,
+     "min": 9,
+     "max": 12,
      "durum": "Kuvvetli yağmur"
     },
     {
      "tarih": "2026-12-14",
-     "min": 9,
+     "min": 8,
      "max": 15,
-     "durum": "Bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-15",
@@ -290,19 +290,19 @@
    ]
   },
   "mut": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-11",
      "min": 9,
-     "max": 10,
+     "max": 11,
      "durum": "Yağmurlu"
     },
     {
      "tarih": "2026-12-12",
      "min": 9,
-     "max": 13,
+     "max": 14,
      "durum": "Hafif yağmurlu"
     },
     {
@@ -315,7 +315,7 @@
      "tarih": "2026-12-14",
      "min": 5,
      "max": 12,
-     "durum": "Bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-15",
@@ -362,8 +362,8 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 8,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 9,
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-11",
@@ -503,7 +503,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-11T13:32:57.947Z",
+  "guncelleme": "2026-12-11T13:50:40.010Z",
   "liste": [
    {
     "ad": "Abay Eczanesi",
@@ -772,7 +772,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-11T13:32:59.307Z",
+  "guncelleme": "2026-12-11T13:50:41.367Z",
   "liste": [
    {
     "tur": "su",
@@ -980,7 +980,7 @@
   "kaynakSaati": "2026-12-11 16:33:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-11T13:33:04.455Z",
+  "guncelleme": "2026-12-11T13:50:46.326Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -21363,8 +21363,12 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-11T13:33:05.034Z",
+  "guncelleme": "2026-12-11T13:50:46.852Z",
   "liste": [
+   {
+    "yol": "/haber/mersin-de-zehir-tacirlerine-gecit-yok-16-tutuklama-y48607/",
+    "sayi": 7
+   },
    {
     "yol": "/haber/mersin-de-motosiklete-carpip-kacan-surucuye-3-yila-kadar-hapis-talebi-1wmya96/",
     "sayi": 6
@@ -21452,9 +21456,9 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-11T13:33:07.669Z",
+  "guncelleme": "2026-12-11T13:50:48.997Z",
   "deniz": {
-   "sicaklik": 18.2,
+   "sicaklik": 18.1,
    "dalga": 0.8
   },
   "hava": {
@@ -21465,20 +21469,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-11T13:33:19.427Z",
+  "guncelleme": "2026-12-11T13:51:00.746Z",
   "giden": [
-   {
-    "no": [
-     "PC3013"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-11T13:50:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1858"
@@ -21512,7 +21504,7 @@
     "planlanan": "2026-12-11T15:45:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -22484,6 +22476,18 @@
     "havayolu": "THY",
     "yer": "İstanbul",
     "planlanan": "2026-12-12T12:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3631"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Dalaman",
+    "planlanan": "2026-12-12T13:50:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
