@@ -81,7 +81,7 @@ export async function kaynakOku(kaynak, { zamanAsimi = 15000 } = {}) {
     const xml = await res.text();
     return akisiCoz(xml, kaynak.ad).filter((h) => h.baslik && h.link && !(kaynak.haricDesen && new RegExp(kaynak.haricDesen).test(h.link))
       // icerDesen: karışık (ulusal) akışlardan yalnızca başlığında/özetinde Mersin geçenleri al
-      && (!kaynak.icerDesen || new RegExp(kaynak.icerDesen, 'i').test(`${h.baslik} ${(h.aciklama || '').slice(0, 200)}`)));
+      && (!kaynak.icerDesen || new RegExp(kaynak.icerDesen, 'i').test(kaynak.icerSadeceBaslik ? h.baslik : `${h.baslik} ${(h.aciklama || '').slice(0, 200)}`)));
   } finally {
     clearTimeout(t);
   }
