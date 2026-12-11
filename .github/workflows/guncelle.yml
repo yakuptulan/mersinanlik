@@ -73,6 +73,9 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
+      - name: Taşucu–Girne feribot takvimi (3 saatte bir)
+        run: node src/feribot.js || true
+
       - name: Sabah bildirimleri (Benim Gündemim)
         run: node src/bildirim.js
         env:

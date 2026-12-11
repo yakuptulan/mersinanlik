@@ -68,6 +68,7 @@ ${ucusTablosu(gelen, 'gelen', simdi)}
 <article class="ulasim-kart">
 <h3>⛴️ Taşucu–Girne feribotu</h3>
 <p>Silifke Taşucu Limanı'ndan Kuzey Kıbrıs Girne'ye yolcu ve araçlı seferler yapılıyor; hızlı feribotla yolculuk yaklaşık 2,5 saat sürüyor. Sefer saatleri sezona göre değiştiği için bilet almadan önce firmadan teyit edin.</p>
+<p><a class="hap" href="/tasucu-girne-feribot/">Güncel sefer saatleri →</a></p>
 <p><a href="${AKGUNLER}" rel="noopener" target="_blank">Akgünler Denizcilik →</a></p>
 </article>
 </div>

@@ -11,6 +11,7 @@ import { KONULAR, konuBul } from './konular.js';
 import * as S from './templates/sayfalar.js';
 import * as IS from './templates/ilceServis.js';
 import { ulasimSayfasi } from './templates/ulasim.js';
+import { feribotSayfasi, FERIBOT_YOL } from './templates/feribot.js';
 import { gundemimSayfasi, akisVerisi } from './templates/gundemim.js';
 import { logolariAyarla } from './templates/servisParcalari.js';
 import { akaryakitIlSayfasi, akaryakitTurkiyeSayfasi, namazIlSayfasi, namazTurkiyeSayfasi, havaIlSayfasi, havaTurkiyeSayfasi, sonDepremlerSayfasi, ilDepremSayfasi, okulIlSayfasi, karTatiliSayfasi, depremIli, depremIlYolu, ulusalMevcutAyarla, mersinDepremSayfasi, PIYASA_KALEMLERI, piyasaKalemSayfasi, piyasaKalemYolu } from './templates/ulusal.js';
@@ -245,6 +246,9 @@ export function insaEt({ simdi = Date.now() } = {}) {
   ekle('/kesintiler/', S.kesintiSayfasi({ servis }));
   ekle('/trafik/', S.trafikSayfasi({ servis }));
   ekle('/ulasim/', ulasimSayfasi({ servis, simdi }));
+  let feribot = null;
+  try { feribot = JSON.parse(fs.readFileSync(path.join(VERI_KLASORU, 'feribot.json'), 'utf8')); } catch {}
+  ekle(FERIBOT_YOL, feribotSayfasi({ veri: feribot, servis, simdi }));
   ekle('/okullar-tatil-mi/', okulSayfasi({ okul, servis, simdi }));
   for (const ilce of ILCELER) ekle(`/okullar-tatil-mi/mersin/${ilce.slug}/`, okulIlceSayfasi({ ilce, okul, servis, simdi }));
   ekle('/gundemim/', gundemimSayfasi({ servis, simdi }));
