@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T18:03:06.749Z",
+ "guncelleme": "2026-12-12T18:33:02.165Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
@@ -803,7 +803,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-12T18:03:13.149Z",
+  "guncelleme": "2026-12-12T18:33:17.239Z",
   "liste": [
    {
     "tur": "su",
@@ -840,7 +840,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-12T17:32:30.397Z",
+  "guncelleme": "2026-12-12T18:33:21.857Z",
   "kalemler": {
    "gram": {
     "alis": 6123.95,
@@ -873,9 +873,9 @@
     "degisim": -0.59
    },
    "btc": {
-    "satis": 2451446,
-    "usd": 47924,
-    "degisim": 2.32
+    "satis": 2439818,
+    "usd": 47696,
+    "degisim": 1.83
    }
   },
   "altinlar": [
@@ -1008,7 +1008,7 @@
     "degisim": -0.17
    }
   ],
-  "kaynakSaati": "2026-12-12 20:32:01"
+  "kaynakSaati": "2026-12-12 21:33:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-12T17:32:32.249Z",
@@ -1732,7 +1732,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-12T15:33:05.481Z",
+  "guncelleme": "2026-12-12T18:33:37.226Z",
   "liste": [
    {
     "id": "ql0l3h",
@@ -21166,7 +21166,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-12T18:03:27.205Z",
+  "guncelleme": "2026-12-12T18:33:32.348Z",
   "liste": [
    {
     "yol": "/haber/silifke-de-su-kesintisi-12-aralik-atakent-6-saat-surecek-s6dae5/",
@@ -21235,7 +21235,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-12T18:04:39.670Z",
+  "guncelleme": "2026-12-12T18:33:37.227Z",
   "deniz": {
    "sicaklik": 17.7,
    "dalga": 0.76
@@ -21248,32 +21248,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-12T18:04:51.162Z",
+  "guncelleme": "2026-12-12T18:33:49.235Z",
   "giden": [
-   {
-    "no": [
-     "VF3145"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-12T18:15:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2467"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-12T18:20:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "XQ7711"
@@ -21283,7 +21259,7 @@
     "planlanan": "2026-12-12T19:15:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21293,9 +21269,9 @@
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-12T19:15:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-12T19:25:00.000Z",
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21331,7 +21307,7 @@
     "planlanan": "2026-12-12T20:05:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21354,7 +21330,7 @@
     "yer": "Düsseldorf",
     "planlanan": "2026-12-13T01:20:00.000Z",
     "tahmini": null,
-    "kapi": "102",
+    "kapi": "103",
     "durum": "",
     "hat": "dis"
    },
@@ -21777,21 +21753,33 @@
     "kapi": "106",
     "durum": "",
     "hat": "ic"
-   }
-  ],
-  "gelen": [
+   },
    {
     "no": [
-     "PC2092"
+     "PC3015"
     ],
     "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-12T18:15:00.000Z",
+    "yer": "İzmir",
+    "planlanan": "2026-12-13T18:25:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "104",
     "durum": "",
     "hat": "ic"
    },
+   {
+    "no": [
+     "TK2467"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-13T18:30:00.000Z",
+    "tahmini": null,
+    "kapi": "109",
+    "durum": "",
+    "hat": "ic"
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "XQ7710"
@@ -22307,6 +22295,30 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2092"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-13T18:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3602"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Antalya",
+    "planlanan": "2026-12-13T18:25:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
