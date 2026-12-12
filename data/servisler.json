@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T19:02:31.147Z",
+ "guncelleme": "2026-12-12T19:22:22.313Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
@@ -803,7 +803,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-12T19:02:54.643Z",
+  "guncelleme": "2026-12-12T19:22:41.700Z",
   "liste": [
    {
     "tur": "su",
@@ -840,7 +840,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-12T19:02:59.114Z",
+  "guncelleme": "2026-12-12T19:22:44.150Z",
   "kalemler": {
    "gram": {
     "alis": 6123.95,
@@ -873,9 +873,9 @@
     "degisim": -0.59
    },
    "btc": {
-    "satis": 2438982,
-    "usd": 47680,
-    "degisim": 1.79
+    "satis": 2440999,
+    "usd": 47720,
+    "degisim": 2.11
    }
   },
   "altinlar": [
@@ -1008,10 +1008,10 @@
     "degisim": -0.17
    }
   ],
-  "kaynakSaati": "2026-12-12 22:02:01"
+  "kaynakSaati": "2026-12-12 22:22:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-12T19:03:01.044Z",
+  "guncelleme": "2026-12-12T19:22:46.115Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -21166,7 +21166,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-12T19:03:01.939Z",
+  "guncelleme": "2026-12-12T19:22:46.826Z",
   "liste": [
    {
     "yol": "/haber/silifke-de-su-kesintisi-12-aralik-atakent-6-saat-surecek-s6dae5/",
@@ -21235,7 +21235,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-12T19:03:51.303Z",
+  "guncelleme": "2026-12-12T19:22:48.238Z",
   "deniz": {
    "sicaklik": 17.7,
    "dalga": 0.76
@@ -21248,32 +21248,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-12T19:04:02.296Z",
+  "guncelleme": "2026-12-12T19:22:59.315Z",
   "giden": [
-   {
-    "no": [
-     "XQ7711"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Antalya",
-    "planlanan": "2026-12-12T19:15:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC2093"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-12T19:15:00.000Z",
-    "tahmini": "2026-12-12T19:25:00.000Z",
-    "kapi": "105",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "XQ9307"
@@ -21295,7 +21271,7 @@
     "planlanan": "2026-12-12T20:00:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21307,7 +21283,7 @@
     "planlanan": "2026-12-12T20:05:00.000Z",
     "tahmini": "2026-12-12T20:15:00.000Z",
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21777,45 +21753,33 @@
     "kapi": "109",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3603"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Antalya",
+    "planlanan": "2026-12-13T19:05:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2093"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-13T19:15:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "XQ9306"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
-    "planlanan": "2026-12-12T19:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2470"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-12T19:15:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF3146"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-12T19:20:00.000Z",
-    "tahmini": "2026-12-12T19:35:00.000Z",
-    "kapi": "",
-    "durum": "GECİKME",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1859"
@@ -22303,6 +22267,42 @@
     "havayolu": "Pegasus",
     "yer": "Antalya",
     "planlanan": "2026-12-13T18:25:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3146"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-13T19:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ9306"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2026-12-13T19:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2470"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-13T19:15:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
