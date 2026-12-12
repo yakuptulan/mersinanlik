@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T12:03:01.341Z",
+ "guncelleme": "2026-12-12T12:32:48.594Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
@@ -38,13 +38,13 @@
    ]
   },
   "anamur": {
-   "sicaklik": 14,
+   "sicaklik": 13,
    "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-12",
      "min": 12,
-     "max": 14,
+     "max": 13,
      "durum": "Kuvvetli yağmur"
     },
     {
@@ -75,7 +75,7 @@
   },
   "aydincik": {
    "sicaklik": 14,
-   "durum": "Kuvvetli yağmur",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-12",
@@ -147,7 +147,7 @@
   },
   "camliyayla": {
    "sicaklik": 4,
-   "durum": "Yağmurlu",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-12",
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 8,
-   "durum": "Kuvvetli yağmur",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-12",
@@ -255,7 +255,7 @@
   },
   "mezitli": {
    "sicaklik": 12,
-   "durum": "Yağmurlu",
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-12",
@@ -363,7 +363,7 @@
   },
   "tarsus": {
    "sicaklik": 11,
-   "durum": "Yağmurlu",
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-12",
@@ -434,13 +434,13 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 12,
-   "durum": "Yağmurlu",
+   "sicaklik": 11,
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-12",
      "min": 11,
-     "max": 12,
+     "max": 11,
      "durum": "Kuvvetli yağmur"
     },
     {
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-12T12:03:05.121Z",
+  "guncelleme": "2026-12-12T12:32:52.316Z",
   "liste": [
    {
     "ad": "Akbelen Eczanesi",
@@ -804,8 +804,24 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-12T12:03:06.275Z",
+  "guncelleme": "2026-12-12T12:32:53.328Z",
   "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Aydinlikevller mahallesi 2047 sokakta 100 acb arızası nedeniyle saat 17 00 Kadar su kesintisi yaşanacaktır",
+    "baslangic": "2026-12-12T12:06:00.000Z",
+    "bitis": "2026-12-12T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "yenisehir",
+      "ad": "Yenişehir",
+      "mahalleler": [
+       "Aydınlıkevler"
+      ]
+     }
+    ]
+   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -889,7 +905,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-12T12:03:09.208Z",
+  "guncelleme": "2026-12-12T12:32:58.110Z",
   "kalemler": {
    "gram": {
     "alis": 6123.95,
@@ -922,9 +938,9 @@
     "degisim": -0.59
    },
    "btc": {
-    "satis": 2437029,
-    "usd": 47642,
-    "degisim": 1.53
+    "satis": 2439390,
+    "usd": 47688,
+    "degisim": 1.79
    }
   },
   "altinlar": [
@@ -1057,10 +1073,10 @@
     "degisim": -0.17
    }
   ],
-  "kaynakSaati": "2026-12-12 15:03:01"
+  "kaynakSaati": "2026-12-12 15:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-12T12:03:11.179Z",
+  "guncelleme": "2026-12-12T12:33:00.089Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -1781,8 +1797,19 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-12T09:33:39.061Z",
+  "guncelleme": "2026-12-12T12:33:05.765Z",
   "liste": [
+   {
+    "id": "ql0l3h",
+    "link": "https://www.mersin.bel.tr/etkinlik/8-uluslararasi-mersin-maratonunu-tv-85-icel-tv-kanal-33-nil-rtv-sun-rtv-hrt-ekranlarindan-canli-olarak-izleyebilirsiniz-1797077342",
+    "foto": "ql0l3h.webp",
+    "baslik": "8. Uluslararası Mersin Maratonu'nu TV 8,5 - İçel TV - Kanal 33 - Nil RTV - SUN RTV - HRT ekranlarından canlı olarak izleyebilirsiniz!",
+    "yayin": "2026-12-12T12:09:02.000Z",
+    "tarih": null,
+    "saat": null,
+    "yer": null,
+    "ozet": "- Mersin Büyükşehir Belediyesi --> EN --> Etkinlikler Anasayfa Etkinlikler Hızlı Menü Duyurular Haberler Etkinlikler Web TV A- A+ 8. Uluslararası Mersin Maratonu'nu TV 8,5 - İçel TV - Kanal 33 - Nil RTV - SUN RTV - HRT e"
+   },
    {
     "id": "pugdk6",
     "link": "https://www.mersin.bel.tr/etkinlik/8uluslararasi-mersin-maratonu-program-akisi-1796976845",
@@ -1870,22 +1897,11 @@
     "saat": "17:00",
     "yer": null,
     "ozet": "- Mersin Büyükşehir Belediyesi --> EN --> Etkinlikler Anasayfa Etkinlikler Hızlı Menü Duyurular Haberler Etkinlikler Web TV A- A+ 8. Uluslararası Mersin Maratonu 10K ve 42K için sınırlı sayıda ek kontenjan açılıyor! 8. U"
-   },
-   {
-    "id": "ib3cim",
-    "link": "https://www.mersin.bel.tr/etkinlik/tarih-kilikya-yolu-yuruyusu-tekkadin-mezgitkale-keslikkale-1796298688",
-    "foto": "ib3cim.webp",
-    "baslik": "Tarihî Kilikya Yolu Yürüyüşü (Tekkadın - Mezgitkale - Keşlikkale)",
-    "yayin": "2026-12-03T11:51:28.000Z",
-    "tarih": "2026-12-06",
-    "saat": null,
-    "yer": null,
-    "ozet": "- Mersin Büyükşehir Belediyesi --> EN --> Etkinlikler Anasayfa Etkinlikler Hızlı Menü Duyurular Haberler Etkinlikler Web TV A- A+ Tarihî Kilikya Yolu Yürüyüşü (Tekkadın - Mezgitkale - Keşlikkale) Tarihî Kilikya Yolu Yürü"
    }
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-12T12:03:13.030Z",
+  "guncelleme": "2026-12-12T12:33:05.766Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21036,7 +21052,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-12T12:03:57.903Z",
+    "guncelleme": "2026-12-12T12:33:48.363Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -21118,7 +21134,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-12T12:03:59.180Z",
+    "guncelleme": "2026-12-12T12:33:49.601Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21200,7 +21216,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-12T12:04:00.472Z",
+    "guncelleme": "2026-12-12T12:33:50.845Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21299,8 +21315,12 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-12T12:03:11.509Z",
+  "guncelleme": "2026-12-12T12:33:00.579Z",
   "liste": [
+   {
+    "yol": "/haber/silifke-de-su-kesintisi-12-aralik-atakent-6-saat-surecek-s6dae5/",
+    "sayi": 7
+   },
    {
     "yol": "/haber/mersin-de-zehir-tacirlerine-gecit-yok-16-tutuklama-y48607/",
     "sayi": 7
@@ -21322,19 +21342,11 @@
     "sayi": 6
    },
    {
-    "yol": "/haber/silifke-de-su-kesintisi-12-aralik-atakent-6-saat-surecek-s6dae5/",
-    "sayi": 6
-   },
-   {
     "yol": "/haber/buyuksehir-in-kadin-akademisi-nde-yapay-zeka-gunluk-hayata-tasindi-47fewu/",
     "sayi": 6
    },
    {
     "yol": "/haber/baskan-vekili-genc-silifke-ilcesinin-muhtarlari-ile-bir-araya-geldi-1jl6rnw/",
-    "sayi": 6
-   },
-   {
-    "yol": "/haber/mersin-buyuksehir-regaip-kandili-nde-15-bin-kandil-simidi-ikram-etti-1w23gx0/",
     "sayi": 6
    },
    {
@@ -21347,6 +21359,10 @@
    },
    {
     "yol": "/haber/saadet-partisi-mut-ta-zeytin-ureticileri-ile-bulustu-1wreagf/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/mersin-de-havalar-sogudu-bitki-caylarina-ragbet-artti-1c3fuja/",
     "sayi": 2
    },
    {
@@ -21368,9 +21384,9 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-12T12:04:01.673Z",
+  "guncelleme": "2026-12-12T12:33:52.046Z",
   "deniz": {
-   "sicaklik": 17.9,
+   "sicaklik": 17.8,
    "dalga": 0.72
   },
   "hava": {
@@ -21381,32 +21397,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-12T12:04:13.340Z",
+  "guncelleme": "2026-12-12T12:34:03.048Z",
   "giden": [
-   {
-    "no": [
-     "TK2459"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-12T12:10:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC2087"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-12T12:15:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2461"
@@ -21874,6 +21866,18 @@
     "kapi": "102",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2459"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-13T12:10:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
