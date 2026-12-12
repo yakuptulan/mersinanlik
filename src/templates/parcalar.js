@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import { htmlKacis as h, slugify } from '../lib/text.js';
 import { FOTOLAR, yerFotosu } from '../fotolar.js';
-import { KATEGORILER, GUNDEM, GENEL } from '../config.js';
+import { KATEGORILER, GUNDEM, GENEL, SITE } from '../config.js';
 import { ikon, katIkon } from './ikonlar.js';
 import { saat, ilceAdi } from './layout.js';
 
@@ -176,6 +176,8 @@ export function haberListesi(hikayeler, bosMesaj = 'Şu an gösterilecek haber y
 export const reklamAlani = () => '';
 
 // Google'da "tercih edilen kaynak" yapma bağlantısı (Google'ın resmî bağlantı biçimi)
+// Haber sonunda Instagram'a davet: sitedeki okuru takipçiye çevirir
+export const instagramDavet = () => `<a class="ig-davet" href="${SITE.sosyal.instagram}" rel="noopener" target="_blank"><span class="ig-davet-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="#fff" stroke="none"/></svg></span><span class="ig-davet-metin"><b>Mersin'in hikâyeleri her akşam 19.30'da</b><small>@mersinanlikcom · Instagram'da takip et</small></span><span class="ig-davet-buton">Takip et</span></a>`;
 export const googleKaynak = () => `<a class="google-kaynak" href="https://www.google.com/preferences/source?q=mersinanlik.com" rel="noopener" target="_blank"><span class="g-harf" aria-hidden="true">G</span><span><b>Google'da Mersin Anlık'ı tercih edilen kaynağın yap</b><small>Haberlerimiz Google aramalarında sana daha çok çıksın</small></span></a>`;
 
 // Paylaş düğmeleri (WhatsApp öncelikli; telefonda sistem paylaşımı da açılır)
@@ -189,6 +191,7 @@ export function paylasCubugu(url, baslik) {
 <a href="https://www.facebook.com/sharer/sharer.php?u=${u}" rel="noopener" target="_blank">Facebook</a>
 <button type="button" data-kopyala>Linki kopyala</button>
 </div>
+${instagramDavet()}
 ${googleKaynak()}`;
 }
 

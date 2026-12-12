@@ -15,6 +15,7 @@ import { haberYolu, kapakAdresi } from './templates/parcalar.js';
 import { aktifSuKesintileri, mansetleriSec } from './templates/sayfalar.js';
 import { premiumHazirMi, premiumUret, premiumYolu } from './lib/gorsel-uret.js';
 import { jsonYaz } from './lib/gemini.js';
+import { onemPuani, bultenMi } from './lib/onem.js';
 
 const API = 'https://graph.facebook.com/v23.0';
 const TOKEN = process.env.META_TOKEN;
@@ -94,17 +95,10 @@ function uygun(h) {
   return yas >= 0 && yas < AYAR.enEskiSaat * 36e5;
 }
 
-// Önem: kaç kaynakta geçtiği + tazelik + konu ağırlığı.
-// Belediye basın bültenleri her yerel sitede kopyalandığı için kaynak sayısı yüksek çıkar; tek başına
-// kaynak sayısına bakınca Instagram bültenle dolar. Gerçek olaylar (kaza, yangın, asayiş, ekonomi) öne alınır.
-const KATEGORI_AGIRLIK = { kaza: 5, asayis: 4, gundem: 3, ekonomi: 3, ulasim: 3, saglik: 2, tarim: 2, spor: 1, egitim: 0, kultur: 0, hava: 0, belediye: -6 };
-const BULTEN = /büyükşehir|belediye|başkan(ı)?\s|başkan vekili|hizmete açıldı|projesi kapsamında|devam ediyor|ziyaret etti|buluştu|hediye|sohbet|destek(i)?\s|kurs(u)?\b/i;
-const bultenMi = (h) => h.kategori !== 'kaza' && h.kategori !== 'asayis' && (h.kategori === 'belediye' || BULTEN.test(h.baslik));
+// Önem: konu ağırlığı + kaynak sayısı (bkz. lib/onem.js) + tazelik
 function puan(h) {
   const yasSaat = (Date.now() - Date.parse(h.ilkGorulme)) / 36e5;
-  let p = Math.min(h.kaynaklar?.length || 1, 6) * 2 - yasSaat + (KATEGORI_AGIRLIK[h.kategori] ?? 0);
-  if (bultenMi(h)) p -= 6;
-  return p;
+  return onemPuani(h) - yasSaat;
 }
 
 // Başka bir ilin haberi (ör. "Ankara'da yarın okullar tatil mi") Mersin hesabında paylaşılmaz

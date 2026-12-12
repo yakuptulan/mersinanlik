@@ -1095,6 +1095,13 @@ a.cip.kat:hover { filter: brightness(.95); }
 .dinle.caliyor { background: var(--derin-mavi); color: #fff; border-color: var(--derin-mavi); }
 .dinle-ikon { font-size: 18px; }
 /* Google tercih edilen kaynak */
+.ig-davet { display: flex; align-items: center; gap: 12px; margin-top: 16px; padding: 14px 16px; border-radius: 18px; text-decoration: none; color: #fff; background: linear-gradient(120deg, #4f2bd1 0%, #c13584 55%, #f77737 100%); box-shadow: 0 10px 26px -14px rgba(193,53,132,.7); }
+.ig-davet:hover { filter: brightness(1.06); }
+.ig-davet-ikon { flex: none; width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; background: rgba(255,255,255,.18); }
+.ig-davet-metin { flex: 1; min-width: 0; }
+.ig-davet-metin b { display: block; font-size: 15.5px; line-height: 1.3; }
+.ig-davet-metin small { display: block; margin-top: 2px; font-size: 13px; opacity: .9; line-height: 1.35; }
+.ig-davet-buton { flex: none; padding: 8px 14px; border-radius: 999px; background: #fff; color: #c13584; font-weight: 700; font-size: 14px; }
 .google-kaynak { display: flex; align-items: center; gap: 12px; margin-top: 16px; padding: 12px 16px; border-radius: 16px; border: 1px solid #e3e8f2; background: #fff; text-decoration: none; color: var(--metin); }
 .google-kaynak:hover { border-color: #c9d6f5; background: #fafcff; }
 .google-kaynak b { display: block; font-size: 15px; }

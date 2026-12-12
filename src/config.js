@@ -41,7 +41,7 @@ export const ILCELER = [
 
 // Her kategorinin rengi kartlarda ikon kutusu ve etiket rengi olarak kullanılır
 export const KATEGORILER = [
-  { slug: 'siyaset', renk: '#8E4EC6', ad: 'Siyaset', kelimeler: ['parti', 'chp', 'ak parti', 'mhp', 'dem parti', 'iyi parti', 'milletvekili', 'il başkan', 'ilçe başkan', 'teşkilat', 'özgür özel', 'erdoğan', 'bahçeli', 'kurultay', 'miting', 'seçim', 'kayyum', 'tbmm'] },
+  { slug: 'siyaset', renk: '#8E4EC6', ad: 'Siyaset', kelimeler: ['parti', 'chp', 'ak parti', 'mhp', 'dem parti', 'iyi parti', 'milletvekili', 'il başkan', 'ilçe başkan', 'teşkilat', 'özgür özel', 'erdoğan', 'bahçeli', 'kurultay', 'miting', 'seçim', 'kayyum', 'tbmm', 'muhalefet', 'iktidar', 'yeni parti', 'yeniden refah', 'zafer partisi', 'bütçe görüşme'] },
   { slug: 'asayis', renk: '#3E4C6E', ad: 'Asayiş', kelimeler: ['polis', 'jandarma', 'operasyon', 'gözaltı', 'tutuklan', 'şüpheli', 'hırsız', 'kaçakçı', 'uyuşturucu'] },
   { slug: 'kaza', renk: '#EF5F00', ad: 'Kaza', kelimeler: ['kazada', 'kazası', 'kazayla', 'çarpış', 'devrildi', 'yangın', 'yaralandı'] },
   { slug: 'belediye', renk: '#0588F0', ad: 'Belediye', kelimeler: ['belediye', 'büyükşehir', 'meclis', 'muhtar', 'asfalt', 'park'] },

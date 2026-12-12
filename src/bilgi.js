@@ -5,6 +5,13 @@ import { KONULAR, LISTELER } from './bilgi-konulari.js';
 import { bilgiYaz, trendMaddesi, listeYaz } from './lib/bilgi.js';
 
 const DOSYA = path.resolve('data/bilgi.json');
+
+// Yedek model bazen Türkçe karakter kullanmadan yazıyor ("Gelecegin teknolojisi"): böyle yazı yayınlanmaz
+function turkceKontrol(y) {
+  const t = `${y.baslik} ${(y.bolumler || []).map((b) => b.metin || '').join(' ')}`;
+  const tr = (t.match(/[çğışöüÇĞİŞÖÜ]/g) || []).length;
+  if (t.length > 400 && tr / t.length < 0.01) throw new Error('Türkçe karakter yok, yazı reddedildi');
+}
 const GUNLUK = 4; // 2 genel konu + 2 gündem konusu
 const ARALIK_SAAT = 3;
 
@@ -58,6 +65,7 @@ async function main() {
     if (liste) {
       try {
         const yazi = await listeYaz(liste, new Set(veri.yazilar.map((y) => y.slug)));
+        turkceKontrol(yazi);
         veri.yazilar.unshift(yazi);
         console.log(`📚 Öneri listesi: ${yazi.baslik} (${yazi.bolumler.length} madde${yazi.gorsel ? ', fotoğraflı' : ''})`);
         fs.writeFileSync(DOSYA, JSON.stringify(veri, null, 1));
@@ -74,6 +82,7 @@ async function main() {
   } else {
     try {
       const yazi = await bilgiYaz(konu, new Set(veri.yazilar.map((y) => y.slug)));
+      turkceKontrol(yazi);
       veri.yazilar.unshift(yazi);
       console.log(`📚 Bilgi yazısı: ${yazi.baslik} (${yazi.bolumler.length} bölüm${yazi.gorsel ? ', fotoğraflı' : ''}${konu.trend ? `, gündem: ${konu.trend}` : ''})`);
     } catch (e) {

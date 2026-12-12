@@ -1,4 +1,5 @@
 import { kaliciYol, kaliciEtiket } from '../lib/kalici.js';
+import { onemPuani, bultenMi, kaynakSayisi } from '../lib/onem.js';
 import { piyasaIkon } from './piyasaIkon.js';
 import { gundemimKarti } from './gundemim.js';
 import { isIlanlariKutusu, isIlanlariBandi, isIlanlariWidget, haberIsKutusu } from './isIlanlari.js';
@@ -154,10 +155,13 @@ ${yakit ? `<a class="widget widget-sari" href="/akaryakit-fiyatlari/">
 </div>`;
 }
 
-// Son dakika: son 6 saatin öne çıkan haberleri (en fazla 5), bantta sırayla döner
+// Son dakika: son 6 saatin öne çıkan haberleri (en fazla 5), bantta sırayla döner.
+// Bülten ve yumuşak haberler (ör. "bitki çaylarına rağbet") son dakika sayılmaz; önemliler başa gelir.
 function sonDakikaSec(hikayeler, simdi) {
   return hikayeler
-    .filter((x) => (simdi - new Date(x.ilkGorulme).getTime()) / 36e5 <= 6 && (x.kaynaklar.length > 1 || ['hava', 'kaza', 'asayis'].includes(x.kategori) || x.trend))
+    .filter((x) => (simdi - new Date(x.ilkGorulme).getTime()) / 36e5 <= 6 && !x.genel && !bultenMi(x)
+      && (['hava', 'kaza', 'asayis', 'ulasim'].includes(x.kategori) || x.trend || (kaynakSayisi(x) >= 3 && !['egitim', 'kultur', 'tarim', 'spor'].includes(x.kategori))))
+    .sort((a, b) => onemPuani(b) - (simdi - new Date(b.ilkGorulme)) / 36e5 - (onemPuani(a) - (simdi - new Date(a.ilkGorulme)) / 36e5))
     .slice(0, 5);
 }
 
@@ -285,8 +289,9 @@ function kategoriBloklari(mersin, haric) {
 function gundemdekilerSec(hikayeler, simdi, haric, adet = 10) {
   const sayi = (x) => new Set(x.kaynaklar.map((k) => k.ad)).size;
   const yeni = (x, saat) => simdi - new Date(x.ilkGorulme).getTime() < saat * 36e5;
-  const sirala = (l) => l.sort((a, b) => sayi(b) - sayi(a) || new Date(b.ilkGorulme) - new Date(a.ilkGorulme));
-  const secilen = sirala(hikayeler.filter((x) => !haric.has(x) && yeni(x, 24) && sayi(x) >= 2)).slice(0, adet);
+  // Kaynak sayısı + konu ağırlığı; belediye bültenleri ve Türkiye geneli haberler geriye düşer (bkz. lib/onem.js)
+  const sirala = (l) => l.sort((a, b) => onemPuani(b) - (b.genel ? 4 : 0) - (onemPuani(a) - (a.genel ? 4 : 0)) || new Date(b.ilkGorulme) - new Date(a.ilkGorulme));
+  const secilen = sirala(hikayeler.filter((x) => !haric.has(x) && yeni(x, 24) && sayi(x) >= 2 && onemPuani(x) > 0 && (!x.genel || x.trend))).slice(0, adet);
   if (secilen.length < adet) secilen.push(...sirala(hikayeler.filter((x) => !haric.has(x) && !secilen.includes(x) && yeni(x, 48) && !x.genel)).slice(0, adet - secilen.length));
   return secilen;
 }
@@ -365,7 +370,7 @@ ${(() => {
 })()}
 ${(servis?.bilgi || []).length >= 2 ? `<section class="kat-blok" style="--kat:#8E4EC6">
 <div class="bolum-bas kat-bas"><h2><span class="kat-cizgi"></span>Merak edilenler</h2><a href="/bilgi/">Tümü →</a></div>
-<div class="izgara">${servis.bilgi.slice(0, 2).map(bilgiKarti).join('')}</div>
+<div class="izgara">${[...servis.bilgi].sort((a, b) => /mersin|tarsus|silifke|anamur|erdemli|mut\b|kızkalesi|tantuni|cezerye/i.test(b.baslik) - /mersin|tarsus|silifke|anamur|erdemli|mut\b|kızkalesi|tantuni|cezerye/i.test(a.baslik)).slice(0, 2).map(bilgiKarti).join('')}</div>
 </section>` : ''}
 ${kategoriBloklari(mersin.filter((x) => x !== manset), gosterilen)}
 ${genel.length ? `<section class="kat-blok" style="--kat:${GENEL.renk}">
