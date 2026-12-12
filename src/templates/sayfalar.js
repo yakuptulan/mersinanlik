@@ -625,7 +625,7 @@ export function etkinlikSayfasi({ servis, simdi }) {
               eventStatus: 'https://schema.org/EventScheduled',
               eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
               location: { '@type': 'Place', name: e.yer || 'Mersin', address: { '@type': 'PostalAddress', addressLocality: 'Mersin', addressCountry: 'TR' } },
-              image: e.foto ? [`${SITE.url}/etkinlik/${e.foto}`] : undefined,
+              image: [e.foto ? `${SITE.url}/etkinlik/${e.foto}` : `${SITE.url}/paylasim.jpg`],
               url: e.link,
               organizer: { '@type': 'Organization', name: 'Mersin Büyükşehir Belediyesi', url: 'https://www.mersin.bel.tr/' },
             })),

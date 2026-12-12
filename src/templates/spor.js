@@ -1,5 +1,6 @@
 // Spor sayfaları: /spor/ ana sayfası ve spor sayfalarına özel yan sütun
 import fs from 'node:fs';
+import { SITE } from '../config.js';
 import { htmlKacis as h, slugify as _slug } from '../lib/text.js';
 import { kareKart, haberListesi, reklamAlani, haberYolu, kapakAdresi } from './parcalar.js';
 import { kutuBasligi, takimRozeti, takimLogosu, ligTablosu, ligSerit, macListesi, bugununMaclari, KISA_TAKIM } from './servisParcalari.js';
@@ -285,7 +286,7 @@ ${sat('Sıra', `${e.sira}.`, `${d.sira}.`)}${sat('Puan', `<b>${e.p}</b>`, `<b>${
     aciklama: `${takim}${kisa ? ` (${kisa})` : ''} Süper Lig'de ${t.sira}. sırada, ${t.p} puan. ${gelecek[0] ? `Sıradaki maç: ${gelecek[0].ev} – ${gelecek[0].dep}, ${kisaGun(gelecek[0].tarih)}${gelecek[0].saat ? ' ' + gelecek[0].saat : ''}. ` : ''}Maç sonuçları, fikstür, form ve haberler.`,
     jsonLd: [
       { '@context': 'https://schema.org', '@type': 'SportsTeam', name: takim, ...(kisa ? { alternateName: kisa } : {}), sport: 'Futbol', memberOf: { '@type': 'SportsOrganization', name: 'Trendyol Süper Lig' } },
-      ...gelecek.slice(0, 2).map((m) => ({ '@context': 'https://schema.org', '@type': 'SportsEvent', name: `${m.ev} – ${m.dep}`, sport: 'Futbol', startDate: `${m.tarih}T${m.saat || '00:00'}:00+03:00`, eventStatus: 'https://schema.org/EventScheduled', homeTeam: { '@type': 'SportsTeam', name: m.ev }, awayTeam: { '@type': 'SportsTeam', name: m.dep }, location: { '@type': 'Place', name: `${m.ev} stadyumu` }, superEvent: { '@type': 'SportsEvent', name: 'Trendyol Süper Lig' } })),
+      ...gelecek.slice(0, 2).map((m) => ({ '@context': 'https://schema.org', '@type': 'SportsEvent', name: `${m.ev} – ${m.dep}`, sport: 'Futbol', startDate: `${m.tarih}T${m.saat || '00:00'}:00+03:00`, eventStatus: 'https://schema.org/EventScheduled', homeTeam: { '@type': 'SportsTeam', name: m.ev }, awayTeam: { '@type': 'SportsTeam', name: m.dep }, eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', description: `Trendyol Süper Lig maçı: ${m.ev} – ${m.dep}.`, location: { '@type': 'Place', name: `${m.ev} stadyumu`, address: { '@type': 'PostalAddress', addressCountry: 'TR' } }, organizer: { '@type': 'SportsOrganization', name: 'Türkiye Futbol Federasyonu', url: 'https://www.tff.org/' }, image: [`${SITE.url}/paylasim.jpg`] })),
       { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: sss.map((s) => ({ '@type': 'Question', name: s.soru, acceptedAnswer: { '@type': 'Answer', text: s.cevap } })) },
     ],
     ust: `<div class="su-an-bas"><div><div class="cipler"><a class="cip" href="/spor/super-lig/">Trendyol Süper Lig</a></div><h1 class="takim-baslik">${takimRozeti(takim)}${ad}</h1><p style="margin-top:8px">${t.sira}. sıra · ${t.p} puan · ${t.o} maç</p></div></div>`,
