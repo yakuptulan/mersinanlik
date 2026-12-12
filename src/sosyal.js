@@ -14,6 +14,7 @@ import { SITE, GUNDEM, KATEGORILER, ILCELER } from './config.js';
 import { haberYolu, kapakAdresi } from './templates/parcalar.js';
 import { aktifSuKesintileri, mansetleriSec } from './templates/sayfalar.js';
 import { premiumHazirMi, premiumUret, premiumYolu } from './lib/gorsel-uret.js';
+import { jsonYaz } from './lib/gemini.js';
 
 const API = 'https://graph.facebook.com/v23.0';
 const TOKEN = process.env.META_TOKEN;
@@ -152,10 +153,43 @@ function aday(platform, d, haric = new Set()) {
   const liste = tum.filter((h) => uygun(h) && !paylasilan.has(h.id) && !(sonHava && h.kategori === 'hava') && !haric.has(h.id) && !sonPaylasilan.some((p) => benzerMi(h, p))
     && !(platform === 'instagram' && LISTE_ICERIK.test(h.baslik)));
   if (platform === 'instagram') {
-    // Instagram'da görsel şart; belediye bülteni paylaşılmaz (az ama gerçek haber, bülten yığınından iyidir)
-    return liste.filter((h) => !bultenMi(h)).filter((h) => { const k = kapakAdresi(h); return k?.src && !k.cizim; }).sort((a, b) => puan(b) - puan(a))[0] || null;
+    // Instagram'da görsel şart; belediye bülteni paylaşılmaz (az ama gerçek haber, bülten yığınından iyidir).
+    // Yapay zekânın "durdurup okutur mu" puanı (igSkorOku) varsa: 6'nın altı elenir, yüksek olan öne geçer.
+    const skor = igSkorOku();
+    const igPuan = (h) => puan(h) + ((skor[h.id]?.s ?? 6) - 6) * 3;
+    return igListe(liste).filter((h) => (skor[h.id]?.s ?? 6) >= 6).sort((a, b) => igPuan(b) - igPuan(a))[0] || null;
   }
   return liste.sort((a, b) => puan(b) - puan(a))[0] || null;
+}
+
+const igListe = (liste) => liste.filter((h) => !bultenMi(h)).filter((h) => { const k = kapakAdresi(h); return k?.src && !k.cizim; });
+
+// Instagram adaylarına yapay zekâ "merak/dikkat" puanı (1–10). Sonuçlar data/ig-skor.json'da saklanır,
+// aynı haber tekrar puanlanmaz. Yapay zekâ çalışmazsa puansız haberler eskisi gibi seçilir.
+const IG_SKOR = 'data/ig-skor.json';
+function igSkorOku() { try { return JSON.parse(fs.readFileSync(IG_SKOR, 'utf8')); } catch { return {}; } }
+async function igPuanla(d) {
+  const skor = igSkorOku();
+  for (const [id, v] of Object.entries(skor)) if (Date.now() - Date.parse(v.z) > 3 * 864e5) delete skor[id];
+  const paylasilan = new Set((d.instagram || []).map((x) => x.id));
+  const liste = igListe(haberler().filter((h) => uygun(h) && !paylasilan.has(h.id) && !LISTE_ICERIK.test(h.baslik)))
+    .filter((h) => !skor[h.id]).sort((a, b) => puan(b) - puan(a)).slice(0, 12);
+  if (!liste.length) return;
+  const talimat = `Sen Mersin'de yerel bir haber hesabının (Instagram, takipçiler Mersinliler) sosyal medya editörüsün.
+Her haber için 1-10 arası "s" puanı ver: Instagram'da akışı kaydıran bir Mersinli bu haberde DURUP okur mu, merak eder mi, birine gönderir mi?
+Yüksek puan (8-10): şaşırtıcı, merak uyandıran, insanların günlük hayatını doğrudan etkileyen (fiyat, ulaşım, okul, güvenlik), ilginç olay, "bunu duydun mu?" dedirten, rekor/ilk/en.
+Orta (5-7): sıradan ama Mersinliyi ilgilendiren olay.
+Düşük (1-4): kurum açıklaması, tören, ziyaret, toplantı, proje tanıtımı, kuru istatistik, Mersin dışı, kimsenin paylaşmayacağı haber.
+Yalnızca JSON dizisi döndür: [{"i": sıra numarası, "s": puan}]`;
+  const icerik = liste.map((h, i) => `${i}. ${h.baslik}${h.ozet ? ' — ' + String(h.ozet).slice(0, 160) : ''}`).join('\n');
+  try {
+    const cevap = await jsonYaz(talimat, icerik, { sicaklik: 0.2 });
+    for (const { i, s } of Array.isArray(cevap) ? cevap : []) if (liste[i] && Number.isFinite(+s)) skor[liste[i].id] = { s: +s, z: new Date().toISOString(), b: liste[i].baslik.slice(0, 80) };
+    fs.writeFileSync(IG_SKOR, JSON.stringify(skor, null, 1));
+    console.log('Instagram merak puanları:', liste.map((h) => `${skor[h.id]?.s ?? '?'} ${h.baslik.slice(0, 50)}`).join(' | '));
+  } catch (e) {
+    console.log('Instagram merak puanı alınamadı:', e.message.slice(0, 120));
+  }
 }
 
 function etiketler(h) {
@@ -681,6 +715,7 @@ async function gorselYukselt() {
   const bul = (id) => tum.find((x) => x.id === id);
   // 1) Sırası gelen ya da yarım saat içinde gelecek sosyal medya paylaşımları
   const yakinda = (p) => !siraGeldi(p, d) || !siraGeldi(p, d, Date.now() + 35 * 60e3);
+  if (yakinda('instagram')) await igPuanla(d);
   const secilen = new Set();
   for (const p of ['facebook', 'instagram']) {
     if (!yakinda(p)) continue;
@@ -743,6 +778,7 @@ async function hazirla() {
   }
   const igNeden = sabahta('instagram') ? 'sabah kartı sırada' : siraGeldi('instagram', d);
   if (!igNeden) {
+    await igPuanla(d);
     const h = aday('instagram', d);
     if (h) {
       fs.mkdirSync(KART_KLASORU, { recursive: true });
