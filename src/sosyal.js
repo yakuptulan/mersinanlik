@@ -88,14 +88,30 @@ function uygun(h) {
   if ((h.riskNedenleri || []).length && !h.onaylandi) return false;
   if (AYAR.haricKategori.has(h.kategori)) return false;
   if (!h.baslik || h.baslik.length < 20) return false;
+  if (baskaIlHaberi(h)) return false;
   const yas = Date.now() - Date.parse(h.ilkGorulme);
   return yas >= 0 && yas < AYAR.enEskiSaat * 36e5;
 }
 
-// Önem: kaç kaynakta geçtiği + tazelik
+// Önem: kaç kaynakta geçtiği + tazelik + konu ağırlığı.
+// Belediye basın bültenleri her yerel sitede kopyalandığı için kaynak sayısı yüksek çıkar; tek başına
+// kaynak sayısına bakınca Instagram bültenle dolar. Gerçek olaylar (kaza, yangın, asayiş, ekonomi) öne alınır.
+const KATEGORI_AGIRLIK = { kaza: 5, asayis: 4, gundem: 3, ekonomi: 3, ulasim: 3, saglik: 2, tarim: 2, spor: 1, egitim: 0, kultur: 0, hava: 0, belediye: -6 };
+const BULTEN = /büyükşehir|belediye|başkan(ı)?\s|başkan vekili|hizmete açıldı|projesi kapsamında|devam ediyor|ziyaret etti|buluştu|hediye|sohbet|destek(i)?\s|kurs(u)?\b/i;
+const bultenMi = (h) => h.kategori !== 'kaza' && h.kategori !== 'asayis' && (h.kategori === 'belediye' || BULTEN.test(h.baslik));
 function puan(h) {
   const yasSaat = (Date.now() - Date.parse(h.ilkGorulme)) / 36e5;
-  return (h.kaynaklar?.length || 1) * 2 - yasSaat;
+  let p = Math.min(h.kaynaklar?.length || 1, 6) * 2 - yasSaat + (KATEGORI_AGIRLIK[h.kategori] ?? 0);
+  if (bultenMi(h)) p -= 6;
+  return p;
+}
+
+// Başka bir ilin haberi (ör. "Ankara'da yarın okullar tatil mi") Mersin hesabında paylaşılmaz
+const ILLER = JSON.parse(fs.readFileSync(new URL('./iller.json', import.meta.url), 'utf8'));
+const IL_ADLARI = (Array.isArray(ILLER) ? ILLER : Object.values(ILLER)).map((i) => (typeof i === 'string' ? i : i.ad || i.il || '')).filter((a) => a && a !== 'Mersin');
+function baskaIlHaberi(h) {
+  if (/mersin|içel/i.test(h.baslik) || (h.ilceler || []).length) return false;
+  return IL_ADLARI.some((ad) => new RegExp(`(^|[\\s"'“])${ad}(['’]|\\s|$)`, 'u').test(h.baslik));
 }
 
 function siraGeldi(platform, d, simdi = Date.now()) {
@@ -131,11 +147,13 @@ function aday(platform, d, haric = new Set()) {
   const tum = haberler();
   const sonPaylasilan = (d[platform] || []).filter((x) => Date.now() - Date.parse(x.zaman) < 24 * 36e5).map((x) => tum.find((h) => h.id === x.id)).filter(Boolean);
   // Instagram'da sadece gerçek haber: kesinti, eczane, fiyat gibi liste içerikleri sabah kartında zaten var
-  const liste = tum.filter((h) => uygun(h) && !paylasilan.has(h.id) && !haric.has(h.id) && !sonPaylasilan.some((p) => benzerMi(h, p))
+  // Hava uyarısı (ör. "yarın kuvvetli yağmur") en fazla 2 günde bir; her gün aynı kart sıkıyor
+  const sonHava = (d[platform] || []).some((x) => Date.now() - Date.parse(x.zaman) < 48 * 36e5 && /yağmur|yağış|fırtına|kar yağ|don |sağanak|hava/i.test(tum.find((h) => h.id === x.id)?.baslik || x.baslik || ''));
+  const liste = tum.filter((h) => uygun(h) && !paylasilan.has(h.id) && !(sonHava && h.kategori === 'hava') && !haric.has(h.id) && !sonPaylasilan.some((p) => benzerMi(h, p))
     && !(platform === 'instagram' && LISTE_ICERIK.test(h.baslik)));
   if (platform === 'instagram') {
-    // Instagram'da görsel şart
-    return liste.filter((h) => { const k = kapakAdresi(h); return k?.src && !k.cizim; }).sort((a, b) => puan(b) - puan(a))[0] || null;
+    // Instagram'da görsel şart; belediye bülteni paylaşılmaz (az ama gerçek haber, bülten yığınından iyidir)
+    return liste.filter((h) => !bultenMi(h)).filter((h) => { const k = kapakAdresi(h); return k?.src && !k.cizim; }).sort((a, b) => puan(b) - puan(a))[0] || null;
   }
   return liste.sort((a, b) => puan(b) - puan(a))[0] || null;
 }
