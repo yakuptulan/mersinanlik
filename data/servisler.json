@@ -1,27 +1,27 @@
 {
- "guncelleme": "2026-12-13T01:32:35.439Z",
+ "guncelleme": "2026-12-13T01:54:12.583Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-13",
      "min": 11,
-     "max": 14,
-     "durum": "Yağmurlu"
+     "max": 13,
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-14",
-     "min": 10,
+     "min": 11,
      "max": 13,
      "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-15",
      "min": 10,
-     "max": 13,
-     "durum": "Yağmurlu"
+     "max": 12,
+     "durum": "Kuvvetli yağmur"
     },
     {
      "tarih": "2026-12-16",
@@ -326,26 +326,26 @@
    ]
   },
   "silifke": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-13",
      "min": 10,
      "max": 13,
-     "durum": "Yağmurlu"
+     "durum": "Hafif sağanak"
     },
     {
      "tarih": "2026-12-14",
      "min": 10,
-     "max": 13,
-     "durum": "Bulutlu"
+     "max": 12,
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-15",
      "min": 10,
      "max": 13,
-     "durum": "Yağmurlu"
+     "durum": "Kuvvetli yağmur"
     },
     {
      "tarih": "2026-12-16",
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-13T01:32:39.179Z",
+  "guncelleme": "2026-12-13T01:54:16.445Z",
   "liste": [
    {
     "ad": "Akbelen Eczanesi",
@@ -748,7 +748,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-13T01:32:40.165Z",
+  "guncelleme": "2026-12-13T01:54:17.558Z",
   "liste": [
    {
     "tur": "su",
@@ -769,7 +769,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-13T01:32:42.440Z",
+  "guncelleme": "2026-12-13T01:54:21.821Z",
   "kalemler": {
    "gram": {
     "alis": 6123.95,
@@ -802,9 +802,9 @@
     "degisim": -0.59
    },
    "btc": {
-    "satis": 2445671,
-    "usd": 47811,
-    "degisim": 0.6
+    "satis": 2445712,
+    "usd": 47812,
+    "degisim": 0.9
    }
   },
   "altinlar": [
@@ -937,10 +937,10 @@
     "degisim": -0.17
    }
   ],
-  "kaynakSaati": "2026-12-13 04:32:01"
+  "kaynakSaati": "2026-12-13 04:54:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-13T01:32:44.341Z",
+  "guncelleme": "2026-12-13T01:54:24.015Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -20995,7 +20995,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-13T01:32:44.622Z",
+  "guncelleme": "2026-12-13T01:54:24.335Z",
   "liste": [
    {
     "yol": "/haber/silifke-de-su-kesintisi-12-aralik-atakent-6-saat-surecek-s6dae5/",
@@ -21064,10 +21064,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-13T01:32:46.170Z",
+  "guncelleme": "2026-12-13T01:54:25.505Z",
   "deniz": {
    "sicaklik": 17.7,
-   "dalga": 0.76
+   "dalga": 0.74
   },
   "hava": {
    "aqi": 21,
@@ -21077,7 +21077,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-13T01:32:57.166Z",
+  "guncelleme": "2026-12-13T01:54:36.508Z",
   "giden": [
    {
     "no": [
@@ -21088,7 +21088,7 @@
     "planlanan": "2026-12-13T02:00:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "SON ÇAĞRI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21100,7 +21100,7 @@
     "planlanan": "2026-12-13T02:05:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "BOARDING",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21136,7 +21136,7 @@
     "planlanan": "2026-12-13T03:45:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21604,6 +21604,18 @@
     "planlanan": "2026-12-14T01:30:00.000Z",
     "tahmini": null,
     "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2097"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-14T01:45:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
     "durum": "",
     "hat": "ic"
    }
