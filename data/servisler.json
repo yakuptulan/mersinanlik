@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T06:02:19.730Z",
+ "guncelleme": "2026-12-13T06:32:38.176Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -38,12 +38,12 @@
    ]
   },
   "anamur": {
-   "sicaklik": 10,
-   "durum": "Kuvvetli sağanak",
+   "sicaklik": 12,
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-13",
-     "min": 10,
+     "min": 12,
      "max": 13,
      "durum": "Kuvvetli yağmur"
     },
@@ -110,12 +110,12 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-13",
-     "min": 10,
+     "min": 11,
      "max": 13,
      "durum": "Kuvvetli yağmur"
     },
@@ -362,12 +362,12 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-13",
-     "min": 10,
+     "min": 11,
      "max": 14,
      "durum": "Bulutlu"
     },
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-13T06:02:24.147Z",
+  "guncelleme": "2026-12-13T06:32:41.437Z",
   "liste": [
    {
     "ad": "Banu Eczanesi",
@@ -804,7 +804,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-13T06:02:25.507Z",
+  "guncelleme": "2026-12-13T06:32:42.500Z",
   "liste": [
    {
     "tur": "su",
@@ -843,7 +843,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-13T06:02:30.204Z",
+  "guncelleme": "2026-12-13T06:32:46.399Z",
   "kalemler": {
    "gram": {
     "alis": 6123.95,
@@ -876,9 +876,9 @@
     "degisim": -0.59
    },
    "btc": {
-    "satis": 2477136,
-    "usd": 48426,
-    "degisim": 2.08
+    "satis": 2484155,
+    "usd": 48563,
+    "degisim": 2.12
    }
   },
   "altinlar": [
@@ -1011,10 +1011,10 @@
     "degisim": -0.17
    }
   ],
-  "kaynakSaati": "2026-12-13 09:02:01"
+  "kaynakSaati": "2026-12-13 09:32:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-13T06:02:32.534Z",
+  "guncelleme": "2026-12-13T06:32:48.533Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -1635,7 +1635,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-13T03:32:57.318Z",
+  "guncelleme": "2026-12-13T06:32:51.560Z",
   "liste": [
    {
     "id": "ql0l3h",
@@ -21069,18 +21069,14 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-13T06:02:32.968Z",
+  "guncelleme": "2026-12-13T06:32:48.872Z",
   "liste": [
-   {
-    "yol": "/haber/silifke-de-su-kesintisi-12-aralik-atakent-6-saat-surecek-s6dae5/",
-    "sayi": 7
-   },
    {
     "yol": "/haber/mersin-buyuksehir-belediyesi-kenti-yilbasina-hazirladi-v9t4sg/",
     "sayi": 6
    },
    {
-    "yol": "/kesintiler/silifke/",
+    "yol": "/",
     "sayi": 6
    },
    {
@@ -21102,10 +21098,6 @@
    {
     "yol": "/haber/kibariye-yeni-yilda-mersin-de-mersin-q67760/",
     "sayi": 6
-   },
-   {
-    "yol": "/",
-    "sayi": 5
    },
    {
     "yol": "/hakkimizda/",
@@ -21132,6 +21124,10 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/silifke-de-su-kesintisi-12-aralik-atakent-6-saat-surecek-s6dae5/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/mersin-in-gelismislik-haritasi-aciklandi-mvcv3e/",
     "sayi": 1
    },
@@ -21142,7 +21138,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-13T06:03:21.502Z",
+  "guncelleme": "2026-12-13T06:32:51.561Z",
   "deniz": {
    "sicaklik": 17.7,
    "dalga": 0.52
@@ -21155,56 +21151,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-13T06:03:33.244Z",
+  "guncelleme": "2026-12-13T06:33:03.089Z",
   "giden": [
-   {
-    "no": [
-     "PC3011"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-13T06:05:00.000Z",
-    "tahmini": null,
-    "kapi": "104",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF3143"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-13T06:15:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2453"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-13T06:25:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "BOARDING",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "XQ7711"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Antalya",
-    "planlanan": "2026-12-13T06:25:00.000Z",
-    "tahmini": "2026-12-13T06:35:00.000Z",
-    "kapi": "105",
-    "durum": "KAPIYA GİDİNİZ",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3620"
@@ -21708,21 +21656,33 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3011"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-14T06:10:00.000Z",
+    "tahmini": null,
+    "kapi": "109",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2453"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-14T06:25:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC3707"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Trabzon",
-    "planlanan": "2026-12-13T06:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2082"
@@ -22222,6 +22182,30 @@
     "havayolu": "Pegasus",
     "yer": "Antalya",
     "planlanan": "2026-12-14T06:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3707"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Trabzon",
+    "planlanan": "2026-12-14T06:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF4086"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2026-12-14T06:10:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
