@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T07:03:10.453Z",
+ "guncelleme": "2026-12-13T07:32:54.627Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 13,
@@ -39,7 +39,7 @@
   },
   "anamur": {
    "sicaklik": 12,
-   "durum": "Yağmurlu",
+   "durum": "Sağanak",
    "gunler": [
     {
      "tarih": "2026-12-13",
@@ -110,7 +110,7 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 11,
+   "sicaklik": 13,
    "durum": "Kuvvetli yağmur",
    "gunler": [
     {
@@ -123,19 +123,19 @@
      "tarih": "2026-12-14",
      "min": 10,
      "max": 18,
-     "durum": "Bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-15",
      "min": 11,
      "max": 14,
-     "durum": "Yağmurlu"
+     "durum": "Kuvvetli yağmur"
     },
     {
      "tarih": "2026-12-16",
      "min": 10,
      "max": 15,
-     "durum": "Parçalı bulutlu"
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-17",
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-13T07:03:13.940Z",
+  "guncelleme": "2026-12-13T07:32:58.034Z",
   "liste": [
    {
     "ad": "Banu Eczanesi",
@@ -804,7 +804,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-13T07:03:14.934Z",
+  "guncelleme": "2026-12-13T07:32:59.140Z",
   "liste": [
    {
     "tur": "su",
@@ -852,6 +852,22 @@
        "Anadolu",
        "Sarıibrahimli",
        "Toroslar"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Silifke ilçesi Atayurt mahallesi (Bakanlıklar caddesi ve Karadedeli mevki hariç ) ana şebeke arızasından saat 13:30 a kadar su kesintisi yaşanacaktır",
+    "baslangic": "2026-12-13T07:22:00.000Z",
+    "bitis": "2026-12-13T10:30:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "silifke",
+      "ad": "Silifke",
+      "mahalleler": [
+       "Atayurt"
       ]
      }
     ]
@@ -1030,7 +1046,7 @@
   "kaynakSaati": "2026-12-13 10:03:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-13T07:03:20.575Z",
+  "guncelleme": "2026-12-13T07:33:16.061Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -21085,7 +21101,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-13T07:03:21.027Z",
+  "guncelleme": "2026-12-13T07:33:16.376Z",
   "liste": [
    {
     "yol": "/haber/mersin-buyuksehir-belediyesi-kenti-yilbasina-hazirladi-v9t4sg/",
@@ -21158,7 +21174,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-13T07:04:08.562Z",
+  "guncelleme": "2026-12-13T07:33:18.036Z",
   "deniz": {
    "sicaklik": 17.7,
    "dalga": 0.52
@@ -21171,7 +21187,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-13T07:04:19.562Z",
+  "guncelleme": "2026-12-13T07:33:29.712Z",
   "giden": [
    {
     "no": [
@@ -21194,7 +21210,7 @@
     "planlanan": "2026-12-13T08:25:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -21736,7 +21752,7 @@
     "planlanan": "2026-12-13T07:50:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "dis"
    },
    {
