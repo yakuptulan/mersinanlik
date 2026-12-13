@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-13T09:02:58.260Z",
+ "guncelleme": "2026-12-13T09:32:42.710Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 12,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 13,
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-13",
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-13T09:03:01.632Z",
+  "guncelleme": "2026-12-13T09:32:46.707Z",
   "liste": [
    {
     "ad": "Banu Eczanesi",
@@ -804,7 +804,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-13T09:03:02.507Z",
+  "guncelleme": "2026-12-13T09:32:47.848Z",
   "liste": [
    {
     "tur": "su",
@@ -841,7 +841,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-13T08:32:51.869Z",
+  "guncelleme": "2026-12-13T09:32:50.195Z",
   "kalemler": {
    "gram": {
     "alis": 6123.95,
@@ -874,9 +874,9 @@
     "degisim": -0.59
    },
    "btc": {
-    "satis": 2475660,
-    "usd": 48397,
-    "degisim": 1.97
+    "satis": 2468864,
+    "usd": 48264,
+    "degisim": 1.26
    }
   },
   "altinlar": [
@@ -1009,10 +1009,10 @@
     "degisim": -0.17
    }
   ],
-  "kaynakSaati": "2026-12-13 11:32:01"
+  "kaynakSaati": "2026-12-13 12:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-13T09:03:07.973Z",
+  "guncelleme": "2026-12-13T09:32:52.314Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -1633,7 +1633,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-13T06:32:51.560Z",
+  "guncelleme": "2026-12-13T09:32:56.099Z",
   "liste": [
    {
     "id": "ql0l3h",
@@ -21067,12 +21067,8 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-13T09:03:08.466Z",
+  "guncelleme": "2026-12-13T09:32:52.712Z",
   "liste": [
-   {
-    "yol": "/haber/mersin-buyuksehir-belediyesi-kenti-yilbasina-hazirladi-v9t4sg/",
-    "sayi": 6
-   },
    {
     "yol": "/",
     "sayi": 6
@@ -21106,10 +21102,6 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/saadet-partisi-mut-ta-zeytin-ureticileri-ile-bulustu-1wreagf/",
-    "sayi": 2
-   },
-   {
     "yol": "/haber/mersin-maratonu-hangi-kanalda-canli-yayinlaniyor-8-uluslararasi-mersin-ptsc63/",
     "sayi": 2
    },
@@ -21122,7 +21114,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-de-yaka-koop-erken-yasta-evliliklere-karsi-toplanti-duzenledi-yqvd48/",
+    "yol": "/haber/saadet-partisi-mut-ta-zeytin-ureticileri-ile-bulustu-1wreagf/",
     "sayi": 1
    },
    {
@@ -21144,7 +21136,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-13T09:03:58.021Z",
+  "guncelleme": "2026-12-13T09:32:56.099Z",
   "deniz": {
    "sicaklik": 17.7,
    "dalga": 0.52
@@ -21157,20 +21149,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-13T09:04:09.013Z",
+  "guncelleme": "2026-12-13T09:33:07.616Z",
   "giden": [
-   {
-    "no": [
-     "2S5664"
-    ],
-    "havayolu": "Southwind Airlines",
-    "yer": "Medine",
-    "planlanan": "2026-12-13T09:25:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
-    "durum": "KAPIYA GİDİNİZ",
-    "hat": "dis"
-   },
    {
     "no": [
      "PC2085"
@@ -21180,7 +21160,7 @@
     "planlanan": "2026-12-13T09:40:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21216,7 +21196,7 @@
     "planlanan": "2026-12-13T12:00:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21698,6 +21678,18 @@
     "kapi": "108",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2085"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-14T09:20:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
@@ -21710,7 +21702,7 @@
     "planlanan": "2026-12-13T09:45:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
