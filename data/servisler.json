@@ -1,16 +1,10 @@
 {
- "guncelleme": "2026-12-13T21:03:05.524Z",
+ "guncelleme": "2026-12-13T21:10:53.364Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
    "durum": "Kuvvetli yağmur",
    "gunler": [
-    {
-     "tarih": "2026-12-13",
-     "min": 11,
-     "max": 11,
-     "durum": "Kuvvetli yağmur"
-    },
     {
      "tarih": "2026-12-14",
      "min": 11,
@@ -34,6 +28,12 @@
      "min": 8,
      "max": 13,
      "durum": "Bulutlu"
+    },
+    {
+     "tarih": "2026-12-18",
+     "min": 6,
+     "max": 12,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -114,12 +114,6 @@
    "durum": "Kuvvetli yağmur",
    "gunler": [
     {
-     "tarih": "2026-12-13",
-     "min": 11,
-     "max": 11,
-     "durum": "Yağmurlu"
-    },
-    {
      "tarih": "2026-12-14",
      "min": 9,
      "max": 17,
@@ -142,6 +136,12 @@
      "min": 7,
      "max": 15,
      "durum": "Az bulutlu"
+    },
+    {
+     "tarih": "2026-12-18",
+     "min": 5,
+     "max": 13,
+     "durum": "Açık"
     }
    ]
   },
@@ -294,12 +294,6 @@
    "durum": "Kuvvetli yağmur",
    "gunler": [
     {
-     "tarih": "2026-12-13",
-     "min": 10,
-     "max": 10,
-     "durum": "Yağmurlu"
-    },
-    {
      "tarih": "2026-12-14",
      "min": 8,
      "max": 12,
@@ -322,6 +316,12 @@
      "min": 4,
      "max": 9,
      "durum": "Parçalı bulutlu"
+    },
+    {
+     "tarih": "2026-12-18",
+     "min": 2,
+     "max": 12,
+     "durum": "Açık"
     }
    ]
   },
@@ -362,15 +362,9 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 11,
+   "sicaklik": 10,
    "durum": "Kuvvetli yağmur",
    "gunler": [
-    {
-     "tarih": "2026-12-13",
-     "min": 11,
-     "max": 11,
-     "durum": "Kuvvetli yağmur"
-    },
     {
      "tarih": "2026-12-14",
      "min": 10,
@@ -393,6 +387,12 @@
      "tarih": "2026-12-17",
      "min": 7,
      "max": 15,
+     "durum": "Parçalı bulutlu"
+    },
+    {
+     "tarih": "2026-12-18",
+     "min": 3,
+     "max": 13,
      "durum": "Parçalı bulutlu"
     }
    ]
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-13T21:03:09.224Z",
+  "guncelleme": "2026-12-13T21:10:58.257Z",
   "liste": [
    {
     "ad": "Banu Eczanesi",
@@ -705,26 +705,26 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-13T21:03:10.190Z",
+  "guncelleme": "2026-12-13T21:10:59.301Z",
   "liste": []
  },
  "piyasa": {
-  "guncelleme": "2026-12-13T20:32:43.275Z",
+  "guncelleme": "2026-12-13T21:11:03.299Z",
   "kalemler": {
    "gram": {
     "alis": 6123.95,
     "satis": 6125,
-    "degisim": 0.95
+    "degisim": 0
    },
    "ceyrek": {
-    "alis": 10157,
-    "satis": 10290,
-    "degisim": 2.54
+    "alis": 10039,
+    "satis": 10148,
+    "degisim": 1.13
    },
    "gumus": {
     "alis": 71.76,
     "satis": 71.84,
-    "degisim": 0.34
+    "degisim": 0
    },
    "usd": {
     "alis": 51.1934,
@@ -742,9 +742,9 @@
     "degisim": -0.59
    },
    "btc": {
-    "satis": 2452699,
-    "usd": 47948,
-    "degisim": 0.29
+    "satis": 2457106,
+    "usd": 47963,
+    "degisim": 0.42
    }
   },
   "altinlar": [
@@ -753,84 +753,84 @@
     "ad": "Gram altın",
     "alis": 6123.95,
     "satis": 6125,
-    "degisim": 0.95
+    "degisim": 0
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 10157,
-    "satis": 10290,
-    "degisim": 2.54
+    "alis": 10039,
+    "satis": 10148,
+    "degisim": 1.13
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 20126,
-    "satis": 20550,
-    "degisim": 2.51
+    "alis": 19893,
+    "satis": 20266,
+    "degisim": 1.1
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 40408,
-    "satis": 41005,
-    "degisim": 2.59
+    "alis": 39941,
+    "satis": 40438,
+    "degisim": 1.17
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 41720,
-    "satis": 42137,
-    "degisim": 2.67
+    "alis": 41238,
+    "satis": 41555,
+    "degisim": 1.25
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 41720,
-    "satis": 42137,
-    "degisim": 2.67
+    "alis": 41238,
+    "satis": 41555,
+    "degisim": 1.25
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 41720,
-    "satis": 42137,
-    "degisim": 2.67
+    "alis": 41238,
+    "satis": 41555,
+    "degisim": 1.25
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5685.69,
-    "satis": 5893.37,
-    "degisim": 2.67
+    "alis": 5619.98,
+    "satis": 5811.61,
+    "degisim": 1.24
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4243,
+    "alis": 4259,
     "satis": 4965,
     "degisim": 1.02
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3410.12,
-    "satis": 4589.03,
-    "degisim": 2.36
+    "alis": 3369.68,
+    "satis": 4532.5,
+    "degisim": 1.1
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
     "alis": 6093.33,
     "satis": 6094.38,
-    "degisim": 0.95
+    "degisim": 0
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
     "alis": 71.76,
     "satis": 71.84,
-    "degisim": 0.34
+    "degisim": 0
    }
   ],
   "dovizler": [
@@ -872,15 +872,15 @@
    {
     "k": "RUB",
     "ad": "Rus rublesi",
-    "alis": 0.618,
-    "satis": 0.6194,
-    "degisim": -0.17
+    "alis": 0.6179,
+    "satis": 0.6193,
+    "degisim": -0.01
    }
   ],
-  "kaynakSaati": "2026-12-13 23:32:01"
+  "kaynakSaati": "2026-12-14 00:11:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-13T21:04:08.469Z",
+  "guncelleme": "2026-12-13T21:11:05.206Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -21216,7 +21216,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-13T21:04:08.957Z",
+  "guncelleme": "2026-12-13T21:11:06.484Z",
   "liste": [
    {
     "yol": "/haber/silifke-kis-aylarinda-da-deniz-suyu-sicakliklarinda-zirvede-vk5pou/",
@@ -21297,7 +21297,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-13T21:05:18.575Z",
+  "guncelleme": "2026-12-13T21:11:08.205Z",
   "deniz": {
    "sicaklik": 17.6,
    "dalga": 0.7
@@ -21310,7 +21310,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-13T21:05:29.585Z",
+  "guncelleme": "2026-12-13T21:11:19.471Z",
   "giden": [
    {
     "no": [
