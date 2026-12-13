@@ -1,25 +1,25 @@
 {
- "guncelleme": "2026-12-13T13:32:55.801Z",
+ "guncelleme": "2026-12-13T13:37:52.359Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
-   "durum": "Yağmurlu",
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-13",
      "min": 11,
      "max": 12,
-     "durum": "Yağmurlu"
+     "durum": "Kuvvetli yağmur"
     },
     {
      "tarih": "2026-12-14",
      "min": 11,
-     "max": 14,
-     "durum": "Bulutlu"
+     "max": 12,
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-15",
-     "min": 10,
+     "min": 11,
      "max": 12,
      "durum": "Kuvvetli yağmur"
     },
@@ -27,7 +27,7 @@
      "tarih": "2026-12-16",
      "min": 9,
      "max": 15,
-     "durum": "Yağmurlu"
+     "durum": "Kuvvetli yağmur"
     },
     {
      "tarih": "2026-12-17",
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-13T13:32:59.783Z",
+  "guncelleme": "2026-12-13T13:37:56.664Z",
   "liste": [
    {
     "ad": "Banu Eczanesi",
@@ -804,7 +804,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-13T13:33:00.676Z",
+  "guncelleme": "2026-12-13T13:37:58.059Z",
   "liste": []
  },
  "piyasa": {
@@ -979,7 +979,7 @@
   "kaynakSaati": "2026-12-13 16:33:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-13T13:33:04.167Z",
+  "guncelleme": "2026-12-13T13:38:05.077Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -1704,7 +1704,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-13T13:33:06.209Z",
+  "guncelleme": "2026-12-13T13:38:07.881Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -9237,27 +9237,27 @@
       {
        "ev": "Isbaş Isparta 32 Spor",
        "dep": "Ankaraspor",
-       "skor": "1-4"
+       "skor": null
       },
       {
        "ev": "Efor Çay Erbaaspor",
        "dep": "68 Aksaray Belediye Spor",
-       "skor": "2-3"
+       "skor": null
       },
       {
        "ev": "Çorlu Spor 1947",
        "dep": "Aliağa",
-       "skor": "2-1"
+       "skor": null
       },
       {
        "ev": "Kızılkaya Tarım Şanlıurfaspor",
        "dep": "İnegöl Kafkas Spor",
-       "skor": "3-1"
+       "skor": null
       },
       {
        "ev": "Seza Çimento Elazığspor",
        "dep": "Muş Spor",
-       "skor": "1-0"
+       "skor": null
       },
       {
        "ev": "Menemen",
@@ -10585,7 +10585,7 @@
     "form": {
      "Seza Çimento Elazığspor": [
       "B",
-      "G",
+      "B",
       "G",
       "G",
       "G"
@@ -10595,7 +10595,7 @@
       "G",
       "G",
       "G",
-      "M"
+      "G"
      ],
      "Güzide Gebze Spor": [
       "G",
@@ -10606,31 +10606,31 @@
      ],
      "Kızılkaya Tarım Şanlıurfaspor": [
       "G",
-      "B",
       "G",
+      "B",
       "G",
       "G"
      ],
      "Aliağa": [
+      "B",
       "G",
       "G",
       "G",
-      "M",
       "M"
      ],
      "İnegöl Kafkas Spor": [
+      "B",
       "G",
       "G",
       "B",
-      "M",
       "M"
      ],
      "Çorlu Spor 1947": [
+      "B",
       "M",
       "G",
       "M",
-      "M",
-      "G"
+      "M"
      ],
      "Sebat Spor": [
       "G",
@@ -10640,25 +10640,25 @@
       "G"
      ],
      "Efor Çay Erbaaspor": [
+      "B",
       "M",
       "G",
       "G",
-      "B",
-      "M"
+      "B"
      ],
      "Ankaraspor": [
+      "B",
       "M",
       "M",
-      "G",
       "G",
       "G"
      ],
      "68 Aksaray Belediye Spor": [
       "G",
       "G",
+      "G",
       "M",
-      "M",
-      "G"
+      "M"
      ],
      "Menemen": [
       "M",
@@ -10668,10 +10668,10 @@
       "G"
      ],
      "Isbaş Isparta 32 Spor": [
+      "G",
       "B",
       "M",
       "B",
-      "M",
       "M"
      ],
      "Somaspor": [
@@ -11729,12 +11729,12 @@
       {
        "ev": "Fethiyespor",
        "dep": "Erzincan Futbol Yatırımları",
-       "skor": "1-3"
+       "skor": null
       },
       {
        "ev": "Karacabey Belediye Spor",
        "dep": "Ankara Demirspor",
-       "skor": "3-0"
+       "skor": null
       },
       {
        "ev": "Mke Ankaragücü",
@@ -12818,17 +12818,17 @@
      ],
      "Erzincan Futbol Yatırımları": [
       "G",
-      "M",
       "G",
       "M",
-      "G"
-     ],
-     "Ankara Demirspor": [
-      "G",
-      "M",
-      "G",
       "G",
       "M"
+     ],
+     "Ankara Demirspor": [
+      "M",
+      "G",
+      "M",
+      "G",
+      "G"
      ],
      "Akedaş Kahramanmaraş İstiklal Spor": [
       "G",
@@ -12866,11 +12866,11 @@
       "M"
      ],
      "Karacabey Belediye Spor": [
+      "G",
       "M",
       "G",
       "B",
-      "B",
-      "G"
+      "B"
      ],
      "12 Bingöl Spor": [
       "M",
@@ -12894,10 +12894,10 @@
       "M"
      ],
      "Fethiyespor": [
-      "G",
       "M",
       "G",
       "M",
+      "G",
       "M"
      ],
      "Sultan Su İnegölspor": [
@@ -19259,32 +19259,32 @@
       {
        "ev": "Yozgat Belediyesi Bozok Spor",
        "dep": "1964 Silifke Spor",
-       "skor": "0-1"
+       "skor": null
       },
       {
        "ev": "Ayos Osmaniyespor",
        "dep": "Ejderoğlu Kırşehir",
-       "skor": "1-2"
+       "skor": null
       },
       {
        "ev": "Yeni Mersin İdmanyurdu",
        "dep": "Halil Bayram İnşaat Karaköprü Belediyespor",
-       "skor": "2-1"
+       "skor": null
       },
       {
        "ev": "Açıkalın Erciyes 38",
        "dep": "Malatya Yeşilyurt Spor",
-       "skor": "2-2"
+       "skor": null
       },
       {
        "ev": "Diyarbekir Spor",
        "dep": "Adana Adaletgücü Spor",
-       "skor": "1-0"
+       "skor": null
       },
       {
        "ev": "Kırıkkale FK Spor",
        "dep": "Niğde Belediyesi Spor",
-       "skor": "2-4"
+       "skor": null
       }
      ],
      "17": [
@@ -20620,11 +20620,11 @@
     },
     "form": {
      "Malatya Yeşilyurt Spor": [
+      "B",
       "G",
       "G",
       "G",
-      "M",
-      "B"
+      "M"
      ],
      "Eti Gübre Mazıdağı Fosfat Spor": [
       "G",
@@ -20635,10 +20635,10 @@
      ],
      "Açıkalın Erciyes 38": [
       "G",
+      "G",
       "M",
       "G",
-      "G",
-      "B"
+      "G"
      ],
      "Bitlis 1916": [
       "M",
@@ -20648,66 +20648,66 @@
       "G"
      ],
      "Niğde Belediyesi Spor": [
+      "B",
       "M",
       "G",
       "B",
-      "G",
       "G"
      ],
      "Yeni Mersin İdmanyurdu": [
       "G",
       "G",
-      "B",
       "G",
+      "B",
       "G"
      ],
      "Ejderoğlu Kırşehir": [
-      "M",
-      "M",
-      "M",
       "G",
+      "M",
+      "M",
+      "M",
       "G"
      ],
      "Kırıkkale FK Spor": [
       "G",
+      "G",
       "B",
       "G",
-      "M",
       "M"
      ],
      "Halil Bayram İnşaat Karaköprü Belediyespor": [
+      "B",
       "G",
-      "M",
       "M",
       "M",
       "M"
      ],
      "Ayos Osmaniyespor": [
+      "B",
       "G",
       "M",
       "G",
-      "B",
-      "M"
+      "B"
      ],
      "Diyarbekir Spor": [
-      "G",
-      "G",
-      "G",
       "M",
-      "G"
+      "G",
+      "G",
+      "G",
+      "M"
      ],
      "1964 Silifke Spor": [
       "M",
+      "M",
       "B",
       "M",
-      "G",
       "G"
      ],
      "Yozgat Belediyesi Bozok Spor": [
+      "B",
       "M",
       "G",
       "G",
-      "M",
       "M"
      ],
      "Ağrı 1970 Spor": [
@@ -20718,7 +20718,7 @@
       "M"
      ],
      "Adana Adaletgücü Spor": [
-      "M",
+      "B",
       "M",
       "M",
       "M",
@@ -20752,7 +20752,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-13T13:34:10.020Z",
+    "guncelleme": "2026-12-13T13:38:51.589Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20834,7 +20834,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-13T13:34:11.230Z",
+    "guncelleme": "2026-12-13T13:38:52.867Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20852,14 +20852,14 @@
       "gol": 12
      },
      {
-      "ad": "MAME BIRAM DIOUF",
-      "kulup": "Keçtaş Ankara Keçiörengücü",
-      "gol": 10
-     },
-     {
       "ad": "REI MANAJ",
       "kulup": "Ekenler Beton Sivasspor",
       "gol": 10
+     },
+     {
+      "ad": "MAME BIRAM DIOUF",
+      "kulup": "Keçtaş Ankara Keçiörengücü",
+      "gol": 9
      },
      {
       "ad": "CHEICKNE SYLLA",
@@ -20916,7 +20916,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-13T13:34:12.448Z",
+    "guncelleme": "2026-12-13T13:38:54.159Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21015,7 +21015,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-13T13:33:04.780Z",
+  "guncelleme": "2026-12-13T13:38:05.737Z",
   "liste": [
    {
     "yol": "/haber/mersin-spor-kulubunde-isler-bir-turlu-duzelmiyor-p3o8td/",
@@ -21031,10 +21031,6 @@
    },
    {
     "yol": "/haber/karacailyas-spor-dan-deplasmanda-kritik-3-puan-199vliw/",
-    "sayi": 6
-   },
-   {
-    "yol": "/haber/donus-yapan-minibus-carptigi-kadinin-uzerinden-gecti-lqpbc8/",
     "sayi": 6
    },
    {
@@ -21072,7 +21068,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-13T13:34:13.650Z",
+  "guncelleme": "2026-12-13T13:38:55.360Z",
   "deniz": {
    "sicaklik": 17.7,
    "dalga": 0.64
@@ -21085,7 +21081,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-13T13:34:24.650Z",
+  "guncelleme": "2026-12-13T13:39:07.073Z",
   "giden": [
    {
     "no": [
