@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T17:02:40.352Z",
+ "guncelleme": "2026-12-14T17:35:22.135Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -38,14 +38,14 @@
    ]
   },
   "anamur": {
-   "sicaklik": 12,
+   "sicaklik": 11,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
      "min": 8,
-     "max": 12,
-     "durum": "Parçalı bulutlu"
+     "max": 11,
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-15",
@@ -74,13 +74,13 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 13,
+   "sicaklik": 12,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
      "min": 11,
-     "max": 13,
+     "max": 12,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -110,14 +110,14 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 12,
+   "sicaklik": 11,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
      "min": 7,
-     "max": 12,
-     "durum": "Parçalı bulutlu"
+     "max": 11,
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-15",
@@ -146,13 +146,13 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 4,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 3,
+   "durum": "Sisli",
    "gunler": [
     {
      "tarih": "2026-12-14",
      "min": 2,
-     "max": 4,
+     "max": 3,
      "durum": "Sisli"
     },
     {
@@ -182,13 +182,13 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 13,
+   "sicaklik": 12,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
      "min": 12,
-     "max": 13,
+     "max": 12,
      "durum": "Bulutlu"
     },
     {
@@ -255,7 +255,7 @@
   },
   "mezitli": {
    "sicaklik": 12,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
@@ -291,7 +291,7 @@
   },
   "mut": {
    "sicaklik": 9,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
@@ -326,8 +326,8 @@
    ]
   },
   "silifke": {
-   "sicaklik": 12,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 13,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-14T17:02:44.020Z",
+  "guncelleme": "2026-12-14T17:35:27.053Z",
   "liste": [
    {
     "ad": "Akdeniz Eczanesi",
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-14T17:02:45.228Z",
+  "guncelleme": "2026-12-14T17:35:28.374Z",
   "liste": [
    {
     "tur": "su",
@@ -810,6 +810,22 @@
        "Sadiye",
        "Yeniköy",
        "Yüksekoluk"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi Öğretmenler Mahallesi ana isale hattında meydana gelen arıza sebebiyle saat 23.00 a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-14T17:35:00.000Z",
+    "bitis": "2026-12-14T20:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Öğretmenler"
       ]
      }
     ]
@@ -2059,7 +2075,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-14T17:02:54.381Z",
+  "guncelleme": "2026-12-14T17:35:44.157Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21370,30 +21386,18 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-14T17:02:52.806Z",
+  "guncelleme": "2026-12-14T17:35:41.975Z",
   "liste": [
    {
     "yol": "/haber/mersin-buyuksehirde-16-personele-sorusturma-izni-yt7e29/",
     "sayi": 8
    },
    {
-    "yol": "/haber/piyasalarda-gunun-kapanisi-bist-100-endeksi-1-26-yukseldi-k27bdd/",
-    "sayi": 6
-   },
-   {
-    "yol": "/",
-    "sayi": 6
-   },
-   {
     "yol": "/haber/kadin-gucuyle-kalkinma-projesi-nin-son-duragi-mersin-oldu-1ua8iy5/",
     "sayi": 6
    },
    {
-    "yol": "/haber/mersin-de-yagis-nedeniyle-metruk-bina-coktu-n0g0fd/",
-    "sayi": 6
-   },
-   {
-    "yol": "/haber/toroslar-in-yuksek-kesimlerinde-kar-mesaisi-o7c6re/",
+    "yol": "/haber/piyasalarda-gunun-kapanisi-bist-100-endeksi-1-26-yukseldi-k27bdd/",
     "sayi": 6
    },
    {
@@ -21401,7 +21405,19 @@
     "sayi": 6
    },
    {
+    "yol": "/haber/toroslar-in-yuksek-kesimlerinde-kar-mesaisi-o7c6re/",
+    "sayi": 6
+   },
+   {
+    "yol": "/haber/mersin-de-yagis-nedeniyle-metruk-bina-coktu-n0g0fd/",
+    "sayi": 6
+   },
+   {
     "yol": "/okullar-tatil-mi/mersin/silifke/",
+    "sayi": 5
+   },
+   {
+    "yol": "/",
     "sayi": 5
    },
    {
@@ -21413,15 +21429,7 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/silifke-de-isletmede-cikan-yangin-buyumeden-sonduruldu-1yxbff3/",
-    "sayi": 2
-   },
-   {
-    "yol": "/okullar-tatil-mi/mersin/toroslar/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/silifke-de-dolu-afeti-tarim-arazilerini-vurdu-1luk2rh/",
+    "yol": "/okullar-tatil-mi/mersin/anamur/",
     "sayi": 2
    },
    {
@@ -21429,11 +21437,19 @@
     "sayi": 2
    },
    {
-    "yol": "/okullar-tatil-mi/mersin/anamur/",
+    "yol": "/haber/silifke-de-dolu-afeti-tarim-arazilerini-vurdu-1luk2rh/",
     "sayi": 2
    },
    {
-    "yol": "/okullar-tatil-mi/mersin/mut/",
+    "yol": "/okullar-tatil-mi/mersin/toroslar/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/silifke-de-isletmede-cikan-yangin-buyumeden-sonduruldu-1yxbff3/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/mersin-e-iki-yeni-yatirim-hedefi-organize-besi-bolgesi-ve-yeni-osb-gun-1vfsagn/",
     "sayi": 1
    },
    {
@@ -21441,11 +21457,11 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-e-iki-yeni-yatirim-hedefi-organize-besi-bolgesi-ve-yeni-osb-gun-1vfsagn/",
+    "yol": "/haber/direksiyon-uygulama-sinavi-formatoru-yetistirme-kursu-acilis-programi-37w1in/",
     "sayi": 1
    },
    {
-    "yol": "/haber/direksiyon-uygulama-sinavi-formatoru-yetistirme-kursu-acilis-programi-37w1in/",
+    "yol": "/haber/mut-sertavul-gecidi-yolu-kar-ve-tipi-tir-ve-cekici-nedeniyle-trafige-k-r61631/",
     "sayi": 1
    },
    {
@@ -21457,13 +21473,21 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/anamur-da-su-kesintisi-akarca-esentepe-ve-3-mahalle-daha-s7258d/",
+    "sayi": 1
+   },
+   {
+    "yol": "/okullar-tatil-mi/mersin/mut/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/mut-ta-bugun-okullar-tatil-o38ebe/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-14T17:03:42.736Z",
+  "guncelleme": "2026-12-14T17:38:16.661Z",
   "deniz": {
    "sicaklik": 17.6,
    "dalga": 0.74
@@ -21476,20 +21500,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-14T17:03:54.355Z",
+  "guncelleme": "2026-12-14T17:38:28.151Z",
   "giden": [
-   {
-    "no": [
-     "PC2091"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-14T17:35:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3015"
@@ -21499,7 +21511,7 @@
     "planlanan": "2026-12-14T17:55:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21511,7 +21523,7 @@
     "planlanan": "2026-12-14T18:00:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21523,7 +21535,7 @@
     "planlanan": "2026-12-14T18:20:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21533,9 +21545,9 @@
     "havayolu": "Pegasus",
     "yer": "Antalya",
     "planlanan": "2026-12-14T19:05:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-14T19:35:00.000Z",
     "kapi": "109",
-    "durum": "",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
@@ -21571,7 +21583,7 @@
     "planlanan": "2026-12-14T20:20:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21914,23 +21926,11 @@
   "gelen": [
    {
     "no": [
-     "VF3144"
+     "PC2092"
     ],
-    "havayolu": "AJet",
+    "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-14T17:15:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2466"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-14T17:35:00.000Z",
+    "planlanan": "2026-12-14T18:25:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
@@ -21943,21 +21943,9 @@
     "havayolu": "Pegasus",
     "yer": "Antalya",
     "planlanan": "2026-12-14T18:25:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-14T19:00:00.000Z",
     "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC2092"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-14T18:25:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
