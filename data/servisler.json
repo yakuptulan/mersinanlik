@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T07:33:05.006Z",
+ "guncelleme": "2026-12-14T08:02:54.662Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -13,8 +13,8 @@
     },
     {
      "tarih": "2026-12-15",
-     "min": 10,
-     "max": 13,
+     "min": 11,
+     "max": 12,
      "durum": "Kuvvetli yağmur"
     },
     {
@@ -27,7 +27,7 @@
      "tarih": "2026-12-17",
      "min": 7,
      "max": 13,
-     "durum": "Parçalı bulutlu"
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-18",
@@ -110,30 +110,30 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 14,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 15,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
      "min": 8,
      "max": 17,
-     "durum": "Parçalı bulutlu"
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-15",
-     "min": 8,
-     "max": 13,
+     "min": 7,
+     "max": 12,
      "durum": "Kuvvetli yağmur"
     },
     {
      "tarih": "2026-12-16",
-     "min": 8,
+     "min": 9,
      "max": 16,
      "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-17",
-     "min": 7,
+     "min": 8,
      "max": 15,
      "durum": "Az bulutlu"
     },
@@ -146,14 +146,14 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 4,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 5,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
-     "min": 4,
-     "max": 5,
-     "durum": "Bulutlu"
+     "min": 3,
+     "max": 6,
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-15",
@@ -163,15 +163,15 @@
     },
     {
      "tarih": "2026-12-16",
-     "min": 2,
-     "max": 7,
-     "durum": "Hafif sağanak"
+     "min": 1,
+     "max": 6,
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-17",
      "min": -4,
      "max": 5,
-     "durum": "Parçalı bulutlu"
+     "durum": "Sisli"
     },
     {
      "tarih": "2026-12-18",
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 6,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
@@ -229,21 +229,21 @@
     },
     {
      "tarih": "2026-12-15",
-     "min": 6,
+     "min": 5,
      "max": 8,
-     "durum": "Hafif yağmurlu"
+     "durum": "Yağmurlu"
     },
     {
      "tarih": "2026-12-16",
      "min": 3,
      "max": 7,
-     "durum": "Az bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-17",
      "min": 0,
      "max": 5,
-     "durum": "Açık"
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-18",
@@ -362,12 +362,12 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 12,
+   "sicaklik": 13,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
-     "min": 11,
+     "min": 12,
      "max": 14,
      "durum": "Bulutlu"
     },
@@ -379,13 +379,13 @@
     },
     {
      "tarih": "2026-12-16",
-     "min": 9,
-     "max": 16,
+     "min": 8,
+     "max": 17,
      "durum": "Açık"
     },
     {
      "tarih": "2026-12-17",
-     "min": 6,
+     "min": 7,
      "max": 14,
      "durum": "Parçalı bulutlu"
     },
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-14T07:33:10.593Z",
+  "guncelleme": "2026-12-14T08:02:58.746Z",
   "liste": [
    {
     "ad": "Akdeniz Eczanesi",
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-14T07:33:11.927Z",
+  "guncelleme": "2026-12-14T08:02:59.875Z",
   "liste": [
    {
     "tur": "su",
@@ -842,6 +842,22 @@
       "ad": "Erdemli",
       "mahalleler": [
        "Çiftepınar"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "ERDEMLİ İLÇESİNE BAĞLI LİMONLU MAHALLESİ GENELİ MEYDANA GELEN ARIZA NEDENİ İLE SAAT 18:00 E KADAR SU KESİNTİSİ YAŞANACAKTIR",
+    "baslangic": "2026-12-14T08:00:00.000Z",
+    "bitis": "2026-12-14T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Limonlu"
       ]
      }
     ]
@@ -1020,7 +1036,7 @@
   "kaynakSaati": "2026-12-14 09:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-14T07:33:18.900Z",
+  "guncelleme": "2026-12-14T08:03:06.294Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -2045,7 +2061,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-14T07:03:22.556Z",
+  "guncelleme": "2026-12-14T08:03:08.714Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21093,7 +21109,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-14T07:04:10.574Z",
+    "guncelleme": "2026-12-14T08:03:55.039Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -21175,7 +21191,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-14T07:04:11.869Z",
+    "guncelleme": "2026-12-14T08:03:56.284Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21257,7 +21273,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-14T07:04:13.179Z",
+    "guncelleme": "2026-12-14T08:03:57.541Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21356,7 +21372,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-14T07:33:19.335Z",
+  "guncelleme": "2026-12-14T08:03:06.995Z",
   "liste": [
    {
     "yol": "/haber/silifke-kis-aylarinda-da-deniz-suyu-sicakliklarinda-zirvede-vk5pou/",
@@ -21449,33 +21465,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-14T07:33:21.412Z",
+  "guncelleme": "2026-12-14T08:03:58.741Z",
   "deniz": {
    "sicaklik": 17.6,
    "dalga": 0.8
   },
   "hava": {
-   "aqi": 23,
-   "pm25": 6.4,
-   "pm10": 9.2,
+   "aqi": 25,
+   "pm25": 7.5,
+   "pm10": 10.8,
    "uvMax": 0.6
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-14T07:33:33.183Z",
+  "guncelleme": "2026-12-14T08:04:09.735Z",
   "giden": [
-   {
-    "no": [
-     "PC2083"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-14T07:45:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1852"
@@ -21485,7 +21489,7 @@
     "planlanan": "2026-12-14T08:25:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "KONTUAR KAPALI",
+    "durum": "SON ÇAĞRI",
     "hat": "dis"
    },
    {
@@ -21497,7 +21501,7 @@
     "planlanan": "2026-12-14T08:45:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21907,33 +21911,21 @@
     "kapi": "104",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2083"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-15T07:35:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC1851"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-14T07:50:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "TK2454"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-14T08:00:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2084"
@@ -22353,6 +22345,42 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1851"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-15T07:50:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2454"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-15T08:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC6125"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Cidde",
+    "planlanan": "2026-12-15T08:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
    }
   ]
  },
