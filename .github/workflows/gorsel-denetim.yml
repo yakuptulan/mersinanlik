@@ -29,4 +29,4 @@ jobs:
           git config user.name "mersinanlik-bot"; git config user.email "bot@mersinanlik.com"
           mkdir -p raporlar && mv gorsel-denetim.txt raporlar/gorsel-denetim.txt
           git add -A public/uretilen/dikey raporlar/gorsel-denetim.txt
-          git commit -qm "Görsel denetimi: reddedilen dikey görseller kaldırıldı" && (git pull -q --rebase && git push -q) || true
+          git commit -qm "Görsel denetimi: reddedilen dikey görseller kaldırıldı"; git checkout -- . ; (git pull -q --rebase && git push -q) || true

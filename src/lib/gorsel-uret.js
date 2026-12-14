@@ -230,7 +230,7 @@ export async function premiumUret(hikaye, oran = '16:9', { pro = false } = {}) {
   for (let deneme = 1; deneme <= 2; deneme++) {
     veri = null;
     ({ veri, pro } = await premiumModelle(metin, oran, pro, fiyat));
-    const sorun = await gorselDenetle(veri);
+    const sorun = await gorselDenetle(veri, { kati: oran !== '16:9' });
     if (!sorun) break;
     console.log(`Görsel denetimi reddetti (${deneme}. deneme, ${hikaye.id}): ${sorun}`);
     if (deneme === 2) throw new Error(`Görsel denetimden geçmedi: ${sorun}`);
@@ -267,9 +267,18 @@ const DENETIM_SORU = `Look carefully at this image, including its edges and top 
  "sayfa": true if the image looks like a web page, article, newspaper, screenshot, poster, document or has white/blank panels, bands or borders,
  "kolaj": true if it contains more than one picture, a split layout or an inset photo,
  "bozuk": true if people, faces, hands or vehicles are clearly deformed,
- "siddet": true if blood, injured or dead people, weapons in use, flags or political symbols are visible}`;
-export async function gorselDenetle(veri, { ham = false } = {}) {
+ "siddet": true if blood, injured or dead people, weapons in use, party flags or political rally symbols are visible (a national flag on a public building is fine)}`;
+export async function gorselDenetle(veri, { ham = false, kati = false } = {}) {
   if (!VERTEX_TOKEN && !PREMIUM_ANAHTAR) return null;
+  for (let tekrar = 0; tekrar < 2; tekrar++) {
+    const s = await denetimTek(veri, ham);
+    if (s !== CALISMADI) return s;
+    await new Promise((r) => setTimeout(r, 4000));
+  }
+  return kati ? 'denetim yapılamadı' : null;
+}
+const CALISMADI = Symbol('calismadi');
+async function denetimTek(veri, ham) {
   try {
     const jpg = await sharp(veri).resize({ width: 1024, withoutEnlargement: true }).jpeg({ quality: 85 }).toBuffer();
     const vertex = Boolean(VERTEX_TOKEN);
@@ -280,9 +289,9 @@ export async function gorselDenetle(veri, { ham = false } = {}) {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', ...(vertex ? { Authorization: `Bearer ${VERTEX_TOKEN}` } : { 'x-goog-api-key': PREMIUM_ANAHTAR }) },
       body: JSON.stringify({ contents: [{ role: 'user', parts: [{ inlineData: { mimeType: 'image/jpeg', data: jpg.toString('base64') } }, { text: DENETIM_SORU }] }], generationConfig: { temperature: 0, responseMimeType: 'application/json' } }),
-      signal: AbortSignal.timeout(90000),
+      signal: AbortSignal.timeout(45000),
     });
-    if (!res.ok) { console.log(`Görsel denetimi çalışmadı: HTTP ${res.status} ${(await res.text()).slice(0, 160)}`); return null; }
+    if (!res.ok) { console.log(`Görsel denetimi çalışmadı: HTTP ${res.status} ${(await res.text()).slice(0, 160)}`); return CALISMADI; }
     const j = await res.json();
     const yazi = j?.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('') || '';
     if (VERTEX_TOKEN) harcamaYaz('metin', 0.002);
@@ -298,7 +307,7 @@ export async function gorselDenetle(veri, { ham = false } = {}) {
     return sorunlar.length ? sorunlar.join(', ') : null;
   } catch (e) {
     console.log(`Görsel denetimi çalışmadı: ${e.message}`);
-    return null;
+    return CALISMADI;
   }
 }
 
