@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T02:02:23.962Z",
+ "guncelleme": "2026-12-14T02:32:24.292Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
@@ -38,7 +38,7 @@
    ]
   },
   "anamur": {
-   "sicaklik": 11,
+   "sicaklik": 10,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -110,8 +110,8 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 10,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 9,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
@@ -183,7 +183,7 @@
   },
   "erdemli": {
    "sicaklik": 11,
-   "durum": "Kuvvetli yağmur",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
@@ -218,8 +218,8 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 4,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 3,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
@@ -291,7 +291,7 @@
   },
   "mut": {
    "sicaklik": 8,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
@@ -326,8 +326,8 @@
    ]
   },
   "silifke": {
-   "sicaklik": 11,
-   "durum": "Yağmurlu",
+   "sicaklik": 10,
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
@@ -363,7 +363,7 @@
   },
   "tarsus": {
    "sicaklik": 10,
-   "durum": "Yağmurlu",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-14T02:02:27.693Z",
+  "guncelleme": "2026-12-14T02:32:29.382Z",
   "liste": [
    {
     "ad": "Banu Eczanesi",
@@ -705,7 +705,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-14T02:02:28.661Z",
+  "guncelleme": "2026-12-14T02:32:30.725Z",
   "liste": []
  },
  "piyasa": {
@@ -880,7 +880,7 @@
   "kaynakSaati": "2026-12-14 04:02:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-14T02:02:34.482Z",
+  "guncelleme": "2026-12-14T02:32:36.944Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -21216,7 +21216,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-14T02:02:34.975Z",
+  "guncelleme": "2026-12-14T02:32:37.359Z",
   "liste": [
    {
     "yol": "/haber/silifke-kis-aylarinda-da-deniz-suyu-sicakliklarinda-zirvede-vk5pou/",
@@ -21305,10 +21305,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-14T02:03:22.680Z",
+  "guncelleme": "2026-12-14T02:32:39.018Z",
   "deniz": {
    "sicaklik": 17.6,
-   "dalga": 0.86
+   "dalga": 0.84
   },
   "hava": {
    "aqi": 20,
@@ -21318,7 +21318,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-14T02:03:33.675Z",
+  "guncelleme": "2026-12-14T02:32:50.714Z",
   "giden": [
    {
     "no": [
@@ -21329,7 +21329,7 @@
     "planlanan": "2026-12-14T02:50:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21341,7 +21341,7 @@
     "planlanan": "2026-12-14T03:15:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21797,6 +21797,30 @@
     "planlanan": "2026-12-15T01:55:00.000Z",
     "tahmini": null,
     "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3149"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-15T02:05:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3706"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Trabzon",
+    "planlanan": "2026-12-15T02:20:00.000Z",
+    "tahmini": null,
+    "kapi": "109",
     "durum": "",
     "hat": "ic"
    }
