@@ -25,6 +25,25 @@ if (process.env.ARA?.startsWith('ISKUR')) {
   await import('./iskur-dene.js');
   process.exit(0);
 }
+if (process.env.ARA === 'METIN') {
+  // Adresler: haber linkleri. Sitenin metin çıkarıcısı (kurumMetniGetir) ne buluyor?
+  const { kurumMetniGetir } = await import('../src/lib/kurum.js');
+  const { KAYNAKLAR } = await import('../src/sources.js');
+  for (const link of ADAYLAR) {
+    const kaynak = KAYNAKLAR.find((k) => { try { return new URL(k.url).hostname.replace(/^www\./, '') === new URL(link).hostname.replace(/^www\./, ''); } catch { return false; } }) || { ad: 'deneme' };
+    try {
+      const d = await kurumMetniGetir(link, kaynak);
+      console.log(`\n### ${link}\nkaynak=${kaynak.id} govde=${(d.govde || '').length} aciklama=${(d.aciklama || '').length}\n${(d.govde || '').slice(0, 600)}`);
+    } catch (e) {
+      console.log(`\n### ${link}\nHATA: ${e.message}`);
+    }
+    const r = await al(link);
+    console.log(`ham: durum=${r.durum} uzunluk=${r.metin.length} son=${r.son}`);
+  }
+  const rb = await al('https://www.sabah.com.tr/robots.txt');
+  console.log('\nrobots:', rb.durum, rb.metin.slice(0, 800));
+  process.exit(0);
+}
 if (process.env.ARA === 'KURSLAR') {
   const { iskurMersinKurslari, kurslariCoz } = await import('../src/lib/iskur.js');
   for (const t of [1, 3]) console.log('Mersin tur', t, JSON.stringify(await iskurMersinKurslari(t)));
