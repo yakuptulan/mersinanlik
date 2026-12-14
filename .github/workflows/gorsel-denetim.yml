@@ -21,7 +21,7 @@ jobs:
           token_format: access_token
           access_token_scopes: https://www.googleapis.com/auth/cloud-platform
           create_credentials_file: false
-      - run: node scripts/gorsel-denetim.js 4
+      - run: node scripts/gorsel-denetim.js 2
         env:
           VERTEX_TOKEN: ${{ steps.vertex.outputs.access_token }}
       - name: Sonucu kaydet

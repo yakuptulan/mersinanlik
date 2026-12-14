@@ -260,29 +260,42 @@ async function premiumModelle(metin, oran, pro, fiyat) {
 
 // Görselde okunur/uydurma yazı, haber sayfası düzeni, kolaj, beyaz panel ya da bozuk insan var mı?
 // Gemini metin modeli resme bakar; sorun varsa kısa açıklama döner, yoksa null. Denetim çalışmazsa (ağ/kota) görsel geçer.
-const DENETIM_MODEL = process.env.GEMINI_DENETIM_MODEL || 'gemini-2.5-flash';
-export async function gorselDenetle(veri) {
+const DENETIM_MODEL = process.env.GEMINI_DENETIM_MODEL || 'gemini-3.5-flash';
+const DENETIM_SORU = `Look carefully at this image, including its edges and top area. Answer JSON only with these fields:
+{"yazi": "every piece of readable or garbled text/letters you can see, copied as written, or empty string",
+ "buyuk_yazi": true if any text line is large or prominent (a headline, title, caption, paragraph, label overlay) rather than a tiny distant shop sign,
+ "sayfa": true if the image looks like a web page, article, newspaper, screenshot, poster, document or has white/blank panels, bands or borders,
+ "kolaj": true if it contains more than one picture, a split layout or an inset photo,
+ "bozuk": true if people, faces, hands or vehicles are clearly deformed,
+ "siddet": true if blood, injured or dead people, weapons in use, flags or political symbols are visible}`;
+export async function gorselDenetle(veri, { ham = false } = {}) {
   if (!VERTEX_TOKEN && !PREMIUM_ANAHTAR) return null;
   try {
-    const jpg = await sharp(veri).resize({ width: 768, withoutEnlargement: true }).jpeg({ quality: 80 }).toBuffer();
+    const jpg = await sharp(veri).resize({ width: 1024, withoutEnlargement: true }).jpeg({ quality: 85 }).toBuffer();
     const vertex = Boolean(VERTEX_TOKEN);
     const url = vertex
       ? `https://aiplatform.googleapis.com/v1/projects/${VERTEX_PROJE}/locations/global/publishers/google/models/${DENETIM_MODEL}:generateContent`
       : `https://generativelanguage.googleapis.com/v1beta/models/${DENETIM_MODEL}:generateContent`;
-    const soru = `You check AI-generated photos before they are published on a news account. Answer JSON only: {"ok": true|false, "sorun": "short reason in Turkish"}.
-ok=false if ANY of these: readable or garbled text, letters, headlines or captions anywhere larger than a small distant sign; the image looks like a web page, article, newspaper, screenshot, poster, collage or has white/blank panels or borders; split or multiple images; badly deformed people, faces, hands or vehicles; blood, injured or dead people; flags or political symbols.
-Small, unreadable shop signs far in the background are fine.`;
     const res = await fetch(url, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', ...(vertex ? { Authorization: `Bearer ${VERTEX_TOKEN}` } : { 'x-goog-api-key': PREMIUM_ANAHTAR }) },
-      body: JSON.stringify({ contents: [{ role: 'user', parts: [{ inlineData: { mimeType: 'image/jpeg', data: jpg.toString('base64') } }, { text: soru }] }], generationConfig: { temperature: 0, responseMimeType: 'application/json' } }),
-      signal: AbortSignal.timeout(60000),
+      body: JSON.stringify({ contents: [{ role: 'user', parts: [{ inlineData: { mimeType: 'image/jpeg', data: jpg.toString('base64') } }, { text: DENETIM_SORU }] }], generationConfig: { temperature: 0, responseMimeType: 'application/json' } }),
+      signal: AbortSignal.timeout(90000),
     });
-    if (!res.ok) { console.log(`Görsel denetimi çalışmadı: HTTP ${res.status}`); return null; }
+    if (!res.ok) { console.log(`Görsel denetimi çalışmadı: HTTP ${res.status} ${(await res.text()).slice(0, 160)}`); return null; }
     const j = await res.json();
     const yazi = j?.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('') || '';
+    if (VERTEX_TOKEN) harcamaYaz('metin', 0.002);
     const c = JSON.parse(yazi.replace(/^```(json)?|```$/g, '').trim());
-    return c.ok === false ? (c.sorun || 'uygunsuz görsel') : null;
+    if (ham) console.log('  denetim:', JSON.stringify(c).slice(0, 300));
+    const kelime = String(c.yazi || '').split(/\s+/).filter((w) => w.length > 1).length;
+    const sorunlar = [];
+    if (c.buyuk_yazi || kelime >= 10) sorunlar.push(`görselde yazı var: "${String(c.yazi).slice(0, 60)}"`);
+    if (c.sayfa) sorunlar.push('sayfa/düzen görünümü');
+    if (c.kolaj) sorunlar.push('kolaj ya da birden çok resim');
+    if (c.bozuk) sorunlar.push('bozuk insan/araç');
+    if (c.siddet) sorunlar.push('şiddet/siyasi öge');
+    return sorunlar.length ? sorunlar.join(', ') : null;
   } catch (e) {
     console.log(`Görsel denetimi çalışmadı: ${e.message}`);
     return null;
