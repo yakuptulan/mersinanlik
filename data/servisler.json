@@ -1,14 +1,14 @@
 {
- "guncelleme": "2026-12-14T12:04:44.605Z",
+ "guncelleme": "2026-12-14T12:33:03.319Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 14,
-   "durum": "Bulutlu",
+   "sicaklik": 13,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
      "min": 12,
-     "max": 14,
+     "max": 13,
      "durum": "Bulutlu"
     },
     {
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-14T12:04:49.336Z",
+  "guncelleme": "2026-12-14T12:33:05.845Z",
   "liste": [
    {
     "ad": "Akdeniz Eczanesi",
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-14T12:04:50.713Z",
+  "guncelleme": "2026-12-14T12:33:06.817Z",
   "liste": [
    {
     "tur": "su",
@@ -850,6 +850,24 @@
       "mahalleler": [
        "Bahçe",
        "Bahçelievler"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Anamur İlçesi Yıldırım Beyazıt mahallesinde oluşan içme suyu ana hat arızasından dolayı Yeşilyurt,Yıldırım Beyazıt ve SultanAlaaddin mahallelerinde saat 18:00'A kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-14T12:30:00.000Z",
+    "bitis": "2026-12-14T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "anamur",
+      "ad": "Anamur",
+      "mahalleler": [
+       "Sultan Alaaddin",
+       "Yeşilyurt",
+       "Yıldırım Beyazıt"
       ]
      }
     ]
@@ -1076,7 +1094,7 @@
   "kaynakSaati": "2026-12-14 15:04:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-14T11:37:49.832Z",
+  "guncelleme": "2026-12-14T12:33:14.177Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -1997,7 +2015,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-14T09:27:57.051Z",
+  "guncelleme": "2026-12-14T12:33:17.625Z",
   "liste": [
    {
     "id": "ql0l3h",
@@ -21412,8 +21430,12 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-14T12:05:05.287Z",
+  "guncelleme": "2026-12-14T12:33:14.803Z",
   "liste": [
+   {
+    "yol": "/haber/mersin-buyuksehirde-16-personele-sorusturma-izni-yt7e29/",
+    "sayi": 7
+   },
    {
     "yol": "/haber/toroslar-in-yuksek-kesimlerinde-kar-mesaisi-o7c6re/",
     "sayi": 6
@@ -21424,10 +21446,6 @@
    },
    {
     "yol": "/haber/meski-otomasyonlu-klorlama-sistemiyle-icme-suyunu-anlik-takip-ediyor-4k9o13/",
-    "sayi": 6
-   },
-   {
-    "yol": "/haber/mersin-buyuksehirde-16-personele-sorusturma-izni-yt7e29/",
     "sayi": 6
    },
    {
@@ -21487,6 +21505,10 @@
     "sayi": 1
    },
    {
+    "yol": "/kategori/belediye/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/mersin-e-iki-yeni-yatirim-hedefi-organize-besi-bolgesi-ve-yeni-osb-gun-1vfsagn/",
     "sayi": 1
    },
@@ -21513,7 +21535,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-14T12:06:17.082Z",
+  "guncelleme": "2026-12-14T12:33:17.625Z",
   "deniz": {
    "sicaklik": 17.6,
    "dalga": 0.82
@@ -21526,32 +21548,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-14T12:06:29.122Z",
+  "guncelleme": "2026-12-14T12:33:28.616Z",
   "giden": [
-   {
-    "no": [
-     "TK2459"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-14T12:10:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC2087"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-14T12:20:00.000Z",
-    "tahmini": "2026-12-14T13:50:00.000Z",
-    "kapi": "105",
-    "durum": "GECİKME",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2461"
@@ -21945,6 +21943,30 @@
     "planlanan": "2026-12-15T11:00:00.000Z",
     "tahmini": null,
     "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2459"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-15T12:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "İPTAL",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2087"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-15T12:20:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
     "durum": "",
     "hat": "ic"
    }
