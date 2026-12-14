@@ -17,12 +17,12 @@ import { FIYAT, butceVar, harcamaYaz } from './harcama.js';
 const MODEL = process.env.GEMINI_GORSEL_MODEL || 'gemini-2.5-flash-image';
 export const URETILEN_KLASOR = path.resolve('public/uretilen');
 
-const KURALLAR = `Create a single news-style illustrative image for the Turkish local news headline below.
+const KURALLAR = `Create ONE single realistic photograph (a plain photo only — NOT a news article, web page, newspaper, screenshot, poster, collage or layout) illustrating the topic described below.
 Rules (must follow):
 - Setting: Mersin, a Mediterranean coastal city in southern Turkey (palm trees, sea, Taurus mountains, Turkish street signs without readable text) unless the headline is clearly about somewhere else.
 - Show the TOPIC of the news, not a specific real event. Realistic editorial photo style, natural light, horizontal 16:9 composition, no borders.
 - Do NOT depict any real, identifiable person (no politicians, officials, celebrities, athletes). People only as anonymous figures: from behind, at a distance, or out of focus.
-- NO text, letters, numbers, logos, watermarks, captions or brand names anywhere in the image.
+- NO text, letters, numbers, logos, watermarks, captions, headlines, titles or brand names anywhere in the image. The photo fills the whole frame edge to edge, no white areas, no panels.
 - NO blood, injuries, dead bodies, weapons being used, violence or fear. For accidents, crime or disasters show a calm, symbolic scene instead (e.g. emergency vehicle lights at a distance, police tape on an empty street, an ambulance parked outside a hospital).
 - NO children in any sensitive or negative context.
 - Nothing political or partisan: no party flags, symbols or rallies with banners.`;
@@ -90,6 +90,8 @@ export async function gorselUret(hikaye) {
   }
   if (CF_HAZIR) {
     const { veri, prompt } = await cfUret(hikaye);
+    const sorun = await gorselDenetle(veri);
+    if (sorun) throw new Error(`Görsel denetimden geçmedi: ${sorun}`);
     return kaydet(hikaye, veri, prompt);
   }
   for (;;) {
@@ -221,7 +223,22 @@ export async function premiumUret(hikaye, oran = '16:9', { pro = false } = {}) {
     if (j?.sahne) sahne = String(j.sahne).trim();
   } catch {}
   const kurallar = oran === '16:9' ? KURALLAR : KURALLAR.replace('horizontal 16:9 composition', 'vertical 4:5 composition with the main subject in the upper two thirds');
-  const metin = `${kurallar}\n\nHeadline (Turkish): "${hikaye.baslik}"\nTopic category: ${hikaye.kategori}\nLocation: ${ilceMetni(hikaye)}${sahne ? `\nScene to show: ${sahne}` : ''}\nQuality: high-end professional news photography, sharp detail, true-to-life colors, natural composition.`;
+  // Başlık metni görsel modeline verilmez: model onu sayfa/başlık olarak resme yazabiliyor (14 Ara 2026 Yenişehir yangını)
+  const konu = sahne ? `Scene to show: ${sahne}` : `Topic (Turkish headline, for meaning only — never write it in the image): "${hikaye.baslik}"`;
+  const metin = `${kurallar}\n\n${konu}\nTopic category: ${hikaye.kategori}\nLocation: ${ilceMetni(hikaye)}\nQuality: high-end professional photography, sharp detail, true-to-life colors, natural composition. Output only the photograph itself.`;
+  let veri;
+  for (let deneme = 1; deneme <= 2; deneme++) {
+    veri = null;
+    ({ veri, pro } = await premiumModelle(metin, oran, pro, fiyat));
+    const sorun = await gorselDenetle(veri);
+    if (!sorun) break;
+    console.log(`Görsel denetimi reddetti (${deneme}. deneme, ${hikaye.id}): ${sorun}`);
+    if (deneme === 2) throw new Error(`Görsel denetimden geçmedi: ${sorun}`);
+  }
+  return premiumKaydet(hikaye, veri, oran, pro, sahne);
+}
+
+async function premiumModelle(metin, oran, pro, fiyat) {
   let veri;
   if (pro && VERTEX_TOKEN) {
     try {
@@ -238,6 +255,41 @@ export async function premiumUret(hikaye, oran = '16:9', { pro = false } = {}) {
     veri = await premiumIste(metin, oran, PREMIUM_MODEL);
     if (VERTEX_TOKEN) harcamaYaz('gorsel', FIYAT.gorsel);
   }
+  return { veri, pro };
+}
+
+// Görselde okunur/uydurma yazı, haber sayfası düzeni, kolaj, beyaz panel ya da bozuk insan var mı?
+// Gemini metin modeli resme bakar; sorun varsa kısa açıklama döner, yoksa null. Denetim çalışmazsa (ağ/kota) görsel geçer.
+const DENETIM_MODEL = process.env.GEMINI_DENETIM_MODEL || 'gemini-2.5-flash';
+export async function gorselDenetle(veri) {
+  if (!VERTEX_TOKEN && !PREMIUM_ANAHTAR) return null;
+  try {
+    const jpg = await sharp(veri).resize({ width: 768, withoutEnlargement: true }).jpeg({ quality: 80 }).toBuffer();
+    const vertex = Boolean(VERTEX_TOKEN);
+    const url = vertex
+      ? `https://aiplatform.googleapis.com/v1/projects/${VERTEX_PROJE}/locations/global/publishers/google/models/${DENETIM_MODEL}:generateContent`
+      : `https://generativelanguage.googleapis.com/v1beta/models/${DENETIM_MODEL}:generateContent`;
+    const soru = `You check AI-generated photos before they are published on a news account. Answer JSON only: {"ok": true|false, "sorun": "short reason in Turkish"}.
+ok=false if ANY of these: readable or garbled text, letters, headlines or captions anywhere larger than a small distant sign; the image looks like a web page, article, newspaper, screenshot, poster, collage or has white/blank panels or borders; split or multiple images; badly deformed people, faces, hands or vehicles; blood, injured or dead people; flags or political symbols.
+Small, unreadable shop signs far in the background are fine.`;
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...(vertex ? { Authorization: `Bearer ${VERTEX_TOKEN}` } : { 'x-goog-api-key': PREMIUM_ANAHTAR }) },
+      body: JSON.stringify({ contents: [{ role: 'user', parts: [{ inlineData: { mimeType: 'image/jpeg', data: jpg.toString('base64') } }, { text: soru }] }], generationConfig: { temperature: 0, responseMimeType: 'application/json' } }),
+      signal: AbortSignal.timeout(60000),
+    });
+    if (!res.ok) { console.log(`Görsel denetimi çalışmadı: HTTP ${res.status}`); return null; }
+    const j = await res.json();
+    const yazi = j?.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('') || '';
+    const c = JSON.parse(yazi.replace(/^```(json)?|```$/g, '').trim());
+    return c.ok === false ? (c.sorun || 'uygunsuz görsel') : null;
+  } catch (e) {
+    console.log(`Görsel denetimi çalışmadı: ${e.message}`);
+    return null;
+  }
+}
+
+async function premiumKaydet(hikaye, veri, oran, pro, sahne) {
   if (oran === '16:9') {
     fs.mkdirSync(URETILEN_KLASOR, { recursive: true });
     const dosya = `${hikaye.id}.webp`;
