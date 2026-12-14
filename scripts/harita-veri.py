@@ -13,11 +13,11 @@ def get(url, data=None):
         return r.read()
 
 # 1) OpenStreetMap
-q = f"""[out:json][timeout:180];
+q = f"""[out:json][timeout:600];
 (
   way["building"]({s},{w},{n},{e});
   relation["building"]({s},{w},{n},{e});
-  way["highway"]({s},{w},{n},{e});
+  way["highway"]["highway"!~"footway|path|steps|cycleway|track|service|corridor|bridleway"]({s},{w},{n},{e});
   way["leisure"~"park|garden|pitch|playground|stadium"]({s},{w},{n},{e});
   way["landuse"~"grass|recreation_ground|forest|orchard|farmland|meadow"]({s},{w},{n},{e});
   way["natural"~"beach|coastline|water|wood|scrub|sand"]({s},{w},{n},{e});
@@ -25,6 +25,8 @@ q = f"""[out:json][timeout:180];
   way["man_made"~"pier|breakwater|groyne"]({s},{w},{n},{e});
   way["amenity"="parking"]({s},{w},{n},{e});
   node["natural"="tree"]({s},{w},{n},{e});
+  node["place"~"neighbourhood|quarter|suburb|village|town"]({s},{w},{n},{e});
+  relation["boundary"="administrative"]["admin_level"~"^(6|7|8|9|10)$"]({s},{w},{n},{e});
 );
 out geom tags;"""
 import time
@@ -39,7 +41,7 @@ for deneme in range(4):
     if veri: break
     time.sleep(30)
 if not veri: sys.exit('Overpass verisi alınamadı')
-open(f'{out}/osm.json', 'wb').write(veri)
+gzip.open(f'{out}/osm.json.gz', 'wb').write(veri)
 print('OSM öğe:', len(json.loads(veri)['elements']))
 
 # 2) Microsoft Building Footprints (zoom 9 quadkey dosyaları)
@@ -58,7 +60,7 @@ links = get('https://minedbuildings.z5.web.core.windows.net/global-buildings/dat
 satir = [r for r in csv.DictReader(io.StringIO(links)) if r['QuadKey'] in qks]
 print('MS dosyaları:', [(r['Location'], r['QuadKey']) for r in satir])
 say = 0
-with open(f'{out}/ms.geojsonl', 'w') as f:
+with gzip.open(f'{out}/ms.geojsonl.gz', 'wt') as f:
     for r in satir:
         for line in gzip.decompress(get(r['Url'])).decode().splitlines():
             o = json.loads(line)
