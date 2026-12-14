@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T15:05:24.606Z",
+ "guncelleme": "2026-12-14T15:32:57.606Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 13,
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-14T15:05:28.507Z",
+  "guncelleme": "2026-12-14T15:33:00.423Z",
   "liste": [
    {
     "ad": "Akdeniz Eczanesi",
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-14T15:05:29.458Z",
+  "guncelleme": "2026-12-14T15:33:01.451Z",
   "liste": [
    {
     "tur": "su",
@@ -839,6 +839,23 @@
        "Toroslar",
        "Yeşilyurt",
        "Yıldırım Beyazıt"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Cehennemdere Gözne isale hattı rehabilitasyon çalışmasının son aşaması olan bağlantılar için 15 aralık saat 20.00'ye kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-14T15:30:00.000Z",
+    "bitis": "2026-12-15T17:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "toroslar",
+      "ad": "Toroslar",
+      "mahalleler": [
+       "Gözne",
+       "Güzelyayla"
       ]
      }
     ]
@@ -1017,7 +1034,7 @@
   "kaynakSaati": "2026-12-14 18:05:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-14T15:05:35.600Z",
+  "guncelleme": "2026-12-14T15:33:07.644Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.64,
@@ -1938,7 +1955,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-14T12:33:17.625Z",
+  "guncelleme": "2026-12-14T15:33:11.282Z",
   "liste": [
    {
     "id": "ql0l3h",
@@ -21353,7 +21370,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-14T15:05:36.475Z",
+  "guncelleme": "2026-12-14T15:33:08.855Z",
   "liste": [
    {
     "yol": "/haber/mersin-buyuksehirde-16-personele-sorusturma-izni-yt7e29/",
@@ -21392,10 +21409,6 @@
     "sayi": 4
    },
    {
-    "yol": "/haber/silifke-de-dolu-afeti-tarim-arazilerini-vurdu-1luk2rh/",
-    "sayi": 3
-   },
-   {
     "yol": "/haber/mersinli-okcumuz-mehmet-emin-sanal-dan-cifte-turkiye-derecesi-17unbqy/",
     "sayi": 2
    },
@@ -21405,6 +21418,10 @@
    },
    {
     "yol": "/okullar-tatil-mi/mersin/toroslar/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/silifke-de-dolu-afeti-tarim-arazilerini-vurdu-1luk2rh/",
     "sayi": 2
    },
    {
@@ -21450,7 +21467,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-14T15:06:42.731Z",
+  "guncelleme": "2026-12-14T15:33:11.283Z",
   "deniz": {
    "sicaklik": 17.6,
    "dalga": 0.78
@@ -21463,20 +21480,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-14T15:06:53.725Z",
+  "guncelleme": "2026-12-14T15:33:22.271Z",
   "giden": [
-   {
-    "no": [
-     "TK2463"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-14T15:25:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2089"
@@ -21486,7 +21491,7 @@
     "planlanan": "2026-12-14T15:50:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -21498,7 +21503,7 @@
     "planlanan": "2026-12-14T16:05:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -21884,21 +21889,33 @@
     "kapi": "107",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2463"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-15T15:25:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1858"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-15T15:25:00.000Z",
+    "tahmini": null,
+    "kapi": "104",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "VF1054"
-    ],
-    "havayolu": "AJet",
-    "yer": "Ercan",
-    "planlanan": "2026-12-14T15:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "dis"
-   },
    {
     "no": [
      "PC2090"
@@ -22318,6 +22335,18 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "VF1054"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ercan",
+    "planlanan": "2026-12-15T15:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
    }
   ]
  },
