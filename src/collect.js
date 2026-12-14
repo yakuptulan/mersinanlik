@@ -267,6 +267,7 @@ async function main() {
         if (!r) return;
         h.ozet = r.ozet;
         if (r.metin) h.metin = r.metin;
+        if (r.detay) h.detay = r.detay;
         delete h.ozetIcinMetin;
       });
     // Önce toplu, toplu yanıt bozuk gelirse (ör. JSON hatası) tek tek dene: biri yüzünden hepsi kalmasın

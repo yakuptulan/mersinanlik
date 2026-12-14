@@ -213,6 +213,8 @@ function govde(h, n) {
     }
     return out || kisalt(paragraflar[0], n);
   }
+  // Kısa haber (tam yazı yok): ayrıntılı açıklama paragrafı, yoksa özet
+  if (String(h.detay || '').length > 40) return kisalt(`${h.ozet ? `${h.ozet}\n\n` : ''}${h.detay}`, n);
   return kisalt(h.ozet, n);
 }
 const temizBaslik = (b) => String(b || '').replace(/(\s+#[\p{L}\p{N}_]+)+\s*$/u, '').trim();

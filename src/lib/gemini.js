@@ -39,13 +39,14 @@ Sana numaralı haberler vereceğim. Her birinde başlık ve kaynak metni var; ba
 1) "ozet": Türkçe, tarafsız, 2 cümlelik kısa özet.
 2) "metin": Metin yeterince bilgi içeriyorsa (en az 4-5 cümlelik bilgi), 3-4 paragraflık, 140-260 kelimelik bir haber yazısı.
    Paragrafları "\n\n" ile ayır. İlk paragraf ne, nerede, ne zaman sorularını cevaplasın. Bilgi azsa "metin" boş ("") olsun.
+3) "detay": Sosyal medya açıklaması için 3-5 cümlelik akıcı bir paragraf. Kaynaktaki bütün somut ayrıntıları içersin: tarih, gün, saat, yer/mekân, kişi ve kurum adları, sayılar, sıralama (ör. hangi gün kim sahne alacak). Özeti tekrar etme, onu ayrıntıyla genişlet. Kaynakta olmayan hiçbir şey ekleme; bilgi gerçekten 1-2 cümleyse detay da o kadar olsun.
 Kurallar:
 - Metni kopyalama; cümle yapısını da taklit etme, tamamen kendi cümlelerinle, sade haber diliyle yaz. Birden fazla kaynak varsa bilgileri birleştir.
 - Metinde olmayan hiçbir bilgiyi ekleme, yorum katma, tahmin yürütme. Kaynaklar çelişiyorsa çelişen ayrıntıyı yazma.
 - Kurum duyurularındaki övgü ve slogan dilini kullanma.
 - "Muhabirimiz", "DHA", "İHA", "AA", "haber merkezi", "sitemize" gibi kaynak sitenin kendisine ait ifadeleri kullanma.
 - Suç, kaza ve adli olaylarda kişilerin tam adını yazma (baş harfleri kullanılabilir); resmî görevlileri görevleriyle an.
-- Yalnızca JSON döndür: [{"no": 1, "ozet": "...", "metin": "..."}, ...]`;
+- Yalnızca JSON döndür: [{"no": 1, "ozet": "...", "metin": "...", "detay": "..."}, ...]`;
 
 const cfHazir = () => Boolean(process.env.CLOUDFLARE_ACCOUNT_ID && process.env.CLOUDFLARE_API_TOKEN);
 
@@ -105,7 +106,7 @@ async function cfToplu(metinler) {
 function sonucCoz(metinler, sonuc) {
   return metinler.map((_, i) => {
     const s = (sonuc || []).find((x) => Number(x.no) === i + 1);
-    return s?.ozet ? { ozet: String(s.ozet).trim(), metin: String(s.metin || '').trim() || null } : null;
+    return s?.ozet ? { ozet: String(s.ozet).trim(), metin: String(s.metin || '').trim() || null, detay: String(s.detay || '').trim() || null } : null;
   });
 }
 
