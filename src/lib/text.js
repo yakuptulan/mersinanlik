@@ -56,6 +56,8 @@ export function baslikTemizle(baslik = '', kaynakAdi = '') {
     b = b.replace(ek, '');
   }
   b = b.replace(/^son dakika[:!\s-]*/i, '').trim();
+  // Kaynağın başlığa eklediği etiketler ("… Mersin'de #mersin")
+  b = b.replace(/(\s+#[\p{L}\p{N}_]+)+\s*$/u, '').replace(/(^|\s)#([\p{L}\p{N}_]+)/gu, '$1$2').trim();
   return buyukHarfDuzelt(b);
 }
 

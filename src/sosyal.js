@@ -144,7 +144,7 @@ function aday(platform, d, haric = new Set()) {
   // Instagram'da sadece gerçek haber: kesinti, eczane, fiyat gibi liste içerikleri sabah kartında zaten var
   // Hava uyarısı (ör. "yarın kuvvetli yağmur") en fazla 2 günde bir; her gün aynı kart sıkıyor
   const sonHava = (d[platform] || []).some((x) => Date.now() - Date.parse(x.zaman) < 48 * 36e5 && /yağmur|yağış|fırtına|kar yağ|don |sağanak|hava/i.test(tum.find((h) => h.id === x.id)?.baslik || x.baslik || ''));
-  const liste = tum.filter((h) => uygun(h) && !paylasilan.has(h.id) && !(sonHava && h.kategori === 'hava') && !haric.has(h.id) && !sonPaylasilan.some((p) => benzerMi(h, p))
+  const liste = tum.filter((h) => uygun(h) && icerikVar(h) && !paylasilan.has(h.id) && !(sonHava && h.kategori === 'hava') && !haric.has(h.id) && !sonPaylasilan.some((p) => benzerMi(h, p))
     && !(platform === 'instagram' && LISTE_ICERIK.test(h.baslik)));
   if (platform === 'instagram') {
     // Instagram'da görsel şart; belediye bülteni paylaşılmaz (az ama gerçek haber, bülten yığınından iyidir).
@@ -156,6 +156,8 @@ function aday(platform, d, haric = new Set()) {
   return liste.sort((a, b) => puan(b) - puan(a))[0] || null;
 }
 
+// Sadece başlığı olan, özeti/metni yazılmamış haber paylaşılmaz (ne olduğu anlatılamıyor)
+const icerikVar = (h) => String(h.ozet || '').trim().length >= 60;
 const igListe = (liste) => liste.filter((h) => !bultenMi(h)).filter((h) => { const k = kapakAdresi(h); return k?.src && !k.cizim; });
 
 // Instagram adaylarına yapay zekâ "merak/dikkat" puanı (1–10). Sonuçlar data/ig-skor.json'da saklanır,
@@ -166,7 +168,7 @@ async function igPuanla(d) {
   const skor = igSkorOku();
   for (const [id, v] of Object.entries(skor)) if (Date.now() - Date.parse(v.z) > 3 * 864e5) delete skor[id];
   const paylasilan = new Set((d.instagram || []).map((x) => x.id));
-  const liste = igListe(haberler().filter((h) => uygun(h) && !paylasilan.has(h.id) && !LISTE_ICERIK.test(h.baslik)))
+  const liste = igListe(haberler().filter((h) => uygun(h) && icerikVar(h) && !paylasilan.has(h.id) && !LISTE_ICERIK.test(h.baslik)))
     .filter((h) => !skor[h.id]).sort((a, b) => puan(b) - puan(a)).slice(0, 12);
   if (!liste.length) return;
   const talimat = `Sen Mersin'de yerel bir haber hesabının (Instagram, takipçiler Mersinliler) sosyal medya editörüsün.
@@ -199,12 +201,27 @@ function kisalt(s, n) {
   return (nokta > n * 0.5 ? k.slice(0, nokta + 1) : k.replace(/\s+\S*$/, '') + '…');
 }
 
-export function facebookMetni(h) {
-  return `${h.baslik}\n\n${kisalt(h.ozet, 280)}\n\n${etiketler(h)}`;
+// Paylaşım gövdesi: AI'nin yazdığı haber metninin ilk paragrafları (yoksa özet); cümle sonunda kesilir
+function govde(h, n) {
+  const metin = String(h.metin || '').trim();
+  if (metin.length > (h.ozet || '').length + 80) {
+    const paragraflar = metin.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean);
+    let out = '';
+    for (const p of paragraflar) {
+      if ((out + '\n\n' + p).length > n) break;
+      out = out ? `${out}\n\n${p}` : p;
+    }
+    return out || kisalt(paragraflar[0], n);
+  }
+  return kisalt(h.ozet, n);
 }
+const temizBaslik = (b) => String(b || '').replace(/(\s+#[\p{L}\p{N}_]+)+\s*$/u, '').trim();
 
+export function facebookMetni(h) {
+  return `${temizBaslik(h.baslik)}\n\n${govde(h, 700)}\n\n${etiketler(h)}`;
+}
 export function instagramMetni(h) {
-  return `${h.baslik}\n\n${kisalt(h.ozet, 600)}\n\n📲 Haberin tamamı ve Mersin'deki son gelişmeler için profildeki bağlantıya dokunun: mersinanlik.com\n\n${etiketler(h)} #SonDakika #MersinAnlık`;
+  return `${temizBaslik(h.baslik)}\n\n${govde(h, 1100)}\n\n📲 Haberin tamamı ve Mersin'deki son gelişmeler için profildeki bağlantıya dokunun: mersinanlik.com\n\n${etiketler(h)} #SonDakika #MersinAnlık`;
 }
 
 // ---------- Instagram kartı (1080x1350) ----------
@@ -240,6 +257,7 @@ export function satirlara(metin, boyut, enFazla) {
 }
 
 export async function kartCiz(h, cikti, tasarim = AYAR.tasarim) {
+  h = { ...h, baslik: temizBaslik(h.baslik) };
   const sharp = (await import('sharp')).default;
   const { Resvg } = await import('@resvg/resvg-js');
   const kapak = kapakAdresi(h);
@@ -313,6 +331,7 @@ ${ozetSatir.map((s, i) => `<text x="64" y="${ozetBas + i * 46}" font-family="Pop
 
 // Özeti en fazla n satıra böler; sığmazsa son satırı "…" ile kapatır
 function ozetSatirlari(metin, boyut, genis, n) {
+  if (!String(metin || '').trim()) return [];
   const ilkCumle = (metin || '').split(/(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ"“])/)[0];
   const tum = satirlara(ilkCumle, boyut, genis);
   if (tum.length <= n) return tum;
@@ -378,9 +397,9 @@ ${yazi(W - 64, H - 74, 'mersinanlik.com', 30, '#22D3EE', 700, 'text-anchor="end"
     const { boyut, satir, yuk } = baslikYerlestir(h.baslik, 58, 42, genis, 4);
     const ozet = ozetSatirlari(h.ozet, 33, genis, 4);
     const ozetYuk = 46;
-    const altSinir = H - 120;
+    const altSinir = H - 122; // tarih/yönlendirme satırı H-56'da; arada en az ~60 px boşluk
     const ozetBas = altSinir - (ozet.length - 1) * ozetYuk;
-    const baslikSon = ozetBas - (ozet.length ? 70 : 0);
+    const baslikSon = ozet.length ? ozetBas - 70 : altSinir - 14;
     const baslikIlk = baslikSon - (satir.length - 1) * yuk;
     const kickerY = baslikIlk - boyut + 10; // geçişin başladığı yer (ilçe ve kategori zaten soldaki şeritte)
     const serit = (t) => `<text transform="translate(78 ${H - 60}) rotate(-90)" font-family="Poppins" font-weight="700" font-size="21" fill="#0A1530" letter-spacing="2">${kacis(t)}</text>`;
