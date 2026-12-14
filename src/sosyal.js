@@ -845,33 +845,60 @@ async function paylas() {
   const { sayfa, ig } = await hesaplar();
 
   if (kuyruk.sabah) {
+    // 14 Ara 2026: Meta geçici hata verdi (kod 1/2), gün "paylaşıldı" sayılıp atlandı. Artık:
+    // görsel adresi yayında mı bakılır, hata olursa aynı çalışmada bir kez daha denenir, olmazsa
+    // gün işaretlenmez ve sonraki çalışmada (sabah penceresi boyunca) yeniden denenir.
     const v = sabahVerisi();
     const gorsel = `${SITE.url}/sosyal/sabah-${kuyruk.sabah.gun}.jpg`;
     d.sabah ||= {};
-    if (kuyruk.sabah.platformlar.includes('facebook')) {
+    const yayinda = await fetch(gorsel, { method: 'HEAD', signal: AbortSignal.timeout(20000) }).then((r) => r.ok).catch(() => false);
+    if (!yayinda) console.log('Sabah kartı görseli henüz yayında değil, sonraki çalışmada denenecek:', gorsel);
+    const ikiKez = async (is) => {
+      try { return await is(); } catch (e) {
+        console.log('Sabah kartı ilk deneme hatası, 20 sn sonra tekrar:', e.message);
+        await new Promise((r) => setTimeout(r, 20000));
+        return is();
+      }
+    };
+    if (yayinda && kuyruk.sabah.platformlar.includes('facebook')) {
       try {
-        await graph(`/${sayfa.id}/photos`, { method: 'POST', govde: { url: gorsel, caption: sabahMetni(v, 'facebook') }, token: sayfa.access_token });
+        await ikiKez(() => graph(`/${sayfa.id}/photos`, { method: 'POST', govde: { url: gorsel, caption: sabahMetni(v, 'facebook') }, token: sayfa.access_token }));
         d.sabah.facebook = kuyruk.sabah.gun;
         console.log('Facebook sabah kartı paylaşıldı');
       } catch (e) {
-        console.log('Facebook sabah kartı paylaşılamadı:', e.message);
+        console.log('Facebook sabah kartı paylaşılamadı (sonra yeniden denenecek):', e.message);
       }
     }
-    if (kuyruk.sabah.platformlar.includes('instagram') && ig) {
-      try {
-        const kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { image_url: gorsel, caption: sabahMetni(v, 'instagram') } });
-        for (let i = 0; i < 10; i++) {
-          const st = await graph(`/${kap.id}?fields=status_code`);
-          if (st.status_code === 'FINISHED') break;
-          await new Promise((r) => setTimeout(r, 3000));
-        }
-        await graph(`/${ig.id}/media_publish`, { method: 'POST', govde: { creation_id: kap.id } });
+    if (yayinda && kuyruk.sabah.platformlar.includes('instagram') && ig) {
+      // Hata dönse de yayına girmiş olabilir: önce bugünkü kart hesapta var mı bak
+      const zatenVar = async () => {
+        try {
+          const son = await graph(`/${ig.id}/media?fields=caption,timestamp&limit=6`);
+          return (son.data || []).some((m) => /Mersin'de bugün/.test(m.caption || '') && Date.now() - Date.parse(m.timestamp) < 12 * 36e5);
+        } catch { return false; }
+      };
+      if (await zatenVar()) {
         d.sabah.instagram = kuyruk.sabah.gun;
-        console.log('Instagram sabah kartı paylaşıldı');
-      } catch (e) {
-        console.log('Instagram sabah kartı paylaşılamadı:', e.message);
-        d.sabah.instagram = kuyruk.sabah.gun; // hata dönse de yayına girebiliyor; aynı gün tekrar denenmez
-        (d.hata ||= {}).instagram = { zaman: new Date().toISOString(), mesaj: e.message.slice(0, 200) };
+        console.log('Instagram sabah kartı zaten yayında');
+      } else {
+        try {
+          await ikiKez(async () => {
+            if (await zatenVar()) return;
+            const kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { image_url: gorsel, caption: sabahMetni(v, 'instagram') } });
+            for (let i = 0; i < 10; i++) {
+              const st = await graph(`/${kap.id}?fields=status_code`);
+              if (st.status_code === 'FINISHED') break;
+              await new Promise((r) => setTimeout(r, 3000));
+            }
+            await graph(`/${ig.id}/media_publish`, { method: 'POST', govde: { creation_id: kap.id } });
+          });
+          d.sabah.instagram = kuyruk.sabah.gun;
+          console.log('Instagram sabah kartı paylaşıldı');
+        } catch (e) {
+          console.log('Instagram sabah kartı paylaşılamadı (sonra yeniden denenecek):', e.message);
+          if (await zatenVar()) d.sabah.instagram = kuyruk.sabah.gun;
+          (d.hata ||= {}).instagram = { zaman: new Date().toISOString(), mesaj: e.message.slice(0, 200) };
+        }
       }
     }
   }
