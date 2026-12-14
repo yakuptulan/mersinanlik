@@ -1,16 +1,10 @@
 {
- "guncelleme": "2026-12-14T21:10:25.435Z",
+ "guncelleme": "2026-12-14T21:32:14.717Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
    "durum": "Bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-14",
-     "min": 12,
-     "max": 12,
-     "durum": "Hafif yağmurlu"
-    },
     {
      "tarih": "2026-12-15",
      "min": 11,
@@ -33,6 +27,12 @@
      "tarih": "2026-12-18",
      "min": 3,
      "max": 11,
+     "durum": "Parçalı bulutlu"
+    },
+    {
+     "tarih": "2026-12-19",
+     "min": 5,
+     "max": 13,
      "durum": "Parçalı bulutlu"
     }
    ]
@@ -75,14 +75,8 @@
   },
   "aydincik": {
    "sicaklik": 11,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-14",
-     "min": 11,
-     "max": 11,
-     "durum": "Parçalı bulutlu"
-    },
     {
      "tarih": "2026-12-15",
      "min": 11,
@@ -106,6 +100,12 @@
      "min": 6,
      "max": 14,
      "durum": "Açık"
+    },
+    {
+     "tarih": "2026-12-19",
+     "min": 7,
+     "max": 14,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -362,15 +362,9 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 12,
+   "sicaklik": 11,
    "durum": "Hafif yağmurlu",
    "gunler": [
-    {
-     "tarih": "2026-12-14",
-     "min": 12,
-     "max": 12,
-     "durum": "Yağmurlu"
-    },
     {
      "tarih": "2026-12-15",
      "min": 10,
@@ -394,6 +388,12 @@
      "min": 1,
      "max": 12,
      "durum": "Açık"
+    },
+    {
+     "tarih": "2026-12-19",
+     "min": 1,
+     "max": 14,
+     "durum": "Az bulutlu"
     }
    ]
   },
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-14T21:10:30.836Z",
+  "guncelleme": "2026-12-14T21:32:18.403Z",
   "liste": [
    {
     "ad": "Akdeniz Eczanesi",
@@ -704,7 +704,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-14T21:10:32.072Z",
+  "guncelleme": "2026-12-14T21:32:19.507Z",
   "liste": [
    {
     "tur": "su",
@@ -926,7 +926,7 @@
   "kaynakSaati": "2026-12-14 22:29:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-14T21:10:37.856Z",
+  "guncelleme": "2026-12-14T21:32:26.703Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -1747,7 +1747,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-14T18:32:35.370Z",
+  "guncelleme": "2026-12-14T21:32:30.684Z",
   "liste": [
    {
     "id": "ql0l3h",
@@ -1851,7 +1851,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-14T20:32:34.149Z",
+  "guncelleme": "2026-12-14T21:32:30.685Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -2111,75 +2111,75 @@
    ],
    "maclar": [
     {
-     "tarih": "2026-12-11",
+     "tarih": "2026-12-18",
      "saat": "20:00",
-     "ev": "Arca Çorum FK",
-     "skor": "0-4",
-     "dep": "Amed Sportif Faaliyetler",
+     "ev": "Kasımpaşa",
+     "skor": null,
+     "dep": "Fenerbahçe",
      "mersin": false
     },
     {
-     "tarih": "2026-12-12",
-     "saat": "13:30",
-     "ev": "Erzurumspor FK",
-     "skor": "0-1",
-     "dep": "Kasımpaşa",
-     "mersin": false
-    },
-    {
-     "tarih": "2026-12-12",
-     "saat": "16:00",
-     "ev": "Corendon Alanyaspor",
-     "skor": "1-2",
-     "dep": "Samsunspor",
-     "mersin": false
-    },
-    {
-     "tarih": "2026-12-12",
-     "saat": "19:00",
-     "ev": "Eyüpspor",
-     "skor": "0-4",
-     "dep": "Galatasaray",
-     "mersin": false
-    },
-    {
-     "tarih": "2026-12-13",
-     "saat": "13:30",
-     "ev": "Kocaelispor",
-     "skor": "2-1",
-     "dep": "Gençlerbirliği",
-     "mersin": false
-    },
-    {
-     "tarih": "2026-12-13",
-     "saat": "16:00",
-     "ev": "Çaykur Rizespor",
-     "skor": "2-0",
-     "dep": "İstanbul Başakşehir FK",
-     "mersin": false
-    },
-    {
-     "tarih": "2026-12-13",
-     "saat": "16:00",
-     "ev": "Göztepe",
-     "skor": "3-1",
-     "dep": "Tümosan Konyaspor",
-     "mersin": false
-    },
-    {
-     "tarih": "2026-12-13",
-     "saat": "19:00",
-     "ev": "Fenerbahçe",
-     "skor": "3-1",
-     "dep": "Trabzonspor",
-     "mersin": false
-    },
-    {
-     "tarih": "2026-12-14",
+     "tarih": "2026-12-18",
      "saat": "20:00",
-     "ev": "Gaziantep",
-     "skor": "1-3",
-     "dep": "Beşiktaş",
+     "ev": "Amed Sportif Faaliyetler",
+     "skor": null,
+     "dep": "Göztepe",
+     "mersin": false
+    },
+    {
+     "tarih": "2026-12-19",
+     "saat": "13:30",
+     "ev": "Tümosan Konyaspor",
+     "skor": null,
+     "dep": "Eyüpspor",
+     "mersin": false
+    },
+    {
+     "tarih": "2026-12-19",
+     "saat": "16:00",
+     "ev": "İstanbul Başakşehir FK",
+     "skor": null,
+     "dep": "Erzurumspor FK",
+     "mersin": false
+    },
+    {
+     "tarih": "2026-12-19",
+     "saat": "19:00",
+     "ev": "Galatasaray",
+     "skor": null,
+     "dep": "Corendon Alanyaspor",
+     "mersin": false
+    },
+    {
+     "tarih": "2026-12-20",
+     "saat": "13:30",
+     "ev": "Gençlerbirliği",
+     "skor": null,
+     "dep": "Arca Çorum FK",
+     "mersin": false
+    },
+    {
+     "tarih": "2026-12-20",
+     "saat": "16:00",
+     "ev": "Samsunspor",
+     "skor": null,
+     "dep": "Gaziantep",
+     "mersin": false
+    },
+    {
+     "tarih": "2026-12-20",
+     "saat": "19:00",
+     "ev": "Beşiktaş",
+     "skor": null,
+     "dep": "Çaykur Rizespor",
+     "mersin": false
+    },
+    {
+     "tarih": "2026-12-21",
+     "saat": "20:00",
+     "ev": "Trabzonspor",
+     "skor": null,
+     "dep": "Kocaelispor",
      "mersin": false
     }
    ]
@@ -2839,75 +2839,75 @@
     ],
     "maclar": [
      {
-      "tarih": "2026-12-11",
+      "tarih": "2026-12-18",
       "saat": "20:00",
-      "ev": "Arca Çorum FK",
-      "skor": "0-4",
-      "dep": "Amed Sportif Faaliyetler",
+      "ev": "Kasımpaşa",
+      "skor": null,
+      "dep": "Fenerbahçe",
       "mersin": false
      },
      {
-      "tarih": "2026-12-12",
-      "saat": "13:30",
-      "ev": "Erzurumspor FK",
-      "skor": "0-1",
-      "dep": "Kasımpaşa",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-12",
-      "saat": "16:00",
-      "ev": "Corendon Alanyaspor",
-      "skor": "1-2",
-      "dep": "Samsunspor",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-12",
-      "saat": "19:00",
-      "ev": "Eyüpspor",
-      "skor": "0-4",
-      "dep": "Galatasaray",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-13",
-      "saat": "13:30",
-      "ev": "Kocaelispor",
-      "skor": "2-1",
-      "dep": "Gençlerbirliği",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-13",
-      "saat": "16:00",
-      "ev": "Çaykur Rizespor",
-      "skor": "2-0",
-      "dep": "İstanbul Başakşehir FK",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-13",
-      "saat": "16:00",
-      "ev": "Göztepe",
-      "skor": "3-1",
-      "dep": "Tümosan Konyaspor",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-13",
-      "saat": "19:00",
-      "ev": "Fenerbahçe",
-      "skor": "3-1",
-      "dep": "Trabzonspor",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-14",
+      "tarih": "2026-12-18",
       "saat": "20:00",
-      "ev": "Gaziantep",
-      "skor": "1-3",
-      "dep": "Beşiktaş",
+      "ev": "Amed Sportif Faaliyetler",
+      "skor": null,
+      "dep": "Göztepe",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-19",
+      "saat": "13:30",
+      "ev": "Tümosan Konyaspor",
+      "skor": null,
+      "dep": "Eyüpspor",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-19",
+      "saat": "16:00",
+      "ev": "İstanbul Başakşehir FK",
+      "skor": null,
+      "dep": "Erzurumspor FK",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-19",
+      "saat": "19:00",
+      "ev": "Galatasaray",
+      "skor": null,
+      "dep": "Corendon Alanyaspor",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-20",
+      "saat": "13:30",
+      "ev": "Gençlerbirliği",
+      "skor": null,
+      "dep": "Arca Çorum FK",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-20",
+      "saat": "16:00",
+      "ev": "Samsunspor",
+      "skor": null,
+      "dep": "Gaziantep",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-20",
+      "saat": "19:00",
+      "ev": "Beşiktaş",
+      "skor": null,
+      "dep": "Çaykur Rizespor",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-21",
+      "saat": "20:00",
+      "ev": "Trabzonspor",
+      "skor": null,
+      "dep": "Kocaelispor",
       "mersin": false
      }
     ],
@@ -3720,24 +3720,24 @@
      ]
     },
     "kulup": {
-     "Arca Çorum FK": "3199",
-     "Amed Sportif Faaliyetler": "3678",
-     "Erzurumspor FK": "4123",
      "Kasımpaşa": "39",
-     "Corendon Alanyaspor": "51",
-     "Samsunspor": "3597",
-     "Eyüpspor": "3610",
-     "Galatasaray": "3604",
-     "Kocaelispor": "132",
-     "Gençlerbirliği": "3606",
-     "Çaykur Rizespor": "3631",
-     "İstanbul Başakşehir FK": "3665",
+     "Fenerbahçe": "3592",
+     "Amed Sportif Faaliyetler": "3678",
      "Göztepe": "3688",
      "Tümosan Konyaspor": "3600",
-     "Fenerbahçe": "3592",
-     "Trabzonspor": "3596",
+     "Eyüpspor": "3610",
+     "İstanbul Başakşehir FK": "3665",
+     "Erzurumspor FK": "4123",
+     "Galatasaray": "3604",
+     "Corendon Alanyaspor": "51",
+     "Gençlerbirliği": "3606",
+     "Arca Çorum FK": "3199",
+     "Samsunspor": "3597",
      "Gaziantep": "3672",
-     "Beşiktaş": "3590"
+     "Beşiktaş": "3590",
+     "Çaykur Rizespor": "3631",
+     "Trabzonspor": "3596",
+     "Kocaelispor": "132"
     },
     "fikstur": {
      "16": {
@@ -4761,7 +4761,7 @@
       ]
      },
      "31": {
-      "alindi": "2026-12-13T21:04:24.149Z",
+      "alindi": "2026-12-14T21:32:43.969Z",
       "maclar": [
        {
         "ev": "Arca Çorum FK",
@@ -4829,7 +4829,7 @@
       ]
      },
      "32": {
-      "alindi": "2026-12-13T21:04:25.362Z",
+      "alindi": "2026-12-14T21:32:45.260Z",
       "maclar": [
        {
         "ev": "Beşiktaş",
@@ -5450,83 +5450,83 @@
     ],
     "maclar": [
      {
-      "tarih": "2026-12-11",
+      "tarih": "2026-12-18",
       "saat": "20:00",
-      "ev": "Antalyaspor",
-      "skor": "2-1",
-      "dep": "Manisa",
+      "ev": "Bursaspor",
+      "skor": null,
+      "dep": "Eminevim Ümraniyespor",
       "mersin": false
      },
      {
-      "tarih": "2026-12-12",
+      "tarih": "2026-12-19",
       "saat": "13:30",
-      "ev": "Keçtaş Ankara Keçiörengücü",
-      "skor": "1-0",
-      "dep": "Mardin 1969 Spor",
+      "ev": "Batman Petrol Spor",
+      "skor": null,
+      "dep": "Antalyaspor",
       "mersin": false
      },
      {
-      "tarih": "2026-12-12",
-      "saat": "13:30",
-      "ev": "Ekenler Beton Sivasspor",
-      "skor": "1-2",
-      "dep": "Mısırlıcomtr Fatih Karagümrük",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-12",
+      "tarih": "2026-12-19",
       "saat": "16:00",
-      "ev": "Orfa Yapı Pendikspor",
-      "skor": "1-2",
-      "dep": "Muğlaspor",
+      "ev": "Metro Holding Kayserispor",
+      "skor": null,
+      "dep": "Boluspor",
       "mersin": false
      },
      {
-      "tarih": "2026-12-12",
-      "saat": "19:00",
-      "ev": "Bodrum FK",
-      "skor": "1-2",
-      "dep": "Alagöz Holding Iğdır",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-13",
-      "saat": "13:30",
-      "ev": "Bandırma Spor",
-      "skor": "2-4",
-      "dep": "Metro Holding Kayserispor",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-13",
-      "saat": "13:30",
-      "ev": "Boluspor",
-      "skor": "1-2",
-      "dep": "İstanbulspor",
-      "mersin": false
-     },
-     {
-      "tarih": "2026-12-13",
+      "tarih": "2026-12-19",
       "saat": "16:00",
-      "ev": "Eminevim Ümraniyespor",
-      "skor": "2-0",
-      "dep": "Batman Petrol Spor",
+      "ev": "Turka Esenler Erokspor",
+      "skor": null,
+      "dep": "Bandırma Spor",
       "mersin": false
      },
      {
-      "tarih": "2026-12-13",
+      "tarih": "2026-12-19",
       "saat": "19:00",
-      "ev": "Sms Grup Sarıyer",
-      "skor": "0-2",
-      "dep": "Bursaspor",
+      "ev": "Mısırlıcomtr Fatih Karagümrük",
+      "skor": null,
+      "dep": "Bodrum FK",
       "mersin": false
      },
      {
-      "tarih": "2026-12-14",
+      "tarih": "2026-12-20",
+      "saat": "13:30",
+      "ev": "İstanbulspor",
+      "skor": null,
+      "dep": "Ekenler Beton Sivasspor",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-20",
+      "saat": "16:00",
+      "ev": "Alagöz Holding Iğdır",
+      "skor": null,
+      "dep": "Artı Değer Van Spor",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-20",
+      "saat": "19:00",
+      "ev": "Muğlaspor",
+      "skor": null,
+      "dep": "Keçtaş Ankara Keçiörengücü",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-21",
+      "saat": "17:00",
+      "ev": "Mardin 1969 Spor",
+      "skor": null,
+      "dep": "Orfa Yapı Pendikspor",
+      "mersin": false
+     },
+     {
+      "tarih": "2026-12-21",
       "saat": "20:00",
-      "ev": "Artı Değer Van Spor",
-      "skor": "0-2",
-      "dep": "Turka Esenler Erokspor",
+      "ev": "Manisa",
+      "skor": null,
+      "dep": "Sms Grup Sarıyer",
       "mersin": false
      }
     ],
@@ -6611,26 +6611,26 @@
      ]
     },
     "kulup": {
-     "Antalyaspor": "52",
-     "Manisa": "2861",
-     "Keçtaş Ankara Keçiörengücü": "6",
-     "Mardin 1969 Spor": "8758",
-     "Ekenler Beton Sivasspor": "74",
-     "Mısırlıcomtr Fatih Karagümrük": "3611",
-     "Orfa Yapı Pendikspor": "3623",
-     "Muğlaspor": "82",
-     "Bodrum FK": "4824",
-     "Alagöz Holding Iğdır": "9387",
-     "Bandırma Spor": "130",
-     "Metro Holding Kayserispor": "72",
-     "Boluspor": "3593",
-     "İstanbulspor": "3617",
+     "Bursaspor": "3601",
      "Eminevim Ümraniyespor": "3661",
      "Batman Petrol Spor": "34",
-     "Sms Grup Sarıyer": "3602",
-     "Bursaspor": "3601",
-     "Artı Değer Van Spor": "2020",
+     "Antalyaspor": "52",
+     "Metro Holding Kayserispor": "72",
+     "Boluspor": "3593",
      "Turka Esenler Erokspor": "964",
+     "Bandırma Spor": "130",
+     "Mısırlıcomtr Fatih Karagümrük": "3611",
+     "Bodrum FK": "4824",
+     "İstanbulspor": "3617",
+     "Ekenler Beton Sivasspor": "74",
+     "Alagöz Holding Iğdır": "9387",
+     "Artı Değer Van Spor": "2020",
+     "Muğlaspor": "82",
+     "Keçtaş Ankara Keçiörengücü": "6",
+     "Mardin 1969 Spor": "8758",
+     "Orfa Yapı Pendikspor": "3623",
+     "Manisa": "2861",
+     "Sms Grup Sarıyer": "3602",
      "Van Spor": "2020"
     },
     "fikstur": {
@@ -7760,7 +7760,7 @@
       ]
      },
      "34": {
-      "alindi": "2026-12-13T21:04:31.496Z",
+      "alindi": "2026-12-14T21:32:51.755Z",
       "maclar": [
        {
         "ev": "Ekenler Beton Sivasspor",
@@ -7835,7 +7835,7 @@
       ]
      },
      "35": {
-      "alindi": "2026-12-13T21:04:32.710Z",
+      "alindi": "2026-12-14T21:32:53.046Z",
       "maclar": [
        {
         "ev": "Metro Holding Kayserispor",
@@ -9484,22 +9484,22 @@
      "Somaspor": "497",
      "Arkent Arnavutköy Belediyesi Futbol SK": "6039",
      "Sebat Spor": "10300",
-     "Kct 1461 Trabzon FK": "2375",
-     "Sakaryaspor": "3594",
-     "Akedaş Kahramanmaraş İstiklal Spor": "9908",
-     "Beyoğlu Yeni Çarşı Spor Faaliyetleri": "3096",
-     "Fethiyespor": "58",
-     "52 Orduspor FK": "4910",
-     "Adana 01 Futbol Kulübü SK": "9498",
-     "Erzincan Futbol Yatırımları": "2035",
      "Karacabey Belediye Spor": "3292",
      "Serik Spor": "4167",
-     "Kütahyaspor": "133",
-     "İskenderunspor": "4258",
      "Sultan Su İnegölspor": "131",
      "12 Bingöl Spor": "7632",
      "Mke Ankaragücü": "3595",
      "Ankara Demirspor": "11",
+     "Fethiyespor": "58",
+     "52 Orduspor FK": "4910",
+     "Kct 1461 Trabzon FK": "2375",
+     "Sakaryaspor": "3594",
+     "Adana 01 Futbol Kulübü SK": "9498",
+     "Erzincan Futbol Yatırımları": "2035",
+     "Akedaş Kahramanmaraş İstiklal Spor": "9908",
+     "Beyoğlu Yeni Çarşı Spor Faaliyetleri": "3096",
+     "Kütahyaspor": "133",
+     "İskenderunspor": "4258",
      "Ekinciler İskenderunspor": "4258",
      "Kırklarelispor": "50"
     },
@@ -10525,7 +10525,7 @@
       ]
      },
      "32": {
-      "alindi": "2026-12-13T21:04:40.213Z",
+      "alindi": "2026-12-14T21:32:59.672Z",
       "maclar": [
        {
         "ev": "Efor Çay Erbaaspor",
@@ -10593,7 +10593,7 @@
       ]
      },
      "33": {
-      "alindi": "2026-12-13T21:04:41.428Z",
+      "alindi": "2026-12-14T21:33:00.971Z",
       "maclar": [
        {
         "ev": "İnegöl Kafkas Spor",
@@ -11951,24 +11951,24 @@
      "Sakaryaspor": "3594",
      "Kütahyaspor": "133",
      "İskenderunspor": "4258",
-     "Hatayspor": "121",
-     "Güzide Gebze Spor": "746",
-     "Menemen": "1120",
-     "İnegöl Kafkas Spor": "3276",
-     "Isbaş Isparta 32 Spor": "1484",
-     "Adana Demirspor": "3603",
-     "Gmg Kastamonuspor": "4342",
-     "Çorlu Spor 1947": "5044",
-     "Arkent Arnavutköy Belediyesi Futbol SK": "6039",
-     "Aliağa": "2720",
-     "Kızılkaya Tarım Şanlıurfaspor": "31",
-     "Ankaraspor": "4355",
-     "Seza Çimento Elazığspor": "37",
-     "Sebat Spor": "10300",
      "Somaspor": "497",
      "68 Aksaray Belediye Spor": "6496",
      "Efor Çay Erbaaspor": "3641",
-     "Muş Spor": "8722"
+     "Muş Spor": "8722",
+     "Kızılkaya Tarım Şanlıurfaspor": "31",
+     "Ankaraspor": "4355",
+     "Menemen": "1120",
+     "İnegöl Kafkas Spor": "3276",
+     "Seza Çimento Elazığspor": "37",
+     "Sebat Spor": "10300",
+     "Isbaş Isparta 32 Spor": "1484",
+     "Adana Demirspor": "3603",
+     "Arkent Arnavutköy Belediyesi Futbol SK": "6039",
+     "Aliağa": "2720",
+     "Hatayspor": "121",
+     "Güzide Gebze Spor": "746",
+     "Gmg Kastamonuspor": "4342",
+     "Çorlu Spor 1947": "5044"
     },
     "fikstur": {
      "17": {
@@ -12887,7 +12887,7 @@
       ]
      },
      "32": {
-      "alindi": "2026-12-13T21:04:47.706Z",
+      "alindi": "2026-12-14T21:33:08.769Z",
       "maclar": [
        {
         "ev": "Serik Spor",
@@ -14288,40 +14288,40 @@
      "Beykoz İshaklı Spor Faaliyetleri": "4485",
      "Bursa Yıldırım Spor": "8550",
      "Söke 1970 Spor": "6176",
-     "Kepez Spor": "1841",
-     "Eskişehir Anadolu Spor Faaliyetleri": "4152",
-     "Balıkesirspor": "135",
-     "Bucaspor 1928": "4274",
-     "Etimesgut Spor": "4212",
-     "Karşıyaka": "3598",
-     "Bigaspor": "136",
-     "Uşak Spor": "5155",
-     "Eskişehirspor": "3",
-     "Alanya 1221": "3808",
-     "1922 Akşehir Spor": "6835",
-     "Gemlik Sümerbey Futbol Spor": "8486",
-     "Gaziemir G.o.g. Spor Yat.": "3095",
-     "Ayvalıkgücü Belediyespor": "105",
      "Altay": "3591",
      "Denizli İdmanyurdu 1959 Spor": "384",
-     "Diyarbekir Spor": "3196",
-     "Malatya Yeşilyurt Spor": "4844",
-     "Yozgat Belediyesi Bozok Spor": "7787",
-     "Ejderoğlu Kırşehir": "4499",
-     "Kırıkkale FK Spor": "186",
-     "Halil Bayram İnşaat Karaköprü Belediyespor": "4517",
-     "Ağrı 1970 Spor": "7890",
-     "Açıkalın Erciyes 38": "4398",
+     "Gaziemir G.o.g. Spor Yat.": "3095",
+     "Ayvalıkgücü Belediyespor": "105",
+     "Etimesgut Spor": "4212",
+     "Karşıyaka": "3598",
+     "1922 Akşehir Spor": "6835",
+     "Gemlik Sümerbey Futbol Spor": "8486",
+     "Balıkesirspor": "135",
+     "Bucaspor 1928": "4274",
+     "Eskişehirspor": "3",
+     "Alanya 1221": "3808",
+     "Bigaspor": "136",
+     "Uşak Spor": "5155",
+     "Kepez Spor": "1841",
+     "Eskişehir Anadolu Spor Faaliyetleri": "4152",
      "Bitlis 1916": "3840",
      "1964 Silifke Spor": "3666",
-     "Yeni Mersin İdmanyurdu": "4228",
-     "Eti Gübre Mazıdağı Fosfat Spor": "10337",
-     "Yeni Malatyaspor": "4879",
-     "Karaman": "165",
+     "Yozgat Belediyesi Bozok Spor": "7787",
+     "Ejderoğlu Kırşehir": "4499",
      "Adanaspor": "3605",
      "Niğde Belediyesi Spor": "9399",
+     "Yeni Malatyaspor": "4879",
+     "Karaman": "165",
      "Ayos Osmaniyespor": "3051",
-     "Adana Adaletgücü Spor": "8742"
+     "Adana Adaletgücü Spor": "8742",
+     "Kırıkkale FK Spor": "186",
+     "Halil Bayram İnşaat Karaköprü Belediyespor": "4517",
+     "Diyarbekir Spor": "3196",
+     "Malatya Yeşilyurt Spor": "4844",
+     "Yeni Mersin İdmanyurdu": "4228",
+     "Eti Gübre Mazıdağı Fosfat Spor": "10337",
+     "Ağrı 1970 Spor": "7890",
+     "Açıkalın Erciyes 38": "4398"
     },
     "fikstur": {
      "17": {
@@ -15345,7 +15345,7 @@
       ]
      },
      "32": {
-      "alindi": "2026-12-13T21:04:55.142Z",
+      "alindi": "2026-12-14T21:33:15.776Z",
       "maclar": [
        {
         "ev": "Karabük İdmanyurdu Spor",
@@ -15413,7 +15413,7 @@
       ]
      },
      "33": {
-      "alindi": "2026-12-13T21:04:56.450Z",
+      "alindi": "2026-12-14T21:33:17.079Z",
       "maclar": [
        {
         "ev": "İnkılap",
@@ -16893,43 +16893,43 @@
      "Karşıyaka": "3598",
      "Eskişehirspor": "3",
      "Gemlik Sümerbey Futbol Spor": "8486",
-     "Kdz.ereğli 1980 Spor": "3690",
-     "Fatsa Belediyespor": "4933",
      "İnkılap": "1465",
      "Zonguldak Spor": "2434",
-     "Amasyaspor FK": "2780",
-     "Gölcükspor": "3640",
-     "Galata Spor": "42",
-     "Pazarspor": "3662",
-     "Silivrispor": "44",
-     "Beykoz İshaklı Spor Faaliyetleri": "4485",
-     "Karabük İdmanyurdu Spor": "10580",
-     "Kartal Bulvar Kartalimen Spor": "4491",
-     "Orduspor 1967": "4929",
-     "Düzce Cam Düzcespor": "98",
-     "Yalova FK 77 Spor": "3087",
-     "Tokat Belediye Spor": "11881",
      "Beykoz Anadolu Spor": "2744",
      "Küçükçekmece Sinop Spor": "1092",
+     "Orduspor 1967": "4929",
+     "Düzce Cam Düzcespor": "98",
+     "Galata Spor": "42",
+     "Pazarspor": "3662",
+     "Yalova FK 77 Spor": "3087",
+     "Tokat Belediye Spor": "11881",
+     "Silivrispor": "44",
+     "Beykoz İshaklı Spor Faaliyetleri": "4485",
+     "Amasyaspor FK": "2780",
+     "Gölcükspor": "3640",
+     "Kdz.ereğli 1980 Spor": "3690",
+     "Fatsa Belediyespor": "4933",
+     "Karabük İdmanyurdu Spor": "10580",
+     "Kartal Bulvar Kartalimen Spor": "4491",
      "Büyükçekmece Gücü FK Spor": "4485",
-     "Diyarbekir Spor": "3196",
-     "Malatya Yeşilyurt Spor": "4844",
-     "Yozgat Belediyesi Bozok Spor": "7787",
-     "Ejderoğlu Kırşehir": "4499",
-     "Kırıkkale FK Spor": "186",
-     "Halil Bayram İnşaat Karaköprü Belediyespor": "4517",
-     "Ağrı 1970 Spor": "7890",
-     "Açıkalın Erciyes 38": "4398",
      "Bitlis 1916": "3840",
      "1964 Silifke Spor": "3666",
-     "Yeni Mersin İdmanyurdu": "4228",
-     "Eti Gübre Mazıdağı Fosfat Spor": "10337",
-     "Yeni Malatyaspor": "4879",
-     "Karaman": "165",
+     "Yozgat Belediyesi Bozok Spor": "7787",
+     "Ejderoğlu Kırşehir": "4499",
      "Adanaspor": "3605",
      "Niğde Belediyesi Spor": "9399",
+     "Yeni Malatyaspor": "4879",
+     "Karaman": "165",
      "Ayos Osmaniyespor": "3051",
-     "Adana Adaletgücü Spor": "8742"
+     "Adana Adaletgücü Spor": "8742",
+     "Kırıkkale FK Spor": "186",
+     "Halil Bayram İnşaat Karaköprü Belediyespor": "4517",
+     "Diyarbekir Spor": "3196",
+     "Malatya Yeşilyurt Spor": "4844",
+     "Yeni Mersin İdmanyurdu": "4228",
+     "Eti Gübre Mazıdağı Fosfat Spor": "10337",
+     "Ağrı 1970 Spor": "7890",
+     "Açıkalın Erciyes 38": "4398"
     },
     "fikstur": {
      "17": {
@@ -17953,7 +17953,7 @@
       ]
      },
      "32": {
-      "alindi": "2026-12-13T21:05:04.300Z",
+      "alindi": "2026-12-14T21:33:24.511Z",
       "maclar": [
        {
         "ev": "Etimesgut Spor",
@@ -18021,7 +18021,7 @@
       ]
      },
      "33": {
-      "alindi": "2026-12-13T21:05:05.519Z",
+      "alindi": "2026-12-14T21:33:25.892Z",
       "maclar": [
        {
         "ev": "Gemlik Sümerbey Futbol Spor",
@@ -19501,43 +19501,43 @@
      "Adana Adaletgücü Spor": "8742",
      "Kırıkkale FK Spor": "186",
      "Niğde Belediyesi Spor": "9399",
-     "Kdz.ereğli 1980 Spor": "3690",
-     "Fatsa Belediyespor": "4933",
      "İnkılap": "1465",
      "Zonguldak Spor": "2434",
-     "Amasyaspor FK": "2780",
-     "Gölcükspor": "3640",
-     "Galata Spor": "42",
-     "Pazarspor": "3662",
-     "Silivrispor": "44",
-     "Beykoz İshaklı Spor Faaliyetleri": "4485",
-     "Karabük İdmanyurdu Spor": "10580",
-     "Kartal Bulvar Kartalimen Spor": "4491",
-     "Orduspor 1967": "4929",
-     "Düzce Cam Düzcespor": "98",
-     "Yalova FK 77 Spor": "3087",
-     "Tokat Belediye Spor": "11881",
      "Beykoz Anadolu Spor": "2744",
      "Küçükçekmece Sinop Spor": "1092",
+     "Orduspor 1967": "4929",
+     "Düzce Cam Düzcespor": "98",
+     "Galata Spor": "42",
+     "Pazarspor": "3662",
+     "Yalova FK 77 Spor": "3087",
+     "Tokat Belediye Spor": "11881",
+     "Silivrispor": "44",
+     "Beykoz İshaklı Spor Faaliyetleri": "4485",
+     "Amasyaspor FK": "2780",
+     "Gölcükspor": "3640",
+     "Kdz.ereğli 1980 Spor": "3690",
+     "Fatsa Belediyespor": "4933",
+     "Karabük İdmanyurdu Spor": "10580",
+     "Kartal Bulvar Kartalimen Spor": "4491",
      "Büyükçekmece Gücü FK Spor": "4485",
      "Bursa Yıldırım Spor": "8550",
      "Söke 1970 Spor": "6176",
-     "Kepez Spor": "1841",
-     "Eskişehir Anadolu Spor Faaliyetleri": "4152",
-     "Balıkesirspor": "135",
-     "Bucaspor 1928": "4274",
-     "Etimesgut Spor": "4212",
-     "Karşıyaka": "3598",
-     "Bigaspor": "136",
-     "Uşak Spor": "5155",
-     "Eskişehirspor": "3",
-     "Alanya 1221": "3808",
-     "1922 Akşehir Spor": "6835",
-     "Gemlik Sümerbey Futbol Spor": "8486",
+     "Altay": "3591",
+     "Denizli İdmanyurdu 1959 Spor": "384",
      "Gaziemir G.o.g. Spor Yat.": "3095",
      "Ayvalıkgücü Belediyespor": "105",
-     "Altay": "3591",
-     "Denizli İdmanyurdu 1959 Spor": "384"
+     "Etimesgut Spor": "4212",
+     "Karşıyaka": "3598",
+     "1922 Akşehir Spor": "6835",
+     "Gemlik Sümerbey Futbol Spor": "8486",
+     "Balıkesirspor": "135",
+     "Bucaspor 1928": "4274",
+     "Eskişehirspor": "3",
+     "Alanya 1221": "3808",
+     "Bigaspor": "136",
+     "Uşak Spor": "5155",
+     "Kepez Spor": "1841",
+     "Eskişehir Anadolu Spor Faaliyetleri": "4152"
     },
     "fikstur": {
      "17": {
@@ -20561,7 +20561,7 @@
       ]
      },
      "32": {
-      "alindi": "2026-12-13T21:05:12.232Z",
+      "alindi": "2026-12-14T21:33:32.849Z",
       "maclar": [
        {
         "ev": "Ağrı 1970 Spor",
@@ -20629,7 +20629,7 @@
       ]
      },
      "33": {
-      "alindi": "2026-12-13T21:05:13.716Z",
+      "alindi": "2026-12-14T21:33:35.677Z",
       "maclar": [
        {
         "ev": "Bitlis 1916",
@@ -20899,7 +20899,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-14T20:33:26.123Z",
+    "guncelleme": "2026-12-14T21:33:36.976Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20981,7 +20981,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-14T20:33:27.360Z",
+    "guncelleme": "2026-12-14T21:33:38.255Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21063,7 +21063,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-14T20:33:28.604Z",
+    "guncelleme": "2026-12-14T21:33:39.804Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21162,7 +21162,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-14T21:10:38.205Z",
+  "guncelleme": "2026-12-14T21:32:27.310Z",
   "liste": [
    {
     "yol": "/haber/mersin-buyuksehirde-16-personele-sorusturma-izni-yt7e29/",
@@ -21275,9 +21275,9 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-14T21:10:39.861Z",
+  "guncelleme": "2026-12-14T21:33:41.004Z",
   "deniz": {
-   "sicaklik": 17.6,
+   "sicaklik": 17.5,
    "dalga": 0.66
   },
   "hava": {
@@ -21288,7 +21288,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-14T21:10:51.621Z",
+  "guncelleme": "2026-12-14T21:33:52.657Z",
   "giden": [
    {
     "no": [
@@ -21673,21 +21673,21 @@
     "kapi": "109",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2099"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-15T21:20:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC3014"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-14T21:20:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2096"
@@ -21695,9 +21695,9 @@
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-14T22:05:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-14T22:55:00.000Z",
     "kapi": "",
-    "durum": "",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
