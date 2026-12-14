@@ -2541,20 +2541,27 @@
    ]
   },
   "2026-12-14": {
-   "guncelleme": "2026-12-14T05:33:47.018Z",
-   "mersinHaber": 2,
-   "kendiYazimiz": 2,
-   "turkiyeDunya": 22,
-   "otomatik": 0,
-   "otomatikTurler": {},
-   "otomatikBasliklar": [],
-   "gorsel": 2,
+   "guncelleme": "2026-12-14T06:05:00.032Z",
+   "mersinHaber": 4,
+   "kendiYazimiz": 4,
+   "turkiyeDunya": 28,
+   "otomatik": 1,
+   "otomatikTurler": {
+    "hava": 1
+   },
+   "otomatikBasliklar": [
+    {
+     "baslik": "Mersin'de yarın kuvvetli yağmur bekleniyor",
+     "tur": "hava",
+     "saat": "09:04"
+    }
+   ],
+   "gorsel": 3,
    "bilgi": 1,
    "gezi": 0,
    "kaynakHatalari": [
     "tarim-mersin (fetch failed)",
-    "yenisehir-belediyesi (fetch failed)",
-    "haberturk-mersin (fetch failed)"
+    "yenisehir-belediyesi (fetch failed)"
    ]
   }
  }
