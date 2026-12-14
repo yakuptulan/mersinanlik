@@ -28,7 +28,7 @@ q = f"""[out:json][timeout:600];
   node["place"~"neighbourhood|quarter|suburb|village|town"]({s},{w},{n},{e});
   relation["boundary"="administrative"]["admin_level"~"^(6|7|8|9|10)$"]({s},{w},{n},{e});
 );
-out geom tags;"""
+out geom;"""
 import time
 veri = None
 for deneme in range(4):
