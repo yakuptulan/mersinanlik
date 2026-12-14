@@ -39,6 +39,12 @@ if (process.env.ARA === 'METIN') {
     }
     const r = await al(link);
     console.log(`ham: durum=${r.durum} uzunluk=${r.metin.length} son=${r.son}`);
+    const ab = r.metin.match(/"articleBody"\s*:\s*"([\s\S]{0,400})/);
+    console.log('articleBody:', ab ? ab[1] : 'YOK');
+    const ilk = r.metin.indexOf('Kibariye', r.metin.indexOf('<h1'));
+    for (const m of [...r.metin.matchAll(/<p\b[^>]*>([\s\S]{0,200}?)<\/p>/gi)].slice(0, 12)) console.log('p:', m[1].replace(/\s+/g, ' ').slice(0, 160));
+    const g = r.metin.search(/kesinleşti|sahne alacak|konser/i);
+    console.log('govde civarı:', g > -1 ? r.metin.slice(Math.max(0, g - 700), g + 300).replace(/\s+/g, ' ') : 'YOK');
   }
   const rb = await al('https://www.sabah.com.tr/robots.txt');
   console.log('\nrobots:', rb.durum, rb.metin.slice(0, 800));
