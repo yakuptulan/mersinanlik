@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T08:37:10.760Z",
+ "guncelleme": "2026-12-14T08:54:29.070Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 13,
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-14T08:37:17.438Z",
+  "guncelleme": "2026-12-14T08:54:44.044Z",
   "liste": [
    {
     "tur": "su",
@@ -817,6 +817,29 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi. Boğazpinar mahallesi Enerjisanin bölgedeki elektrik arizasindan dolayı, Gülek, Boğazpinar ve Ardıçli mahalleninde su kesintisi yaşanacaktır. Tahmini saat 17:00da su verilmesi planlanmaktadır.",
+    "baslangic": "2026-12-14T08:50:00.000Z",
+    "bitis": "2026-12-14T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Ardıçlı",
+       "Boğazpınar",
+       "Çamalan B.M",
+       "Çukurbağ",
+       "Gülek",
+       "İnköy",
+       "Kahraman Gülek",
+       "Sandal"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "Tarsus ilçesi kavaklı mahallesi arızadan dolayı bir kısmında kesinti uygulanmaktadır saat 12:00’de su verilmesi planlanmaktadır",
     "baslangic": "2026-12-14T07:05:00.000Z",
     "bitis": "2026-12-14T09:00:00.000Z",
@@ -826,6 +849,24 @@
       "ad": "Tarsus",
       "mahalleler": [
        "Kavaklı"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "ERDEMLİ İLÇESİ BAĞLI TABİYE MAHALLESİ,FATİH MAHALLESİ,KARGICAK MAHALLESİ ARIZA NEDENİ İLE SAAT 14:00 E KADAR SU KESİNTİSİ YAŞANACAKTIR",
+    "baslangic": "2026-12-14T08:41:00.000Z",
+    "bitis": "2026-12-14T11:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Fatih",
+       "Kargıcak",
+       "Tabiye"
       ]
      }
     ]
@@ -865,175 +906,175 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-14T06:02:57.317Z",
+  "guncelleme": "2026-12-14T08:54:47.339Z",
   "kalemler": {
    "gram": {
-    "alis": 6106.12,
-    "satis": 6107.16,
-    "degisim": -0.29
+    "alis": 6084.01,
+    "satis": 6084.92,
+    "degisim": -0.65
    },
    "ceyrek": {
-    "alis": 9995,
-    "satis": 10105,
-    "degisim": 0.7
+    "alis": 9939,
+    "satis": 10034,
+    "degisim": -0.01
    },
    "gumus": {
-    "alis": 71.22,
-    "satis": 71.32,
-    "degisim": -0.72
+    "alis": 70.56,
+    "satis": 70.64,
+    "degisim": -1.66
    },
    "usd": {
-    "alis": 51.2251,
-    "satis": 51.2354,
+    "alis": 51.2267,
+    "satis": 51.2378,
     "degisim": 0.06
    },
    "eur": {
-    "alis": 55.2622,
-    "satis": 55.2873,
-    "degisim": 0.04
+    "alis": 55.1871,
+    "satis": 55.1967,
+    "degisim": -0.11
    },
    "bist": {
     "alis": null,
-    "satis": 10775.95,
-    "degisim": -0.59
+    "satis": 10900.89,
+    "degisim": 1.16
    },
    "btc": {
-    "satis": 2435162,
-    "usd": 47535,
-    "degisim": -1.72
+    "satis": 2410227,
+    "usd": 47045,
+    "degisim": -2.64
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 6106.12,
-    "satis": 6107.16,
-    "degisim": -0.29
+    "alis": 6084.01,
+    "satis": 6084.92,
+    "degisim": -0.65
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9995,
-    "satis": 10105,
-    "degisim": 0.7
+    "alis": 9939,
+    "satis": 10034,
+    "degisim": -0.01
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19806,
-    "satis": 20178,
-    "degisim": 0.66
+    "alis": 19694,
+    "satis": 20037,
+    "degisim": -0.04
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 39766,
-    "satis": 40264,
-    "degisim": 0.74
+    "alis": 39542,
+    "satis": 39983,
+    "degisim": 0.03
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 41058,
-    "satis": 41376,
-    "degisim": 0.81
+    "alis": 40826,
+    "satis": 41087,
+    "degisim": 0.11
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 41058,
-    "satis": 41376,
-    "degisim": 0.81
+    "alis": 40826,
+    "satis": 41087,
+    "degisim": 0.11
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 41058,
-    "satis": 41376,
-    "degisim": 0.81
+    "alis": 40826,
+    "satis": 41087,
+    "degisim": 0.11
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5595.22,
-    "satis": 5786.31,
-    "degisim": 0.8
+    "alis": 5564.08,
+    "satis": 5746.2,
+    "degisim": 0.1
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4222,
-    "satis": 4950,
-    "degisim": 0.71
+    "alis": 4213,
+    "satis": 4915,
+    "degisim": 0
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3354.44,
-    "satis": 4515,
-    "degisim": 0.71
+    "alis": 3335.28,
+    "satis": 4487.27,
+    "degisim": 0.09
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 6075.59,
-    "satis": 6076.62,
-    "degisim": -0.29
+    "alis": 6053.59,
+    "satis": 6054.49,
+    "degisim": -0.65
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 71.22,
-    "satis": 71.32,
-    "degisim": -0.72
+    "alis": 70.56,
+    "satis": 70.64,
+    "degisim": -1.66
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.2251,
-    "satis": 51.2354,
+    "alis": 51.2267,
+    "satis": 51.2378,
     "degisim": 0.06
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.2622,
-    "satis": 55.2873,
-    "degisim": 0.04
+    "alis": 55.1871,
+    "satis": 55.1967,
+    "degisim": -0.11
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 66.2094,
-    "satis": 66.2187,
-    "degisim": 0.06
+    "alis": 66.0775,
+    "satis": 66.0843,
+    "degisim": -0.14
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.302,
-    "satis": 59.3346,
-    "degisim": 0
+    "alis": 59.2559,
+    "satis": 59.2893,
+    "degisim": -0.08
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.6423,
-    "satis": 13.6489,
+    "alis": 13.643,
+    "satis": 13.6484,
     "degisim": 0.03
    },
    {
     "k": "RUB",
     "ad": "Rus rublesi",
-    "alis": 0.6167,
-    "satis": 0.6172,
-    "degisim": -0.28
+    "alis": 0.6143,
+    "satis": 0.6188,
+    "degisim": -0.35
    }
   ],
-  "kaynakSaati": "2026-12-14 09:02:01"
+  "kaynakSaati": "2026-12-14 11:54:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-14T08:37:24.849Z",
@@ -21372,7 +21413,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-14T08:37:25.234Z",
+  "guncelleme": "2026-12-14T08:54:58.438Z",
   "liste": [
    {
     "yol": "/haber/silifke-kis-aylarinda-da-deniz-suyu-sicakliklarinda-zirvede-vk5pou/",
@@ -21465,7 +21506,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-14T08:37:28.318Z",
+  "guncelleme": "2026-12-14T08:55:00.736Z",
   "deniz": {
    "sicaklik": 17.6,
    "dalga": 0.8
