@@ -105,7 +105,15 @@ export function detayCoz(html, link, kaynak) {
   if (!tarih && fotoDamga) tarih = new Date(`${fotoDamga[1]}-${fotoDamga[2]}-${fotoDamga[3]}T${fotoDamga[4]}:${fotoDamga[5]}:00+03:00`).toISOString();
   if (!tarih && kaynak.tarihMetinden) tarih = metindenTarih(html);
 
-  const govde = govdeCoz(html);
+  let govde = govdeCoz(html);
+  // Paragraf bulunamazsa (ör. Sabah: metin <p> içinde değil) yapısal veri: JSON-LD articleBody, o da yoksa sayfa açıklaması
+  if (govde.length < 140) {
+    const ab = html.match(/"articleBody"\s*:\s*("(?:[^"\\]|\\.)*")/)?.[1];
+    let jsonGovde = '';
+    try { jsonGovde = ab ? duzMetin(JSON.parse(ab)).replace(/\s+/g, ' ').trim() : ''; } catch {}
+    if (jsonGovde.length > govde.length) govde = jsonGovde.slice(0, 5000);
+    if (govde.length < 140 && aciklama.length > govde.length) govde = aciklama;
+  }
   return { baslik, aciklama, govde, link, tarih, foto: foto ? mutlak(foto, link, kaynak.gorselKokten) : null };
 }
 

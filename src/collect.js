@@ -234,10 +234,11 @@ async function main() {
     const ONCELIK = { kurum: 0, yerel: 1, ulusal: 2, karma: 3 };
     const simdi = Date.now();
     const eksikMetin = veri.hikayeler
-      .filter((h) => h.durum === 'yayinda' && !h.metin && !h.ozetIcinMetin && (h.metinDenemesi || 0) < 2 && !h.metinDenendi && simdi - new Date(h.ilkGorulme).getTime() < 36 * 36e5 && (!h.genel || onemliMi(h)))
+      .filter((h) => h.durum === 'yayinda' && !h.metin && !h.ozetIcinMetin && ((h.metinDenemesi || 0) < 2 || (!h.ozet && !h.metinYeniden)) && !h.metinDenendi && simdi - new Date(h.ilkGorulme).getTime() < 72 * 36e5 && (!h.genel || onemliMi(h)))
       .sort((x, y) => new Date(y.ilkGorulme) - new Date(x.ilkGorulme))
       .slice(0, 10);
     for (const h of eksikMetin) {
+      if ((h.metinDenemesi || 0) >= 2) h.metinYeniden = true; // kısa metin kuralından sonra bir kez daha (14 Ara 2026)
       h.metinDenemesi = (h.metinDenemesi || 0) + 1;
       const adaylar = h.kaynaklar
         .map((kayit) => ({ kayit, kaynak: KAYNAKLAR.find((k) => k.id === kayit.kaynakId) }))
@@ -248,7 +249,7 @@ async function main() {
         if (parcalar.length >= 2 || parcalar.some((p) => p.ad === kaynak.ad)) continue;
         try {
           const d = await kurumMetniGetir(kayit.link, kaynak);
-          if (d.govde && d.govde.length > 250) parcalar.push({ ad: kaynak.ad, kurum: kaynak.kapsam === 'kurum', metin: d.govde.slice(0, 3200) });
+          if (d.govde && d.govde.length >= 140) parcalar.push({ ad: kaynak.ad, kurum: kaynak.kapsam === 'kurum', metin: d.govde.slice(0, 3200) });
         } catch (e) {
           console.warn(`! Haber metni (${kaynak.ad}): ${e.message}`);
         }

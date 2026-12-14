@@ -10,7 +10,7 @@ import { haberYolu } from '../templates/parcalar.js';
 export const ARSIV_KLASORU = path.join(VERI_KLASORU, 'arsiv');
 
 // Arşive girmeyen çalışma alanları (sadece toplama sırasında gerekiyor)
-const ATILAN = new Set(['ozetIcinMetin', 'gorselPrompt', 'metinDenemesi', 'yazimDenemesi', 'metinDenendi', 'riskNedenleri', 'onaylandi']);
+const ATILAN = new Set(['ozetIcinMetin', 'gorselPrompt', 'metinDenemesi', 'yazimDenemesi', 'metinDenendi', 'metinYeniden', 'riskNedenleri', 'onaylandi']);
 
 export const arsivlenirMi = (h) => Boolean(h.metin) && h.durum === 'yayinda' && !h.gecici; // günlük liste haberleri (eczane, iftar) arşive girmez
 
