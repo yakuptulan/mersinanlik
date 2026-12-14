@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T06:32:53.609Z",
+ "guncelleme": "2026-12-14T07:02:50.712Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
@@ -110,7 +110,7 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 11,
+   "sicaklik": 14,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -218,12 +218,12 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 5,
+   "sicaklik": 6,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-14",
-     "min": 5,
+     "min": 6,
      "max": 8,
      "durum": "Bulutlu"
     },
@@ -792,8 +792,61 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-14T06:33:06.772Z",
-  "liste": []
+  "guncelleme": "2026-12-14T07:03:05.771Z",
+  "liste": [
+   {
+    "tur": "su",
+    "baslik": "PLANLI SU KESİNTİSİ",
+    "aciklama": "Çamlıyayla ilçesi fakılar Mahallesi sınırları içerisinde bulunan papaz içme suyu terfi istasyonlarında yoğun yağış sebebiyle elektrik hatlarında oluşan arızadan dolayı çayırekinligi Kale Mahallesi cuma yakası Mahallesi belçınar Mahallesi Atdağ küme evler ulumerez küme evler turşun mevki fakıların üst kısmı su verilememektedir tahmini 14.00'da suların verilmesi planlanmaktadır",
+    "baslangic": "2026-12-14T05:30:00.000Z",
+    "bitis": "2026-12-14T11:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "camliyayla",
+      "ad": "Çamlıyayla",
+      "mahalleler": [
+       "Belçınar",
+       "Çayırekinliği",
+       "Cumayakası",
+       "Fakılar",
+       "Kale"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi kavaklı mahallesi arızadan dolayı bir kısmında kesinti uygulanmaktadır saat 12:00’de su verilmesi planlanmaktadır",
+    "baslangic": "2026-12-14T07:05:00.000Z",
+    "bitis": "2026-12-14T09:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Kavaklı"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli İlçesi Çiftepınar Mahallesi genelinde içme suyu deposu tadilat ve iyileştirme çalışmaları nedeniyle saat 18.00 a kadar kesinti yaşanacaktır",
+    "baslangic": "2026-12-14T07:00:00.000Z",
+    "bitis": "2026-12-14T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Çiftepınar"
+      ]
+     }
+    ]
+   }
+  ]
  },
  "piyasa": {
   "guncelleme": "2026-12-14T06:02:57.317Z",
@@ -1992,7 +2045,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-14T06:03:01.300Z",
+  "guncelleme": "2026-12-14T07:03:22.556Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21040,7 +21093,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-14T06:03:45.556Z",
+    "guncelleme": "2026-12-14T07:04:10.574Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -21055,6 +21108,11 @@
      {
       "ad": "MOHAMED SALAH HAMED MAHROUS GHALY",
       "kulup": "Trabzonspor",
+      "gol": 11
+     },
+     {
+      "ad": "MASON WILL JOHN GREENWOOD",
+      "kulup": "Fenerbahçe",
       "gol": 10
      },
      {
@@ -21068,8 +21126,8 @@
       "gol": 9
      },
      {
-      "ad": "MASON WILL JOHN GREENWOOD",
-      "kulup": "Fenerbahçe",
+      "ad": "JUAN SANTOS DA SILVA",
+      "kulup": "Göztepe",
       "gol": 9
      },
      {
@@ -21078,23 +21136,23 @@
       "gol": 9
      },
      {
+      "ad": "VEDAT MURIÇ",
+      "kulup": "Fenerbahçe",
+      "gol": 8
+     },
+     {
       "ad": "JESUS ANDRES RAMIREZ DIAZ",
       "kulup": "Arca Çorum FK",
       "gol": 7
      },
      {
-      "ad": "JUAN SANTOS DA SILVA",
-      "kulup": "Göztepe",
-      "gol": 7
-     },
-     {
-      "ad": "VEDAT MURIÇ",
-      "kulup": "Fenerbahçe",
-      "gol": 7
-     },
-     {
       "ad": "ALI SOWE",
       "kulup": "Çaykur Rizespor",
+      "gol": 6
+     },
+     {
+      "ad": "ANDRE HENRIQUE DA SILVA MARTINS",
+      "kulup": "Göztepe",
       "gol": 6
      },
      {
@@ -21111,18 +21169,13 @@
       "ad": "SAMUEL LEO BEAT BALLET",
       "kulup": "Amed Sportif Faaliyetler",
       "gol": 6
-     },
-     {
-      "ad": "ANDRE HENRIQUE DA SILVA MARTINS",
-      "kulup": "Göztepe",
-      "gol": 5
      }
     ]
    },
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-14T06:03:46.832Z",
+    "guncelleme": "2026-12-14T07:04:11.869Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21204,7 +21257,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-14T06:03:48.123Z",
+    "guncelleme": "2026-12-14T07:04:13.179Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21214,12 +21267,12 @@
      {
       "ad": "ENES NALBANTOĞLU",
       "kulup": "Malatya Yeşilyurt Spor",
-      "gol": 13
+      "gol": 14
      },
      {
       "ad": "İBRAHİM KOCA",
       "kulup": "Niğde Belediyesi Spor",
-      "gol": 13
+      "gol": 14
      },
      {
       "ad": "KEREM YAŞA",
@@ -21229,11 +21282,16 @@
      {
       "ad": "OZAN CAN DURSUN",
       "kulup": "Ejderoğlu Kırşehir",
-      "gol": 10
+      "gol": 11
      },
      {
       "ad": "MUHAMMED ENES YILMAZ",
       "kulup": "Malatya Yeşilyurt Spor",
+      "gol": 9
+     },
+     {
+      "ad": "ARTUN AKÇAKIN",
+      "kulup": "Açıkalın Erciyes 38",
       "gol": 8
      },
      {
@@ -21247,13 +21305,13 @@
       "gol": 8
      },
      {
-      "ad": "ARTUN AKÇAKIN",
-      "kulup": "Açıkalın Erciyes 38",
+      "ad": "AYKUT SARIDOĞAN",
+      "kulup": "Malatya Yeşilyurt Spor",
       "gol": 7
      },
      {
-      "ad": "AYKUT SARIDOĞAN",
-      "kulup": "Malatya Yeşilyurt Spor",
+      "ad": "BERKAY EKİCİ",
+      "kulup": "Açıkalın Erciyes 38",
       "gol": 7
      },
      {
@@ -21274,11 +21332,6 @@
      {
       "ad": "AHMET TEKER",
       "kulup": "Eti Gübre Mazıdağı Fosfat Spor",
-      "gol": 6
-     },
-     {
-      "ad": "ALİ GÜNDOĞDU",
-      "kulup": "Ağrı 1970 Spor",
       "gol": 6
      }
     ]
@@ -21303,7 +21356,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-14T06:33:10.607Z",
+  "guncelleme": "2026-12-14T07:03:20.032Z",
   "liste": [
    {
     "yol": "/haber/silifke-kis-aylarinda-da-deniz-suyu-sicakliklarinda-zirvede-vk5pou/",
@@ -21342,10 +21395,6 @@
     "sayi": 4
    },
    {
-    "yol": "/haber/mersin-maratonu-hangi-kanalda-canli-yayinlaniyor-8-uluslararasi-mersin-ptsc63/",
-    "sayi": 3
-   },
-   {
     "yol": "/okullar-tatil-mi/mersin/toroslar/",
     "sayi": 2
    },
@@ -21378,6 +21427,10 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/mersin-maratonu-hangi-kanalda-canli-yayinlaniyor-8-uluslararasi-mersin-ptsc63/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/donus-yapan-minibus-carptigi-kadinin-uzerinden-gecti-lqpbc8/",
     "sayi": 1
    },
@@ -21392,57 +21445,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-14T06:33:13.157Z",
+  "guncelleme": "2026-12-14T07:04:14.380Z",
   "deniz": {
    "sicaklik": 17.6,
    "dalga": 0.78
   },
   "hava": {
-   "aqi": 22,
-   "pm25": 5.9,
-   "pm10": 7.9,
+   "aqi": 23,
+   "pm25": 6.4,
+   "pm10": 9.2,
    "uvMax": 0.6
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-14T06:33:24.144Z",
+  "guncelleme": "2026-12-14T07:04:25.874Z",
   "giden": [
-   {
-    "no": [
-     "PC3640"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Van",
-    "planlanan": "2026-12-14T06:35:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3620"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Milas Bodrum",
-    "planlanan": "2026-12-14T06:45:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF4087"
-    ],
-    "havayolu": "AJet",
-    "yer": "Ankara",
-    "planlanan": "2026-12-14T06:50:00.000Z",
-    "tahmini": "2026-12-14T07:00:00.000Z",
-    "kapi": "106",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2083"
@@ -21452,7 +21469,7 @@
     "planlanan": "2026-12-14T07:45:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21476,7 +21493,7 @@
     "planlanan": "2026-12-14T08:45:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21850,21 +21867,33 @@
     "kapi": "108",
     "durum": "",
     "hat": "ic"
-   }
-  ],
-  "gelen": [
+   },
    {
     "no": [
-     "PC2082"
+     "PC2095"
     ],
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-14T06:45:00.000Z",
+    "planlanan": "2026-12-15T06:35:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "107",
     "durum": "",
     "hat": "ic"
    },
+   {
+    "no": [
+     "VF4087"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2026-12-15T06:50:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "PC1851"
@@ -22292,6 +22321,18 @@
     "havayolu": "AJet",
     "yer": "Ankara",
     "planlanan": "2026-12-15T06:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2082"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-15T06:45:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
