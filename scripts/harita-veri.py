@@ -27,12 +27,18 @@ q = f"""[out:json][timeout:180];
   node["natural"="tree"]({s},{w},{n},{e});
 );
 out geom tags;"""
-for ep in ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter']:
-    try:
-        veri = get(ep, urllib.parse.urlencode({'data': q}).encode())
-        break
-    except Exception as ex:
-        print('Overpass hata', ep, ex)
+import time
+veri = None
+for deneme in range(4):
+    for ep in ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter']:
+        try:
+            v = get(ep, urllib.parse.urlencode({'data': q}).encode())
+            json.loads(v); veri = v; break
+        except Exception as ex:
+            print('Overpass hata', ep, str(ex)[:120])
+    if veri: break
+    time.sleep(30)
+if not veri: sys.exit('Overpass verisi alınamadı')
 open(f'{out}/osm.json', 'wb').write(veri)
 print('OSM öğe:', len(json.loads(veri)['elements']))
 
