@@ -6,6 +6,7 @@ import { paylasCubugu } from './parcalar.js';
 import { SITE, ILCELER } from '../config.js';
 import { GEZI_YERLERI } from '../gezi-yerleri.js';
 import { mesafeKm } from '../lib/uyarilar.js';
+import { videoGomme } from './video.js';
 
 const MERKEZ = { lat: 36.8, lon: 34.63 }; // Mersin şehir merkezi (Yenişehir)
 const TUR = {
@@ -80,7 +81,7 @@ function havaOnerisi(tur, hv, ilce) {
 <p>${en.p >= 2 ? `En uygun gün: <b>${h(gunAd(en.g.tarih))}</b>.` : 'Bu günler için hava pek elverişli görünmüyor.'} Tahmin ${h(ilce)} için, günde birkaç kez güncellenir.</p></section>`;
 }
 
-export function geziSayfasi({ yer: y, yerler, servis }) {
+export function geziSayfasi({ yer: y, yerler, servis, video = null }) {
   const yol = geziYolu(y.slug);
   const t = TUR[y.tur] || TUR.antik;
   const baslik = `${y.ad} gezi rehberi: nerede, nasıl gidilir, ne zaman gidilir?`;
@@ -125,6 +126,7 @@ export function geziSayfasi({ yer: y, yerler, servis }) {
 ${y.gorsel ? `<figure class="haber-gorsel"><img src="/gezi/${h(y.gorsel.dosya)}" alt="${h(y.ad)}" width="1200" height="675"><figcaption>Fotoğraf: ${h(y.gorsel.yazar)} · ${h(y.gorsel.lisans)} · <a href="${h(y.gorsel.sayfa)}" rel="noopener" target="_blank">Wikimedia Commons</a></figcaption></figure>` : ''}
 ${dinleDugmesi()}
 ${y.spot ? `<p class="haber-spot">${h(y.spot)}</p>` : ''}
+${video ? videoGomme(video) : ''}
 <div class="gezi-ozet">
   <div><small>Nerede?</small><b>${h(ilceAd(y.ilce))}, Mersin</b>${km != null ? `<span>Şehir merkezinin ${yon(MERKEZ, y.koord)}, kuş uçuşu yaklaşık ${km} km</span>` : ''}</div>
   <div><small>Nasıl gidilir?</small><b>Özel araç ya da ilçe dolmuşları</b><span><a href="${h(harita)}" rel="noopener" target="_blank">Google Haritalar'da yol tarifi al →</a></span></div>

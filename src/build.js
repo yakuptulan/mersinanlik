@@ -28,6 +28,8 @@ import { arsivAySayfasi } from './templates/arsiv.js';
 import { arsivYukle } from './lib/arsiv.js';
 import * as R from './templates/rehber.js';
 import * as B from './templates/bilgi.js';
+import * as V from './templates/video.js';
+import * as VR from './templates/veri.js';
 import { LIGLER } from './lib/spor.js';
 import { baslikTemizle, kategoriBul, htmlKacis } from './lib/text.js';
 import { kendiSayfasiVar, sayfasiVar, haberYolu, kapakAdresi } from './templates/parcalar.js';
@@ -271,7 +273,28 @@ export function insaEt({ simdi = Date.now() } = {}) {
   } catch {}
   const geziler = geziYerleri(geziVeri);
   ekle('/gezi/', geziListeSayfasi({ yerler: geziler, servis }));
-  for (const yer of geziler) ekle(geziYolu(yer.slug), geziSayfasi({ yer, yerler: geziler, servis }));
+  // Kendi Reels videolarımız: /video/ (yalnız paylaşım zamanı gelmiş ve yazısı hazır olanlar)
+  let videolar = [];
+  try {
+    const vv = JSON.parse(fs.readFileSync(path.join(VERI_KLASORU, 'video.json'), 'utf8'));
+    const kq = JSON.parse(fs.readFileSync(path.join(VERI_KLASORU, 'reels-kuyruk.json'), 'utf8'));
+    videolar = V.yayindakiVideolar(vv, Array.isArray(kq) ? kq : kq.kuyruk, simdi);
+  } catch {}
+  const geziVideo = (slug) => videolar.find((v) => v.ilgili === `gezi:${slug}`);
+  for (const yer of geziler) ekle(geziYolu(yer.slug), geziSayfasi({ yer, yerler: geziler, servis, video: geziVideo(yer.slug) }));
+  // Veri haberleri (Veri Masası): /veri/
+  let veriYazilari = [];
+  try {
+    veriYazilari = (JSON.parse(fs.readFileSync(path.join(VERI_KLASORU, 'veri.json'), 'utf8')).yazilar || []).filter((y) => Date.parse(y.tarih) <= simdi).sort((a, b) => Date.parse(b.tarih) - Date.parse(a.tarih));
+  } catch {}
+  if (veriYazilari.length) {
+    ekle('/veri/', VR.veriListeSayfasi({ yazilar: veriYazilari, servis }));
+    for (const yazi of veriYazilari) ekle(VR.veriYolu(yazi.slug), VR.veriSayfasi({ yazi, yazilar: veriYazilari, servis }));
+  }
+  if (videolar.length) {
+    ekle('/video/', V.videoListeSayfasi({ videolar, servis }));
+    for (const video of videolar) ekle(V.videoYolu(video.id), V.videoSayfasi({ video, videolar, servis }));
+  }
   if (ozetArsiv.length) {
     ekle('/gunun-ozeti/', S.ozetSayfasi({ ozet: ozetArsiv[0], arsiv: ozetArsiv, hikayeler, servis, son: true }));
     for (const o of ozetArsiv) ekle(`/gunun-ozeti/${o.tarih}/`, S.ozetSayfasi({ ozet: o, arsiv: ozetArsiv, hikayeler, servis }));
