@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T08:33:08.525Z",
+ "guncelleme": "2026-12-15T09:02:57.312Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -74,8 +74,8 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 14,
-   "durum": "Kuvvetli yağmur",
+   "sicaklik": 13,
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-15",
@@ -183,7 +183,7 @@
   },
   "erdemli": {
    "sicaklik": 12,
-   "durum": "Yağmurlu",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-15",
@@ -218,7 +218,7 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 7,
+   "sicaklik": 8,
    "durum": "Kuvvetli yağmur",
    "gunler": [
     {
@@ -291,7 +291,7 @@
   },
   "mut": {
    "sicaklik": 10,
-   "durum": "Bulutlu",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-15",
@@ -362,8 +362,8 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 11,
-   "durum": "Yağmurlu",
+   "sicaklik": 12,
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-15",
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-15T08:33:13.518Z",
+  "guncelleme": "2026-12-15T09:03:02.255Z",
   "liste": [
    {
     "ad": "Ayben Eczanesi",
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-15T08:33:14.630Z",
+  "guncelleme": "2026-12-15T09:03:03.430Z",
   "liste": [
    {
     "tur": "su",
@@ -1067,7 +1067,7 @@
   "kaynakSaati": "2026-12-15 11:33:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-15T08:33:20.530Z",
+  "guncelleme": "2026-12-15T09:03:10.085Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -21303,7 +21303,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-15T08:33:21.007Z",
+  "guncelleme": "2026-12-15T09:03:11.264Z",
   "liste": [
    {
     "yol": "/haber/kadin-gucuyle-kalkinma-projesi-nin-son-duragi-mersin-oldu-1ua8iy5/",
@@ -21319,10 +21319,6 @@
    },
    {
     "yol": "/haber/piyasalarda-gunun-kapanisi-bist-100-endeksi-1-26-yukseldi-k27bdd/",
-    "sayi": 6
-   },
-   {
-    "yol": "/haber/toroslar-in-yuksek-kesimlerinde-kar-mesaisi-o7c6re/",
     "sayi": 6
    },
    {
@@ -21374,15 +21370,15 @@
     "sayi": 1
    },
    {
+    "yol": "/yapay-zeka-ilkeleri/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/direksiyon-uygulama-sinavi-formatoru-yetistirme-kursu-acilis-programi-37w1in/",
     "sayi": 1
    },
    {
     "yol": "/haber/mersin-yargisinda-kapsamli-atamalar-xxqo1m/",
-    "sayi": 1
-   },
-   {
-    "yol": "/yapay-zeka-ilkeleri/",
     "sayi": 1
    },
    {
@@ -21408,10 +21404,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-15T08:34:13.987Z",
+  "guncelleme": "2026-12-15T09:03:13.270Z",
   "deniz": {
    "sicaklik": 17.5,
-   "dalga": 0.74
+   "dalga": 0.76
   },
   "hava": {
    "aqi": 0,
@@ -21421,20 +21417,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-15T08:34:25.621Z",
+  "guncelleme": "2026-12-15T09:03:24.769Z",
   "giden": [
-   {
-    "no": [
-     "TK2455"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-15T08:45:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "BOARDING",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2101"
@@ -21456,7 +21440,7 @@
     "planlanan": "2026-12-15T10:30:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21902,6 +21886,18 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2455"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-16T08:45:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
