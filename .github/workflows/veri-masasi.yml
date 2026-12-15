@@ -1,0 +1,22 @@
+name: Veri Masası (elle)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  yaz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: node src/veri-masasi.js --simdi
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash
+      - name: Kaydet
+        run: |
+          git config user.name "mersinanlik-bot"; git config user.email "bot@mersinanlik.com"
+          git add data/veri.json
+          git commit -qm "Veri Masası raporu" && (git pull -q --rebase && git push -q) || true

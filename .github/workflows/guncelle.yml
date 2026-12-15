@@ -114,6 +114,12 @@ jobs:
       - name: Veriden otomatik haberler (akaryakıt, deprem, su, hava, eczane, okul, yollar…)
         run: node src/otomatik.js
 
+      - name: Veri Masası (haftalık kesinti, aylık akaryakıt ve deprem raporları)
+        run: node src/veri-masasi.js || true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash
+
       - name: Günün özeti (sabah bülteni)
         run: node src/ozet.js ${{ inputs.bilgi_zorla && '--simdi' || '' }}
         env:
