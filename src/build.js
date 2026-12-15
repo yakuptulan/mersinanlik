@@ -124,7 +124,7 @@ export function insaEt({ simdi = Date.now() } = {}) {
   const sayfalar = [];
   const ekle = (yol, html, haritaya = true) => {
     yaz(yol, html);
-    if (haritaya) sayfalar.push(yol);
+    if (haritaya && !html.includes('content="noindex')) sayfalar.push(yol); // noindex sayfa site haritasına girmez
   };
 
   ekle('/', S.anaSayfa({ hikayeler, servis, simdi }));

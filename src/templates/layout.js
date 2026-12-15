@@ -1,3 +1,4 @@
+import ILLER81 from '../iller.json' with { type: 'json' };
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { SITE, ILCELER } from '../config.js';
@@ -102,8 +103,16 @@ function uyariBantlari() {
 // Reklam kodu yalnızca içeriği dolu, dizine açık sayfalarda yüklenir (ince/noindex ve kurumsal sayfalarda yok)
 const REKLAMSIZ = ['/ara/', '/menu/', '/durum/', '/404', '/gizlilik/', '/cerez-politikasi/', '/kunye/', '/iletisim/', '/duzeltme-politikasi/', '/yayin-ilkeleri/', '/yapay-zeka-ilkeleri/', '/hakkimizda/', '/kaynaklarimiz/', '/gundemim/', '/reklam/'];
 const reklamliSayfa = (yol, noindex) => !noindex && !REKLAMSIZ.some((y) => yol.startsWith(y));
+// Diğer 80 ilin şablon sayfaları (akaryakıt, namaz, deprem, okul, hava): ziyaretçiye açık ama Google'a ve reklama kapalı.
+// AdSense 15 Ara 2026 "Düşük değerli içerik" reddi: yerel bir sitede 80 il için çoğaltılmış şablon sayfalar ince/kapı sayfası sayılıyor.
+const DIGER_ILLER = new Set(ILLER81.map((i) => i.slug).filter((s) => s !== 'mersin'));
+export const ilDisiSayfa = (yol) => {
+  const m = /^\/(akaryakit|namaz-vakti|son-depremler|okullar-tatil-mi|hava-durumu)\/([a-z0-9-]+)\/$/.exec(yol || '');
+  return Boolean(m && DIGER_ILLER.has(m[2]));
+};
 
-export function sayfa({ kanonikYol = null, baslik, aciklama = SITE.description, yol = '/', aktif = yol, ust = '', icerik, noindex = false, jsonLd = null, hava = null, ekVeri = null, gorsel = null, tur = 'website', tema = undefined }) {
+export function sayfa({ kanonikYol = null, baslik, aciklama = SITE.description, yol = '/', aktif = yol, ust = '', icerik, noindex: noindexIstek = false, jsonLd = null, hava = null, ekVeri = null, gorsel = null, tur = 'website', tema = undefined }) {
+  const noindex = noindexIstek || ilDisiSayfa(yol);
   const t = temaSahnesi(tema === undefined ? temaBul(yol) : tema);
   const tamBaslik = baslik ? `${baslik} | ${SITE.name}` : `Mersin Haber – Son Dakika Mersin Haberleri | ${SITE.name}`;
   const kanonik = SITE.url + (kanonikYol || yol);

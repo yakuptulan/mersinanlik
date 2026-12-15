@@ -50,7 +50,8 @@ export function mahalleSayfasi({ m, servis, kardesler }) {
   const hv = servis?.hava?.[m.ilce];
   const eczaneler = (servis?.eczane?.liste || []).filter((e) => e.ilce === m.ilce);
   const buradaki = eczaneler.filter((e) => sade(e.adres || '').includes(m.anahtar));
-  const icerikVar = m.kesintiler.length || m.haberler.length;
+  // Yalnız gerçekten içeriği olan mahalle sayfası dizine girer (tek haber/birkaç kesinti satırı ince sayfa sayılır)
+  const icerikVar = m.haberler.length >= 3 || (m.haberler.length >= 2 && m.kesintiler.length >= 3);
   const baslik = `${m.ad} Mahallesi (${ilce.ad}) su kesintisi, haberler ve nöbetçi eczane`;
   const sonKesinti = m.kesintiler[0];
   const ozet = m.aktif.length
