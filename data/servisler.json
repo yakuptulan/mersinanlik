@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T19:01:05.970Z",
+ "guncelleme": "2026-12-15T19:05:31.742Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
@@ -39,13 +39,13 @@
   },
   "anamur": {
    "sicaklik": 11,
-   "durum": "Yağmurlu",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-15",
      "min": 10,
      "max": 11,
-     "durum": "Hafif sağanak"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-16",
@@ -110,14 +110,14 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 11,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 10,
+   "durum": "Hafif sağanak",
    "gunler": [
     {
      "tarih": "2026-12-15",
      "min": 10,
-     "max": 11,
-     "durum": "Hafif yağmurlu"
+     "max": 10,
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-16",
@@ -327,7 +327,7 @@
   },
   "silifke": {
    "sicaklik": 10,
-   "durum": "Kuvvetli yağmur",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-15",
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-15T19:01:09.556Z",
+  "guncelleme": "2026-12-15T19:05:35.426Z",
   "liste": [
    {
     "ad": "Ayben Eczanesi",
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-15T19:01:10.706Z",
+  "guncelleme": "2026-12-15T19:05:36.573Z",
   "liste": [
    {
     "tur": "su",
@@ -1060,7 +1060,7 @@
   "kaynakSaati": "2026-12-15 21:50:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-15T19:01:16.450Z",
+  "guncelleme": "2026-12-15T19:05:41.060Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -21296,7 +21296,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-15T19:01:20.289Z",
+  "guncelleme": "2026-12-15T19:05:42.162Z",
   "liste": [
    {
     "yol": "/",
@@ -21327,11 +21327,11 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-de-hastalik-tespit-edilen-3-bin-600-fidan-yakilarak-imha-edildi-y8un2s/",
+    "yol": "/haber/66-ilde-yasa-disi-bahis-operasyonlarinda-1012-supheli-yakalandi-wzh3xi/",
     "sayi": 2
    },
    {
-    "yol": "/haber/66-ilde-yasa-disi-bahis-operasyonlarinda-1012-supheli-yakalandi-wzh3xi/",
+    "yol": "/haber/mersin-de-hastalik-tespit-edilen-3-bin-600-fidan-yakilarak-imha-edildi-y8un2s/",
     "sayi": 2
    },
    {
@@ -21397,7 +21397,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-15T19:01:21.691Z",
+  "guncelleme": "2026-12-15T19:05:43.632Z",
   "deniz": {
    "sicaklik": 17.3,
    "dalga": 0.96
@@ -21410,20 +21410,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-15T19:01:32.781Z",
+  "guncelleme": "2026-12-15T19:05:54.652Z",
   "giden": [
-   {
-    "no": [
-     "PC2093"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-15T19:05:00.000Z",
-    "tahmini": "2026-12-15T20:00:00.000Z",
-    "kapi": "104",
-    "durum": "KAPIYA GİDİNİZ",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2471"
@@ -21433,7 +21421,7 @@
     "planlanan": "2026-12-15T20:00:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21949,6 +21937,18 @@
     "planlanan": "2026-12-16T18:25:00.000Z",
     "tahmini": null,
     "kapi": "106",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3603"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Antalya",
+    "planlanan": "2026-12-16T19:05:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
     "durum": "",
     "hat": "ic"
    }
