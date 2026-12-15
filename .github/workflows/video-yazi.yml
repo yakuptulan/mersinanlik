@@ -1,0 +1,21 @@
+name: Video yazıları
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  yaz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: node scripts/video-yazi.js
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Kaydet
+        run: |
+          git config user.name "mersinanlik-bot"; git config user.email "bot@mersinanlik.com"
+          git add data/video.json
+          git commit -qm "Video yazıları" && (git pull -q --rebase && git push -q) || true
