@@ -2645,16 +2645,17 @@
    ]
   },
   "2026-12-15": {
-   "guncelleme": "2026-12-15T13:53:44.809Z",
-   "mersinHaber": 71,
-   "kendiYazimiz": 67,
-   "turkiyeDunya": 194,
-   "otomatik": 6,
+   "guncelleme": "2026-12-15T14:07:11.885Z",
+   "mersinHaber": 72,
+   "kendiYazimiz": 68,
+   "turkiyeDunya": 202,
+   "otomatik": 7,
    "otomatikTurler": {
     "ucus": 1,
     "yakit": 1,
     "piyasa": 1,
-    "su": 3
+    "su": 3,
+    "eczane": 1
    },
    "otomatikBasliklar": [
     {
@@ -2686,15 +2687,19 @@
      "baslik": "Erdemli'de su kesintisi (15 Aralık): Adnan Menderes, Fatih ve 1 mahalle daha",
      "tur": "su",
      "saat": "15:40"
+    },
+    {
+     "baslik": "Mersin nöbetçi eczaneler: 15 Aralık Salı",
+     "tur": "eczane",
+     "saat": "17:07"
     }
    ],
-   "gorsel": 47,
+   "gorsel": 48,
    "bilgi": 2,
    "gezi": 0,
    "kaynakHatalari": [
     "tarim-mersin (fetch failed)",
-    "tarsus-universitesi (fetch failed)",
-    "mersinhabermerkezi (HTTP 502)"
+    "tarsus-universitesi (fetch failed)"
    ]
   }
  }
