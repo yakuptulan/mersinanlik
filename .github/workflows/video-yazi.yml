@@ -14,6 +14,7 @@ jobs:
       - run: node scripts/video-yazi.js
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash
       - name: Kaydet
         run: |
           git config user.name "mersinanlik-bot"; git config user.email "bot@mersinanlik.com"
