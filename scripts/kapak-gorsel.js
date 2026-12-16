@@ -7,9 +7,11 @@ const TOKEN = process.env.VERTEX_TOKEN;
 const istekler = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 fs.mkdirSync('kapak-gorsel', { recursive: true });
 const URL = (m) => `https://aiplatform.googleapis.com/v1/projects/mersinanlik/locations/global/publishers/google/models/${m}:generateContent`;
+const bekle = (ms) => new Promise((r) => setTimeout(r, ms));
 for (const { ad, istem } of istekler) {
+  await bekle(8000); // dakika kotasına takılmamak için aralık
   if (!butceVar(FIYAT.proGorsel, { gunlukHaric: true })) { console.log('Bütçe yok, durdu.'); break; }
-  for (const model of ['gemini-3-pro-image', 'gemini-2.5-flash-image']) {
+  for (const model of ['gemini-3-pro-image', 'gemini-3-pro-image', 'gemini-3-pro-image', 'gemini-2.5-flash-image']) {
     try {
       const r = await fetch(URL(model), { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${TOKEN}` },
         body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: istem }] }], generationConfig: { responseModalities: ['IMAGE'], imageConfig: { aspectRatio: '9:16' } } }) });
@@ -19,6 +21,6 @@ for (const { ad, istem } of istekler) {
       fs.writeFileSync(`kapak-gorsel/${ad}.png`, Buffer.from(p.inlineData.data, 'base64'));
       harcamaYaz('kapak-gorsel', model.includes('pro') ? FIYAT.proGorsel : FIYAT.gorsel);
       console.log('Tamam:', ad, model); break;
-    } catch (e) { console.log('Hata', ad, model, e.message); }
+    } catch (e) { console.log('Hata', ad, model, e.message); if (e.message.includes('429')) await bekle(30000); }
   }
 }
