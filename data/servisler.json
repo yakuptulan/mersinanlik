@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-16T05:32:15.982Z",
+ "guncelleme": "2026-12-16T06:02:06.637Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 11,
+   "sicaklik": 12,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -74,7 +74,7 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 11,
+   "sicaklik": 12,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-16T05:32:19.767Z",
+  "guncelleme": "2026-12-16T06:02:10.525Z",
   "liste": [
    {
     "ad": "Babacan Eczanesi",
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-16T05:32:20.765Z",
+  "guncelleme": "2026-12-16T06:02:11.636Z",
   "liste": [
    {
     "tur": "su",
@@ -823,6 +823,41 @@
       "ad": "Silifke",
       "mahalleler": [
        "Toros"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Şehitishak mahallesi arızadan dolayı bir kısmında kesinti uygulanmaktadır saat 12:00’de su verilmesi planlanmaktadır",
+    "baslangic": "2026-12-16T05:50:00.000Z",
+    "bitis": "2026-12-16T09:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Şehitishak"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Bozyazı İlçesi Kötekler Mahallesinde yapılan hat yenileme çalışması nedeniyle Kötekler,Narince,Beyreli ve Denizciler Mahallelerinde saat 18:00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-16T06:01:43.000Z",
+    "bitis": "2026-12-16T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "bozyazi",
+      "ad": "Bozyazı",
+      "mahalleler": [
+       "Beyreli",
+       "Denizciler",
+       "Kötekler",
+       "Narince"
       ]
      }
     ]
@@ -1001,7 +1036,7 @@
   "kaynakSaati": "2026-12-16 08:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-16T05:32:26.846Z",
+  "guncelleme": "2026-12-16T06:02:17.740Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -21137,11 +21172,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-16T05:32:27.422Z",
+  "guncelleme": "2026-12-16T06:02:18.224Z",
   "liste": [
    {
     "yol": "/",
-    "sayi": 6
+    "sayi": 10
    },
    {
     "yol": "/haber/toroslar-in-uretken-kadinlari-belgesel-oluyor-1b0t5j3/",
@@ -21246,33 +21281,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-16T05:33:14.661Z",
+  "guncelleme": "2026-12-16T06:02:19.430Z",
   "deniz": {
    "sicaklik": 17.1,
-   "dalga": 0.56
+   "dalga": 0.52
   },
   "hava": {
-   "aqi": 25,
-   "pm25": 6.5,
-   "pm10": 11,
+   "aqi": 31,
+   "pm25": 7.7,
+   "pm10": 11.9,
    "uvMax": 1.4
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-16T05:33:25.652Z",
+  "guncelleme": "2026-12-16T06:02:30.421Z",
   "giden": [
-   {
-    "no": [
-     "XQ9007"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
-    "planlanan": "2026-12-16T05:50:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3011"
@@ -21282,7 +21305,7 @@
     "planlanan": "2026-12-16T06:05:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21294,7 +21317,7 @@
     "planlanan": "2026-12-16T06:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21306,7 +21329,7 @@
     "planlanan": "2026-12-16T06:35:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21318,7 +21341,7 @@
     "planlanan": "2026-12-16T06:45:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21330,7 +21353,7 @@
     "planlanan": "2026-12-16T06:50:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21342,7 +21365,7 @@
     "planlanan": "2026-12-16T07:35:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21704,45 +21727,21 @@
     "kapi": "106",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3011"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-17T05:45:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "TK2452"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-16T05:40:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3600"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Antalya",
-    "planlanan": "2026-12-16T06:00:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3707"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Trabzon",
-    "planlanan": "2026-12-16T06:00:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İPTAL",
-    "hat": "ic"
-   },
    {
     "no": [
      "VF4086"
@@ -22158,6 +22157,18 @@
     "havayolu": "Pegasus",
     "yer": "Antalya",
     "planlanan": "2026-12-17T05:25:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2452"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-17T05:40:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
