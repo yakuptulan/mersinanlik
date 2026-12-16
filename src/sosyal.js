@@ -531,7 +531,7 @@ export function sabahVerisi(simdi = Date.now()) {
   for (const e of (servis.etkinlik?.liste || []).filter((e) => e.tarih === bugun).slice(0, 2)) one.push({ tur: 'Etkinlik', renk: '#D6409F', metin: `${e.saat ? e.saat.replace(':', '.') + ' · ' : ''}${e.baslik.replace(/^Mersin Büyükşehir Belediyesi\s*/i, '').replace(/[!'’]?\s*(de|da)? buluşalım!?$/i, '')}` });
   for (const m of Object.values(servis.spor?.ligler || {}).flatMap((l) => l.maclar || []).filter((m) => m.mersin && m.tarih === bugun).slice(0, 2)) one.push({ tur: 'Maç', renk: '#2B9A66', metin: `${(m.saat || '').replace(':', '.')} · ${m.ev} – ${m.dep}` });
   for (const d of (servis.deprem || []).filter((d) => d.il === 'Mersin' && d.buyukluk >= 3 && simdi - Date.parse(d.tarih) < 864e5).slice(0, 1)) one.push({ tur: 'Deprem', renk: '#9333EA', metin: `${d.yer}'da ${String(d.buyukluk).replace('.', ',')} büyüklüğünde deprem` });
-  const mansetler = haberler().filter((h) => !h.genel && h.durum === 'yayinda' && !(h.riskNedenleri || []).length && !AYAR.haricKategori.has(h.kategori) && simdi - Date.parse(h.ilkGorulme) < 18 * 36e5).sort((x, z) => (z.kaynaklar?.length || 1) - (x.kaynaklar?.length || 1)).slice(0, 10);
+  const mansetler = haberler().filter((h) => !h.genel && h.durum === 'yayinda' && !(h.riskNedenleri || []).length && !AYAR.haricKategori.has(h.kategori) && !karanlikMi(h) && simdi - Date.parse(h.ilkGorulme) < 18 * 36e5).sort((x, z) => (z.kaynaklar?.length || 1) - (x.kaynaklar?.length || 1)).slice(0, 10);
   for (const m of mansetler) one.push({ tur: 'Gündem', renk: '#E5484D', metin: m.baslik });
   return {
     bugun, gunAd, hicri: nm?.hicri || '', eczane: eczBugun.length, eczIlce: eczIlce.size,
