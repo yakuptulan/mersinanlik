@@ -537,6 +537,8 @@ export function sabahVerisi(simdi = Date.now()) {
     bugun, gunAd, hicri: nm?.hicri || '', eczane: eczBugun.length, eczIlce: eczIlce.size,
     hava: hg ? { min: hg.min, max: hg.max, durum: hg.durum } : null,
     tahmin: gunler.filter((x) => x.tarih > bugun).slice(0, 3).map((x) => ({ gun: kisaGunAdi(x.tarih), min: x.min, max: x.max, durum: x.durum })),
+    // Kaydırmalı kapak için 5 günlük (bugün dahil)
+    tahmin5: gunler.filter((x) => x.tarih >= bugun).slice(0, 5).map((x) => ({ gun: x.tarih === bugun ? 'Bugün' : kisaGunAdi(x.tarih), min: x.min, max: x.max, durum: x.durum })),
     namaz: nm || null, su, suYer, gram: pk.gram, ceyrek: pk.ceyrek, usd: pk.usd, eur: pk.eur, is,
     yakit: yakit ? { benzin: yakit.benzin, motorin: yakit.motorin, lpg: yakit.lpg || lpg } : null,
     one,
@@ -963,9 +965,10 @@ export async function sabahAppleCiz(v, klasor, { koyu = false, harman = false } 
   // 1) Kapak: hava durumu widget'ı + "Bu sabah" listesi
   {
     const hw = W - 112;
-    const tahmin = v.tahmin.map((x, i) => {
-      const cx = 56 + 90 + i * ((hw - 180) / 2);
-      return `${t(cx, 640, x.gun.replace('.', ''), 26, '#FFFFFF', 600, 'text-anchor="middle" fill-opacity="0.85"')}${havaIkonu(x.durum, cx, 690, 0.95)}${t(cx, 752, `${x.max}°  ${x.min}°`, 27, '#FFFFFF', 600, 'text-anchor="middle"')}`;
+    const gunlerT = v.tahmin5?.length ? v.tahmin5 : v.tahmin;
+    const tahmin = gunlerT.map((x, i) => {
+      const cx = 56 + 84 + i * ((hw - 168) / Math.max(gunlerT.length - 1, 1));
+      return `${t(cx, 640, x.gun.replace('.', ''), 25, '#FFFFFF', 600, 'text-anchor="middle" fill-opacity="0.85"')}${havaIkonu(x.durum, cx, 690, 0.85)}${t(cx, 752, `${x.max}° ${x.min}°`, 25, '#FFFFFF', 600, 'text-anchor="middle"')}`;
     }).join('');
     const satirlar = [
       [P.yesil, 'arti', 'Nöbetçi eczaneler', v.eczane ? `${v.eczane} eczane, ${v.eczIlce} ilçe` : 'Liste sitede'],
