@@ -1230,6 +1230,13 @@ async function hazirla() {
       fs.mkdirSync(KART_KLASORU, { recursive: true });
       await sabahKartiCiz(v, path.join(KART_KLASORU, `sabah-${v.bugun}.jpg`));
       d.kuyruk.sabah = { gun: v.bugun, platformlar: sabahPlatform };
+      // 16 Ara 2026: sabah kartı 5 sayfalık kaydırmalı gönderi (harman tema); çizilemezse tek kart kullanılır
+      try {
+        const dosyalar = await sabahAppleCiz(v, path.join(KART_KLASORU, `sabah-${v.bugun}`), { harman: true });
+        d.kuyruk.sabah.sayfalar = dosyalar.map((f) => path.basename(f));
+      } catch (e) {
+        console.log('Sabah carousel çizilemedi, tek kart kullanılacak:', e.message);
+      }
     }
   }
   const sabahta = (p) => d.kuyruk.sabah?.platformlar.includes(p);
@@ -1298,7 +1305,9 @@ async function paylas() {
     const v = sabahVerisi();
     const gorsel = `${SITE.url}/sosyal/sabah-${kuyruk.sabah.gun}.jpg`;
     d.sabah ||= {};
-    const yayinda = await fetch(gorsel, { method: 'HEAD', signal: AbortSignal.timeout(20000) }).then((r) => r.ok).catch(() => false);
+    const sayfaUrl = (kuyruk.sabah.sayfalar || []).map((f) => `${SITE.url}/sosyal/sabah-${kuyruk.sabah.gun}/${f}`);
+    const kontrol = (u) => fetch(u, { method: 'HEAD', signal: AbortSignal.timeout(20000) }).then((r) => r.ok).catch(() => false);
+    const yayinda = (await kontrol(gorsel)) && (await Promise.all(sayfaUrl.map(kontrol))).every(Boolean);
     if (!yayinda) console.log('Sabah kartı görseli henüz yayında değil, sonraki çalışmada denenecek:', gorsel);
     const ikiKez = async (is) => {
       try { return await is(); } catch (e) {
@@ -1309,7 +1318,14 @@ async function paylas() {
     };
     if (yayinda && kuyruk.sabah.platformlar.includes('facebook')) {
       try {
-        await ikiKez(() => graph(`/${sayfa.id}/photos`, { method: 'POST', govde: { url: gorsel, caption: sabahMetni(v, 'facebook') }, token: sayfa.access_token }));
+        if (sayfaUrl.length > 1) {
+          // Albüm: fotoğraflar yayımlanmadan yüklenir, sonra tek gönderide birleştirilir
+          await ikiKez(async () => {
+            const idler = [];
+            for (const u of sayfaUrl) idler.push((await graph(`/${sayfa.id}/photos`, { method: 'POST', govde: { url: u, published: 'false' }, token: sayfa.access_token })).id);
+            await graph(`/${sayfa.id}/feed`, { method: 'POST', govde: { message: sabahMetni(v, 'facebook'), attached_media: JSON.stringify(idler.map((id) => ({ media_fbid: id }))) }, token: sayfa.access_token });
+          });
+        } else await ikiKez(() => graph(`/${sayfa.id}/photos`, { method: 'POST', govde: { url: gorsel, caption: sabahMetni(v, 'facebook') }, token: sayfa.access_token }));
         d.sabah.facebook = kuyruk.sabah.gun;
         console.log('Facebook sabah kartı paylaşıldı');
       } catch (e) {
@@ -1331,7 +1347,24 @@ async function paylas() {
         try {
           await ikiKez(async () => {
             if (await zatenVar()) return;
-            const kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { image_url: gorsel, caption: sabahMetni(v, 'instagram') } });
+            const bekle = async (id) => {
+              for (let i = 0; i < 15; i++) {
+                const st = await graph(`/${id}?fields=status_code`);
+                if (st.status_code === 'FINISHED') return;
+                if (st.status_code === 'ERROR') throw new Error('Instagram görseli işlenemedi');
+                await new Promise((r) => setTimeout(r, 3000));
+              }
+            };
+            let kap;
+            if (sayfaUrl.length > 1) {
+              const cocuklar = [];
+              for (const u of sayfaUrl) {
+                const c = await graph(`/${ig.id}/media`, { method: 'POST', govde: { image_url: u, is_carousel_item: 'true' } });
+                await bekle(c.id);
+                cocuklar.push(c.id);
+              }
+              kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { media_type: 'CAROUSEL', children: cocuklar.join(','), caption: sabahMetni(v, 'instagram') } });
+            } else kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { image_url: gorsel, caption: sabahMetni(v, 'instagram') } });
             for (let i = 0; i < 10; i++) {
               const st = await graph(`/${kap.id}?fields=status_code`);
               if (st.status_code === 'FINISHED') break;

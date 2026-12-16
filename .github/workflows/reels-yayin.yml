@@ -4,6 +4,10 @@ name: Reels paylaş (hızlı)
 # yalnızca zamanı gelmiş Reels'i paylaşır, böylece video 19.30'dan önce yayında olur.
 on:
   workflow_dispatch: {}
+  # Yedek: Cloudflare zamanlayıcısı çalışmazsa GitHub'ın kendi zamanlayıcısı (gecikmeli olabilir). Paylaşılmış video tekrar paylaşılmaz.
+  schedule:
+    - cron: '24 16 * * *'
+    - cron: '50 16 * * *'
 
 concurrency:
   group: reels-yayin
