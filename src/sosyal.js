@@ -718,7 +718,7 @@ export async function sabahCarouselCiz(v, klasor) {
 ${yazi(56, 168, baslik, 58, '#FFFFFF', 700)}
 ${alt ? yazi(58, 214, alt, 24, GRI, 500) : ''}`;
   const alt = (i, sag = 'mersinanlik.com') => `${noktalar(i)}${yazi(56, H - 52, sag, 24, CY, 700)}${i < SAYFA - 1 ? `${yazi(W - 92, H - 52, 'Kaydır', 24, '#FFFFFF', 700, 'text-anchor="end"')}<path d="M${W - 82} ${H - 60} h18 m-7 -7 l7 7 l-7 7" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>` : ''}`;
-  const svgAc = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="${ZEMIN}"/>`;
+  const svgAc = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs><radialGradient id="o1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient><radialGradient id="o2"><stop offset="0" stop-color="#7C5CFF" stop-opacity="0.2"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/></radialGradient></defs><rect width="${W}" height="${H}" fill="#081127"/><circle cx="${W + 40}" cy="80" r="560" fill="url(#o1)"/><circle cx="-60" cy="${H - 60}" r="620" fill="url(#o2)"/>`;
   const ciz = async (svg, ad) => {
     const png = new Resvg(svg, { font: { fontFiles: ['assets/fonts/Poppins-Bold.ttf', 'assets/fonts/Poppins-Medium.ttf'], loadSystemFonts: true, defaultFontFamily: 'Poppins' }, fitTo: { mode: 'width', value: W } }).render().asPng();
     const yol = path.join(klasor, ad);
@@ -791,29 +791,61 @@ ${alt(0)}</svg>`, '1-kapak.jpg'));
     const ay = (m) => ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'][+m - 1];
     const aralik = saat ? `${+saat[1]} ${ay(saat[2])} ${saat[3].replace(':', '.')} – ${+saat[4]} ${ay(saat[5])} ${saat[6].replace(':', '.')}` : '';
     cikti.push(await ciz(`${svgAc}${ust('Nöbetçi eczaneler', aralik)}
-<rect x="${56 + SUTUN + 15}" y="262" width="2" height="${H - 262 - 140}" fill="#FFFFFF" fill-opacity="0.1"/>
-${kolon(sol, 56)}${kolon(sag, 56 + SUTUN + 32)}
+<rect x="40" y="252" width="${SUTUN + 32}" height="${H - 252 - 120}" rx="28" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/><rect x="${40 + SUTUN + 48}" y="252" width="${SUTUN + 32}" height="${H - 252 - 120}" rx="28" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/>
+${kolon(sol, 66)}${kolon(sag, 40 + SUTUN + 48 + 26)}
 ${alt(1, 'Adresler: mersinanlik.com')}</svg>`, '2-eczane.jpg'));
   }
 
-  // 3) Kesintiler
+  // 3) Kesintiler (modern: cam kartlar, mahalle çipleri, göreli bitiş saati)
   {
-    const fmt = (t) => new Intl.DateTimeFormat('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(Date.parse(t)).replace(':', '.');
-    let y = 290;
-    const kartlar = v.su.slice(0, 5).map((k) => {
-      const ilce = k.ilceler.map((i) => i.ad).join(', ');
-      const mah = k.ilceler.flatMap((i) => i.mahalleler || []);
-      const mahSat = satirlara(mah.length ? `${mah.join(', ')} mahalleleri` : 'Mahalle bilgisi sitede', 26, W - 112 - 64).slice(0, 2);
-      const h0 = 70 + mahSat.length * 36 + 54;
-      const out = `<rect x="56" y="${y}" width="${W - 112}" height="${h0}" rx="24" fill="${KART}"/><rect x="56" y="${y}" width="8" height="${h0}" rx="4" fill="#3E8EDE"/>
-${yazi(88, y + 52, `💧 ${ilce}`.replace('💧 ', ''), 34, '#FFFFFF', 700)}${yazi(W - 88, y + 52, 'SU', 22, '#5AB0FF', 700, 'text-anchor="end" letter-spacing="2"')}
-${mahSat.map((t, i) => yazi(88, y + 100 + i * 36, t, 26, '#D5DEEF', 500)).join('')}
-${yazi(88, y + 100 + mahSat.length * 36 + 16, k.bitis ? `Tahmini bitiş: ${fmt(k.bitis)}` : 'Bitiş saati duyurulmadı', 23, '#FDB833', 700)}`;
-      y += h0 + 24;
+    const yarin = trGun(Date.parse(`${v.bugun}T12:00:00+03:00`) + 864e5);
+    const bitisYaz = (t) => {
+      const g = trGun(Date.parse(t));
+      const sa = new Intl.DateTimeFormat('tr-TR', { timeZone: 'Europe/Istanbul', hour: '2-digit', minute: '2-digit' }).format(Date.parse(t)).replace(':', '.');
+      if (g === v.bugun) return `Bugün ${sa}`;
+      if (g === yarin) return `Yarın ${sa}`;
+      return `${new Intl.DateTimeFormat('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: 'long' }).format(Date.parse(t))} ${sa}`;
+    };
+    const damla = (x, y, r, renk) => `<path d="M${x} ${y - r * 1.35} C${x + r * 0.9} ${y - r * 0.2} ${x + r} ${y + r * 0.2} ${x + r} ${y + r * 0.35} A${r} ${r} 0 1 1 ${x - r} ${y + r * 0.35} C${x - r} ${y + r * 0.2} ${x - r * 0.9} ${y - r * 0.2} ${x} ${y - r * 1.35}Z" fill="${renk}"/>`;
+    const saatIkon = (x, y, renk) => `<circle cx="${x}" cy="${y}" r="13" fill="none" stroke="${renk}" stroke-width="3"/><path d="M${x} ${y - 7} V${y} L${x + 6} ${y + 4}" stroke="${renk}" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+    const IC = W - 112 - 72;
+    const kartlar = v.su.slice(0, 4).map((k) => {
+      const ilce = k.ilceler.map((i) => i.ad).join(' · ');
+      const mah = [...new Set(k.ilceler.flatMap((i) => i.mahalleler || []))];
+      // Mahalle çiplerini satırlara diz
+      const cipler = [];
+      let cx = 0, satir = 0;
+      for (const m of mah.slice(0, 8)) {
+        const w = Math.round(genislik(m, 24) + 40);
+        if (cx + w > IC && cx > 0) { satir++; cx = 0; }
+        cipler.push({ m, x: cx, satir, w });
+        cx += w + 12;
+      }
+      const cipSatir = mah.length ? satir + 1 : 0;
+      const h0 = 166 + cipSatir * 58 + (cipSatir ? 14 : 0) + 30 + 44;
+      return { k, ilce, cipler, cipSatir, h0 };
+    });
+    const toplamH = kartlar.reduce((t, c) => t + c.h0 + 26, -26);
+    let y = v.su.length ? Math.max(290, Math.round(290 + (H - 160 - 290 - toplamH - 150) / 2)) : 0;
+    const kartSvg = kartlar.map(({ k, ilce, cipler, cipSatir, h0 }) => {
+      const x = 56;
+      let out = `<rect x="${x}" y="${y}" width="${W - 112}" height="${h0}" rx="32" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+<rect x="${x + 36}" y="${y + 36}" width="196" height="44" rx="22" fill="#3E8EDE" fill-opacity="0.2"/>${damla(x + 64, y + 58, 9, '#5AB0FF')}${yazi(x + 84, y + 66, 'SU KESİNTİSİ', 19, '#8CC8FF', 700, 'letter-spacing="1.5"')}
+${yazi(x + 36, y + 136, ilce, 44, '#FFFFFF', 700)}`;
+      const cy0 = y + 136 + 30;
+      for (const c of cipler) {
+        const cy = cy0 + c.satir * 58;
+        out += `<rect x="${x + 36 + c.x}" y="${cy}" width="${c.w}" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.09"/>${yazi(x + 36 + c.x + 20, cy + 31, c.m, 24, '#E3EAF7', 500)}`;
+      }
+      const by = cy0 + cipSatir * 58 + (cipSatir ? 14 : 0) + 30;
+      out += `${saatIkon(x + 50, by - 8, '#FDB833')}${yazi(x + 76, by, k.bitis ? `Tahmini bitiş: ${bitisYaz(k.bitis)}` : 'Bitiş saati duyurulmadı', 26, '#FDB833', 700)}`;
+      y += h0 + 26;
       return out;
     }).join('');
-    const bos = `<circle cx="${W / 2}" cy="600" r="90" fill="#12A594" fill-opacity="0.18"/>${yazi(W / 2, 630, '✓', 100, '#3DD6B5', 700, 'text-anchor="middle"')}${yazi(W / 2, 780, 'Bugün duyurulmuş kesinti yok', 40, '#FFFFFF', 700, 'text-anchor="middle"')}${yazi(W / 2, 830, 'Yeni duyuru gelirse sitede anında yayınlanır', 26, GRI, 500, 'text-anchor="middle"')}`;
-    cikti.push(await ciz(`${svgAc}${ust('Kesintiler', v.su.length ? 'MESKİ duyurularına göre' : '')}${v.su.length ? kartlar : bos}${alt(2)}</svg>`, '3-kesinti.jpg'));
+    const ipucu = v.su.length ? `<rect x="56" y="${H - 160 - 120}" width="${W - 112}" height="96" rx="28" fill="#22D3EE" fill-opacity="0.08" stroke="#22D3EE" stroke-opacity="0.25" stroke-width="1.5"/>${yazi(W / 2, H - 160 - 62, 'Mahallene göre tüm kesintiler: mersinanlik.com/kesintiler', 24, '#BFEFF7', 500, 'text-anchor="middle"')}` : '';
+    const bos = `<circle cx="${W / 2}" cy="620" r="120" fill="#3DD6B5" fill-opacity="0.12"/><circle cx="${W / 2}" cy="620" r="84" fill="#3DD6B5" fill-opacity="0.18"/><path d="M${W / 2 - 36} 622 l24 24 l48 -52" stroke="#3DD6B5" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${yazi(W / 2, 830, 'Bugün duyurulmuş kesinti yok', 42, '#FFFFFF', 700, 'text-anchor="middle"')}${yazi(W / 2, 882, 'Yeni duyuru gelirse sitede anında yayınlanır', 26, GRI, 500, 'text-anchor="middle"')}`;
+    const sayi = v.su.length ? `${v.su.length} aktif su kesintisi · MESKİ` : '';
+    cikti.push(await ciz(`${svgAc}${ust('Kesintiler', sayi)}${v.su.length ? kartSvg + ipucu : bos}${alt(2)}</svg>`, '3-kesinti.jpg'));
   }
 
   // 4) Fiyatlar: dünden bugüne
@@ -841,7 +873,7 @@ ${yazi(88, y + 100 + mahSat.length * 36 + 16, k.bitis ? `Tahmini bitiş: ${fmt(k
       if (!Number.isFinite(d)) return '';
       const dg = degisimOku(d, o);
       const ok = !dg ? '' : dg.yon === 0 ? yazi(W - 84, y + 49, '—', 26, GRI, 500, 'text-anchor="end"') : (() => { const renk = dg.yon > 0 ? '#FF6B6B' : '#3DD6B5'; const metin = tl(Math.abs(dg.f), k); const tx = W - 84 - genislik(metin, 24) - 14; const uc = dg.yon > 0 ? `${tx - 9},${y + 46} ${tx + 9},${y + 46} ${tx},${y + 30}` : `${tx - 9},${y + 30} ${tx + 9},${y + 30} ${tx},${y + 46}`; return `<polygon points="${uc}" fill="${renk}"/>${yazi(W - 84, y + 48, metin, 24, renk, 700, 'text-anchor="end"')}`; })();
-      const s = `<rect x="56" y="${y}" width="${W - 112}" height="76" rx="18" fill="${KART}"/>${yazi(84, y + 49, ad, 30, '#FFFFFF', 500)}${yazi(W - 250, y + 50, `${tl(d, k)} ${birim}`, 34, '#FFFFFF', 700, 'text-anchor="end"')}${ok}`;
+      const s = `<rect x="56" y="${y}" width="${W - 112}" height="76" rx="24" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/>${yazi(84, y + 49, ad, 30, '#FFFFFF', 500)}${yazi(W - 250, y + 50, `${tl(d, k)} ${birim}`, 34, '#FFFFFF', 700, 'text-anchor="end"')}${ok}`;
       y += 88;
       return s;
     }).join('');
@@ -874,7 +906,7 @@ ${yazi(88, y + 100 + mahSat.length * 36 + 16, k.bitis ? `Tahmini bitiş: ${fmt(k
     const by = Math.max(y + 6, 960);
     const bilgi = [v.namaz ? `İmsak ${v.namaz.imsak} · Akşam ${v.namaz.aksam}` : '', v.is ? `${v.is.acik} açık iş ilanı` : ''].filter(Boolean).join('   ·   ');
     cikti.push(await ciz(`${svgAc}${ust('Günün haberleri', '')}${parca}
-${etk ? `<rect x="56" y="${by}" width="${W - 112}" height="118" rx="22" fill="#2A1236"/><rect x="56" y="${by}" width="8" height="118" rx="4" fill="#D6409F"/>${yazi(88, by + 42, 'BU AKŞAM', 20, '#F08BD0', 700, 'letter-spacing="2"')}${satirlara(etkMetin, 27, W - 112 - 64).slice(0, 2).map((t, i) => yazi(88, by + 80 + i * 32, t, 27, '#FFFFFF', 700)).join('')}` : ''}
+${etk ? `<rect x="56" y="${by}" width="${W - 112}" height="118" rx="28" fill="#D6409F" fill-opacity="0.12" stroke="#D6409F" stroke-opacity="0.35" stroke-width="1.5"/>${yazi(88, by + 42, 'BU AKŞAM', 20, '#F08BD0', 700, 'letter-spacing="2"')}${satirlara(etkMetin, 27, W - 112 - 64).slice(0, 2).map((t, i) => yazi(88, by + 80 + i * 32, t, 27, '#FFFFFF', 700)).join('')}` : ''}
 ${yazi(W / 2, H - 120, bilgi, 22, GRI, 500, 'text-anchor="middle"')}
 ${alt(4, 'Hepsi mersinanlik.com’da')}</svg>`, '5-haber.jpg'));
   }
