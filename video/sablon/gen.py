@@ -60,7 +60,7 @@ def uret(senaryo_yol, kelime_json, cikis_dir, gorsel_dir):
     T = d['sure']
     z = Zaman(kel)
     outro_t = z.bul("Mersin'i Mersin Anlık'tan", kac=S.SLOGAN_KAC) - 0.15
-    SURE = round(T + 0.6, 2)
+    SURE = round(T + 2.4, 2)  # outro 2 sn daha ekranda
     os.makedirs(cikis_dir, exist_ok=True)
     os.makedirs(f'{cikis_dir}/img', exist_ok=True)
     for f in ['fonts/SpaceGrotesk.ttf']:
@@ -69,7 +69,7 @@ def uret(senaryo_yol, kelime_json, cikis_dir, gorsel_dir):
     shutil.copy('/home/claude/v/tpl/node_modules/gsap/dist/gsap.min.js', f'{cikis_dir}/gsap.min.js')
     shutil.copy('/home/claude/mersinanlik/assets/logo-seffaf.png', f'{cikis_dir}/img/logo.png')
 
-    katman, js = [], []
+    katman, js, gecis = [], [], []
     uc = getattr(S, 'uc_cfg', None)
     if uc:
         cfg = uc(z)
@@ -93,6 +93,15 @@ def uret(senaryo_yol, kelime_json, cikis_dir, gorsel_dir):
             shutil.copy(f'{gorsel_dir}/{src}', f'{cikis_dir}/img/{src}')
             icerik += f'<div class="foto" id="{sid}f" style="background-image:url(img/{src})"></div><div class="perde"></div>'
             js.append(f'tl.fromTo("#{sid}f",{{scale:1.04}},{{scale:1.13,duration:{bit - bas + 0.6:.2f},ease:"none"}},{bas:.2f});')
+        elif s.get('kart'):
+            src = s['kart']; b = src.replace('.jpg', '-bulanik.jpg')
+            for f in (src, b):
+                shutil.copy(f'{gorsel_dir}/{f}', f'{cikis_dir}/img/{f}')
+            ust = s.get('kart_ust', 540)
+            icerik += (f'<div class="zemin"></div><div class="foto" style="background-image:url(img/{b});opacity:.45;mix-blend-mode:luminosity"></div>'
+                       f'<div class="kartfoto" id="{sid}k" style="top:{ust}px"><img src="img/{src}"></div>')
+            js.append(f'tl.fromTo("#{sid}k img",{{scale:1.0}},{{scale:1.06,duration:{bit - bas + 0.6:.2f},ease:"none"}},{bas:.2f});')
+            js.append(f'tl.from("#{sid}k",{{y:40,opacity:0,duration:0.6,ease:"power3.out"}},{bas:.2f});')
         elif not s.get('seffaf'):
             icerik += '<div class="zemin"></div>'
         gler = ''
@@ -105,6 +114,9 @@ def uret(senaryo_yol, kelime_json, cikis_dir, gorsel_dir):
         if gler:
             icerik += f'<svg class="ciz" viewBox="0 0 1080 1920">{gler}</svg>'
         katman.append(f'<section class="sahne" id="{sid}">{icerik}</section>')
+        js.append(f'tl.set("#alt",{{y:{(s.get("kart_ust", 540) - 300) if s.get("kart") else 0}}},{bas:.2f});')
+        if bas > 0:
+            gecis.append(bas)
         giris = 0 if bas == 0 else 0.35
         if bas > 0:
             js.append(f'tl.fromTo("#{sid}",{{opacity:0}},{{opacity:1,duration:{giris},ease:"power2.out"}},{bas:.2f});')
@@ -121,7 +133,11 @@ def uret(senaryo_yol, kelime_json, cikis_dir, gorsel_dir):
             w = kel[i]['w']
             cls = 'k v' if temiz(w) in vurgu else 'k'
             spans.append(f'<span class="{cls}" id="w{i}">{html.escape(w)}</span>')
-            js.append(f'tl.fromTo("#w{i}",{{opacity:0,y:14,filter:"blur(6px)"}},{{opacity:1,y:0,filter:"blur(0px)",duration:0.22,ease:"power2.out"}},{kel[i]["s"] - 0.03:.2f});')
+            if 'v' in cls:
+                gol = 'drop-shadow(0 2px 4px rgba(0,0,0,.95)) drop-shadow(0 4px 16px rgba(0,0,0,.8))'
+                js.append(f'tl.fromTo("#w{i}",{{opacity:0,y:14,filter:"blur(6px) {gol}"}},{{opacity:1,y:0,filter:"blur(0px) {gol}",duration:0.22,ease:"power2.out"}},{kel[i]["s"] - 0.03:.2f});')
+            else:
+                js.append(f'tl.fromTo("#w{i}",{{opacity:0,y:14,filter:"blur(6px)"}},{{opacity:1,y:0,filter:"blur(0px)",duration:0.22,ease:"power2.out"}},{kel[i]["s"] - 0.03:.2f});')
             if 'v' in cls:
                 js.append(f'tl.fromTo("#w{i}",{{backgroundPosition:"180% 0"}},{{backgroundPosition:"-80% 0",duration:0.9,ease:"power1.inOut"}},{kel[i]["s"] + 0.1:.2f});')
         alt.append(f'<div class="obek" id="og{gi}">{" ".join(spans)}</div>')
@@ -143,6 +159,9 @@ def uret(senaryo_yol, kelime_json, cikis_dir, gorsel_dir):
         .replace('%%ALT%%', '\n'.join(alt)).replace('%%OUTRO%%', outro).replace('%%KAT%%', html.escape(S.KATEGORI)) \
         .replace('%%JS%%', '\n'.join(js))
     open(f'{cikis_dir}/index.html', 'w', encoding='utf8').write(sayfa)
+    import ogeler
+    sesler = [{'t': round(t, 3), 'tur': 'gecis'} for t in gecis] + [{'t': round(t, 3), 'tur': k} for t, k in ogeler.SES] + [{'t': round(o, 3), 'tur': 'outro'}]
+    json.dump({'sure': SURE, 'ses_sonu': T, 'sesler': sorted(sesler, key=lambda x: x['t'])}, open(f'{cikis_dir}/sesler.json', 'w'))
     json.dump({'name': S.SLUG}, open(f'{cikis_dir}/meta.json', 'w'))
     shutil.copy('/home/claude/v/tpl/hyperframes.json', f'{cikis_dir}/hyperframes.json')
     return SURE, o
@@ -160,28 +179,30 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#07111B}
 .foto{position:absolute;inset:0;background-size:cover;background-position:center;transform-origin:50% 60%}
 .perde{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,14,23,.72) 0%,rgba(6,14,23,.25) 30%,rgba(6,14,23,.30) 60%,rgba(6,14,23,.55) 100%)}
 #ust{position:absolute;top:262px;left:120px;right:120px;text-align:center;z-index:20}
-#ust .e{font-size:21px;font-weight:700;letter-spacing:.32em;color:#fff}
-#ust .e span{font-weight:400;color:#9FB2C3}
+#ust .e{font-size:21px;font-weight:700;letter-spacing:.32em;color:#fff;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 10px rgba(0,0,0,.85)}
+#ust .e span{font-weight:400;color:#C9D6E0}
 #ust .hat{position:relative;margin-top:22px;height:2px;background:rgba(255,255,255,.18)}
 #ilerle{position:absolute;left:0;top:0;height:2px;width:100%;background:#4FD8E8;transform-origin:0 50%;box-shadow:0 0 10px rgba(79,216,232,.6)}
 #alt{position:absolute;left:90px;right:90px;top:1090px;height:190px;z-index:15}
-.obek{position:absolute;left:0;right:0;top:0;text-align:center;font-size:58px;font-weight:500;line-height:1.2;letter-spacing:-.01em;opacity:0;text-shadow:0 2px 18px rgba(0,0,0,.65),0 0 3px rgba(0,0,0,.45)}
+.obek{position:absolute;left:0;right:0;top:0;text-align:center;font-size:58px;font-weight:500;line-height:1.2;letter-spacing:-.01em;opacity:0;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 10px rgba(0,0,0,.85),0 6px 34px rgba(0,0,0,.75)}
 .k{display:inline-block;opacity:0}
-.v{color:#4FD8E8;background:linear-gradient(100deg,#4FD8E8 40%,#E9FDFF 50%,#4FD8E8 60%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 0 14px rgba(79,216,232,.35))}
+.v{color:#4FD8E8;background:linear-gradient(100deg,#4FD8E8 40%,#E9FDFF 50%,#4FD8E8 60%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.95)) drop-shadow(0 4px 16px rgba(0,0,0,.8))}
 .ac{color:#4FD8E8}
+.kartfoto{position:absolute;left:40px;width:1000px;height:750px;border-radius:26px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55);outline:1px solid rgba(255,255,255,.12)}
+.kartfoto img{width:100%;height:100%;object-fit:cover;transform-origin:50% 50%}
 #etiketler{position:absolute;inset:0;pointer-events:none}
 .et{position:absolute;left:0;top:0;text-align:center;white-space:nowrap;opacity:0;text-shadow:0 2px 14px rgba(0,0,0,.6);transform-origin:50% 100%}
 .et-ad{font-size:36px;font-weight:600;color:#fff}
 .et-ilce{font-size:17px;font-weight:700;letter-spacing:.28em;color:#4FD8E8;margin-top:2px}
 .et-n{font-size:30px;font-weight:500;color:#E6F3F7;margin-top:2px}
-.baslik{position:absolute;left:80px;right:80px;text-align:center;font-weight:600;font-size:92px;line-height:1.04;letter-spacing:-.02em;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.baslik{position:absolute;left:80px;right:80px;text-align:center;font-weight:600;font-size:92px;line-height:1.04;letter-spacing:-.02em;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 10px rgba(0,0,0,.85),0 6px 34px rgba(0,0,0,.75)}
 .baslik .ac{display:block}
-.etiket{position:absolute;left:0;right:0;text-align:center;font-size:24px;font-weight:600;letter-spacing:.3em;color:#4FD8E8}
-.dev{position:absolute;left:0;right:0;text-align:center;font-weight:600;font-size:250px;line-height:1;letter-spacing:-.04em;color:#F4F8FA}
+.etiket{position:absolute;left:0;right:0;text-align:center;font-size:24px;font-weight:600;letter-spacing:.3em;color:#4FD8E8;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 10px rgba(0,0,0,.85),0 6px 34px rgba(0,0,0,.75)}
+.dev{position:absolute;left:0;right:0;text-align:center;font-weight:600;font-size:250px;line-height:1;letter-spacing:-.04em;color:#F4F8FA;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 10px rgba(0,0,0,.85),0 6px 34px rgba(0,0,0,.75)}
 .cip{position:absolute;left:50%;transform:translateX(-50%);padding:16px 30px;border:2px solid rgba(79,216,232,.85);border-radius:999px;font-size:30px;font-weight:600;letter-spacing:.14em;color:#EAF9FB;background:rgba(7,17,27,.55);white-space:nowrap}
-.madde{position:absolute;left:0;right:0;text-align:center;font-size:54px;font-weight:500}
+.madde{position:absolute;left:0;right:0;text-align:center;font-size:54px;font-weight:500;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 10px rgba(0,0,0,.85),0 6px 34px rgba(0,0,0,.75)}
 .madde i{display:inline-block;width:14px;height:14px;border-radius:50%;background:#4FD8E8;margin-right:22px;vertical-align:middle;box-shadow:0 0 12px rgba(79,216,232,.7)}
-.kaynak{position:absolute;left:0;right:0;text-align:center;font-size:20px;letter-spacing:.24em;color:#9FB2C3}
+.kaynak{position:absolute;left:0;right:0;text-align:center;font-size:20px;letter-spacing:.24em;color:#C9D6E0;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 10px rgba(0,0,0,.85),0 6px 34px rgba(0,0,0,.75)}
 .kart{position:absolute;left:120px;right:120px;padding:34px 40px;border-radius:26px;background:rgba(14,32,48,.78);border:1px solid rgba(79,216,232,.35);text-align:center}
 .kart .t{font-size:22px;letter-spacing:.3em;color:#4FD8E8;font-weight:700}
 .kart .m{margin-top:12px;font-size:50px;font-weight:600;line-height:1.1}
