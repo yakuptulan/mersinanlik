@@ -12,7 +12,11 @@ console.log('=== FACEBOOK ===');
 for (const p of fb.data) console.log(JSON.stringify({ t: p.created_time, tip: p.status_type, m: (p.message || '').slice(0, 90).replace(/\n/g, ' '), link: p.attachments?.data?.[0]?.url || '' }));
 const ig = sayfa.instagram_business_account;
 if (ig) {
-  const m = await g(`/${ig.id}/media?fields=timestamp,caption,media_type,permalink&limit=40`, sayfa.access_token);
+  const m = await g(`/${ig.id}/media?fields=id,timestamp,caption,media_type,permalink,like_count,comments_count&limit=60`, sayfa.access_token);
   console.log('=== INSTAGRAM ===');
-  for (const p of m.data) console.log(JSON.stringify({ t: p.timestamp, tip: p.media_type, c: (p.caption || '').slice(0, 90).replace(/\n/g, ' '), u: p.permalink }));
+  for (const p of m.data) {
+    let erisim = null;
+    if (p.media_type === 'IMAGE') { try { const i = await g(`/${p.id}/insights?metric=reach,views`, sayfa.access_token); erisim = Object.fromEntries((i.data || []).map((x) => [x.name, x.values?.[0]?.value ?? x.total_value?.value])); } catch {} }
+    console.log(JSON.stringify({ t: p.timestamp, tip: p.media_type, b: p.like_count, y: p.comments_count, e: erisim, c: (p.caption || '').slice(0, 70).replace(/\n/g, ' ') }));
+  }
 }
