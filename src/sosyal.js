@@ -914,7 +914,8 @@ ${alt(4, 'Hepsi mersinanlik.com’da')}</svg>`, '5-haber.jpg'));
 }
 
 // ---------- Sabah carousel: Apple tarzı (açık zemin, iOS widget kartları) — deneme ----------
-export async function sabahAppleCiz(v, klasor, { koyu = false } = {}) {
+export async function sabahAppleCiz(v, klasor, { koyu = false, harman = false } = {}) {
+  if (harman) koyu = true;
   const sharp = (await import('sharp')).default;
   const { Resvg } = await import('@resvg/resvg-js');
   fs.mkdirSync(klasor, { recursive: true });
@@ -924,13 +925,17 @@ export async function sabahAppleCiz(v, klasor, { koyu = false } = {}) {
   const P = koyu
     ? { zemin: '#000000', kart: '#1C1C1E', yazi: '#FFFFFF', gri: '#8E8E93', acik: '#2C2C2E', mavi: '#0A84FF', cizgi: '#38383A', ok: '#48484A', nokta: '#48484A', yesil: '#30D158', kirmizi: '#FF453A', turuncu: '#FF9F0A', mor: '#BF5AF2', notr: '#636366', golge: 0 }
     : { zemin: '#F5F5F7', kart: '#FFFFFF', yazi: '#1D1D1F', gri: '#6E6E73', acik: '#F2F2F7', mavi: '#0071E3', cizgi: '#E5E5EA', ok: '#C7C7CC', nokta: '#C7C7CC', yesil: '#34C759', kirmizi: '#FF3B30', turuncu: '#FF9500', mor: '#AF52DE', notr: '#8E8E93', golge: 0.07 };
+  // Harman: Apple düzeni + lacivert zemin, ışık geçişleri, cam kartlar, turkuaz vurgu
+  if (harman) Object.assign(P, { zemin: '#081127', kart: '#FFFFFF', kartOp: 0.065, kenar: 0.12, yazi: '#FFFFFF', gri: '#9FB2D6', acik: '#FFFFFF', acikOp: 0.1, mavi: '#22D3EE', cizgi: '#FFFFFF', cizgiOp: 0.1, ok: '#5B6B8C', nokta: '#3A4A6B', notr: '#4A5A7A' });
   const SIYAH = P.yazi, GRI = P.gri, ACIK = P.acik, MAVI = P.mavi, CIZGI = P.cizgi;
   const SAYFA = 5;
   const t = (x, y, s, boyut, renk, agirlik = 600, ek = '', aile = 'Inter') => `<text x="${x}" y="${y}" font-family="${aile}" font-weight="${agirlik}" font-size="${boyut}" fill="${renk}" ${ek}>${kacis(s)}</text>`;
   const td = (x, y, s, boyut, renk, agirlik = 700, ek = '') => t(x, y, s, boyut, renk, agirlik, ek, 'Inter Display');
-  const kart = (x, y, w, h, r = 40, dolgu = P.kart) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${dolgu}" filter="url(#gl)"/>`;
+  const kart = (x, y, w, h, r = 40, dolgu = P.kart) => harman
+    ? `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${dolgu}" fill-opacity="${P.kartOp}" stroke="#FFFFFF" stroke-opacity="${P.kenar}" stroke-width="1.5"/>`
+    : `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${dolgu}" filter="url(#gl)"/>`;
   const kisaTarih = new Intl.DateTimeFormat('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: 'long' }).format(Date.parse(`${v.bugun}T12:00:00+03:00`));
-  const svgAc = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs><filter id="gl" x="-10%" y="-10%" width="120%" height="135%"><feDropShadow dx="0" dy="10" stdDeviation="20" flood-color="#000000" flood-opacity="${P.golge}"/></filter></defs><rect width="${W}" height="${H}" fill="${P.zemin}"/>`;
+  const svgAc = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs><filter id="gl" x="-10%" y="-10%" width="120%" height="135%"><feDropShadow dx="0" dy="10" stdDeviation="20" flood-color="#000000" flood-opacity="${P.golge}"/></filter><radialGradient id="o1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient><radialGradient id="o2"><stop offset="0" stop-color="#7C5CFF" stop-opacity="0.2"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/></radialGradient></defs><rect width="${W}" height="${H}" fill="${P.zemin}"/>${harman ? `<circle cx="${W + 40}" cy="80" r="560" fill="url(#o1)"/><circle cx="-60" cy="${H - 60}" r="620" fill="url(#o2)"/>` : ''}`;
   const rozet = koyu
     ? `<image href="data:image/png;base64,${logo}" x="${W - 56 - 150}" y="44" width="150" height="100"/>`
     : `<rect x="${W - 56 - 112}" y="52" width="112" height="112" rx="26" fill="#0A1530"/><image href="data:image/png;base64,${logo}" x="${W - 56 - 104}" y="80" width="96" height="64"/>`;
@@ -970,7 +975,7 @@ export async function sabahAppleCiz(v, klasor, { koyu = false } = {}) {
     ];
     const ly = 818, RH = 98;
     cikti.push(await ciz(`${svgAc}
-<defs><linearGradient id="hv" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="${koyu ? '#2B6FD8' : '#3D8BFF'}"/><stop offset="1" stop-color="${koyu ? '#0E3C9A' : '#1A5BD6'}"/></linearGradient></defs>
+<defs><linearGradient id="hv" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="${harman ? '#1C7FD6' : koyu ? '#2B6FD8' : '#3D8BFF'}"/><stop offset="1" stop-color="${harman ? '#123A8F' : koyu ? '#0E3C9A' : '#1A5BD6'}"/></linearGradient></defs>
 ${rozet}
 ${t(58, 92, 'Mersin\'de Bugün', 26, GRI, 600)}
 ${td(54, 172, v.gunAd, 70, SIYAH, 700, 'letter-spacing="-2"')}
@@ -980,7 +985,7 @@ ${v.hava ? `${t(96, 470, `${v.hava.max}°`, 190, '#FFFFFF', 400, 'letter-spacing
 <rect x="96" y="600" width="${hw - 80}" height="1.5" fill="#FFFFFF" fill-opacity="0.3"/>
 ${tahmin}
 ${kart(56, ly, hw, RH * 4 + 20, 40)}
-${satirlar.map(([r, ik, b, a], k) => { const y = ly + 10 + k * RH; return `${ikon(84, y + 20, r, ik)}${t(172, y + 50, b, 32, SIYAH, 600)}${t(172, y + 84, a, 24, GRI, 500)}<path d="M${W - 92} ${y + 42} l10 10 l-10 10" stroke="${P.ok}" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${k < 3 ? `<rect x="172" y="${y + RH - 1}" width="${hw - 140}" height="1.5" fill="${CIZGI}"/>` : ''}`; }).join('')}
+${satirlar.map(([r, ik, b, a], k) => { const y = ly + 10 + k * RH; return `${ikon(84, y + 20, r, ik)}${t(172, y + 50, b, 32, SIYAH, 600)}${t(172, y + 84, a, 24, GRI, 500)}<path d="M${W - 92} ${y + 42} l10 10 l-10 10" stroke="${P.ok}" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${k < 3 ? `<rect x="172" y="${y + RH - 1}" width="${hw - 140}" height="1.5" fill="${CIZGI}" fill-opacity="${P.cizgiOp ?? 1}"/>` : ''}`; }).join('')}
 ${alt(0)}</svg>`, '1-kapak.jpg'));
   }
 
@@ -1044,7 +1049,7 @@ ${alt(1)}</svg>`, '2-eczane.jpg'));
     const ks = kartlar.map(({ k, ilce, cip, cs, h0 }) => {
       let o = `${kart(56, y, W - 112, h0, 40)}<rect x="96" y="${y + 40}" width="180" height="44" rx="22" fill="${P.mavi}" fill-opacity="${koyu ? 0.22 : 0.12}"/>${t(186, y + 70, 'Su kesintisi', 22, P.mavi, 600, 'text-anchor="middle"')}${td(96, y + 146, ilce, 50, SIYAH, 700, 'letter-spacing="-1"')}`;
       const c0 = y + 176;
-      for (const c of cip) o += `<rect x="${96 + c.x}" y="${c0 + c.sat * 60}" width="${c.w}" height="48" rx="24" fill="${ACIK}"/>${t(96 + c.x + 20, c0 + c.sat * 60 + 32, c.m, 24, SIYAH, 500)}`;
+      for (const c of cip) o += `<rect x="${96 + c.x}" y="${c0 + c.sat * 60}" width="${c.w}" height="48" rx="24" fill="${ACIK}" fill-opacity="${P.acikOp ?? 1}"/>${t(96 + c.x + 20, c0 + c.sat * 60 + 32, c.m, 24, SIYAH, 500)}`;
       const by = c0 + cs * 60 + (cs ? 12 : 0) + 34;
       o += `<circle cx="110" cy="${by - 9}" r="13" fill="none" stroke="${P.turuncu}" stroke-width="3"/><path d="M110 ${by - 16} V${by - 9} L116 ${by - 5}" stroke="${P.turuncu}" stroke-width="3" fill="none" stroke-linecap="round"/>${t(136, by, k.bitis ? `Tahmini bitiş: ${bitisYaz(k.bitis)}` : 'Bitiş saati duyurulmadı', 27, P.turuncu, 600)}`;
       y += h0 + 28;
@@ -1079,7 +1084,7 @@ ${alt(1)}</svg>`, '2-eczane.jpg'));
         const renk = !dg || dg.yon === 0 ? P.notr : dg.yon > 0 ? P.kirmizi : P.yesil;
         const etiket = !dg ? '—' : dg.yon === 0 ? '0,00' : `${dg.yon > 0 ? '+' : '−'}${tl(Math.abs(dg.f), k)}`;
         const ew = 150;
-        out += `${t(96, yy + 58, isim, 32, SIYAH, 600)}${t(W - 96 - ew - 24, yy + 58, `${tl(d, k)} TL`, 32, SIYAH, 600, 'text-anchor="end"')}<rect x="${W - 96 - ew}" y="${yy + 22}" width="${ew}" height="50" rx="12" fill="${renk}"/>${t(W - 96 - ew / 2, yy + 56, etiket, 26, '#FFFFFF', 600, 'text-anchor="middle"')}${i < ok.length - 1 ? `<rect x="96" y="${yy + RH - 1}" width="${W - 192}" height="1.5" fill="${CIZGI}"/>` : ''}`;
+        out += `${t(96, yy + 58, isim, 32, SIYAH, 600)}${t(W - 96 - ew - 24, yy + 58, `${tl(d, k)} TL`, 32, SIYAH, 600, 'text-anchor="end"')}<rect x="${W - 96 - ew}" y="${yy + 22}" width="${ew}" height="50" rx="12" fill="${renk}"/>${t(W - 96 - ew / 2, yy + 56, etiket, 26, '#FFFFFF', 600, 'text-anchor="middle"')}${i < ok.length - 1 ? `<rect x="96" y="${yy + RH - 1}" width="${W - 192}" height="1.5" fill="${CIZGI}" fill-opacity="${P.cizgiOp ?? 1}"/>` : ''}`;
       });
       y += ok.length * RH + 34;
     }
@@ -1417,7 +1422,7 @@ if (mod === '--sabah-kart') {
 } else if (mod === '--sabah-carousel') {
   console.log(await sabahCarouselCiz(sabahVerisi(), process.argv[3] || 'sabah-carousel'));
 } else if (mod === '--sabah-apple') {
-  console.log(await sabahAppleCiz(sabahVerisi(), process.argv[3] || 'sabah-apple', { koyu: process.argv[4] === 'koyu' }));
+  console.log(await sabahAppleCiz(sabahVerisi(), process.argv[3] || 'sabah-apple', { koyu: process.argv[4] === 'koyu', harman: process.argv[4] === 'harman' }));
 } else if (mod === '--kart') {
   // Deneme: node src/sosyal.js --kart <haber-id|ilk> çıktı.jpg
   const id = process.argv[3];
