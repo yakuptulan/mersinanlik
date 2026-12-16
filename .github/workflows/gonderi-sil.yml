@@ -1,0 +1,25 @@
+name: Sosyal medya gönderisi sil
+
+on:
+  workflow_dispatch:
+    inputs:
+      haber_id:
+        description: Haber kimliği (data/sosyal.json içindeki id)
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  sil:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/gonderi-sil.js
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          HABER_ID: ${{ inputs.haber_id }}

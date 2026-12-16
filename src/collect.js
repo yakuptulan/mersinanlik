@@ -29,6 +29,7 @@ import { geminiHazirMi, topluOzetle, jsonYaz } from './lib/gemini.js';
 import { telegramHazirMi, onayIste, kararlariOku, sohbetBul } from './lib/telegram.js';
 import { isverenIlaniEkle } from './lib/isverenIlani.js';
 import { haberYolu } from './templates/parcalar.js';
+import { hikayeTemizle } from './lib/orgut-adi.js';
 
 const DURUM_DOSYASI = path.resolve('data/durum.json');
 
@@ -323,6 +324,12 @@ async function main() {
   const silinen = sahipsizleriSil(veri.hikayeler);
   if (silinen) console.log(`${silinen} eski görsel silindi.`);
 
+  // Soyadından türeyen örgüt adlarını çıkar (başlık değişirse eski adres yönlendirilsin)
+  for (const h of veri.hikayeler) {
+    const eskiYol = haberYolu(h);
+    hikayeTemizle(h);
+    if (haberYolu(h) !== eskiYol) h.eskiYollar = [...new Set([...(h.eskiYollar || []), eskiYol])];
+  }
   kaydet(veri);
   fs.writeFileSync(DURUM_DOSYASI, JSON.stringify(durum, null, 1));
   console.log(`Bitti: ${yeniSayi} yeni haber, ${yeniRiskliler.length} onaya gönderildi, toplam ${veri.hikayeler.length}.`);

@@ -46,6 +46,7 @@ Kurallar:
 - Kurum duyurularındaki övgü ve slogan dilini kullanma.
 - "Muhabirimiz", "DHA", "İHA", "AA", "haber merkezi", "sitemize" gibi kaynak sitenin kendisine ait ifadeleri kullanma.
 - Suç, kaza ve adli olaylarda kişilerin tam adını yazma (baş harfleri kullanılabilir); resmî görevlileri görevleriyle an.
+- Suç örgütlerini soyadından ya da aile adından türeyen adlarıyla anma (ör. "'X'ler suç örgütü" yazma); yalnızca "suç örgütü" de.
 - Yalnızca JSON döndür: [{"no": 1, "ozet": "...", "metin": "...", "detay": "..."}, ...]`;
 
 const cfHazir = () => Boolean(process.env.CLOUDFLARE_ACCOUNT_ID && process.env.CLOUDFLARE_API_TOKEN);
