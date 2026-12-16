@@ -23,9 +23,10 @@ export function bugunHarcanan() {
 }
 
 // Bu tutar harcanabilir mi?
-export function butceVar(tutar) {
+export function butceVar(tutar, { gunlukHaric = false } = {}) {
   const d = oku();
   if (trGun() > TAVAN.bitis) return false;
+  if (gunlukHaric) return d.toplam + tutar <= TAVAN.toplam; // elle tetiklenen tek seferlik işler (Reels görselleri)
   return (d.gunler[trGun()] || 0) + tutar <= TAVAN.gunluk && d.toplam + tutar <= TAVAN.toplam;
 }
 

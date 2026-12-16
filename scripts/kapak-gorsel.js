@@ -8,7 +8,7 @@ const istekler = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 fs.mkdirSync('kapak-gorsel', { recursive: true });
 const URL = (m) => `https://aiplatform.googleapis.com/v1/projects/mersinanlik/locations/global/publishers/google/models/${m}:generateContent`;
 for (const { ad, istem } of istekler) {
-  if (!butceVar(FIYAT.proGorsel)) { console.log('Bütçe yok, durdu.'); break; }
+  if (!butceVar(FIYAT.proGorsel, { gunlukHaric: true })) { console.log('Bütçe yok, durdu.'); break; }
   for (const model of ['gemini-3-pro-image', 'gemini-2.5-flash-image']) {
     try {
       const r = await fetch(URL(model), { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${TOKEN}` },
