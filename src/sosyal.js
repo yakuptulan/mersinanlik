@@ -151,10 +151,15 @@ function aday(platform, d, haric = new Set()) {
     // Yapay zekânın "durdurup okutur mu" puanı (igSkorOku) varsa: 6'nın altı elenir, yüksek olan öne geçer.
     const skor = igSkorOku();
     const igPuan = (h) => puan(h) + ((skor[h.id]?.s ?? 6) - 6) * 3;
-    return igListe(liste).filter((h) => (skor[h.id]?.s ?? 6) >= 6).sort((a, b) => igPuan(b) - igPuan(a))[0] || null;
+    // Suç, ölüm, kaza haberleri Instagram'da ikinci planda: yalnızca yapay zekâ "çok büyük olay" dediyse (16 Ara 2026)
+    return igListe(liste).filter((h) => (skor[h.id]?.s ?? 6) >= 6 && (!karanlikMi(h) || skor[h.id]?.buyuk === true)).sort((a, b) => igPuan(b) - igPuan(a))[0] || null;
   }
   return liste.sort((a, b) => puan(b) - puan(a))[0] || null;
 }
+
+// Suç, ölüm, kaza, şiddet haberi mi? (Instagram'da ancak çok büyük olaysa paylaşılır)
+const KARANLIK = /öldü|ölü |ölüm|ölen|hayatını kaybet|can verdi|cansız|ceset|cinayet|öldürül|intihar|bıçak|silahlı|kurşun|vuruldu|yaralan|kaza|çarpış|devril|yangın|alev|boğul|gözaltı|tutuklan|operasyon|uyuşturucu|kokain|esrar|suç örgüt|şüpheli|gasp|hırsız|dolandırıc|kavga|darp|tecavüz|istismar|taciz|cenaze|feci|kahreden|acı haber|vefat/i;
+export const karanlikMi = (h) => ['asayis', 'kaza'].includes(h.kategori) || KARANLIK.test(`${h.baslik} ${h.ozet || ''}`);
 
 // Sadece başlığı olan, özeti/metni yazılmamış haber paylaşılmaz (ne olduğu anlatılamıyor)
 const icerikVar = (h) => String(h.ozet || '').trim().length >= 60;
@@ -173,14 +178,16 @@ async function igPuanla(d) {
   if (!liste.length) return;
   const talimat = `Sen Mersin'de yerel bir haber hesabının (Instagram, takipçiler Mersinliler) sosyal medya editörüsün.
 Her haber için 1-10 arası "s" puanı ver: Instagram'da akışı kaydıran bir Mersinli bu haberde DURUP okur mu, merak eder mi, birine gönderir mi?
-Yüksek puan (8-10): şaşırtıcı, merak uyandıran, insanların günlük hayatını doğrudan etkileyen (fiyat, ulaşım, okul, güvenlik), ilginç olay, "bunu duydun mu?" dedirten, rekor/ilk/en.
+Yüksek puan (8-10): şaşırtıcı, merak uyandıran, güzel/olumlu, insanların günlük hayatını doğrudan etkileyen (fiyat, ulaşım, okul), ilginç olay, "bunu duydun mu?" dedirten, rekor/ilk/en.
+Suç, ölüm, kaza, yangın, şiddet, operasyon, gözaltı haberleri en fazla 4 puan alır; hesap bunları paylaşmak istemiyor.
+Ayrıca "buyuk" alanı: yalnızca Mersin'i derinden sarsan, herkesin konuştuğu ÇOK BÜYÜK bir olaysa true (ör. büyük deprem, çok sayıda ölümlü felaket, yerleşimi tehdit eden büyük orman yangını, şehri durduran olay). Sıradan kaza, operasyon, tek kişilik ölüm, asayiş haberi her zaman false.
 Orta (5-7): sıradan ama Mersinliyi ilgilendiren olay.
 Düşük (1-4): kurum açıklaması, tören, ziyaret, toplantı, proje tanıtımı, kuru istatistik, Mersin dışı, kimsenin paylaşmayacağı haber.
-Yalnızca JSON dizisi döndür: [{"i": sıra numarası, "s": puan}]`;
+Yalnızca JSON dizisi döndür: [{"i": sıra numarası, "s": puan, "buyuk": true|false}]`;
   const icerik = liste.map((h, i) => `${i}. ${h.baslik}${h.ozet ? ' — ' + String(h.ozet).slice(0, 160) : ''}`).join('\n');
   try {
     const cevap = await jsonYaz(talimat, icerik, { sicaklik: 0.2 });
-    for (const { i, s } of Array.isArray(cevap) ? cevap : []) if (liste[i] && Number.isFinite(+s)) skor[liste[i].id] = { s: +s, z: new Date().toISOString(), b: liste[i].baslik.slice(0, 80) };
+    for (const { i, s, buyuk } of Array.isArray(cevap) ? cevap : []) if (liste[i] && Number.isFinite(+s)) skor[liste[i].id] = { s: karanlikMi(liste[i]) && buyuk !== true ? Math.min(+s, 4) : +s, ...(buyuk === true ? { buyuk: true } : {}), z: new Date().toISOString(), b: liste[i].baslik.slice(0, 80) };
     fs.writeFileSync(IG_SKOR, JSON.stringify(skor, null, 1));
     console.log('Instagram merak puanları:', liste.map((h) => `${skor[h.id]?.s ?? '?'} ${h.baslik.slice(0, 50)}`).join(' | '));
   } catch (e) {
