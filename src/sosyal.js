@@ -25,7 +25,7 @@ const KART_KLASORU = 'dist/sosyal';
 export const AYAR = {
   facebook: { baslangic: '2026-11-23T09:00:00+03:00', gunluk: 8, araDakika: 75 },
   // Yeni hesabı korumak için ilk 3 gün günde 2 gönderi, sonra 3
-  instagram: { baslangic: '2026-11-23T09:00:00+03:00', gunluk: 3, ilkGunlerGunluk: 2, ilkGunlerBitis: '2026-11-26T00:00:00+03:00', araDakika: 180 },
+  instagram: { baslangic: '2026-11-23T09:00:00+03:00', gunluk: 5, temelGunluk: 3, ekPuan: 8, ilkGunlerGunluk: 2, ilkGunlerBitis: '2026-11-26T00:00:00+03:00', araDakika: 150 },
   sessizBas: 23, // 23:00 – 08:00 arası paylaşım yok
   sessizBit: 8,
   enEskiSaat: 6, // bundan eski haber paylaşılmaz
@@ -151,8 +151,11 @@ function aday(platform, d, haric = new Set()) {
     // Yapay zekânın "durdurup okutur mu" puanı (igSkorOku) varsa: 6'nın altı elenir, yüksek olan öne geçer.
     const skor = igSkorOku();
     const igPuan = (h) => puan(h) + ((skor[h.id]?.s ?? 6) - 6) * 3;
+    // Günün ilk 3 haberi 6+ puanla; 4. ve 5. haber yalnızca 8+ puanlı gerçekten merak uyandıran haberlerden (16 Ara 2026)
+    const bugun = (d.instagram || []).filter((x) => trGun(Date.parse(x.zaman)) === trGun()).length;
+    const esik = bugun >= AYAR.instagram.temelGunluk ? AYAR.instagram.ekPuan : 6;
     // Suç, ölüm, kaza haberleri Instagram'da ikinci planda: yalnızca yapay zekâ "çok büyük olay" dediyse (16 Ara 2026)
-    return igListe(liste).filter((h) => (skor[h.id]?.s ?? 6) >= 6 && (!karanlikMi(h) || skor[h.id]?.buyuk === true)).sort((a, b) => igPuan(b) - igPuan(a))[0] || null;
+    return igListe(liste).filter((h) => (skor[h.id]?.s ?? 6) >= esik && (bugun < AYAR.instagram.temelGunluk || skor[h.id]) && (!karanlikMi(h) || skor[h.id]?.buyuk === true)).sort((a, b) => igPuan(b) - igPuan(a))[0] || null;
   }
   return liste.sort((a, b) => puan(b) - puan(a))[0] || null;
 }
