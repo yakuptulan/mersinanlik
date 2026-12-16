@@ -16,6 +16,8 @@ jobs:
       CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CF_HESAP: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       GH_DISPATCH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}
+      TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
       AD: mersinanlik-zamanlayici
     steps:
       - uses: actions/checkout@v4
@@ -25,11 +27,12 @@ jobs:
         run: |
           set -euo pipefail
           API="https://api.cloudflare.com/client/v4/accounts/$CF_HESAP/workers/scripts/$AD"
-          jq -n --arg t "$GH_DISPATCH_TOKEN" '{
+          jq -n --arg t "$GH_DISPATCH_TOKEN" --arg tg "$TG_TOKEN" --arg tc "$TG_CHAT" '{
             main_module: "index.js",
             compatibility_date: "2026-11-01",
             observability: {enabled: true},
-            bindings: [{type: "secret_text", name: "GH_TOKEN", text: $t}]
+            bindings: ([{type: "secret_text", name: "GH_TOKEN", text: $t}]
+              + (if $tg != "" then [{type: "secret_text", name: "TG_TOKEN", text: $tg}, {type: "secret_text", name: "TG_CHAT", text: $tc}] else [] end))
           }' > /tmp/meta.json
           echo "1) Kod yükleniyor"
           curl -sS -X PUT "$API" -H "Authorization: Bearer $CF_TOKEN" \
