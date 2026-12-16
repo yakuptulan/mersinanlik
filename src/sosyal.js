@@ -686,6 +686,201 @@ function kisaltGenislik(metin, boyut, genis) {
   return m.replace(/\s+\S*$/, '').replace(/[,;:\-–·]$/, '').trim() + '…';
 }
 
+// ---------- Sabah kartı: kaydırmalı (carousel) sürüm, 5 sayfa (16 Ara 2026 deneme) ----------
+const baslikDuzelt = (t) => String(t || '').toLocaleLowerCase('tr-TR').replace(/(^|[\s(/-])(\p{L})/gu, (_, a, b) => a + b.toLocaleUpperCase('tr-TR'));
+function mahalleAdi(adres = '') {
+  const m = String(adres).match(/^(.*?)\s*(MAH\.?|MAHALLESİ|MH\.?)(?=\s|$|\d|\.)/i);
+  return m ? `${baslikDuzelt(m[1].replace(/[.,]+$/, '').trim())} Mah.` : '';
+}
+function oncekiGun(gecmis, bugun) {
+  const g = Object.keys(gecmis || {}).filter((x) => x < bugun).sort();
+  return g.length ? gecmis[g.at(-1)] : null;
+}
+function degisimOku(simdiki, onceki) {
+  if (!Number.isFinite(simdiki) || !Number.isFinite(onceki) || !onceki) return null;
+  const f = simdiki - onceki;
+  if (Math.abs(f) / onceki < 0.0005) return { yon: 0, f };
+  return { yon: f > 0 ? 1 : -1, f };
+}
+
+export async function sabahCarouselCiz(v, klasor) {
+  const sharp = (await import('sharp')).default;
+  const { Resvg } = await import('@resvg/resvg-js');
+  fs.mkdirSync(klasor, { recursive: true });
+  const logo = fs.readFileSync('assets/logo-seffaf.png').toString('base64');
+  const servis = JSON.parse(fs.readFileSync('data/servisler.json', 'utf8'));
+  const CY = '#22D3EE', ZEMIN = '#0A1530', KART = '#12244D', GRI = '#9FB2D6';
+  const SAYFA = 5;
+  const kisaTarih = new Intl.DateTimeFormat('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: 'long' }).format(Date.parse(`${v.bugun}T12:00:00+03:00`)).toLocaleUpperCase('tr-TR');
+  const noktalar = (i) => Array.from({ length: SAYFA }, (_, k) => `<rect x="${W / 2 - SAYFA * 14 + k * 28 + (k > i ? 20 : 0)}" y="${H - 66}" width="${k === i ? 36 : 14}" height="14" rx="7" fill="${k === i ? CY : '#FFFFFF'}" fill-opacity="${k === i ? 1 : 0.28}"/>`).join('');
+  const ust = (baslik, alt) => `${yazi(56, 92, `MERSİN'DE BUGÜN · ${kisaTarih}`, 22, CY, 700, 'letter-spacing="2.5"')}
+<image href="data:image/png;base64,${logo}" x="${W - 52 - 132}" y="40" width="132" height="88"/>
+${yazi(56, 168, baslik, 58, '#FFFFFF', 700)}
+${alt ? yazi(58, 214, alt, 24, GRI, 500) : ''}`;
+  const alt = (i, sag = 'mersinanlik.com') => `${noktalar(i)}${yazi(56, H - 52, sag, 24, CY, 700)}${i < SAYFA - 1 ? `${yazi(W - 92, H - 52, 'Kaydır', 24, '#FFFFFF', 700, 'text-anchor="end"')}<path d="M${W - 82} ${H - 60} h18 m-7 -7 l7 7 l-7 7" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>` : ''}`;
+  const svgAc = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="${ZEMIN}"/>`;
+  const ciz = async (svg, ad) => {
+    const png = new Resvg(svg, { font: { fontFiles: ['assets/fonts/Poppins-Bold.ttf', 'assets/fonts/Poppins-Medium.ttf'], loadSystemFonts: true, defaultFontFamily: 'Poppins' }, fitTo: { mode: 'width', value: W } }).render().asPng();
+    const yol = path.join(klasor, ad);
+    await sharp(png).jpeg({ quality: 90, mozjpeg: true }).toFile(yol);
+    return yol;
+  };
+  const cikti = [];
+
+  // 1) Kapak: büyük hava durumu + içindekiler
+  {
+    let arka = '';
+    try { arka = `<image href="data:image/jpeg;base64,${(await sharp('assets/kapak-mersin.jpg').resize(W, H, { fit: 'cover' }).jpeg({ quality: 85 }).toBuffer()).toString('base64')}" x="0" y="0" width="${W}" height="${H}"/>`; } catch {}
+    const ic = [
+      ['#12A594', 'Nöbetçi eczaneler', v.eczane ? `${v.eczane} eczane · ${v.eczIlce} ilçe` : 'Liste sitede'],
+      ['#3E8EDE', 'Kesintiler', v.su.length ? `${v.su.length} su kesintisi` : 'Duyurulmuş kesinti yok'],
+      ['#EF5F00', 'Akaryakıt, altın, döviz', 'Dünden bugüne değişim'],
+      ['#E5484D', 'Günün haberleri', 've bugünün etkinlikleri'],
+    ];
+    const tahmin = v.tahmin.map((t, i) => {
+      const x = 56 + i * 140;
+      return `${yazi(x + 50, 560, t.gun.replace('.', ''), 24, '#C9D4EA', 700, 'text-anchor="middle"')}${havaIkonu(t.durum, x + 50, 608, 0.9)}${yazi(x + 50, 672, `${t.max}° / ${t.min}°`, 23, '#FFFFFF', 700, 'text-anchor="middle"')}`;
+    }).join('');
+    cikti.push(await ciz(`${svgAc}${arka}
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${ZEMIN}" stop-opacity="0.55"/><stop offset="0.45" stop-color="${ZEMIN}" stop-opacity="0.82"/><stop offset="1" stop-color="${ZEMIN}" stop-opacity="0.97"/></linearGradient></defs>
+<rect width="${W}" height="${H}" fill="url(#g)"/>
+<image href="data:image/png;base64,${logo}" x="${W - 52 - 165}" y="40" width="165" height="110"/>
+${yazi(56, 100, "MERSİN'DE BUGÜN", 30, CY, 700, 'letter-spacing="3"')}
+${yazi(56, 176, v.gunAd, 62, '#FFFFFF', 700)}
+${v.hicri ? yazi(58, 222, v.hicri, 24, GRI, 500) : ''}
+${v.hava ? `${havaIkonu(v.hava.durum, 130, 380, 2.6)}${yazi(240, 440, `${v.hava.max}°`, 170, '#FFFFFF', 700)}${yazi(246, 496, `${v.hava.durum} · en düşük ${v.hava.min}°`, 28, '#C9D4EA', 500)}` : ''}
+${tahmin}
+<rect x="56" y="742" width="${W - 112}" height="2" fill="#FFFFFF" fill-opacity="0.15"/>
+${yazi(56, 800, 'BU SABAH NELER VAR?', 22, CY, 700, 'letter-spacing="2"')}
+${ic.map(([r, b, a], k) => { const y = 872 + k * 104; return `<rect x="56" y="${y - 38}" width="8" height="74" rx="4" fill="${r}"/>${yazi(88, y, b, 38, '#FFFFFF', 700)}${yazi(88, y + 34, a, 24, GRI, 500)}`; }).join('')}
+${alt(0)}</svg>`, '1-kapak.jpg'));
+  }
+
+  // 2) Nöbetçi eczaneler, ilçe ilçe (iki sütun)
+  {
+    const ecz = (servis.eczane?.liste || []).filter((e) => String(e.saat || '').startsWith(v.bugun.split('-').reverse().join('.')));
+    const gruplar = [];
+    for (const e of ecz) { let g = gruplar.find((x) => x.ilce === e.ilce); if (!g) gruplar.push((g = { ilce: e.ilce, ad: ILCE_AD[e.ilce] || baslikDuzelt(e.bolge), liste: [] })); g.liste.push(e); }
+    gruplar.sort((a, b) => b.liste.length - a.liste.length || a.ad.localeCompare(b.ad, 'tr'));
+    let BAS = 46, SAT = 62, BOSLUK = 18, OLCEK = 1;
+    const yuk = (g) => BAS + g.liste.length * SAT + BOSLUK;
+    const yer = H - 150 - 290;
+    const toplam = gruplar.reduce((t, g) => t + yuk(g), 0);
+    const sol = [], sag = [];
+    let ys = 0;
+    for (const g of gruplar) { if (ys + yuk(g) / 2 <= toplam / 2) { sol.push(g); ys += yuk(g); } else sag.push(g); }
+    const enUzun = Math.max(sol.reduce((t, g) => t + yuk(g), 0), sag.reduce((t, g) => t + yuk(g), 0));
+    if (enUzun > yer) { OLCEK = yer / enUzun; BAS *= OLCEK; SAT *= OLCEK; BOSLUK *= OLCEK; }
+    const fA = Math.round(25 * Math.max(OLCEK, 0.8)), fM = Math.round(19 * Math.max(OLCEK, 0.84)), fB = Math.round(22 * Math.max(OLCEK, 0.85));
+    const SUTUN = (W - 112 - 32) / 2;
+    const kolon = (liste, x) => {
+      let y = 300;
+      return liste.map((g) => {
+        let out = `${yazi(x, y, g.ad.toLocaleUpperCase('tr-TR'), fB, '#3DD6B5', 700, 'letter-spacing="1.5"')}`;
+        y += BAS - 6;
+        for (const e of g.liste) {
+          const ad = kisaltGenislik(baslikDuzelt(e.ad).replace(/\s+Eczanesi$/i, ' Ecz.'), fA, SUTUN - 10);
+          out += `${yazi(x, y, ad, fA, '#FFFFFF', 700)}${yazi(x, y + Math.round(SAT * 0.44), kisaltGenislik(mahalleAdi(e.adres) || baslikDuzelt(e.adres), fM, SUTUN - 10), fM, GRI, 500)}`;
+          y += SAT;
+        }
+        y += BOSLUK;
+        return out;
+      }).join('');
+    };
+    const saat = (ecz[0]?.saat || '').match(/(\d\d)\.(\d\d)\.\d{4} (\d\d:\d\d) \/ (\d\d)\.(\d\d)\.\d{4} (\d\d:\d\d)/);
+    const ay = (m) => ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'][+m - 1];
+    const aralik = saat ? `${+saat[1]} ${ay(saat[2])} ${saat[3].replace(':', '.')} – ${+saat[4]} ${ay(saat[5])} ${saat[6].replace(':', '.')}` : '';
+    cikti.push(await ciz(`${svgAc}${ust('Nöbetçi eczaneler', aralik)}
+<rect x="${56 + SUTUN + 15}" y="262" width="2" height="${H - 262 - 140}" fill="#FFFFFF" fill-opacity="0.1"/>
+${kolon(sol, 56)}${kolon(sag, 56 + SUTUN + 32)}
+${alt(1, 'Adresler: mersinanlik.com')}</svg>`, '2-eczane.jpg'));
+  }
+
+  // 3) Kesintiler
+  {
+    const fmt = (t) => new Intl.DateTimeFormat('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(Date.parse(t)).replace(':', '.');
+    let y = 290;
+    const kartlar = v.su.slice(0, 5).map((k) => {
+      const ilce = k.ilceler.map((i) => i.ad).join(', ');
+      const mah = k.ilceler.flatMap((i) => i.mahalleler || []);
+      const mahSat = satirlara(mah.length ? `${mah.join(', ')} mahalleleri` : 'Mahalle bilgisi sitede', 26, W - 112 - 64).slice(0, 2);
+      const h0 = 70 + mahSat.length * 36 + 54;
+      const out = `<rect x="56" y="${y}" width="${W - 112}" height="${h0}" rx="24" fill="${KART}"/><rect x="56" y="${y}" width="8" height="${h0}" rx="4" fill="#3E8EDE"/>
+${yazi(88, y + 52, `💧 ${ilce}`.replace('💧 ', ''), 34, '#FFFFFF', 700)}${yazi(W - 88, y + 52, 'SU', 22, '#5AB0FF', 700, 'text-anchor="end" letter-spacing="2"')}
+${mahSat.map((t, i) => yazi(88, y + 100 + i * 36, t, 26, '#D5DEEF', 500)).join('')}
+${yazi(88, y + 100 + mahSat.length * 36 + 16, k.bitis ? `Tahmini bitiş: ${fmt(k.bitis)}` : 'Bitiş saati duyurulmadı', 23, '#FDB833', 700)}`;
+      y += h0 + 24;
+      return out;
+    }).join('');
+    const bos = `<circle cx="${W / 2}" cy="600" r="90" fill="#12A594" fill-opacity="0.18"/>${yazi(W / 2, 630, '✓', 100, '#3DD6B5', 700, 'text-anchor="middle"')}${yazi(W / 2, 780, 'Bugün duyurulmuş kesinti yok', 40, '#FFFFFF', 700, 'text-anchor="middle"')}${yazi(W / 2, 830, 'Yeni duyuru gelirse sitede anında yayınlanır', 26, GRI, 500, 'text-anchor="middle"')}`;
+    cikti.push(await ciz(`${svgAc}${ust('Kesintiler', v.su.length ? 'MESKİ duyurularına göre' : '')}${v.su.length ? kartlar : bos}${alt(2)}</svg>`, '3-kesinti.jpg'));
+  }
+
+  // 4) Fiyatlar: dünden bugüne
+  {
+    let pg = {}, ag = {};
+    try { pg = JSON.parse(fs.readFileSync('data/piyasa-gecmis.json', 'utf8')).gunler || {}; } catch {}
+    try { ag = JSON.parse(fs.readFileSync('data/akaryakit-gecmis.json', 'utf8')).gunler || {}; } catch {}
+    const po = oncekiGun(pg, v.bugun) || {}, ao = oncekiGun(ag, v.bugun) || {};
+    const satirlar = [
+      ['AKARYAKIT', '#EF5F00'],
+      ['Benzin', v.yakit?.benzin, ao.benzin, 2, 'TL/lt'],
+      ['Motorin', v.yakit?.motorin, ao.motorin, 2, 'TL/lt'],
+      ['LPG', v.yakit?.lpg, ao.lpg, 2, 'TL/lt'],
+      ['ALTIN', '#C98A00'],
+      ['Gram altın', v.gram?.satis, po.GRA, 0, 'TL'],
+      ['Çeyrek altın', v.ceyrek?.satis, po.CEYREKALTIN, 0, 'TL'],
+      ['DÖVİZ', '#0797B9'],
+      ['Dolar', v.usd?.satis, po.USD, 2, 'TL'],
+      ['Euro', v.eur?.satis, po.EUR, 2, 'TL'],
+    ];
+    let y = 300;
+    const out = satirlar.map((r) => {
+      if (r.length === 2) { y += y > 300 ? 22 : 0; const o = `${yazi(56, y + 10, r[0], 22, r[1], 700, 'letter-spacing="2"')}`; y += 30; return o; }
+      const [ad, d, o, k, birim] = r;
+      if (!Number.isFinite(d)) return '';
+      const dg = degisimOku(d, o);
+      const ok = !dg ? '' : dg.yon === 0 ? yazi(W - 84, y + 49, '—', 26, GRI, 500, 'text-anchor="end"') : (() => { const renk = dg.yon > 0 ? '#FF6B6B' : '#3DD6B5'; const metin = tl(Math.abs(dg.f), k); const tx = W - 84 - genislik(metin, 24) - 14; const uc = dg.yon > 0 ? `${tx - 9},${y + 46} ${tx + 9},${y + 46} ${tx},${y + 30}` : `${tx - 9},${y + 30} ${tx + 9},${y + 30} ${tx},${y + 46}`; return `<polygon points="${uc}" fill="${renk}"/>${yazi(W - 84, y + 48, metin, 24, renk, 700, 'text-anchor="end"')}`; })();
+      const s = `<rect x="56" y="${y}" width="${W - 112}" height="76" rx="18" fill="${KART}"/>${yazi(84, y + 49, ad, 30, '#FFFFFF', 500)}${yazi(W - 250, y + 50, `${tl(d, k)} ${birim}`, 34, '#FFFFFF', 700, 'text-anchor="end"')}${ok}`;
+      y += 88;
+      return s;
+    }).join('');
+    cikti.push(await ciz(`${svgAc}${ust('Fiyatlar', 'Dünden bugüne değişim')}${out}${alt(3)}</svg>`, '4-fiyat.jpg'));
+  }
+
+  // 5) Günün haberleri (görselli) + etkinlik + namaz/iş
+  {
+    const skor = igSkorOku();
+    const adaylar = haberler().filter((h) => !h.genel && h.durum === 'yayinda' && !(h.riskNedenleri || []).length && !AYAR.haricKategori.has(h.kategori) && !karanlikMi(h) && !bultenMi(h) && Date.now() - Date.parse(h.ilkGorulme) < 24 * 36e5 && kapakAdresi(h)?.src && !kapakAdresi(h).cizim)
+      .sort((a, b) => ((skor[b.id]?.s ?? 5) * 2 + (b.kaynaklar?.length || 1)) - ((skor[a.id]?.s ?? 5) * 2 + (a.kaynaklar?.length || 1)));
+    const sec = [];
+    for (const h of adaylar) { if (sec.length >= 3) break; if (!sec.some((x) => benzerMi(x, h))) sec.push(h); }
+    let y = 270, parca = '';
+    for (const h of sec) {
+      let foto = '';
+      try {
+        const k = kapakAdresi(h);
+        const dosya = path.join('public', k.src);
+        foto = `<clipPath id="c${h.id}"><rect x="56" y="${y}" width="230" height="200" rx="20"/></clipPath><image clip-path="url(#c${h.id})" href="data:image/jpeg;base64,${(await sharp(dosya).resize(230, 200, { fit: 'cover', position: 'attention' }).jpeg({ quality: 85 }).toBuffer()).toString('base64')}" x="56" y="${y}" width="230" height="200"/>`;
+      } catch {}
+      const kat = KAT[h.kategori] || GUNDEM;
+      const sat = satirlara(temizBaslik(h.baslik), 29, W - 112 - 230 - 30).slice(0, 4);
+      if (sat.length === 4) sat[3] = kisaltGenislik(sat[3] + ' …', 29, W - 112 - 260);
+      parca += `${foto}${yazi(312, y + 32, kat.ad.toLocaleUpperCase('tr-TR'), 19, kat.renk === '#3E4C6E' ? CY : kat.renk, 700, 'letter-spacing="1.5"')}${sat.map((t, i) => yazi(312, y + 76 + i * 38, t, 29, '#FFFFFF', 700)).join('')}`;
+      y += 228;
+    }
+    const etk = (servis.etkinlik?.liste || []).filter((e) => e.tarih === v.bugun).slice(0, 1)[0];
+    const etkMetin = etk ? `${etk.saat ? etk.saat.replace(':', '.') + ' · ' : ''}${etk.baslik.replace(/^Mersin Büyükşehir Belediyesi\s*/i, '').replace(/[!'’]?\s*(de|da)?\s*buluşalım!?\.?$/i, '').replace(/\s*söyleşimizde$/i, ' söyleşisi')}` : '';
+    const by = Math.max(y + 6, 960);
+    const bilgi = [v.namaz ? `İmsak ${v.namaz.imsak} · Akşam ${v.namaz.aksam}` : '', v.is ? `${v.is.acik} açık iş ilanı` : ''].filter(Boolean).join('   ·   ');
+    cikti.push(await ciz(`${svgAc}${ust('Günün haberleri', '')}${parca}
+${etk ? `<rect x="56" y="${by}" width="${W - 112}" height="118" rx="22" fill="#2A1236"/><rect x="56" y="${by}" width="8" height="118" rx="4" fill="#D6409F"/>${yazi(88, by + 42, 'BU AKŞAM', 20, '#F08BD0', 700, 'letter-spacing="2"')}${satirlara(etkMetin, 27, W - 112 - 64).slice(0, 2).map((t, i) => yazi(88, by + 80 + i * 32, t, 27, '#FFFFFF', 700)).join('')}` : ''}
+${yazi(W / 2, H - 120, bilgi, 22, GRI, 500, 'text-anchor="middle"')}
+${alt(4, 'Hepsi mersinanlik.com’da')}</svg>`, '5-haber.jpg'));
+  }
+  return cikti;
+}
+
 function sabahSirasi(platform, d, simdi = Date.now()) {
   if (simdi < Date.parse(AYAR[platform].baslangic)) return false;
   const dk = trDakika(simdi);
@@ -982,6 +1177,8 @@ if (mod === '--sabah-kart') {
   const v = sabahVerisi();
   await sabahKartiCiz(v, process.argv[3] || 'sabah.jpg');
   console.log(sabahMetni(v, 'facebook'));
+} else if (mod === '--sabah-carousel') {
+  console.log(await sabahCarouselCiz(sabahVerisi(), process.argv[3] || 'sabah-carousel'));
 } else if (mod === '--kart') {
   // Deneme: node src/sosyal.js --kart <haber-id|ilk> çıktı.jpg
   const id = process.argv[3];
