@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T16:04:05.955Z",
+ "guncelleme": "2026-12-17T16:34:01.308Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 8,
@@ -326,13 +326,13 @@
    ]
   },
   "silifke": {
-   "sicaklik": 7,
+   "sicaklik": 6,
    "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-17",
      "min": 5,
-     "max": 7,
+     "max": 6,
      "durum": "Açık"
     },
     {
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-17T16:04:10.979Z",
+  "guncelleme": "2026-12-17T16:34:15.685Z",
   "liste": [
    {
     "tur": "su",
@@ -809,22 +809,6 @@
        "Bahçe",
        "Çeltikçi",
        "Toros"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "MEZİTLİ İLÇESİ ATATÜRK MAHALLESİNDE OLUŞAN ŞEBEKE ARIZASI NEDENİYLE SAAT 19:30 A KADAR BİR KISIM SU KESİNTİSİ YAŞANACAKTIR.",
-    "baslangic": "2026-12-17T13:24:20.000Z",
-    "bitis": "2026-12-17T16:30:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "mezitli",
-      "ad": "Mezitli",
-      "mahalleler": [
-       "Atatürk"
       ]
      }
     ]
@@ -1768,7 +1752,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-17T15:33:50.388Z",
+  "guncelleme": "2026-12-17T16:34:31.543Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -3998,7 +3982,7 @@
       ]
      },
      "21": {
-      "alindi": "2026-12-16T16:13:14.943Z",
+      "alindi": "2026-12-17T16:34:43.690Z",
       "maclar": [
        {
         "ev": "Gençlerbirliği",
@@ -4066,7 +4050,7 @@
       ]
      },
      "22": {
-      "alindi": "2026-12-16T16:13:16.231Z",
+      "alindi": "2026-12-17T16:34:44.999Z",
       "maclar": [
        {
         "ev": "Fenerbahçe",
@@ -5212,6 +5196,20 @@
      },
      {
       "sira": 10,
+      "takim": "Mardin 1969 Spor",
+      "ham": "MARDİN 1969 SPOR",
+      "o": 18,
+      "g": 7,
+      "b": 5,
+      "m": 6,
+      "a": 21,
+      "y": 20,
+      "av": 1,
+      "p": 26,
+      "mersin": false
+     },
+     {
+      "sira": 11,
       "takim": "Eminevim Ümraniyespor",
       "ham": "EMİNEVİM ÜMRANİYESPOR",
       "o": 18,
@@ -5221,20 +5219,6 @@
       "a": 25,
       "y": 19,
       "av": 6,
-      "p": 25,
-      "mersin": false
-     },
-     {
-      "sira": 11,
-      "takim": "Mardin 1969 Spor",
-      "ham": "MARDİN 1969 SPOR",
-      "o": 17,
-      "g": 7,
-      "b": 4,
-      "m": 6,
-      "a": 20,
-      "y": 19,
-      "av": 1,
       "p": 25,
       "mersin": false
      },
@@ -5256,14 +5240,14 @@
       "sira": 13,
       "takim": "Sms Grup Sarıyer",
       "ham": "SMS GRUP SARIYER",
-      "o": 17,
+      "o": 18,
       "g": 5,
-      "b": 5,
+      "b": 6,
       "m": 7,
-      "a": 17,
-      "y": 24,
+      "a": 18,
+      "y": 25,
       "av": -7,
-      "p": 20,
+      "p": 21,
       "mersin": false
      },
      {
@@ -6419,7 +6403,7 @@
       {
        "ev": "Mardin 1969 Spor",
        "dep": "Sms Grup Sarıyer",
-       "skor": null
+       "skor": "1-1"
       }
      ],
      "18": [
@@ -6927,7 +6911,7 @@
       ]
      },
      "24": {
-      "alindi": "2026-12-16T16:13:22.709Z",
+      "alindi": "2026-12-17T16:34:51.573Z",
       "maclar": [
        {
         "ev": "Metro Holding Kayserispor",
@@ -7002,7 +6986,7 @@
       ]
      },
      "25": {
-      "alindi": "2026-12-16T16:13:23.999Z",
+      "alindi": "2026-12-17T16:34:52.883Z",
       "maclar": [
        {
         "ev": "Sms Grup Sarıyer",
@@ -8116,19 +8100,19 @@
       "G",
       "G"
      ],
+     "Mardin 1969 Spor": [
+      "B",
+      "M",
+      "M",
+      "B",
+      "M"
+     ],
      "Eminevim Ümraniyespor": [
       "G",
       "B",
       "B",
       "M",
       "G"
-     ],
-     "Mardin 1969 Spor": [
-      "G",
-      "B",
-      "M",
-      "M",
-      "M"
      ],
      "Muğlaspor": [
       "M",
@@ -8138,10 +8122,10 @@
       "G"
      ],
      "Sms Grup Sarıyer": [
-      "M",
       "B",
       "M",
       "G",
+      "B",
       "M"
      ],
      "Manisa": [
@@ -9762,7 +9746,7 @@
       ]
      },
      "22": {
-      "alindi": "2026-12-16T16:13:30.555Z",
+      "alindi": "2026-12-17T16:34:59.497Z",
       "maclar": [
        {
         "ev": "Çorlu Spor 1947",
@@ -9830,7 +9814,7 @@
       ]
      },
      "23": {
-      "alindi": "2026-12-16T16:13:31.849Z",
+      "alindi": "2026-12-17T16:35:00.813Z",
       "maclar": [
        {
         "ev": "Somaspor",
@@ -12194,7 +12178,7 @@
       ]
      },
      "22": {
-      "alindi": "2026-12-16T16:13:38.351Z",
+      "alindi": "2026-12-17T16:35:07.418Z",
       "maclar": [
        {
         "ev": "Karacabey Belediye Spor",
@@ -12255,7 +12239,7 @@
       ]
      },
      "23": {
-      "alindi": "2026-12-16T16:13:39.646Z",
+      "alindi": "2026-12-17T16:35:08.736Z",
       "maclar": [
        {
         "ev": "Beyoğlu Yeni Çarşı Spor Faaliyetleri",
@@ -14582,7 +14566,7 @@
       ]
      },
      "22": {
-      "alindi": "2026-12-16T16:13:47.099Z",
+      "alindi": "2026-12-17T16:35:15.392Z",
       "maclar": [
        {
         "ev": "Büyükçekmece Gücü FK Spor",
@@ -14650,7 +14634,7 @@
       ]
      },
      "23": {
-      "alindi": "2026-12-16T16:13:48.398Z",
+      "alindi": "2026-12-17T16:35:16.713Z",
       "maclar": [
        {
         "ev": "Silivrispor",
@@ -17190,7 +17174,7 @@
       ]
      },
      "22": {
-      "alindi": "2026-12-16T16:13:54.935Z",
+      "alindi": "2026-12-17T16:35:23.362Z",
       "maclar": [
        {
         "ev": "Söke 1970 Spor",
@@ -17258,7 +17242,7 @@
       ]
      },
      "23": {
-      "alindi": "2026-12-16T16:13:56.233Z",
+      "alindi": "2026-12-17T16:35:24.709Z",
       "maclar": [
        {
         "ev": "Etimesgut Spor",
@@ -19798,7 +19782,7 @@
       ]
      },
      "22": {
-      "alindi": "2026-12-16T16:14:02.757Z",
+      "alindi": "2026-12-17T16:35:31.349Z",
       "maclar": [
        {
         "ev": "Halil Bayram İnşaat Karaköprü Belediyespor",
@@ -19866,7 +19850,7 @@
       ]
      },
      "23": {
-      "alindi": "2026-12-16T16:14:04.055Z",
+      "alindi": "2026-12-17T16:35:33.104Z",
       "maclar": [
        {
         "ev": "Yeni Malatyaspor",
@@ -20816,7 +20800,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-17T15:34:51.462Z",
+    "guncelleme": "2026-12-17T16:35:34.413Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -20898,7 +20882,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-17T15:34:52.718Z",
+    "guncelleme": "2026-12-17T16:35:35.708Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20980,7 +20964,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-17T15:34:53.986Z",
+    "guncelleme": "2026-12-17T16:35:37.016Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21079,7 +21063,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-17T16:04:17.775Z",
+  "guncelleme": "2026-12-17T16:34:29.247Z",
   "liste": [
    {
     "yol": "/kesintiler/",
@@ -21196,7 +21180,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-17T16:04:20.627Z",
+  "guncelleme": "2026-12-17T16:35:38.218Z",
   "deniz": {
    "sicaklik": 17.1,
    "dalga": 0.14
