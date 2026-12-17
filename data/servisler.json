@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-17T08:02:36.567Z",
+ "guncelleme": "2026-12-17T08:33:33.931Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 10,
-   "durum": "Az bulutlu",
+   "sicaklik": 11,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-17",
@@ -38,7 +38,7 @@
    ]
   },
   "anamur": {
-   "sicaklik": 12,
+   "sicaklik": 14,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -74,8 +74,8 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 9,
-   "durum": "Az bulutlu",
+   "sicaklik": 10,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-17",
@@ -110,7 +110,7 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 11,
+   "sicaklik": 12,
    "durum": "Açık",
    "gunler": [
     {
@@ -146,7 +146,7 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 1,
+   "sicaklik": 2,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -182,7 +182,7 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -218,8 +218,8 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 0,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 1,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-17",
@@ -254,7 +254,7 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -291,7 +291,7 @@
   },
   "mut": {
    "sicaklik": 6,
-   "durum": "Parçalı bulutlu",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-17",
@@ -326,8 +326,8 @@
    ]
   },
   "silifke": {
-   "sicaklik": 7,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 9,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-17",
@@ -362,7 +362,7 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 9,
+   "sicaklik": 10,
    "durum": "Açık",
    "gunler": [
     {
@@ -398,8 +398,8 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 10,
-   "durum": "Az bulutlu",
+   "sicaklik": 11,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-17",
@@ -434,8 +434,8 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 10,
-   "durum": "Az bulutlu",
+   "sicaklik": 11,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-17",
@@ -520,20 +520,10 @@
    "lat": 37.333,
    "lon": 34.93117,
    "tarih": "2026-12-11T08:34:38.000Z"
-  },
-  {
-   "buyukluk": 2.4,
-   "yer": "Akdeniz - [31.76 km] Aydıncık (Mersin)",
-   "il": "Mersin",
-   "ilce": "Aydıncık",
-   "derinlik": 12.49,
-   "lat": 35.84817,
-   "lon": 33.3085,
-   "tarih": "2026-12-10T08:03:19.000Z"
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-17T08:02:39.842Z",
+  "guncelleme": "2026-12-17T08:33:37.769Z",
   "liste": [
    {
     "ad": "Akçaağaç Eczanesi",
@@ -802,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-17T08:02:40.777Z",
+  "guncelleme": "2026-12-17T08:33:38.752Z",
   "liste": [
    {
     "tur": "su",
@@ -943,45 +933,67 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "MERSİN İLİ ANAMUR İLÇESİ 17.12.2026 TARİHİNDE YEŞİLYURT, YILDIRIMBEYAZIT, SAĞLIK, AKARCA,SULTANALAADDİN VE KALINÖREN MAHALLELERİN DE ANA HAT ÇALIŞMASINDAN DOLAYI SAAT 16:00 E KADAR ZORUNLU SU KESİNTİSİ YAPILMIŞTIR.",
+    "baslangic": "2026-12-17T08:13:00.000Z",
+    "bitis": "2026-12-17T13:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "anamur",
+      "ad": "Anamur",
+      "mahalleler": [
+       "Akarca",
+       "Bahçe",
+       "Kalınören",
+       "Sağlık",
+       "Sultan Alaaddin",
+       "Yeşilyurt",
+       "Yıldırım Beyazıt"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-17T08:02:45.447Z",
+  "guncelleme": "2026-12-17T08:33:43.984Z",
   "kalemler": {
    "gram": {
-    "alis": 6064.67,
-    "satis": 6065.48,
-    "degisim": 0.56
+    "alis": 6059.7,
+    "satis": 6060.61,
+    "degisim": 0.48
    },
    "ceyrek": {
-    "alis": 9887,
-    "satis": 10016,
-    "degisim": 0.07
+    "alis": 9878,
+    "satis": 10010,
+    "degisim": 0.01
    },
    "gumus": {
-    "alis": 71.06,
-    "satis": 71.16,
-    "degisim": 1.79
+    "alis": 71.01,
+    "satis": 71.11,
+    "degisim": 1.72
    },
    "usd": {
-    "alis": 51.3019,
-    "satis": 51.3135,
+    "alis": 51.3017,
+    "satis": 51.3134,
     "degisim": 0.06
    },
    "eur": {
-    "alis": 54.9172,
-    "satis": 54.93,
-    "degisim": 0.33
+    "alis": 54.9819,
+    "satis": 54.9906,
+    "degisim": 0.44
    },
    "bist": {
     "alis": null,
-    "satis": 10816.09,
-    "degisim": 1.01
+    "satis": 10817.72,
+    "degisim": 1.03
    },
    "btc": {
-    "satis": 2313952,
-    "usd": 45099,
+    "satis": 2313827,
+    "usd": 45097,
     "degisim": 1.43
    }
   },
@@ -989,136 +1001,136 @@
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 6064.67,
-    "satis": 6065.48,
-    "degisim": 0.56
+    "alis": 6059.7,
+    "satis": 6060.61,
+    "degisim": 0.48
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9887,
-    "satis": 10016,
-    "degisim": 0.07
+    "alis": 9878,
+    "satis": 10010,
+    "degisim": 0.01
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19652,
-    "satis": 20031,
-    "degisim": 0.19
+    "alis": 19634,
+    "satis": 20019,
+    "degisim": 0.13
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 39487,
-    "satis": 39940,
-    "degisim": 0.16
+    "alis": 39450,
+    "satis": 39916,
+    "degisim": 0.1
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 40738,
-    "satis": 40975,
-    "degisim": -0.01
+    "alis": 40700,
+    "satis": 40950,
+    "degisim": -0.07
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 40738,
-    "satis": 40975,
-    "degisim": -0.01
+    "alis": 40700,
+    "satis": 40950,
+    "degisim": -0.07
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 40738,
-    "satis": 40975,
-    "degisim": -0.01
+    "alis": 40700,
+    "satis": 40950,
+    "degisim": -0.07
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5551.77,
-    "satis": 5735.34,
-    "degisim": 0.02
+    "alis": 5547.48,
+    "satis": 5732.7,
+    "degisim": -0.03
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4202,
-    "satis": 4910,
-    "degisim": 0.1
+    "alis": 4199,
+    "satis": 4900,
+    "degisim": -0.1
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3327.7,
-    "satis": 4479.76,
-    "degisim": 0.01
+    "alis": 3325.06,
+    "satis": 4477.93,
+    "degisim": -0.03
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 6034.35,
-    "satis": 6035.16,
-    "degisim": 0.56
+    "alis": 6029.4,
+    "satis": 6030.31,
+    "degisim": 0.48
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 71.06,
-    "satis": 71.16,
-    "degisim": 1.79
+    "alis": 71.01,
+    "satis": 71.11,
+    "degisim": 1.72
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.3019,
-    "satis": 51.3135,
+    "alis": 51.3017,
+    "satis": 51.3134,
     "degisim": 0.06
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 54.9172,
-    "satis": 54.93,
-    "degisim": 0.33
+    "alis": 54.9819,
+    "satis": 54.9906,
+    "degisim": 0.44
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 65.6377,
-    "satis": 65.6509,
-    "degisim": 0.28
+    "alis": 65.6599,
+    "satis": 65.6726,
+    "degisim": 0.31
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 58.7393,
-    "satis": 58.764,
-    "degisim": 0.02
+    "alis": 58.7784,
+    "satis": 58.8118,
+    "degisim": 0.1
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.6707,
-    "satis": 13.6749,
+    "alis": 13.6699,
+    "satis": 13.6756,
     "degisim": 0.06
    },
    {
     "k": "RUB",
     "ad": "Rus rublesi",
-    "alis": 0.6136,
-    "satis": 0.6149,
-    "degisim": 0.37
+    "alis": 0.6148,
+    "satis": 0.6151,
+    "degisim": 0.48
    }
   ],
-  "kaynakSaati": "2026-12-17 11:02:01"
+  "kaynakSaati": "2026-12-17 11:33:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-17T08:02:47.169Z",
+  "guncelleme": "2026-12-17T08:33:45.706Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -1843,7 +1855,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-17T07:33:12.704Z",
+  "guncelleme": "2026-12-17T08:33:48.304Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20891,7 +20903,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-17T07:33:53.904Z",
+    "guncelleme": "2026-12-17T08:34:29.473Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -20973,7 +20985,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-17T07:33:55.114Z",
+    "guncelleme": "2026-12-17T08:34:30.683Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21055,7 +21067,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-17T07:33:56.332Z",
+    "guncelleme": "2026-12-17T08:34:31.902Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21154,7 +21166,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-17T08:02:47.620Z",
+  "guncelleme": "2026-12-17T08:33:46.403Z",
   "liste": [
    {
     "yol": "/kesintiler/",
@@ -21186,7 +21198,7 @@
    },
    {
     "yol": "/",
-    "sayi": 7
+    "sayi": 6
    },
    {
     "yol": "/haber/tarsus-ta-insaatin-5-katindan-dusen-isci-agir-yaralandi-ah8bhs/",
@@ -21205,10 +21217,6 @@
     "sayi": 4
    },
    {
-    "yol": "/haber/mersin-buyuksehirde-16-personele-sorusturma-izni-yt7e29/",
-    "sayi": 2
-   },
-   {
     "yol": "/haber/mersin-de-kuryenin-waffle-paketini-ters-cevirmesi-tepki-cekti-1n6jfel/",
     "sayi": 2
    },
@@ -21218,6 +21226,10 @@
    },
    {
     "yol": "/haber/bassavci-yilmaz-gorevine-basladi-1dzx49g/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-buyuksehirde-16-personele-sorusturma-izni-yt7e29/",
     "sayi": 1
    },
    {
@@ -21263,7 +21275,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-17T08:02:49.372Z",
+  "guncelleme": "2026-12-17T08:34:33.104Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.26
@@ -21276,7 +21288,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-17T08:03:00.653Z",
+  "guncelleme": "2026-12-17T08:34:44.097Z",
   "giden": [
    {
     "no": [
@@ -21287,7 +21299,7 @@
     "planlanan": "2026-12-17T08:45:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21311,7 +21323,7 @@
     "planlanan": "2026-12-17T10:10:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21733,6 +21745,18 @@
     "kapi": "107",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1852"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-18T08:25:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
@@ -22215,6 +22239,18 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "VF3142"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-18T08:20:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
