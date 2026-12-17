@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T11:33:47.202Z",
+ "guncelleme": "2026-12-17T12:02:53.588Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -38,13 +38,13 @@
    ]
   },
   "anamur": {
-   "sicaklik": 16,
+   "sicaklik": 15,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-17",
      "min": 6,
-     "max": 16,
+     "max": 15,
      "durum": "Açık"
     },
     {
@@ -134,12 +134,12 @@
     {
      "tarih": "2026-12-20",
      "min": 8,
-     "max": 15,
+     "max": 14,
      "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-21",
-     "min": 8,
+     "min": 9,
      "max": 16,
      "durum": "Az bulutlu"
     }
@@ -357,7 +357,7 @@
      "tarih": "2026-12-21",
      "min": 5,
      "max": 16,
-     "durum": "Az bulutlu"
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-17T11:33:51.361Z",
+  "guncelleme": "2026-12-17T12:02:56.887Z",
   "liste": [
    {
     "ad": "Akçaağaç Eczanesi",
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-17T11:33:52.547Z",
+  "guncelleme": "2026-12-17T12:02:57.829Z",
   "liste": [
    {
     "tur": "su",
@@ -806,24 +806,6 @@
       "ad": "Tarsus",
       "mahalleler": [
        "Altaylılar"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Tarsus ilçesi Ana isale hattında meydana gelen arızadan kaynaklı Şehitkerim Caminur ve Cumhuriyet mahallelerinde saat 15.00'a kadar su kesintisi yaşanacaktır",
-    "baslangic": "2026-12-17T09:56:00.000Z",
-    "bitis": "2026-12-17T12:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "tarsus",
-      "ad": "Tarsus",
-      "mahalleler": [
-       "Caminur",
-       "Cumhuriyet",
-       "Şehitkerim"
       ]
      }
     ]
@@ -1128,7 +1110,7 @@
   "kaynakSaati": "2026-12-17 14:33:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-17T11:34:00.722Z",
+  "guncelleme": "2026-12-17T12:03:03.424Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -21164,7 +21146,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-17T11:34:01.562Z",
+  "guncelleme": "2026-12-17T12:03:04.958Z",
   "liste": [
    {
     "yol": "/kesintiler/",
@@ -21196,7 +21178,7 @@
    },
    {
     "yol": "/",
-    "sayi": 8
+    "sayi": 7
    },
    {
     "yol": "/haber/ucamayan-atmaca-koruma-altina-alindi-bwl5zd/",
@@ -21228,6 +21210,10 @@
    },
    {
     "yol": "/haber/bassavci-yilmaz-gorevine-basladi-1dzx49g/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
     "sayi": 1
    },
    {
@@ -21269,33 +21255,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-17T11:34:51.152Z",
+  "guncelleme": "2026-12-17T12:03:06.501Z",
   "deniz": {
    "sicaklik": 17.3,
-   "dalga": 0.22
+   "dalga": 0.2
   },
   "hava": {
-   "aqi": 25,
-   "pm25": 7.2,
-   "pm10": 10.6,
+   "aqi": 33,
+   "pm25": 5.8,
+   "pm10": 10.5,
    "uvMax": 1.95
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-17T11:35:02.895Z",
+  "guncelleme": "2026-12-17T12:03:17.490Z",
   "giden": [
-   {
-    "no": [
-     "PC1856"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-17T11:40:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
-    "durum": "KAPI KAPANDI",
-    "hat": "dis"
-   },
    {
     "no": [
      "TK2459"
@@ -21305,7 +21279,7 @@
     "planlanan": "2026-12-17T12:10:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21329,7 +21303,7 @@
     "planlanan": "2026-12-17T13:50:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21751,6 +21725,18 @@
     "kapi": "107",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1856"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-18T11:40:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
