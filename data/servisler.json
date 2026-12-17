@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T05:02:36.562Z",
+ "guncelleme": "2026-12-17T05:32:54.611Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 7,
@@ -38,7 +38,7 @@
    ]
   },
   "anamur": {
-   "sicaklik": 7,
+   "sicaklik": 8,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -182,8 +182,8 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 9,
-   "durum": "Az bulutlu",
+   "sicaklik": 8,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-17",
@@ -398,8 +398,8 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 6,
-   "durum": "Bulutlu",
+   "sicaklik": 7,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-17",
@@ -434,8 +434,8 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 6,
-   "durum": "Bulutlu",
+   "sicaklik": 7,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-17",
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-17T05:02:41.807Z",
+  "guncelleme": "2026-12-17T05:32:59.861Z",
   "liste": [
    {
     "ad": "Akçaağaç Eczanesi",
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-17T05:02:43.081Z",
+  "guncelleme": "2026-12-17T05:33:01.237Z",
   "liste": [
    {
     "tur": "su",
@@ -822,6 +822,22 @@
       "ad": "Erdemli",
       "mahalleler": [
        "Ayaş"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Aydıncık ilçesi, Yenikaş Mah. Dere içerisinden geçen terfi hattındaki içme suyu arızası nedeniyle; Yenikaş mahallesinde saat 17.00'a kadar zorunlu su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-17T05:30:00.000Z",
+    "bitis": "2026-12-17T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "aydincik",
+      "ad": "Aydıncık",
+      "mahalleler": [
+       "Yenikaş"
       ]
      }
     ]
@@ -1000,7 +1016,7 @@
   "kaynakSaati": "2026-12-17 08:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-17T05:02:47.567Z",
+  "guncelleme": "2026-12-17T05:33:08.175Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -1725,7 +1741,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-17T04:32:39.855Z",
+  "guncelleme": "2026-12-17T05:33:10.139Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20773,7 +20789,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-17T04:33:20.246Z",
+    "guncelleme": "2026-12-17T05:33:55.821Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -20855,7 +20871,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-17T04:33:21.468Z",
+    "guncelleme": "2026-12-17T05:33:57.098Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20937,7 +20953,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-17T04:33:22.699Z",
+    "guncelleme": "2026-12-17T05:33:58.388Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21036,7 +21052,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-17T05:02:48.244Z",
+  "guncelleme": "2026-12-17T05:33:08.653Z",
   "liste": [
    {
     "yol": "/kesintiler/",
@@ -21045,6 +21061,14 @@
    {
     "yol": "/nobetci-eczane/",
     "sayi": 42
+   },
+   {
+    "yol": "/haber/erdemli-de-su-kesintisi-17-aralik-ayas-10-saat-surecek-sb3018/",
+    "sayi": 12
+   },
+   {
+    "yol": "/kesintiler/erdemli/",
+    "sayi": 12
    },
    {
     "yol": "/",
@@ -21087,7 +21111,7 @@
     "sayi": 2
    },
    {
-    "yol": "/okullar-tatil-mi/mersin/mut/",
+    "yol": "/haber/veysel-sari-dan-taksicilere-tmc-uyarisi-cxjquw/",
     "sayi": 1
    },
    {
@@ -21095,7 +21119,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/veysel-sari-dan-taksicilere-tmc-uyarisi-cxjquw/",
+    "yol": "/okullar-tatil-mi/mersin/mut/",
     "sayi": 1
    },
    {
@@ -21133,7 +21157,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-17T05:02:50.071Z",
+  "guncelleme": "2026-12-17T05:33:59.589Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.26
@@ -21146,32 +21170,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-17T05:03:01.344Z",
+  "guncelleme": "2026-12-17T05:34:11.281Z",
   "giden": [
-   {
-    "no": [
-     "PC2081"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-17T05:10:00.000Z",
-    "tahmini": null,
-    "kapi": "104",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF3143"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-17T05:15:00.000Z",
-    "tahmini": "2026-12-17T05:30:00.000Z",
-    "kapi": "106",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3011"
@@ -21181,7 +21181,7 @@
     "planlanan": "2026-12-17T05:45:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21193,7 +21193,7 @@
     "planlanan": "2026-12-17T06:05:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21205,7 +21205,7 @@
     "planlanan": "2026-12-17T06:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21229,7 +21229,7 @@
     "planlanan": "2026-12-17T08:00:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21579,33 +21579,33 @@
     "kapi": "102",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "XQ7631"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Antalya",
+    "planlanan": "2026-12-18T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2081"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-18T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC3010"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-17T05:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3600"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Antalya",
-    "planlanan": "2026-12-17T05:25:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2452"
@@ -22009,6 +22009,30 @@
     "havayolu": "SunExpress",
     "yer": "Antalya",
     "planlanan": "2026-12-18T04:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ9006"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2026-12-18T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3010"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-18T05:30:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
