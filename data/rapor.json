@@ -2797,14 +2797,15 @@
    ]
   },
   "2026-12-17": {
-   "guncelleme": "2026-12-17T13:36:14.979Z",
-   "mersinHaber": 50,
-   "kendiYazimiz": 49,
-   "turkiyeDunya": 189,
-   "otomatik": 11,
+   "guncelleme": "2026-12-17T14:11:31.874Z",
+   "mersinHaber": 56,
+   "kendiYazimiz": 55,
+   "turkiyeDunya": 202,
+   "otomatik": 13,
    "otomatikTurler": {
-    "su": 10,
-    "piyasa": 1
+    "su": 11,
+    "piyasa": 1,
+    "eczane": 1
    },
    "otomatikBasliklar": [
     {
@@ -2861,14 +2862,25 @@
      "baslik": "Anamur'da su kesintisi (17 Aralık): Akarca, Bahçe ve 5 mahalle daha, 7 saat sürecek",
      "tur": "su",
      "saat": "16:07"
+    },
+    {
+     "baslik": "Tarsus'ta su kesintisi (17 Aralık): Altaylılar, 5 saat sürecek",
+     "tur": "su",
+     "saat": "17:11"
+    },
+    {
+     "baslik": "Mersin nöbetçi eczaneler: 17 Aralık Perşembe",
+     "tur": "eczane",
+     "saat": "17:11"
     }
    ],
-   "gorsel": 36,
+   "gorsel": 38,
    "bilgi": 3,
    "gezi": 0,
    "kaynakHatalari": [
     "tarim-mersin (fetch failed)",
-    "tarsus-universitesi (fetch failed)"
+    "tarsus-universitesi (fetch failed)",
+    "haberturk-mersin (fetch failed)"
    ]
   }
  }
