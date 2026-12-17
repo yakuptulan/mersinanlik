@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T05:32:54.611Z",
+ "guncelleme": "2026-12-17T05:48:59.727Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 7,
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-17T05:32:59.861Z",
+  "guncelleme": "2026-12-17T05:49:02.742Z",
   "liste": [
    {
     "ad": "Akçaağaç Eczanesi",
@@ -792,8 +792,24 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-17T05:33:01.237Z",
+  "guncelleme": "2026-12-17T05:49:03.793Z",
   "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi Altaylılar mahallesi ana isale hattında meydana gelen arızadan kaynaklı su kesintisi yaşanmaktadır. Tahmini olarak saat 13:00' da verilmesi planlanmaktadır.",
+    "baslangic": "2026-12-17T05:42:00.000Z",
+    "bitis": "2026-12-17T10:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Altaylılar"
+      ]
+     }
+    ]
+   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -1016,7 +1032,7 @@
   "kaynakSaati": "2026-12-17 08:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-17T05:33:08.175Z",
+  "guncelleme": "2026-12-17T05:49:07.881Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -21052,7 +21068,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-17T05:33:08.653Z",
+  "guncelleme": "2026-12-17T05:49:08.414Z",
   "liste": [
    {
     "yol": "/kesintiler/",
@@ -21071,10 +21087,6 @@
     "sayi": 12
    },
    {
-    "yol": "/",
-    "sayi": 12
-   },
-   {
     "yol": "/haber/firincilar-federasyonu-baskani-balci-duyurdu-ekmege-yeni-yil-zammi-kap-122b30j/",
     "sayi": 10
    },
@@ -21088,6 +21100,10 @@
    },
    {
     "yol": "/haber/piyasalarda-gunun-kapanisi-gram-altin-1-86-geriledi-k650ce/",
+    "sayi": 8
+   },
+   {
+    "yol": "/",
     "sayi": 8
    },
    {
@@ -21157,7 +21173,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-17T05:33:59.589Z",
+  "guncelleme": "2026-12-17T05:49:09.968Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.26
@@ -21170,20 +21186,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-17T05:34:11.281Z",
+  "guncelleme": "2026-12-17T05:49:20.961Z",
   "giden": [
-   {
-    "no": [
-     "PC3011"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-17T05:45:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3640"
@@ -21193,7 +21197,7 @@
     "planlanan": "2026-12-17T06:05:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "SON ÇAĞRI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21205,7 +21209,7 @@
     "planlanan": "2026-12-17T06:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21217,7 +21221,7 @@
     "planlanan": "2026-12-17T07:35:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21606,18 +21610,6 @@
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "TK2452"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-17T05:40:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2082"
@@ -22033,6 +22025,18 @@
     "havayolu": "Pegasus",
     "yer": "İzmir",
     "planlanan": "2026-12-18T05:30:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2452"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-18T05:40:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
