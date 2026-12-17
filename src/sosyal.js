@@ -930,7 +930,7 @@ export async function sabahAppleCiz(v, klasor, { koyu = false, harman = false } 
   // Harman: Apple düzeni + lacivert zemin, ışık geçişleri, cam kartlar, turkuaz vurgu
   if (harman) Object.assign(P, { zemin: '#081127', kart: '#FFFFFF', kartOp: 0.065, kenar: 0.12, yazi: '#FFFFFF', gri: '#9FB2D6', acik: '#FFFFFF', acikOp: 0.1, mavi: '#22D3EE', cizgi: '#FFFFFF', cizgiOp: 0.1, ok: '#5B6B8C', nokta: '#3A4A6B', notr: '#4A5A7A' });
   const SIYAH = P.yazi, GRI = P.gri, ACIK = P.acik, MAVI = P.mavi, CIZGI = P.cizgi;
-  const SAYFA = 5;
+  let SAYFA = 5;
   const t = (x, y, s, boyut, renk, agirlik = 600, ek = '', aile = 'Inter') => `<text x="${x}" y="${y}" font-family="${aile}" font-weight="${agirlik}" font-size="${boyut}" fill="${renk}" ${ek}>${kacis(s)}</text>`;
   const td = (x, y, s, boyut, renk, agirlik = 700, ek = '') => t(x, y, s, boyut, renk, agirlik, ek, 'Inter Display');
   const kart = (x, y, w, h, r = 40, dolgu = P.kart) => harman
@@ -938,12 +938,14 @@ export async function sabahAppleCiz(v, klasor, { koyu = false, harman = false } 
     : `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${dolgu}" filter="url(#gl)"/>`;
   const kisaTarih = new Intl.DateTimeFormat('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: 'long' }).format(Date.parse(`${v.bugun}T12:00:00+03:00`));
   const svgAc = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs><filter id="gl" x="-10%" y="-10%" width="120%" height="135%"><feDropShadow dx="0" dy="10" stdDeviation="20" flood-color="#000000" flood-opacity="${P.golge}"/></filter><radialGradient id="o1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient><radialGradient id="o2"><stop offset="0" stop-color="#7C5CFF" stop-opacity="0.2"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/></radialGradient></defs><rect width="${W}" height="${H}" fill="${P.zemin}"/>${harman ? `<circle cx="${W + 40}" cy="80" r="560" fill="url(#o1)"/><circle cx="-60" cy="${H - 60}" r="620" fill="url(#o2)"/>` : ''}`;
-  const rozet = koyu
-    ? `<image href="data:image/png;base64,${logo}" x="${W - 56 - 150}" y="44" width="150" height="100"/>`
-    : `<rect x="${W - 56 - 112}" y="52" width="112" height="112" rx="26" fill="#0A1530"/><image href="data:image/png;base64,${logo}" x="${W - 56 - 104}" y="80" width="96" height="64"/>`;
+  // Logo sağ üstte değil, altta: Instagram kaydırmalı gönderide sağ üste "1/5" sayacını koyuyor (17 Ara 2026)
+  const rozet = '';
+  const altLogo = koyu
+    ? `<image href="data:image/png;base64,${logo}" x="50" y="${H - 96}" width="84" height="56"/>`
+    : `<rect x="56" y="${H - 98}" width="64" height="64" rx="16" fill="#0A1530"/><image href="data:image/png;base64,${logo}" x="60" y="${H - 84}" width="56" height="37"/>`;
   const ust = (baslik, alt) => `${rozet}${t(58, 92, `Mersin'de Bugün · ${kisaTarih}`, 26, GRI, 600)}${td(54, 172, baslik, 76, SIYAH, 700, 'letter-spacing="-2"')}${alt ? t(58, 222, alt, 27, GRI, 500) : ''}`;
   const noktalar = (i) => Array.from({ length: SAYFA }, (_, k) => `<circle cx="${W / 2 - (SAYFA - 1) * 13 + k * 26}" cy="${H - 62}" r="7" fill="${k === i ? SIYAH : P.nokta}"/>`).join('');
-  const alt = (i) => `${noktalar(i)}${t(58, H - 54, 'mersinanlik.com', 25, GRI, 600)}${i < SAYFA - 1 ? `${t(W - 86, H - 54, 'Kaydır', 25, MAVI, 600, 'text-anchor="end"')}<path d="M${W - 76} ${H - 72} l9 9 l-9 9" stroke="${MAVI}" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>` : ''}`;
+  const alt = (i) => `${noktalar(i)}${altLogo}${t(koyu ? 146 : 134, H - 54, 'mersinanlik.com', 25, GRI, 600)}${i < SAYFA - 1 ? `${t(W - 86, H - 54, 'Kaydır', 25, MAVI, 600, 'text-anchor="end"')}<path d="M${W - 76} ${H - 72} l9 9 l-9 9" stroke="${MAVI}" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>` : ''}`;
   const ciz = async (svg, ad) => {
     const fontlar = ['Inter-Regular', 'Inter-Medium', 'Inter-SemiBold', 'Inter-Bold', 'InterDisplay-Regular', 'InterDisplay-SemiBold', 'InterDisplay-Bold'].map((f) => `assets/fonts/${f}.ttf`);
     const png = new Resvg(svg, { font: { fontFiles: fontlar, loadSystemFonts: false, defaultFontFamily: 'Inter' }, fitTo: { mode: 'width', value: W } }).render().asPng();
@@ -961,6 +963,64 @@ export async function sabahAppleCiz(v, klasor, { koyu = false, harman = false } 
     return `${c}<path d="M${cx - 15} ${cy - 11} H${cx + 15} M${cx - 15} ${cy} H${cx + 15} M${cx - 15} ${cy + 11} H${cx + 5}" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`;
   };
   const cikti = [];
+
+  // 2) Nöbetçi eczaneler: iOS gruplu liste, iki sütun. Çok eczane varsa (yazı küçülecekse) iki sayfaya bölünür.
+  {
+    const ecz = (servis.eczane?.liste || []).filter((e) => String(e.saat || '').startsWith(v.bugun.split('-').reverse().join('.')));
+    const gruplar = [];
+    for (const e of ecz) { let g = gruplar.find((x) => x.ilce === e.ilce); if (!g) gruplar.push((g = { ilce: e.ilce, ad: ILCE_AD[e.ilce] || baslikDuzelt(e.bolge), liste: [] })); g.liste.push(e); }
+    gruplar.sort((a, b) => b.liste.length - a.liste.length || a.ad.localeCompare(b.ad, 'tr'));
+    const yer = H - 150 - 300;
+    const ham = (g) => 44 + g.liste.length * 62 + 20;
+    const ikiSutun = (liste) => {
+      const toplam = liste.reduce((a, g) => a + ham(g), 0);
+      const sol = [], sag = []; let ys = 0;
+      for (const g of liste) { if (ys + ham(g) / 2 <= toplam / 2) { sol.push(g); ys += ham(g); } else sag.push(g); }
+      return { sol, sag, enUzun: Math.max(sol.reduce((a, g) => a + ham(g), 0), sag.reduce((a, g) => a + ham(g), 0)) };
+    };
+    let sayfalar = [gruplar];
+    if (ikiSutun(gruplar).enUzun * 0.86 > yer && gruplar.length > 1) {
+      // İki sayfaya böl (ilçe bütünlüğü korunur)
+      const toplam = gruplar.reduce((a, g) => a + ham(g), 0);
+      const s1 = [], s2 = []; let ys = 0;
+      for (const g of gruplar) { if (ys + ham(g) / 2 <= toplam / 2) { s1.push(g); ys += ham(g); } else s2.push(g); }
+      sayfalar = [s1, s2];
+      SAYFA = 6;
+    }
+    var eczSayfaSayisi = sayfalar.length;
+    var eczCiz = async (baslangicIndeksi) => {
+      for (let si = 0; si < sayfalar.length; si++) {
+        const { sol, sag, enUzun } = ikiSutun(sayfalar[si]);
+        // Sığmıyorsa küçült; az eczane varsa (bölünmüş sayfa) okunurluk için biraz büyüt
+        const O = Math.min(yer / enUzun, 1.2);
+        const BAS = 44 * O, SAT = 62 * O, BOSLUK = 20 * O;
+        const fA = Math.round(26 * Math.max(O, 0.82)), fM = Math.round(20 * Math.max(O, 0.86)), fB = Math.round(20 * Math.max(O, 0.9));
+        const panelH = Math.min(H - 262 - 124, Math.round(enUzun * O + 70));
+        const SW = (W - 112 - 24) / 2;
+        const kolon = (liste, x) => {
+          let y = 300 + BAS * 0.6;
+          return liste.map((g) => {
+            let out = t(x, y, g.ad.toLocaleUpperCase('tr-TR'), fB, GRI, 600, 'letter-spacing="1"');
+            y += BAS - 4;
+            g.liste.forEach((e) => {
+              const ad = kisaltGenislik(baslikDuzelt(e.ad), fA, SW - 56);
+              out += `${t(x, y, ad, fA, SIYAH, 600)}${t(x, y + Math.round(SAT * 0.42), kisaltGenislik(mahalleAdi(e.adres) || baslikDuzelt(e.adres), fM, SW - 56), fM, GRI, 500)}`;
+              y += SAT;
+            });
+            y += BOSLUK;
+            return out;
+          }).join('');
+        };
+        const saat = (ecz[0]?.saat || '').match(/(\d\d)\.(\d\d)\.\d{4} (\d\d:\d\d) \/ (\d\d)\.(\d\d)\.\d{4} (\d\d:\d\d)/);
+        const aralik = saat ? `Bu akşam ${saat[3].replace(':', '.')} – yarın sabah ${saat[6].replace(':', '.')}` : '';
+        const baslik = sayfalar.length > 1 ? `Nöbetçi eczaneler ${si + 1}/${sayfalar.length}` : 'Nöbetçi eczaneler';
+        cikti.push(await ciz(`${svgAc}${ust(baslik, aralik)}
+${kart(56, 262, SW, panelH, 40)}${kart(56 + SW + 24, 262, SW, panelH, 40)}
+${kolon(sol, 56 + 30)}${kolon(sag, 56 + SW + 24 + 30)}
+${alt(baslangicIndeksi + si)}</svg>`, `2-eczane${sayfalar.length > 1 ? '-' + (si + 1) : ''}.jpg`));
+      }
+    };
+  }
 
   // 1) Kapak: hava durumu widget'ı + "Bu sabah" listesi
   {
@@ -992,44 +1052,7 @@ ${satirlar.map(([r, ik, b, a], k) => { const y = ly + 10 + k * RH; return `${iko
 ${alt(0)}</svg>`, '1-kapak.jpg'));
   }
 
-  // 2) Nöbetçi eczaneler: iOS gruplu liste, iki sütun
-  {
-    const ecz = (servis.eczane?.liste || []).filter((e) => String(e.saat || '').startsWith(v.bugun.split('-').reverse().join('.')));
-    const gruplar = [];
-    for (const e of ecz) { let g = gruplar.find((x) => x.ilce === e.ilce); if (!g) gruplar.push((g = { ilce: e.ilce, ad: ILCE_AD[e.ilce] || baslikDuzelt(e.bolge), liste: [] })); g.liste.push(e); }
-    gruplar.sort((a, b) => b.liste.length - a.liste.length || a.ad.localeCompare(b.ad, 'tr'));
-    let BAS = 44, SAT = 62, BOSLUK = 20, O = 1;
-    const yuk = (g) => BAS + g.liste.length * SAT + BOSLUK;
-    const toplam = gruplar.reduce((a, g) => a + yuk(g), 0);
-    const sol = [], sag = [];
-    let ys = 0;
-    for (const g of gruplar) { if (ys + yuk(g) / 2 <= toplam / 2) { sol.push(g); ys += yuk(g); } else sag.push(g); }
-    const yer = H - 150 - 300;
-    const enUzun = Math.max(sol.reduce((a, g) => a + yuk(g), 0), sag.reduce((a, g) => a + yuk(g), 0));
-    if (enUzun > yer) { O = yer / enUzun; BAS *= O; SAT *= O; BOSLUK *= O; }
-    const fA = Math.round(26 * Math.max(O, 0.82)), fM = Math.round(20 * Math.max(O, 0.86)), fB = Math.round(20 * Math.max(O, 0.9));
-    const SW = (W - 112 - 24) / 2;
-    const kolon = (liste, x) => {
-      let y = 300 + BAS * 0.6;
-      return liste.map((g) => {
-        let out = t(x, y, g.ad.toLocaleUpperCase('tr-TR'), fB, GRI, 600, 'letter-spacing="1"');
-        y += BAS - 4;
-        g.liste.forEach((e) => {
-          const ad = kisaltGenislik(baslikDuzelt(e.ad).replace(/\s+Eczanesi$/i, ' Eczanesi'), fA, SW - 56);
-          out += `${t(x, y, ad, fA, SIYAH, 600)}${t(x, y + Math.round(SAT * 0.42), kisaltGenislik(mahalleAdi(e.adres) || baslikDuzelt(e.adres), fM, SW - 56), fM, GRI, 500)}`;
-          y += SAT;
-        });
-        y += BOSLUK;
-        return out;
-      }).join('');
-    };
-    const saat = (ecz[0]?.saat || '').match(/(\d\d)\.(\d\d)\.\d{4} (\d\d:\d\d) \/ (\d\d)\.(\d\d)\.\d{4} (\d\d:\d\d)/);
-    const aralik = saat ? `Bu akşam ${saat[3].replace(':', '.')} – yarın sabah ${saat[6].replace(':', '.')}` : '';
-    cikti.push(await ciz(`${svgAc}${ust('Nöbetçi eczaneler', aralik)}
-${kart(56, 262, SW, H - 262 - 124, 40)}${kart(56 + SW + 24, 262, SW, H - 262 - 124, 40)}
-${kolon(sol, 56 + 30)}${kolon(sag, 56 + SW + 24 + 30)}
-${alt(1)}</svg>`, '2-eczane.jpg'));
-  }
+  await eczCiz(1);
 
   // 3) Kesintiler
   {
@@ -1047,19 +1070,39 @@ ${alt(1)}</svg>`, '2-eczane.jpg'));
       const cs = mah.length ? sat + 1 : 0;
       return { k, ilce: k.ilceler.map((i) => i.ad).join(' · '), cip, cs, h0: 168 + cs * 60 + (cs ? 12 : 0) + 74 };
     });
-    const top = kartlar.reduce((a, c) => a + c.h0 + 28, -28);
-    let y = Math.max(296, Math.round(296 + (H - 160 - 296 - top) / 2) - 40);
-    const ks = kartlar.map(({ k, ilce, cip, cs, h0 }) => {
-      let o = `${kart(56, y, W - 112, h0, 40)}<rect x="96" y="${y + 40}" width="180" height="44" rx="22" fill="${P.mavi}" fill-opacity="${koyu ? 0.22 : 0.12}"/>${t(186, y + 70, 'Su kesintisi', 22, P.mavi, 600, 'text-anchor="middle"')}${td(96, y + 146, ilce, 50, SIYAH, 700, 'letter-spacing="-1"')}`;
+    const ALAN_UST = 296, ALAN_ALT = H - 130;
+    const tamTop = kartlar.reduce((a, c) => a + c.h0 + 28, -28);
+    const sikiH = (c) => 34 + 50 + (c.cs ? 18 + c.cs * 58 : 0) + 24;
+    const siki = tamTop > ALAN_ALT - ALAN_UST;
+    // Sığmayanları sona bırak, "+N kesinti daha" satırı ekle
+    let goster = kartlar, fazla = v.su.length - kartlar.length;
+    const yuks = (c) => (siki ? sikiH(c) : c.h0);
+    while (goster.length > 1 && goster.reduce((a, c) => a + yuks(c) + 24, -24) + (fazla > 0 ? 70 : 0) > ALAN_ALT - ALAN_UST) { goster = goster.slice(0, -1); fazla++; }
+    const top = goster.reduce((a, c) => a + yuks(c) + (siki ? 24 : 28), siki ? -24 : -28) + (fazla > 0 ? 70 : 0);
+    let y = Math.max(ALAN_UST, Math.round(ALAN_UST + (ALAN_ALT - ALAN_UST - top) / 2) - 20);
+    const saatIk = (x, yy) => `<circle cx="${x}" cy="${yy}" r="13" fill="none" stroke="${P.turuncu}" stroke-width="3"/><path d="M${x} ${yy - 7} V${yy} L${x + 6} ${yy + 4}" stroke="${P.turuncu}" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+    const ks = goster.map((c) => {
+      const { k, ilce, cip, cs, h0 } = c;
+      let o;
+      if (siki) {
+        const h = sikiH(c);
+        const bit = k.bitis ? bitisYaz(k.bitis) : 'Bitiş belirsiz';
+        o = `${kart(56, y, W - 112, h, 36)}${td(96, y + 34 + 40, kisaltGenislik(ilce, 44, W - 112 - 80 - genislik(bit, 25) - 60), 44, SIYAH, 700, 'letter-spacing="-1"')}${t(W - 96, y + 34 + 36, bit, 25, P.turuncu, 600, 'text-anchor="end"')}${saatIk(W - 96 - genislik(bit, 25) * 0.95 - 22, y + 34 + 27)}`;
+        const c0 = y + 34 + 50 + 18;
+        for (const ci of cip) o += `<rect x="${96 + ci.x}" y="${c0 + ci.sat * 58}" width="${ci.w}" height="46" rx="23" fill="${ACIK}" fill-opacity="${P.acikOp ?? 1}"/>${t(96 + ci.x + 20, c0 + ci.sat * 58 + 31, ci.m, 24, SIYAH, 500)}`;
+        y += h + 24;
+        return o;
+      }
+      o = `${kart(56, y, W - 112, h0, 40)}<rect x="96" y="${y + 40}" width="180" height="44" rx="22" fill="${P.mavi}" fill-opacity="${koyu ? 0.22 : 0.12}"/>${t(186, y + 70, 'Su kesintisi', 22, P.mavi, 600, 'text-anchor="middle"')}${td(96, y + 146, ilce, 50, SIYAH, 700, 'letter-spacing="-1"')}`;
       const c0 = y + 176;
-      for (const c of cip) o += `<rect x="${96 + c.x}" y="${c0 + c.sat * 60}" width="${c.w}" height="48" rx="24" fill="${ACIK}" fill-opacity="${P.acikOp ?? 1}"/>${t(96 + c.x + 20, c0 + c.sat * 60 + 32, c.m, 24, SIYAH, 500)}`;
+      for (const ci of cip) o += `<rect x="${96 + ci.x}" y="${c0 + ci.sat * 60}" width="${ci.w}" height="48" rx="24" fill="${ACIK}" fill-opacity="${P.acikOp ?? 1}"/>${t(96 + ci.x + 20, c0 + ci.sat * 60 + 32, ci.m, 24, SIYAH, 500)}`;
       const by = c0 + cs * 60 + (cs ? 12 : 0) + 34;
-      o += `<circle cx="110" cy="${by - 9}" r="13" fill="none" stroke="${P.turuncu}" stroke-width="3"/><path d="M110 ${by - 16} V${by - 9} L116 ${by - 5}" stroke="${P.turuncu}" stroke-width="3" fill="none" stroke-linecap="round"/>${t(136, by, k.bitis ? `Tahmini bitiş: ${bitisYaz(k.bitis)}` : 'Bitiş saati duyurulmadı', 27, P.turuncu, 600)}`;
+      o += `${saatIk(110, by - 9)}${t(136, by, k.bitis ? `Tahmini bitiş: ${bitisYaz(k.bitis)}` : 'Bitiş saati duyurulmadı', 27, P.turuncu, 600)}`;
       y += h0 + 28;
       return o;
-    }).join('');
+    }).join('') + (fazla > 0 ? t(W / 2, y + 36, `+${fazla} kesinti daha · mersinanlik.com/kesintiler`, 26, P.mavi, 600, 'text-anchor="middle"') : '');
     const bos = `<circle cx="${W / 2}" cy="640" r="100" fill="${P.yesil}"/><path d="M${W / 2 - 40} 642 l26 26 l54 -58" stroke="#fff" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${td(W / 2, 830, 'Kesinti yok', 64, SIYAH, 700, 'text-anchor="middle" letter-spacing="-1.5"')}${t(W / 2, 880, 'Bugün için duyurulmuş su kesintisi bulunmuyor.', 27, GRI, 500, 'text-anchor="middle"')}`;
-    cikti.push(await ciz(`${svgAc}${ust('Kesintiler', v.su.length ? `${v.su.length} aktif su kesintisi · MESKİ` : '')}${v.su.length ? ks : bos}${alt(2)}</svg>`, '3-kesinti.jpg'));
+    cikti.push(await ciz(`${svgAc}${ust('Kesintiler', v.su.length ? `${v.su.length} aktif su kesintisi · MESKİ` : '')}${v.su.length ? ks : bos}${alt(1 + eczSayfaSayisi)}</svg>`, '3-kesinti.jpg'));
   }
 
   // 4) Fiyatlar: Borsa uygulaması gibi renkli değişim etiketleri
@@ -1091,7 +1134,7 @@ ${alt(1)}</svg>`, '2-eczane.jpg'));
       });
       y += ok.length * RH + 34;
     }
-    cikti.push(await ciz(`${svgAc}${ust('Fiyatlar', 'Dünkü fiyata göre değişim')}${out}${alt(3)}</svg>`, '4-fiyat.jpg'));
+    cikti.push(await ciz(`${svgAc}${ust('Fiyatlar', 'Dünkü fiyata göre değişim')}${out}${alt(2 + eczSayfaSayisi)}</svg>`, '4-fiyat.jpg'));
   }
 
   // 5) Günün haberleri: Apple News benzeri kartlar
@@ -1121,7 +1164,7 @@ ${alt(1)}</svg>`, '2-eczane.jpg'));
       const eh = 82 + ss.length * 38;
       out += `${kart(56, y, W - 112, eh, 36)}${t(96, y + 52, 'Bu akşam', 22, P.mor, 600)}${ss.map((s2, i) => t(96, y + 96 + i * 38, s2, 28, SIYAH, 600)).join('')}`;
     }
-    cikti.push(await ciz(`${svgAc}${ust('Günün haberleri', '')}${out}${alt(4)}</svg>`, '5-haber.jpg'));
+    cikti.push(await ciz(`${svgAc}${ust('Günün haberleri', '')}${out}${alt(3 + eczSayfaSayisi)}</svg>`, '5-haber.jpg'));
   }
   return cikti;
 }
