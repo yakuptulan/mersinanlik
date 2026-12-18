@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T11:33:35.613Z",
+ "guncelleme": "2026-12-18T12:03:36.989Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
@@ -170,7 +170,7 @@
     {
      "tarih": "2026-12-21",
      "min": -1,
-     "max": 9,
+     "max": 8,
      "durum": "Açık"
     },
     {
@@ -319,7 +319,7 @@
     },
     {
      "tarih": "2026-12-22",
-     "min": 5,
+     "min": 6,
      "max": 16,
      "durum": "Az bulutlu"
     }
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-18T11:33:40.214Z",
+  "guncelleme": "2026-12-18T12:03:41.153Z",
   "liste": [
    {
     "ad": "Abant Eczanesi",
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-18T11:33:41.328Z",
+  "guncelleme": "2026-12-18T12:03:42.152Z",
   "liste": [
    {
     "tur": "su",
@@ -891,15 +891,31 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "Bozyazı İlçesi Çubukkoyağı Mahallesinde oluşan arıza sebebiyle, Çubukkoyağı mahallesinde kısmi su kesintisi yaşanacaktır. (18.12.2026 saat 15:00 a kadar)",
-    "baslangic": "2026-12-18T09:00:00.000Z",
-    "bitis": "2026-12-18T12:00:00.000Z",
+    "aciklama": "MEZİTLİ İLÇESİ DAVULTEPE MAHALLESİNDE ALTYAPI ÇALIŞMALARI SIRASINDA MEYDANA GELEN ŞEBEKE ARIZASI NEDENİYLE SAAT 18:00 A KADAR BİR KISIM SU KESİNTİSİ YAŞANACAKTIR.",
+    "baslangic": "2026-12-18T12:03:57.000Z",
+    "bitis": "2026-12-18T15:00:00.000Z",
     "ilceler": [
      {
-      "ilce": "bozyazi",
-      "ad": "Bozyazı",
+      "ilce": "mezitli",
+      "ad": "Mezitli",
       "mahalleler": [
-       "Çubukkoyağı"
+       "Davultepe"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "MEZİTLİ İLÇESİ KUYULUK MAHALLESİNDE MEYDANA GELEN ŞEBEKE ARIZASI NEDENİYLE SAAT 18.00 A KADAR BİR KISIM SU KESİNTİSİ YAŞANACAKTIR.",
+    "baslangic": "2026-12-18T12:05:07.000Z",
+    "bitis": "2026-12-18T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mezitli",
+      "ad": "Mezitli",
+      "mahalleler": [
+       "Kuyuluk"
       ]
      }
     ]
@@ -1142,7 +1158,7 @@
   "kaynakSaati": "2026-12-18 14:33:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-18T11:33:48.927Z",
+  "guncelleme": "2026-12-18T12:03:49.241Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -21478,7 +21494,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-18T11:33:49.424Z",
+  "guncelleme": "2026-12-18T12:03:49.983Z",
   "liste": [
    {
     "yol": "/haber/silifke-de-orman-yangini-kontrol-altina-alindi-bzy29j/",
@@ -21525,15 +21541,11 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/silifke-ziraat-odasi-ndan-zirai-don-uyarisi-nk7rk4/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/mersin-buyuksehirde-16-personele-sorusturma-izni-yt7e29/",
     "sayi": 1
    },
    {
-    "yol": "/son-depremler/erzurum/",
+    "yol": "/haber/silifke-ziraat-odasi-ndan-zirai-don-uyarisi-nk7rk4/",
     "sayi": 1
    },
    {
@@ -21545,7 +21557,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
+    "yol": "/son-depremler/erzurum/",
     "sayi": 1
    },
    {
@@ -21583,33 +21595,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-18T11:34:39.939Z",
+  "guncelleme": "2026-12-18T12:03:51.533Z",
   "deniz": {
    "sicaklik": 17.1,
    "dalga": 0.1
   },
   "hava": {
-   "aqi": 39,
-   "pm25": 8.2,
-   "pm10": 13.3,
+   "aqi": 33,
+   "pm25": 9.9,
+   "pm10": 14.2,
    "uvMax": 1.45
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-18T11:34:51.570Z",
+  "guncelleme": "2026-12-18T12:04:02.523Z",
   "giden": [
-   {
-    "no": [
-     "PC1856"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-18T11:40:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
-    "durum": "BOARDING",
-    "hat": "dis"
-   },
    {
     "no": [
      "PC2085"
@@ -21619,7 +21619,7 @@
     "planlanan": "2026-12-18T12:10:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR KAPALI",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -21631,7 +21631,7 @@
     "planlanan": "2026-12-18T12:10:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21643,7 +21643,7 @@
     "planlanan": "2026-12-18T12:50:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "dis"
    },
    {
@@ -21667,7 +21667,7 @@
     "planlanan": "2026-12-18T13:50:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21679,7 +21679,7 @@
     "planlanan": "2026-12-18T15:00:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -22125,21 +22125,21 @@
     "kapi": "107",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1856"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-19T11:55:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC2084"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-18T11:35:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3012"
