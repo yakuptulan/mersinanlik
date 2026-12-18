@@ -76,10 +76,13 @@ function ilceMetni(hikaye) {
   return adlar.length ? `Mersin, ${adlar.join(', ')} district` : hikaye.genel ? 'Turkey' : 'Mersin';
 }
 
-export async function gorselUret(hikaye) {
+export const ucretsizHazirMi = () => CF_HAZIR;
+
+export async function gorselUret(hikaye, { ucretsiz = false } = {}) {
   hikaye.gorselKaynak = 'yz';
   // Öncelik: kaliteli model (Vertex AI, Google deneme kredisinden). Hata verirse ücretsiz yola düşer.
-  if (premiumHazirMi()) {
+  // ucretsiz: günlük kaliteli kota dolduysa doğrudan ücretsiz Cloudflare modeli
+  if (premiumHazirMi() && !(ucretsiz && CF_HAZIR)) {
     try {
       await premiumUret(hikaye, '16:9');
       return hikaye.gorsel;

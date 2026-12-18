@@ -12,7 +12,7 @@ import { yukle, kaydet, temizle, haberiDegerlendir, hikayeyeEkle, onemliMi } fro
 import { arsiveEkle } from './lib/arsiv.js';
 import { riskBul } from './lib/text.js';
 import { AYAR } from './config.js';
-import { gorselUretimHazirMi, premiumHazirMi, gorselUret, gorselAdaylari, sahipsizleriSil, kurumFotosuIndir } from './lib/gorsel-uret.js';
+import { gorselUretimHazirMi, premiumHazirMi, ucretsizHazirMi, gorselUret, gorselAdaylari, sahipsizleriSil, kurumFotosuIndir } from './lib/gorsel-uret.js';
 import { kurumOku, kurumMetniGetir } from './lib/kurum.js';
 import { trendGetir, trendEslesir } from './lib/trend.js';
 import { kucuk } from './lib/text.js';
@@ -308,9 +308,15 @@ async function main() {
     const premium = premiumHazirMi();
     const limit = premium ? AYAR.premiumGunlukGorsel : AYAR.gunlukGorselLimiti;
     const kalan = Math.min(premium ? AYAR.premiumCalismaBasina : AYAR.calismaBasinaGorsel, limit - durum.gorsel.adet);
-    for (const h of gorselAdaylari(veri.hikayeler).slice(0, Math.max(0, kalan))) {
+    // Kaliteli kota dolunca Mersin haberleri görselsiz kalmasın: ücretsiz Cloudflare modeline geç
+    const yedek = premium && kalan <= 0 && ucretsizHazirMi();
+    const yedekKalan = yedek ? Math.min(AYAR.calismaBasinaGorsel, AYAR.gunlukGorselLimiti - (durum.gorsel.ucretsiz || 0)) : 0;
+    const adaylar = yedek ? gorselAdaylari(veri.hikayeler).filter((h) => !h.genel).slice(0, Math.max(0, yedekKalan))
+      : gorselAdaylari(veri.hikayeler).slice(0, Math.max(0, kalan));
+    for (const h of adaylar) {
       try {
-        h.gorsel = await gorselUret(h);
+        h.gorsel = await gorselUret(h, { ucretsiz: yedek });
+        if (yedek) durum.gorsel.ucretsiz = (durum.gorsel.ucretsiz || 0) + 1;
         durum.gorsel.adet++;
         if (h.gorselKalite === 'premium') durum.gorsel.premium = (durum.gorsel.premium || 0) + 1;
         console.log(`🖼  Görsel üretildi: ${h.baslik}`);
