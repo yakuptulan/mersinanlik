@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T06:33:25.513Z",
+ "guncelleme": "2026-12-18T07:05:16.008Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 5,
@@ -74,7 +74,7 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 9,
+   "sicaklik": 12,
    "durum": "Açık",
    "gunler": [
     {
@@ -146,7 +146,7 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": -1,
+   "sicaklik": 3,
    "durum": "Açık",
    "gunler": [
     {
@@ -182,8 +182,8 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 8,
-   "durum": "Az bulutlu",
+   "sicaklik": 10,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-18",
@@ -218,7 +218,7 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 3,
+   "sicaklik": 4,
    "durum": "Açık",
    "gunler": [
     {
@@ -254,7 +254,7 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 5,
+   "sicaklik": 9,
    "durum": "Açık",
    "gunler": [
     {
@@ -362,7 +362,7 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 3,
+   "sicaklik": 7,
    "durum": "Açık",
    "gunler": [
     {
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 5,
+   "sicaklik": 8,
    "durum": "Açık",
    "gunler": [
     {
@@ -434,7 +434,7 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 5,
+   "sicaklik": 8,
    "durum": "Açık",
    "gunler": [
     {
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-18T06:03:05.880Z",
+  "guncelleme": "2026-12-18T07:05:20.116Z",
   "liste": [
    {
     "ad": "Abant Eczanesi",
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-18T06:33:39.248Z",
+  "guncelleme": "2026-12-18T07:05:21.356Z",
   "liste": [
    {
     "tur": "su",
@@ -891,6 +891,38 @@
       "ad": "Erdemli",
       "mahalleler": [
        "Koyuncu"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli İlçesi Arpaçbahşiş Mahallesinde ana isale hattı arızası nedeniyle saat 17.00'a kadar zorunlu içme suyu kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-18T06:38:00.000Z",
+    "bitis": "2026-12-18T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Arpaçbahşiş"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Silifke ilçesi Atayurt Mahallesi Abidinpaşa Caddesi şebeke arızasından dolayı saat 13:00 a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-18T07:06:00.000Z",
+    "bitis": "2026-12-18T10:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "silifke",
+      "ad": "Silifke",
+      "mahalleler": [
+       "Atayurt"
       ]
      }
     ]
@@ -1069,7 +1101,7 @@
   "kaynakSaati": "2026-12-18 09:33:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-18T06:03:12.574Z",
+  "guncelleme": "2026-12-18T07:05:27.652Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -1990,7 +2022,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-18T04:03:47.437Z",
+  "guncelleme": "2026-12-18T07:05:31.277Z",
   "liste": [
    {
     "id": "3jh4bz",
@@ -21405,7 +21437,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-18T06:33:53.830Z",
+  "guncelleme": "2026-12-18T07:05:28.269Z",
   "liste": [
    {
     "yol": "/",
@@ -21432,10 +21464,6 @@
     "sayi": 4
    },
    {
-    "yol": "/haber/mersin-ormanlarinda-yaprak-kaybi-artiyor-1opcdc1/",
-    "sayi": 4
-   },
-   {
     "yol": "/haber/mersin-askf-den-spor-camiasina-ucretsiz-ilk-yardim-egitimi-9vgn84/",
     "sayi": 2
    },
@@ -21456,6 +21484,10 @@
     "sayi": 2
    },
    {
+    "yol": "/son-depremler/erzurum/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/silifke-ziraat-odasi-ndan-zirai-don-uyarisi-nk7rk4/",
     "sayi": 1
    },
@@ -21464,15 +21496,11 @@
     "sayi": 1
    },
    {
-    "yol": "/son-depremler/erzurum/",
+    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
     "sayi": 1
    },
    {
     "yol": "/haber/mersin-de-kapali-yuzme-havuzu-gercekten-kapali-7flbwy/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
     "sayi": 1
    },
    {
@@ -21514,81 +21542,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-18T06:34:38.396Z",
+  "guncelleme": "2026-12-18T07:05:31.278Z",
   "deniz": {
    "sicaklik": 17,
    "dalga": 0.12
   },
   "hava": {
-   "aqi": 43,
-   "pm25": 13.4,
-   "pm10": 16.1,
+   "aqi": 44,
+   "pm25": 11.2,
+   "pm10": 17.1,
    "uvMax": 1.55
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-18T06:03:25.496Z",
+  "guncelleme": "2026-12-18T07:05:42.918Z",
   "giden": [
-   {
-    "no": [
-     "PC3011"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-18T06:05:00.000Z",
-    "tahmini": null,
-    "kapi": "104",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3620"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Milas Bodrum",
-    "planlanan": "2026-12-18T06:25:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2453"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-18T06:25:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3640"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Van",
-    "planlanan": "2026-12-18T06:35:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF4087"
-    ],
-    "havayolu": "AJet",
-    "yer": "Ankara",
-    "planlanan": "2026-12-18T06:50:00.000Z",
-    "tahmini": "2026-12-18T07:05:00.000Z",
-    "kapi": "106",
-    "durum": "GECİKME",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2083"
@@ -21598,7 +21566,7 @@
     "planlanan": "2026-12-18T07:35:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR AÇIK",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21622,7 +21590,7 @@
     "planlanan": "2026-12-18T08:45:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21634,7 +21602,7 @@
     "planlanan": "2026-12-18T09:00:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21843,18 +21811,6 @@
    },
    {
     "no": [
-     "TK2467"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-18T18:20:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "PC3015"
     ],
     "havayolu": "Pegasus",
@@ -21862,6 +21818,18 @@
     "planlanan": "2026-12-18T18:20:00.000Z",
     "tahmini": null,
     "kapi": "104",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2467"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-18T18:20:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
     "durum": "",
     "hat": "ic"
    },
@@ -22092,33 +22060,57 @@
     "kapi": "104",
     "durum": "",
     "hat": "ic"
-   }
-  ],
-  "gelen": [
-   {
-    "no": [
-     "VF4086"
-    ],
-    "havayolu": "AJet",
-    "yer": "Ankara",
-    "planlanan": "2026-12-18T06:10:00.000Z",
-    "tahmini": "2026-12-18T06:30:00.000Z",
-    "kapi": "",
-    "durum": "GECİKME",
-    "hat": "ic"
    },
    {
     "no": [
-     "PC2082"
+     "PC3011"
     ],
     "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-18T06:45:00.000Z",
+    "yer": "İzmir",
+    "planlanan": "2026-12-19T06:05:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "109",
     "durum": "",
     "hat": "ic"
    },
+   {
+    "no": [
+     "TK2453"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-19T06:25:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2095"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-19T06:35:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF4087"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2026-12-19T06:50:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "PC1851"
@@ -22642,6 +22634,30 @@
     "havayolu": "THY",
     "yer": "İstanbul",
     "planlanan": "2026-12-19T05:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF4086"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2026-12-19T06:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2082"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-19T06:45:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
