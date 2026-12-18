@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T12:03:36.989Z",
+ "guncelleme": "2026-12-18T12:33:10.168Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
@@ -254,7 +254,7 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 11,
+   "sicaklik": 12,
    "durum": "Açık",
    "gunler": [
     {
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-18T12:03:41.153Z",
+  "guncelleme": "2026-12-18T12:33:14.565Z",
   "liste": [
    {
     "ad": "Abant Eczanesi",
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-18T12:03:42.152Z",
+  "guncelleme": "2026-12-18T12:33:15.581Z",
   "liste": [
    {
     "tur": "su",
@@ -923,6 +923,22 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Bozyazı İlçesi Çubukkoyağı Mahallesinde oluşan arıza sebebiyle, Çubukkoyağı mahallesinde kısmi su kesintisi yaşanacaktır. (18.12.2026 saat 15:00 a kadar)",
+    "baslangic": "2026-12-18T09:00:00.000Z",
+    "bitis": "2026-12-18T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "bozyazi",
+      "ad": "Bozyazı",
+      "mahalleler": [
+       "Çubukkoyağı"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "Erdemli İlçesi Arpaçbahşiş Mahallesinde ana isale hattı arızası nedeniyle saat 17.00'a kadar zorunlu içme suyu kesintisi yaşanacaktır.",
     "baslangic": "2026-12-18T06:38:00.000Z",
     "bitis": "2026-12-18T14:00:00.000Z",
@@ -964,22 +980,6 @@
       "ad": "Tarsus",
       "mahalleler": [
        "Yeşiltepe"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Bozyazı İlçesi Tekeli Mahallesinde oluşan arıza sebebiyle, Tekeli mahallesinde kısmi su kesintisi yaşanacaktır. (18.12.2026 saat 17:00 a kadar)",
-    "baslangic": "2026-12-18T09:00:00.000Z",
-    "bitis": "2026-12-18T14:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "bozyazi",
-      "ad": "Bozyazı",
-      "mahalleler": [
-       "Tekeli"
       ]
      }
     ]
@@ -1158,7 +1158,7 @@
   "kaynakSaati": "2026-12-18 14:33:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-18T12:03:49.241Z",
+  "guncelleme": "2026-12-18T12:33:23.338Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -2183,7 +2183,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-18T11:33:51.441Z",
+  "guncelleme": "2026-12-18T12:33:25.974Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21231,7 +21231,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-18T11:34:36.171Z",
+    "guncelleme": "2026-12-18T12:34:07.339Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21313,7 +21313,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-18T11:34:37.447Z",
+    "guncelleme": "2026-12-18T12:34:08.587Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21395,7 +21395,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-18T11:34:38.738Z",
+    "guncelleme": "2026-12-18T12:34:09.844Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21494,8 +21494,12 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-18T12:03:49.983Z",
+  "guncelleme": "2026-12-18T12:33:23.890Z",
   "liste": [
+   {
+    "yol": "/haber/anamur-da-kamu-hizmetleri-vatandaslarin-ayagina-goturuldu-1220pk/",
+    "sayi": 12
+   },
    {
     "yol": "/haber/silifke-de-orman-yangini-kontrol-altina-alindi-bzy29j/",
     "sayi": 10
@@ -21505,11 +21509,11 @@
     "sayi": 7
    },
    {
-    "yol": "/",
+    "yol": "/haber/mersin-tarim-fuari-kapilarini-acti-1sazojr/",
     "sayi": 6
    },
    {
-    "yol": "/haber/mersin-tarim-fuari-kapilarini-acti-1sazojr/",
+    "yol": "/",
     "sayi": 6
    },
    {
@@ -21526,6 +21530,10 @@
    },
    {
     "yol": "/haber/mersin-in-oda-ve-borsa-baskanlarindan-universiteye-ziraat-fakultesi-ta-1ii5spc/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/silifke-nin-yeni-cumhuriyet-bassavcisi-burak-yilmaz-oldu-rnme3g/",
     "sayi": 2
    },
    {
@@ -21561,10 +21569,6 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/silifke-nin-yeni-cumhuriyet-bassavcisi-burak-yilmaz-oldu-rnme3g/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/mersin-is-dunyasindan-prof-dr-erol-yasar-in-projelerine-tam-destek-ce5eiu/",
     "sayi": 1
    },
@@ -21595,10 +21599,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-18T12:03:51.533Z",
+  "guncelleme": "2026-12-18T12:34:11.045Z",
   "deniz": {
    "sicaklik": 17.1,
-   "dalga": 0.1
+   "dalga": 0.12
   },
   "hava": {
    "aqi": 33,
@@ -21608,32 +21612,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-18T12:04:02.523Z",
+  "guncelleme": "2026-12-18T12:34:22.609Z",
   "giden": [
-   {
-    "no": [
-     "PC2085"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-18T12:10:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "BOARDING",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2459"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-18T12:10:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "XQ1570"
@@ -21655,7 +21635,7 @@
     "planlanan": "2026-12-18T13:35:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -22137,6 +22117,30 @@
     "kapi": "102",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2459"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-19T12:10:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2087"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-19T12:15:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
