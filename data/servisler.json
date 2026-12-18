@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-18T07:05:16.008Z",
+ "guncelleme": "2026-12-18T07:33:24.481Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 5,
+   "sicaklik": 8,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-18",
-     "min": 5,
+     "min": 4,
      "max": 11,
      "durum": "Açık"
     },
@@ -38,8 +38,8 @@
    ]
   },
   "anamur": {
-   "sicaklik": 9,
-   "durum": "Az bulutlu",
+   "sicaklik": 12,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-18",
@@ -110,8 +110,8 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 8,
-   "durum": "Az bulutlu",
+   "sicaklik": 12,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-18",
@@ -290,7 +290,7 @@
    ]
   },
   "mut": {
-   "sicaklik": 4,
+   "sicaklik": 6,
    "durum": "Açık",
    "gunler": [
     {
@@ -326,7 +326,7 @@
    ]
   },
   "silifke": {
-   "sicaklik": 6,
+   "sicaklik": 9,
    "durum": "Açık",
    "gunler": [
     {
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-18T07:05:20.116Z",
+  "guncelleme": "2026-12-18T07:33:27.544Z",
   "liste": [
    {
     "ad": "Abant Eczanesi",
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-18T07:05:21.356Z",
+  "guncelleme": "2026-12-18T07:33:28.455Z",
   "liste": [
    {
     "tur": "su",
@@ -882,6 +882,24 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi Ergenekon, Gaziler ve Şehitlertepesi mahallesi ana isale hattında meydana gelen arızadan kaynaklı su kesintisi yaşanmaktadır tahmini olarak saat 12,00 da verilmesi planlanmaktadır",
+    "baslangic": "2026-12-18T07:25:00.000Z",
+    "bitis": "2026-12-18T10:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Ergenekon",
+       "Gaziler",
+       "Şehitler Tepesi"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "Erdemli İlçesi Koyuncu Mahallesi Sazbaşı Sokakta şebeke hattı arızası nedeniyle saat 12.00'a kadar zorunlu içme suyu kesintisi yaşanacaktır.",
     "baslangic": "2026-12-18T06:33:00.000Z",
     "bitis": "2026-12-18T09:00:00.000Z",
@@ -891,6 +909,25 @@
       "ad": "Erdemli",
       "mahalleler": [
        "Koyuncu"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "TOROSLAR İLÇESİ HOROZLU MAHALLESİNDE HANGEDİĞİ SOKAKTAKİ ARIZADAN KAYNAKLI SAAT 12:30 A KADAR SU KESİNTİSİ YAŞANACAKTIR.",
+    "baslangic": "2026-12-18T07:13:41.000Z",
+    "bitis": "2026-12-18T09:30:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "toroslar",
+      "ad": "Toroslar",
+      "mahalleler": [
+       "Değnek",
+       "Horozlu",
+       "Tırtar",
+       "Yavca"
       ]
      }
     ]
@@ -923,6 +960,22 @@
       "ad": "Silifke",
       "mahalleler": [
        "Atayurt"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi bogazpinar mah ana isale hattında meydana gelen arızadan kaynaklı su kesintisi yaşanmaktadır tahmini olarak saat 16,00 da su verilmesi planlanmaktadır.",
+    "baslangic": "2026-12-18T07:15:00.000Z",
+    "bitis": "2026-12-18T13:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Boğazpınar"
       ]
      }
     ]
@@ -1101,7 +1154,7 @@
   "kaynakSaati": "2026-12-18 09:33:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-18T07:05:27.652Z",
+  "guncelleme": "2026-12-18T07:33:34.112Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -2126,7 +2179,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-18T06:33:55.309Z",
+  "guncelleme": "2026-12-18T07:33:36.177Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21174,7 +21227,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-18T06:34:34.774Z",
+    "guncelleme": "2026-12-18T07:34:20.748Z",
     "liste": [
      {
       "ad": "DUSAN VLAHOVIC",
@@ -21256,7 +21309,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-18T06:34:35.982Z",
+    "guncelleme": "2026-12-18T07:34:21.958Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21338,7 +21391,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-18T06:34:37.195Z",
+    "guncelleme": "2026-12-18T07:34:23.177Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21437,11 +21490,15 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-18T07:05:28.269Z",
+  "guncelleme": "2026-12-18T07:33:34.689Z",
   "liste": [
    {
     "yol": "/",
     "sayi": 8
+   },
+   {
+    "yol": "/haber/ucamayan-atmaca-koruma-altina-alindi-bwl5zd/",
+    "sayi": 6
    },
    {
     "yol": "/haber/mersin-de-kasim-ayinda-4-bin-325-gayrimenkul-satildi-aonwgt/",
@@ -21449,10 +21506,6 @@
    },
    {
     "yol": "/haber/mersin-tarim-fuari-kapilarini-acti-1sazojr/",
-    "sayi": 6
-   },
-   {
-    "yol": "/haber/ucamayan-atmaca-koruma-altina-alindi-bwl5zd/",
     "sayi": 6
    },
    {
@@ -21464,7 +21517,7 @@
     "sayi": 4
    },
    {
-    "yol": "/haber/mersin-askf-den-spor-camiasina-ucretsiz-ilk-yardim-egitimi-9vgn84/",
+    "yol": "/haber/mersin-de-kimler-yasiyor-iste-sanliurfali-diyarbakirli-adanali-ve-dige-11ff6hs/",
     "sayi": 2
    },
    {
@@ -21472,31 +21525,19 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-nobetci-eczaneler-16-aralik-carsamba-e650ce/",
-    "sayi": 2
-   },
-   {
     "yol": "/haber/mersin-de-gida-isletmelerine-mesai-saati-disinda-denetim-1t09nx3/",
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-de-kimler-yasiyor-iste-sanliurfali-diyarbakirli-adanali-ve-dige-11ff6hs/",
+    "yol": "/haber/mersin-nobetci-eczaneler-16-aralik-carsamba-e650ce/",
     "sayi": 2
    },
    {
-    "yol": "/son-depremler/erzurum/",
-    "sayi": 1
+    "yol": "/haber/mersin-askf-den-spor-camiasina-ucretsiz-ilk-yardim-egitimi-9vgn84/",
+    "sayi": 2
    },
    {
-    "yol": "/haber/silifke-ziraat-odasi-ndan-zirai-don-uyarisi-nk7rk4/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-buyuksehirde-16-personele-sorusturma-izni-yt7e29/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
+    "yol": "/haber/silifke-nin-yeni-cumhuriyet-bassavcisi-burak-yilmaz-oldu-rnme3g/",
     "sayi": 1
    },
    {
@@ -21504,15 +21545,23 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/bassavci-yilmaz-gorevine-basladi-1dzx49g/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/silifke-nin-yeni-cumhuriyet-bassavcisi-burak-yilmaz-oldu-rnme3g/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/mersin-is-dunyasindan-prof-dr-erol-yasar-in-projelerine-tam-destek-ce5eiu/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-buyuksehirde-16-personele-sorusturma-izni-yt7e29/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/silifke-ziraat-odasi-ndan-zirai-don-uyarisi-nk7rk4/",
+    "sayi": 1
+   },
+   {
+    "yol": "/son-depremler/erzurum/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/egitim-sen-mersin-subesi-nde-13-olagan-genel-kurul-basladi-6wp5tp/",
     "sayi": 1
    },
    {
@@ -21524,15 +21573,15 @@
     "sayi": 1
    },
    {
-    "yol": "/hava-durumu/",
-    "sayi": 1
-   },
-   {
     "yol": "/arsiv/2026-12/",
     "sayi": 1
    },
    {
     "yol": "/haber/nurullah-kaya-nin-en-zorlu-sinavi-11d1f2x/",
+    "sayi": 1
+   },
+   {
+    "yol": "/hava-durumu/",
     "sayi": 1
    },
    {
@@ -21542,7 +21591,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-18T07:05:31.278Z",
+  "guncelleme": "2026-12-18T07:34:24.377Z",
   "deniz": {
    "sicaklik": 17,
    "dalga": 0.12
@@ -21555,7 +21604,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-18T07:05:42.918Z",
+  "guncelleme": "2026-12-18T07:34:35.867Z",
   "giden": [
    {
     "no": [
@@ -21566,7 +21615,7 @@
     "planlanan": "2026-12-18T07:35:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "SON ÇAĞRI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21578,7 +21627,7 @@
     "planlanan": "2026-12-18T08:25:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -21614,7 +21663,7 @@
     "planlanan": "2026-12-18T09:05:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
