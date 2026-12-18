@@ -2909,16 +2909,17 @@
    ]
   },
   "2026-12-18": {
-   "guncelleme": "2026-12-18T13:49:39.658Z",
-   "mersinHaber": 71,
-   "kendiYazimiz": 69,
-   "turkiyeDunya": 193,
-   "otomatik": 16,
+   "guncelleme": "2026-12-18T14:04:03.528Z",
+   "mersinHaber": 72,
+   "kendiYazimiz": 70,
+   "turkiyeDunya": 198,
+   "otomatik": 17,
    "otomatikTurler": {
     "su": 13,
     "superlig": 1,
     "piyasa": 1,
-    "okul": 1
+    "okul": 1,
+    "eczane": 1
    },
    "otomatikBasliklar": [
     {
@@ -3000,6 +3001,11 @@
      "baslik": "Akdeniz'de su kesintisi (18 Aralık): Anadolu ve Sarıibrahimli, 6 saat sürecek",
      "tur": "su",
      "saat": "16:39"
+    },
+    {
+     "baslik": "Mersin nöbetçi eczaneler: 18 Aralık Cuma",
+     "tur": "eczane",
+     "saat": "17:04"
     }
    ],
    "gorsel": 50,
@@ -3007,7 +3013,8 @@
    "gezi": 0,
    "kaynakHatalari": [
     "tarim-mersin (fetch failed)",
-    "tarsus-universitesi (fetch failed)"
+    "tarsus-universitesi (fetch failed)",
+    "haberturk-mersin (fetch failed)"
    ]
   }
  }
