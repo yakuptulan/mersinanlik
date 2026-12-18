@@ -15,17 +15,17 @@
   },
   "tarim-mersin": {
    "hata": "fetch failed",
-   "zaman": "2026-12-18T08:32:07.599Z"
+   "zaman": "2026-12-18T09:02:16.606Z"
   },
   "tarsus-universitesi": {
    "hata": "fetch failed",
-   "zaman": "2026-12-18T08:32:18.094Z"
+   "zaman": "2026-12-18T09:02:27.100Z"
   }
  },
  "gorsel": {
   "gun": "2026-12-18",
-  "adet": 17,
-  "premium": 15
+  "adet": 20,
+  "premium": 18
  },
  "kurumGorulen": {
   "mersin-buyuksehir": [
@@ -380,13 +380,14 @@
    "https://www.dha.com.tr/yerel-haberler/mersin/toroslar/toroslarda-yeni-yil-coskusu-basliyor-3002498",
    "https://www.dha.com.tr/yerel-haberler/mersin/akdeniz/4-kuzenin-olumune-neden-olan-surucu-bir-omur-b-3002607",
    "https://www.dha.com.tr/yerel-haberler/mersin/mezitli/mersinde-insaattan-elektrik-kablosu-calan-2-su-3002627",
-   "https://www.dha.com.tr/yerel-haberler/mersin/silifke/mersinde-orman-yangini-3002707"
+   "https://www.dha.com.tr/yerel-haberler/mersin/silifke/mersinde-orman-yangini-3002707",
+   "https://www.dha.com.tr/yerel-haberler/mersin/tarsus/akdenizli-kadinlar-tarsusta-3002905",
+   "https://www.dha.com.tr/yerel-haberler/mersin/toroslar/karla-mucadele-calismasi-suruyor-3002899",
+   "https://www.dha.com.tr/yerel-haberler/mersin/erdemli/evde-egitim-alan-ogrenciler-diploma-aldi-3002887",
+   "https://www.dha.com.tr/yerel-haberler/mersin/erdemli/evsizlere-kis-destegi-3002880"
   ],
   "iha-mersin": [],
   "haberturk-mersin": [
-   "https://yerel-haberler.haberturk.com/mersin-haberleri/akdeniz-ulkeleri-gida-politikalari-icin-mersinde-bulustu-mersin-buyuksehir-belediyesi-ev-119542888",
-   "https://yerel-haberler.haberturk.com/mersin-haberleri/sertavul-gecidi-tir-ve-cekicilerin-gecisine-kapatildi-119543381",
-   "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinin-gulnar-ilcesinde-egitime-1-gun-ara-verildi-119543431",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-karla-kaplanan-yollari-acmak-icin-ekipler-seferber-oldu-119543509",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/mutta-tasimali-egitime-kar-engeli-119543633",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/gulnarda-kar-yagisi-nedeniyle-egitime-1-gun-ara-verildi-119543626",
@@ -583,7 +584,10 @@
    "https://yerel-haberler.haberturk.com/mersin-haberleri/akdenizli-kadinlar-tarsusun-tarihi-ve-kulturel-mirasini-kesfetti-119555424",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/baskan-boltactan-park-mujdesi-119555406",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/silifke-ilce-milli-egitim-muduru-eroglu-rus-ogretmen-ve-ogrencilerle-bulustu-119555346",
-   "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-cikan-orman-yangini-sonduruldu-119555338"
+   "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-cikan-orman-yangini-sonduruldu-119555338",
+   "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-kadinlar-tarihi-ve-kulturel-mekanlari-gezdi-119555574",
+   "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinin-oda-ve-borsa-baskanlarindan-universiteye-ziraat-fakultesi-talebi-119555567",
+   "https://yerel-haberler.haberturk.com/mersin-haberleri/avrupa-sampiyonu-tekvandocu-esmanur-hayalini-gerceklestirdi-119555542"
   ],
   "trt-mersin": [
    "https://www.trthaber.com/haber/turkiye/mersinde-selden-etkilenen-vatandaslara-11-milyon-liralik-kaynak-962068.html",
@@ -937,11 +941,35 @@
   ]
  },
  "trendler": {
-  "guncelleme": "2026-12-18T08:32:29.219Z",
+  "guncelleme": "2026-12-18T09:02:44.350Z",
   "liste": [
    {
-    "baslik": "ramazan bayramı",
+    "baslik": "toki",
+    "trafik": 2000
+   },
+   {
+    "baslik": "çin",
+    "trafik": 500
+   },
+   {
+    "baslik": "kanal d yayın akışı",
+    "trafik": 500
+   },
+   {
+    "baslik": "infaz",
+    "trafik": 500
+   },
+   {
+    "baslik": "msb pertem",
     "trafik": 200
+   },
+   {
+    "baslik": "karadeniz",
+    "trafik": 100
+   },
+   {
+    "baslik": "ramazan bayramı",
+    "trafik": 1000
    },
    {
     "baslik": "bilirkişi",
@@ -953,30 +981,6 @@
    },
    {
     "baslik": "marco asensio",
-    "trafik": 1000
-   },
-   {
-    "baslik": "stadyum",
-    "trafik": 200
-   },
-   {
-    "baslik": "msb personel temin",
-    "trafik": 200
-   },
-   {
-    "baslik": "beyaz kelebekler",
-    "trafik": 100
-   },
-   {
-    "baslik": "atv canlı",
-    "trafik": 20000
-   },
-   {
-    "baslik": "cev şampiyonlar ligi",
-    "trafik": 200
-   },
-   {
-    "baslik": "okan terzi",
     "trafik": 2000
    }
   ]
