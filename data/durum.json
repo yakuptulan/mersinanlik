@@ -15,16 +15,17 @@
   },
   "tarim-mersin": {
    "hata": "fetch failed",
-   "zaman": "2026-12-19T06:02:32.174Z"
+   "zaman": "2026-12-19T06:32:38.856Z"
   },
   "tarsus-universitesi": {
    "hata": "fetch failed",
-   "zaman": "2026-12-19T06:02:42.668Z"
+   "zaman": "2026-12-19T06:32:49.350Z"
   }
  },
  "gorsel": {
   "gun": "2026-12-19",
-  "adet": 0
+  "adet": 1,
+  "premium": 1
  },
  "kurumGorulen": {
   "mersin-buyuksehir": [
@@ -948,23 +949,35 @@
   ]
  },
  "trendler": {
-  "guncelleme": "2026-12-19T06:02:54.342Z",
+  "guncelleme": "2026-12-19T06:33:01.435Z",
   "liste": [
    {
+    "baslik": "peşmerge",
+    "trafik": 100
+   },
+   {
+    "baslik": "saat",
+    "trafik": 200
+   },
+   {
     "baslik": "bim",
-    "trafik": 500
+    "trafik": 1000
    },
    {
     "baslik": "alanya hava durumu",
     "trafik": 200
    },
    {
-    "baslik": "akaryakıt fiyatları",
-    "trafik": 2000
+    "baslik": "tekirdağ",
+    "trafik": 100
    },
    {
     "baslik": "tunceli son dakika",
     "trafik": 5000
+   },
+   {
+    "baslik": "akaryakıt fiyatları",
+    "trafik": 2000
    },
    {
     "baslik": "sermaye piyasası kurulu",
@@ -972,23 +985,11 @@
    },
    {
     "baslik": "hull city afc",
-    "trafik": 500
+    "trafik": 1000
    },
    {
     "baslik": "tahliye",
-    "trafik": 100
-   },
-   {
-    "baslik": "bodrum hava durumu",
-    "trafik": 100
-   },
-   {
-    "baslik": "namaz vakitleri bursa",
-    "trafik": 10000
-   },
-   {
-    "baslik": "haber",
-    "trafik": 2000
+    "trafik": 200
    }
   ]
  },
