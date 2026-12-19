@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T18:32:43.079Z",
+ "guncelleme": "2026-12-19T19:04:37.253Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 8,
@@ -45,7 +45,7 @@
      "tarih": "2026-12-19",
      "min": 9,
      "max": 9,
-     "durum": "Parçalı bulutlu"
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-20",
@@ -110,7 +110,7 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 8,
+   "sicaklik": 7,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -146,13 +146,13 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 2,
+   "sicaklik": 1,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-19",
      "min": 1,
-     "max": 2,
+     "max": 1,
      "durum": "Bulutlu"
     },
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-19T18:32:47.814Z",
+  "guncelleme": "2026-12-19T19:04:41.832Z",
   "liste": [
    {
     "ad": "Çağla Eczanesi",
@@ -762,7 +762,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-19T18:32:48.945Z",
+  "guncelleme": "2026-12-19T19:04:43.026Z",
   "liste": [
    {
     "tur": "su",
@@ -835,11 +835,40 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Toroslar Yalınayak Mahallesi Çiftçiler Caddesi üzerinde meydana gelen arıza nedeniyle su kesintisi yaşanmaktadır. Çalışmaların tamamlanarak suyun saat 23.00 sularında verilmesi öngörülmektedir.",
+    "baslangic": "2026-12-19T18:38:48.000Z",
+    "bitis": "2026-12-19T20:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "akdeniz",
+      "ad": "Akdeniz",
+      "mahalleler": [
+       "Çilek",
+       "Güneş",
+       "Şevketsümer",
+       "Yeşilçimen"
+      ]
+     },
+     {
+      "ilce": "toroslar",
+      "ad": "Toroslar",
+      "mahalleler": [
+       "Arpaçsakarlar",
+       "Güneykent",
+       "Halkkent",
+       "Yalınayak"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-19T18:32:51.743Z",
+  "guncelleme": "2026-12-19T19:04:46.040Z",
   "kalemler": {
    "gram": {
     "alis": 6028.66,
@@ -872,9 +901,9 @@
     "degisim": 1.09
    },
    "btc": {
-    "satis": 2401314,
-    "usd": 46724,
-    "degisim": 1.76
+    "satis": 2410951,
+    "usd": 46911,
+    "degisim": 2.38
    }
   },
   "altinlar": [
@@ -1007,10 +1036,10 @@
     "degisim": 0.09
    }
   ],
-  "kaynakSaati": "2026-12-19 21:32:02"
+  "kaynakSaati": "2026-12-19 22:04:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-19T18:32:53.855Z",
+  "guncelleme": "2026-12-19T19:04:48.576Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -1831,7 +1860,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-19T16:02:53.030Z",
+  "guncelleme": "2026-12-19T19:04:51.918Z",
   "liste": [
    {
     "id": "1qjq64i",
@@ -1935,7 +1964,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-19T18:03:10.749Z",
+  "guncelleme": "2026-12-19T19:04:51.918Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -5304,14 +5333,14 @@
       "sira": 6,
       "takim": "Bodrum FK",
       "ham": "BODRUM FK",
-      "o": 18,
-      "g": 8,
+      "o": 19,
+      "g": 9,
       "b": 6,
       "m": 4,
-      "a": 29,
-      "y": 18,
-      "av": 11,
-      "p": 30,
+      "a": 31,
+      "y": 19,
+      "av": 12,
+      "p": 33,
       "mersin": false
      },
      {
@@ -5346,13 +5375,13 @@
       "sira": 9,
       "takim": "Mısırlıcomtr Fatih Karagümrük",
       "ham": "MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.",
-      "o": 18,
+      "o": 19,
       "g": 7,
       "b": 5,
-      "m": 6,
-      "a": 25,
-      "y": 21,
-      "av": 4,
+      "m": 7,
+      "a": 26,
+      "y": 23,
+      "av": 3,
       "p": 26,
       "mersin": false
      },
@@ -5548,7 +5577,7 @@
       "tarih": "2026-12-19",
       "saat": "19:00",
       "ev": "Mısırlıcomtr Fatih Karagümrük",
-      "skor": null,
+      "skor": "1-2",
       "dep": "Bodrum FK",
       "mersin": false
      },
@@ -6644,7 +6673,7 @@
       {
        "ev": "Mısırlıcomtr Fatih Karagümrük",
        "dep": "Bodrum FK",
-       "skor": null
+       "skor": "1-2"
       },
       {
        "ev": "İstanbulspor",
@@ -8215,8 +8244,8 @@
       "G",
       "G",
       "G",
-      "G",
-      "M"
+      "M",
+      "G"
      ],
      "Keçtaş Ankara Keçiörengücü": [
       "G",
@@ -8233,11 +8262,11 @@
       "M"
      ],
      "Mısırlıcomtr Fatih Karagümrük": [
-      "G",
       "B",
       "M",
       "G",
-      "G"
+      "G",
+      "M"
      ],
      "Mardin 1969 Spor": [
       "B",
@@ -20855,7 +20884,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-19T18:04:18.521Z",
+    "guncelleme": "2026-12-19T19:05:36.626Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20937,7 +20966,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-19T18:04:19.806Z",
+    "guncelleme": "2026-12-19T19:05:37.913Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21019,7 +21048,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-19T18:04:21.109Z",
+    "guncelleme": "2026-12-19T19:05:39.218Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21118,7 +21147,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-19T18:32:54.233Z",
+  "guncelleme": "2026-12-19T19:04:48.868Z",
   "liste": [
    {
     "yol": "/haber/tarsus-ta-bir-genc-yol-kenarinda-olu-bulundu-1-gozalti-ydvn7m/",
@@ -21157,7 +21186,11 @@
     "sayi": 6
    },
    {
-    "yol": "/haber/ihd-mersin-den-19-aralik-ve-taybet-inan-icin-adalet-cagrisi-11e7gg/",
+    "yol": "/menu/",
+    "sayi": 3
+   },
+   {
+    "yol": "/arsiv/2026-12/",
     "sayi": 2
    },
    {
@@ -21165,19 +21198,15 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-devlet-opera-ve-balesi-nden-melodilerle-yeni-yil-coskusu-gwibwb/",
-    "sayi": 1
-   },
-   {
-    "yol": "/menu/",
-    "sayi": 1
+    "yol": "/haber/ihd-mersin-den-19-aralik-ve-taybet-inan-icin-adalet-cagrisi-11e7gg/",
+    "sayi": 2
    },
    {
     "yol": "/haber/orman-kanunu-na-cekimlerinin-anamur-da-ozel-gala-6h37x5/",
-    "sayi": 1
+    "sayi": 2
    },
    {
-    "yol": "/haber/mtb-bakliyat-ve-hububat-ticaretinde-araci-sorunlarini-konustu-1dlf3hc/",
+    "yol": "/haber/mersin-devlet-opera-ve-balesi-nden-melodilerle-yeni-yil-coskusu-gwibwb/",
     "sayi": 1
    },
    {
@@ -21185,19 +21214,19 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-is-dunyasindan-prof-dr-erol-yasar-in-projelerine-tam-destek-ce5eiu/",
-    "sayi": 1
-   },
-   {
     "yol": "/is-ilanlari/meslek/elektrik-teknisyeni/",
     "sayi": 1
    },
    {
-    "yol": "/haber/kamu-ihalelerinde-usulsuzluk-iddiasi-mersin-de-de-operasyon-duzenlendi-hcwya/",
+    "yol": "/deprem/",
     "sayi": 1
    },
    {
-    "yol": "/haber/her-mahalle-bir-mersin-programi-kapsaminda-anamur-daydik-1ulpd54/",
+    "yol": "/haber/mtb-bakliyat-ve-hububat-ticaretinde-araci-sorunlarini-konustu-1dlf3hc/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/kamu-ihalelerinde-usulsuzluk-iddiasi-mersin-de-de-operasyon-duzenlendi-hcwya/",
     "sayi": 1
    },
    {
@@ -21209,7 +21238,7 @@
     "sayi": 1
    },
    {
-    "yol": "/arsiv/2026-12/",
+    "yol": "/haber/her-mahalle-bir-mersin-programi-kapsaminda-anamur-daydik-1ulpd54/",
     "sayi": 1
    },
    {
@@ -21219,20 +21248,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-19T18:32:55.780Z",
+  "guncelleme": "2026-12-19T19:05:40.419Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.04
   },
   "hava": {
-   "aqi": 59,
-   "pm25": 48.2,
-   "pm10": 62.2,
+   "aqi": 57,
+   "pm25": 44,
+   "pm10": 56.7,
    "uvMax": 1.9
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-19T18:33:07.038Z",
+  "guncelleme": "2026-12-19T19:05:52.154Z",
   "giden": [
    {
     "no": [
@@ -21243,7 +21272,7 @@
     "planlanan": "2026-12-19T19:15:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21255,7 +21284,7 @@
     "planlanan": "2026-12-19T19:15:00.000Z",
     "tahmini": "2026-12-19T19:20:00.000Z",
     "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21267,7 +21296,7 @@
     "planlanan": "2026-12-19T19:45:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "23 KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21279,7 +21308,7 @@
     "planlanan": "2026-12-19T20:00:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21301,9 +21330,9 @@
     "havayolu": "Pegasus",
     "yer": "Ercan",
     "planlanan": "2026-12-19T20:20:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-19T21:35:00.000Z",
     "kapi": "102",
-    "durum": "KONTUAR AÇIK",
+    "durum": "GECİKME",
     "hat": "dis"
    },
    {
@@ -21761,21 +21790,21 @@
     "kapi": "109",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3603"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Antalya",
+    "planlanan": "2026-12-20T19:05:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "XQ7710"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Antalya",
-    "planlanan": "2026-12-19T18:40:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "XQ9306"
@@ -21797,7 +21826,7 @@
     "planlanan": "2026-12-19T19:15:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -21809,7 +21838,7 @@
     "planlanan": "2026-12-19T19:20:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -21819,9 +21848,9 @@
     "havayolu": "Pegasus",
     "yer": "Ercan",
     "planlanan": "2026-12-19T19:45:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-19T21:05:00.000Z",
     "kapi": "",
-    "durum": "",
+    "durum": "GECİKME",
     "hat": "dis"
    },
    {
