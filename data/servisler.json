@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T03:32:27.090Z",
+ "guncelleme": "2026-12-19T04:02:31.835Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 5,
@@ -75,7 +75,7 @@
   },
   "aydincik": {
    "sicaklik": 5,
-   "durum": "Açık",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-19",
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-19T03:32:30.729Z",
+  "guncelleme": "2026-12-19T04:02:34.874Z",
   "liste": [
    {
     "ad": "Aydın Eczanesi",
@@ -890,7 +890,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-19T03:32:42.350Z",
+  "guncelleme": "2026-12-19T04:02:46.460Z",
   "kalemler": {
    "gram": {
     "alis": 6028.66,
@@ -923,9 +923,9 @@
     "degisim": 1.09
    },
    "btc": {
-    "satis": 2409157,
-    "usd": 46876,
-    "degisim": 5.18
+    "satis": 2412281,
+    "usd": 46937,
+    "degisim": 5.03
    }
   },
   "altinlar": [
@@ -1058,10 +1058,10 @@
     "degisim": 0.09
    }
   ],
-  "kaynakSaati": "2026-12-19 06:32:02"
+  "kaynakSaati": "2026-12-19 07:02:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-19T03:32:44.059Z",
+  "guncelleme": "2026-12-19T04:02:47.987Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -1882,7 +1882,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-19T01:03:26.218Z",
+  "guncelleme": "2026-12-19T04:02:51.211Z",
   "liste": [
    {
     "id": "1qjq64i",
@@ -21253,7 +21253,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-19T03:32:44.478Z",
+  "guncelleme": "2026-12-19T04:02:48.821Z",
   "liste": [
    {
     "yol": "/haber/anamur-da-kamu-hizmetleri-vatandaslarin-ayagina-goturuldu-1220pk/",
@@ -21350,20 +21350,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-19T03:33:33.456Z",
+  "guncelleme": "2026-12-19T04:02:51.211Z",
   "deniz": {
    "sicaklik": 17,
    "dalga": 0.06
   },
   "hava": {
    "aqi": 36,
-   "pm25": 10.5,
-   "pm10": 14.2,
+   "pm25": 10.2,
+   "pm10": 14.9,
    "uvMax": 1.95
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-19T03:33:44.446Z",
+  "guncelleme": "2026-12-19T04:03:02.203Z",
   "giden": [
    {
     "no": [
@@ -21374,7 +21374,7 @@
     "planlanan": "2026-12-19T04:05:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "dis"
    },
    {
@@ -21386,7 +21386,7 @@
     "planlanan": "2026-12-19T04:50:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21398,7 +21398,7 @@
     "planlanan": "2026-12-19T05:50:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21410,7 +21410,7 @@
     "planlanan": "2026-12-19T05:55:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21808,21 +21808,33 @@
     "kapi": "109",
     "durum": "",
     "hat": "ic"
-   }
-  ],
-  "gelen": [
+   },
    {
     "no": [
-     "PC2080"
+     "XQ1702"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Stuttgart",
+    "planlanan": "2026-12-20T03:40:00.000Z",
+    "tahmini": null,
+    "kapi": "103",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2095"
     ],
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-19T04:00:00.000Z",
+    "planlanan": "2026-12-20T03:45:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "107",
     "durum": "",
     "hat": "ic"
-   },
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "XQ9006"
@@ -22254,6 +22266,18 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1849"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-20T03:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
    }
   ]
  },
