@@ -1,14 +1,14 @@
 {
- "guncelleme": "2026-12-20T16:02:55.884Z",
+ "guncelleme": "2026-12-20T16:32:39.356Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 11,
+   "sicaklik": 10,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-20",
      "min": 7,
-     "max": 11,
+     "max": 10,
      "durum": "Açık"
     },
     {
@@ -111,7 +111,7 @@
   },
   "bozyazi": {
    "sicaklik": 13,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-20",
@@ -254,13 +254,13 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 10,
+   "sicaklik": 9,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-20",
      "min": 8,
-     "max": 10,
+     "max": 9,
      "durum": "Açık"
     },
     {
@@ -326,13 +326,13 @@
    ]
   },
   "silifke": {
-   "sicaklik": 10,
+   "sicaklik": 9,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-20",
      "min": 6,
-     "max": 10,
+     "max": 9,
      "durum": "Az bulutlu"
     },
     {
@@ -398,13 +398,13 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 11,
+   "sicaklik": 10,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-20",
      "min": 7,
-     "max": 11,
+     "max": 10,
      "durum": "Açık"
     },
     {
@@ -434,13 +434,13 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 11,
+   "sicaklik": 10,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-20",
      "min": 7,
-     "max": 11,
+     "max": 10,
      "durum": "Açık"
     },
     {
@@ -751,7 +751,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-20T16:03:00.302Z",
+  "guncelleme": "2026-12-20T16:32:53.030Z",
   "liste": [
    {
     "tur": "su",
@@ -810,11 +810,27 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Akdeniz İlçesi Özgürlük Mahallesi 6233 Sokak'taki arıza nedeniyle su kesintisi yaşanmaktadır. Su, saat 22.00 civarında verilecektir.",
+    "baslangic": "2026-12-20T16:13:00.000Z",
+    "bitis": "2026-12-20T19:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "akdeniz",
+      "ad": "Akdeniz",
+      "mahalleler": [
+       "Özgürlük"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-20T16:03:02.461Z",
+  "guncelleme": "2026-12-20T16:32:55.173Z",
   "kalemler": {
    "gram": {
     "alis": 6028.66,
@@ -847,9 +863,9 @@
     "degisim": 1.09
    },
    "btc": {
-    "satis": 2381885,
-    "usd": 46346,
-    "degisim": -1.77
+    "satis": 2387561,
+    "usd": 46456,
+    "degisim": -1.5
    }
   },
   "altinlar": [
@@ -982,7 +998,7 @@
     "degisim": 0.09
    }
   ],
-  "kaynakSaati": "2026-12-20 19:03:01"
+  "kaynakSaati": "2026-12-20 19:32:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-20T16:03:04.227Z",
@@ -1810,7 +1826,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-20T16:03:07.888Z",
+  "guncelleme": "2026-12-20T16:33:07.438Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20730,7 +20746,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-20T16:04:10.531Z",
+    "guncelleme": "2026-12-20T16:33:49.433Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20812,7 +20828,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-20T16:04:11.742Z",
+    "guncelleme": "2026-12-20T16:33:50.640Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20894,7 +20910,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-20T16:04:12.961Z",
+    "guncelleme": "2026-12-20T16:33:51.852Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -20993,7 +21009,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-20T16:03:04.984Z",
+  "guncelleme": "2026-12-20T16:33:06.017Z",
   "liste": [
    {
     "yol": "/haber/mersinli-genc-seflerden-3-altin-madalya-1mn7mq1/",
@@ -21030,10 +21046,6 @@
    {
     "yol": "/",
     "sayi": 3
-   },
-   {
-    "yol": "/trafik/",
-    "sayi": 2
    },
    {
     "yol": "/menu/",
@@ -21082,7 +21094,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-20T16:04:14.162Z",
+  "guncelleme": "2026-12-20T16:33:53.053Z",
   "deniz": {
    "sicaklik": 17.4,
    "dalga": 0.04

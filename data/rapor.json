@@ -2933,17 +2933,18 @@
    ]
   },
   "2026-12-20": {
-   "guncelleme": "2026-12-20T16:05:32.163Z",
-   "mersinHaber": 39,
-   "kendiYazimiz": 38,
-   "turkiyeDunya": 147,
-   "otomatik": 11,
+   "guncelleme": "2026-12-20T16:38:27.005Z",
+   "mersinHaber": 40,
+   "kendiYazimiz": 39,
+   "turkiyeDunya": 152,
+   "otomatik": 12,
    "otomatikTurler": {
     "su": 7,
     "deprem": 1,
     "mac": 1,
     "eczane": 1,
-    "hafta": 1
+    "hafta": 1,
+    "okul": 1
    },
    "otomatikBasliklar": [
     {
@@ -3000,6 +3001,11 @@
      "baslik": "Mersin'de bu hafta: öne çıkan 7 gelişme (14 Aralık – 20 Aralık)",
      "tur": "hafta",
      "saat": "18:05"
+    },
+    {
+     "baslik": "Van'da yarın okullar tatil mi? Valilik kararı açıklandı",
+     "tur": "okul",
+     "saat": "19:38"
     }
    ],
    "gorsel": 32,
@@ -3007,7 +3013,8 @@
    "gezi": 0,
    "kaynakHatalari": [
     "tarim-mersin (fetch failed)",
-    "tarsus-universitesi (fetch failed)"
+    "tarsus-universitesi (fetch failed)",
+    "sabah-mersin (HTTP 403)"
    ]
   }
  }
