@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-20T07:03:24.527Z",
+ "guncelleme": "2026-12-20T07:32:52.993Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 9,
+   "sicaklik": 12,
    "durum": "Açık",
    "gunler": [
     {
@@ -38,7 +38,7 @@
    ]
   },
   "anamur": {
-   "sicaklik": 12,
+   "sicaklik": 13,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -74,7 +74,7 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 12,
+   "sicaklik": 13,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -97,9 +97,9 @@
     },
     {
      "tarih": "2026-12-23",
-     "min": 9,
+     "min": 8,
      "max": 20,
-     "durum": "Az bulutlu"
+     "durum": "Açık"
     },
     {
      "tarih": "2026-12-24",
@@ -146,7 +146,7 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 3,
+   "sicaklik": 6,
    "durum": "Açık",
    "gunler": [
     {
@@ -182,7 +182,7 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 9,
+   "sicaklik": 13,
    "durum": "Açık",
    "gunler": [
     {
@@ -205,7 +205,7 @@
     },
     {
      "tarih": "2026-12-23",
-     "min": 9,
+     "min": 8,
      "max": 18,
      "durum": "Açık"
     },
@@ -218,7 +218,7 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 5,
+   "sicaklik": 7,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -254,8 +254,8 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 10,
-   "durum": "Az bulutlu",
+   "sicaklik": 13,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-20",
@@ -326,8 +326,8 @@
    ]
   },
   "silifke": {
-   "sicaklik": 9,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 12,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-20",
@@ -349,7 +349,7 @@
     },
     {
      "tarih": "2026-12-23",
-     "min": 7,
+     "min": 6,
      "max": 18,
      "durum": "Açık"
     },
@@ -362,7 +362,7 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 6,
+   "sicaklik": 10,
    "durum": "Açık",
    "gunler": [
     {
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 9,
+   "sicaklik": 12,
    "durum": "Açık",
    "gunler": [
     {
@@ -434,7 +434,7 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 9,
+   "sicaklik": 12,
    "durum": "Açık",
    "gunler": [
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-20T06:40:54.305Z",
+  "guncelleme": "2026-12-20T07:32:56.729Z",
   "liste": [
    {
     "ad": "Akgül Eczanesi",
@@ -573,6 +573,17 @@
     "saat": "20.12.2026 08:00 / 21.12.2026 08:00 nöbetçidir."
    },
    {
+    "ad": "İbni Sina Eczanesi",
+    "bolge": "MEZİTLİ",
+    "ilce": "mezitli",
+    "adres": "YENİ MH. 33191 SK. TURSAN YAPI KOOP. A BLOK NO:1A/C",
+    "tarif": "MEZİTLİ TOYOTA CİVARI KİTAPSAN YUKARISI KALEYOLU ASM YANI",
+    "telefon": "05438852745",
+    "lat": 36.75706,
+    "lon": 34.536174,
+    "saat": "20.12.2026 08:00 / 21.12.2026 08:00 nöbetçidir."
+   },
+   {
     "ad": "Kamer Eczanesi",
     "bolge": "AKDENİZ",
     "ilce": "akdeniz",
@@ -628,15 +639,26 @@
     "saat": "20.12.2026 08:00 / 21.12.2026 00:00 nöbetçidir."
    },
    {
-    "ad": "Çağdaş Eczanesi",
-    "bolge": "SİLİFKE",
-    "ilce": "silifke",
-    "adres": "ATAKENT MAH. ALPARSLAN TÜRKEŞ BUL. NO:72/B",
-    "tarif": "ATAKENTMAH.SILIFKE CAD.NO:210/C",
-    "telefon": "03247222219",
-    "lat": 36.416479,
-    "lon": 34.082881,
-    "saat": "20.12.2026 08:00 / 20.12.2026 19:00 nöbetçidir."
+    "ad": "Onur Eczanesi",
+    "bolge": "TARSUS",
+    "ilce": "tarsus",
+    "adres": "TEKKE MH. TÜRKMENİSTAN CD. NO:56 C",
+    "tarif": "YENİ DEVLET HAST. POLİKLİNİKLER KARŞISI",
+    "telefon": "03245024485",
+    "lat": 36.914508,
+    "lon": 34.912079,
+    "saat": "20.12.2026 08:00 / 21.12.2026 08:00 nöbetçidir."
+   },
+   {
+    "ad": "Sekmen Eczanesi",
+    "bolge": "TARSUS",
+    "ilce": "tarsus",
+    "adres": "ATATÜRK CAD.ELIYESIL APT.NO:68/C",
+    "tarif": "YARENLİKTEN ÜST GEÇİTE ÇIKIŞTA KÜLTÜR PARKI KARŞIS",
+    "telefon": "03246222108",
+    "lat": 36.917635,
+    "lon": 34.886917,
+    "saat": "20.12.2026 08:00 / 21.12.2026 08:00 nöbetçidir."
    },
    {
     "ad": "Gazneli Eczanesi",
@@ -661,28 +683,6 @@
     "saat": "20.12.2026 08:00 / 21.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Sağlık Eczanesi",
-    "bolge": "SİLİFKE",
-    "ilce": "silifke",
-    "adres": "TAŞUCU MAH. İSMET İNÖNÜ CAD.NO:6/D",
-    "tarif": "İSMET İNÖNÜ CD.MUTLULAR İŞHANI NO:6 TAŞUCU",
-    "telefon": "03247414067",
-    "lat": 36.319651,
-    "lon": 33.880229,
-    "saat": "20.12.2026 08:00 / 21.12.2026 00:00 nöbetçidir."
-   },
-   {
-    "ad": "Öztürk Eczanesi",
-    "bolge": "MUT",
-    "ilce": "mut",
-    "adres": "PINARBAŞI MAH. KARACAOĞLAN CAD. NO:13/A",
-    "tarif": "PINARBAŞI MH. KARACAOĞLAN CD. NO:13/A",
-    "telefon": "03247748187",
-    "lat": 36.642981,
-    "lon": 33.441891,
-    "saat": "20.12.2026 08:00 / 21.12.2026 08:00 nöbetçidir."
-   },
-   {
     "ad": "Ateş Eczanesi",
     "bolge": "GÜLNAR",
     "ilce": "gulnar",
@@ -703,6 +703,17 @@
     "lat": 36.605452,
     "lon": 34.312587,
     "saat": "20.12.2026 08:00 / 21.12.2026 00:00 nöbetçidir."
+   },
+   {
+    "ad": "Kar Eczanesi",
+    "bolge": "ERDEMLİ",
+    "ilce": "erdemli",
+    "adres": "MERKEZ MAH. KAZIM KARABEKİR CAD.NO:78/A",
+    "tarif": "MERKEZ MH. KAZIM KARABEKİR CD. NO:78/A",
+    "telefon": "03245151124",
+    "lat": 36.610454,
+    "lon": 34.302907,
+    "saat": "20.12.2026 08:00 / 21.12.2026 08:00 nöbetçidir."
    },
    {
     "ad": "Akdeniz Eczanesi",
@@ -740,7 +751,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-20T07:03:39.210Z",
+  "guncelleme": "2026-12-20T07:32:57.945Z",
   "liste": [
    {
     "tur": "su",
@@ -771,6 +782,26 @@
       "mahalleler": [
        "Puğkaracadağ",
        "Yanpar"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Mezitli İlçesi Davultepe Mahallesi altyapı çalışmaları Davultepe 1.000'lik depoda 160 lira bağlantılı montajı yapıldığından dolayı Şahin Tepesi bir kısmı Tece Mahallesi'nin bir kısmı Hürriyet Mahallesi'nin bir kısmı ve Deniz Mahallesi'nin bir kısmında tahmini 13.30'a kadar su kesintisi yaşanacaktır",
+    "baslangic": "2026-12-20T07:35:00.000Z",
+    "bitis": "2026-12-20T10:30:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mezitli",
+      "ad": "Mezitli",
+      "mahalleler": [
+       "Davultepe",
+       "Deniz",
+       "Hürriyet",
+       "Şahin Tepesi",
+       "Tece"
       ]
      }
     ]
@@ -833,7 +864,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-20T06:41:00.785Z",
+  "guncelleme": "2026-12-20T07:33:01.233Z",
   "kalemler": {
    "gram": {
     "alis": 6028.66,
@@ -866,9 +897,9 @@
     "degisim": 1.09
    },
    "btc": {
-    "satis": 2394974,
-    "usd": 46600,
-    "degisim": -0.8
+    "satis": 2385995,
+    "usd": 46426,
+    "degisim": -1.47
    }
   },
   "altinlar": [
@@ -1001,10 +1032,10 @@
     "degisim": 0.09
    }
   ],
-  "kaynakSaati": "2026-12-20 09:40:01"
+  "kaynakSaati": "2026-12-20 10:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-20T06:41:02.729Z",
+  "guncelleme": "2026-12-20T07:33:03.121Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -21012,7 +21043,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-20T07:03:53.448Z",
+  "guncelleme": "2026-12-20T07:33:03.643Z",
   "liste": [
    {
     "yol": "/haber/unesco-listesi-ndeki-kizkalesi-nde-kis-sakinligi-deniz-temizlendi-reng-1e7kuy1/",
@@ -21036,7 +21067,7 @@
    },
    {
     "yol": "/",
-    "sayi": 9
+    "sayi": 8
    },
    {
     "yol": "/haber/ormanin-kanunu-filminin-galasi-mersin-de-yapildi-lr5ose/",
@@ -21093,11 +21124,15 @@
    {
     "yol": "/haber/adliye-karsisindaki-kuyumcu-vurgunun-da-karar-kuyumcu-399-yil-hapis-1x60ud9/",
     "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/meslek/asci/",
+    "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-20T07:04:47.825Z",
+  "guncelleme": "2026-12-20T07:33:05.437Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.04
@@ -21110,32 +21145,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-20T06:41:17.515Z",
+  "guncelleme": "2026-12-20T07:33:16.692Z",
   "giden": [
-   {
-    "no": [
-     "PC3620"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Milas Bodrum",
-    "planlanan": "2026-12-20T06:45:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "XQ1610"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Frankfurt",
-    "planlanan": "2026-12-20T06:50:00.000Z",
-    "tahmini": "2026-12-20T07:40:00.000Z",
-    "kapi": "104",
-    "durum": "KONTUAR KAPALI",
-    "hat": "dis"
-   },
    {
     "no": [
      "PC2083"
@@ -21145,7 +21156,7 @@
     "planlanan": "2026-12-20T07:35:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21157,7 +21168,7 @@
     "planlanan": "2026-12-20T08:25:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -21169,7 +21180,7 @@
     "planlanan": "2026-12-20T08:45:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21663,21 +21674,21 @@
     "kapi": "109",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "VF4087"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2026-12-21T06:50:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC2082"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-20T07:00:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1851"
@@ -22213,6 +22224,18 @@
     "havayolu": "AJet",
     "yer": "Ankara",
     "planlanan": "2026-12-21T06:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2082"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-21T06:45:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
