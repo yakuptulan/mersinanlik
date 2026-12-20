@@ -25,7 +25,8 @@ Rules (must follow):
 - NO text, letters, numbers, logos, watermarks, captions, headlines, titles or brand names anywhere in the image. The photo fills the whole frame edge to edge, no white areas, no panels.
 - NO blood, injuries, dead bodies, weapons being used, violence or fear. For accidents, crime or disasters show a calm, symbolic scene instead (e.g. emergency vehicle lights at a distance, police tape on an empty street, an ambulance parked outside a hospital).
 - NO children in any sensitive or negative context.
-- Nothing political or partisan: no party flags, symbols or rallies with banners.`;
+- Nothing political or partisan: no party flags, symbols or rallies with banners.
+- NO football/sports team jerseys, kits, scarves or club-coloured striped shirts (they look like a real, possibly wrong club). For sports news show neutral things instead: an empty stadium, a pitch, a plain white ball, a goal net, anonymous players far away in plain single-colour training bibs.`;
 
 // Birden fazla hesap kullanılabilir: GEMINI_API_KEY ve GEMINI_API_KEY_2.
 // İlkinin kotası/kredisi bitince ikincisine geçilir.
@@ -54,7 +55,7 @@ async function cfCalistir(model, girdi) {
 
 const SAHNE_TALIMATI = `You write prompts for an image generator for a Turkish local news website in Mersin, Turkey.
 Given a Turkish news headline, describe ONE calm, realistic photo scene (max 45 words, English) that illustrates the TOPIC.
-Rules: no real or identifiable people (people only small, from behind or far away); no text, signs, logos or flags; no blood, weapons, violence, injured people or bodies — for accidents/crime use symbolic scenes (emergency lights at a distance, an empty street with police tape, an ambulance parked); no children in negative contexts; nothing political (no party symbols, rallies).
+Rules: no real or identifiable people (people only small, from behind or far away); no text, signs, logos or flags; no blood, weapons, violence, injured people or bodies — for accidents/crime use symbolic scenes (emergency lights at a distance, an empty street with police tape, an ambulance parked); no children in negative contexts; nothing political (no party symbols, rallies); no sports team jerseys, kits, scarves or club-coloured striped shirts — for sports use a stadium, pitch, ball or goal net.
 The main subject must clearly show the news topic (e.g. the service, the building type, the vehicles, the activity). Local Mersin details (palm trees, sea, Taurus mountains, citrus orchards) only as background and only when natural — do not default to sea promenades or sunsets. Prefer ordinary daytime light.
 Reply with the scene description only.`;
 
@@ -270,7 +271,8 @@ const DENETIM_SORU = `Look carefully at this image, including its edges and top 
  "sayfa": true if the image looks like a web page, article, newspaper, screenshot, poster, document or has white/blank panels, bands or borders,
  "kolaj": true if it contains more than one picture, a split layout or an inset photo,
  "bozuk": true if people, faces, hands or vehicles are clearly deformed,
- "siddet": true if blood, injured or dead people, weapons in use, party flags or political rally symbols are visible (a national flag on a public building is fine)}`;
+ "siddet": true if blood, injured or dead people, weapons in use, party flags or political rally symbols are visible (a national flag on a public building is fine),
+ "forma": true if a sports team jersey, football kit, club scarf or a shirt with team-like coloured stripes is visible}`;
 export async function gorselDenetle(veri, { ham = false, kati = false } = {}) {
   if (!VERTEX_TOKEN && !PREMIUM_ANAHTAR) return null;
   for (let tekrar = 0; tekrar < 2; tekrar++) {
@@ -307,6 +309,7 @@ async function denetimTek(veri, ham) {
     if (c.kolaj) sorunlar.push('kolaj ya da birden çok resim');
     if (c.bozuk) sorunlar.push('bozuk insan/araç');
     if (c.siddet) sorunlar.push('şiddet/siyasi öge');
+    if (c.forma) sorunlar.push('takım forması/atkısı');
     return sorunlar.length ? sorunlar.join(', ') : null;
   } catch (e) {
     console.log(`Görsel denetimi çalışmadı: ${e.message}`);
