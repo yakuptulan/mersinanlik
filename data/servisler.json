@@ -1,14 +1,14 @@
 {
- "guncelleme": "2026-12-20T20:03:00.573Z",
+ "guncelleme": "2026-12-20T20:32:57.597Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 8,
+   "sicaklik": 7,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-20",
      "min": 7,
-     "max": 8,
+     "max": 7,
      "durum": "Az bulutlu"
     },
     {
@@ -290,14 +290,14 @@
    ]
   },
   "mut": {
-   "sicaklik": 7,
-   "durum": "Açık",
+   "sicaklik": 6,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-20",
      "min": 6,
-     "max": 7,
-     "durum": "Parçalı bulutlu"
+     "max": 6,
+     "durum": "Sisli"
     },
     {
      "tarih": "2026-12-21",
@@ -362,14 +362,14 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 5,
+   "sicaklik": 4,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-20",
      "min": 4,
-     "max": 5,
-     "durum": "Az bulutlu"
+     "max": 4,
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-21",
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-20T20:03:03.851Z",
+  "guncelleme": "2026-12-20T20:33:02.067Z",
   "liste": [
    {
     "ad": "Akgül Eczanesi",
@@ -751,11 +751,11 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-20T20:03:04.823Z",
+  "guncelleme": "2026-12-20T20:33:03.166Z",
   "liste": []
  },
  "piyasa": {
-  "guncelleme": "2026-12-20T20:03:09.383Z",
+  "guncelleme": "2026-12-20T20:33:07.787Z",
   "kalemler": {
    "gram": {
     "alis": 6028.66,
@@ -788,9 +788,9 @@
     "degisim": 1.09
    },
    "btc": {
-    "satis": 2408725,
-    "usd": 46868,
-    "degisim": 0.01
+    "satis": 2402564,
+    "usd": 46748,
+    "degisim": -0.52
    }
   },
   "altinlar": [
@@ -923,10 +923,10 @@
     "degisim": 0.09
    }
   ],
-  "kaynakSaati": "2026-12-20 23:03:01"
+  "kaynakSaati": "2026-12-20 23:33:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-20T20:03:11.144Z",
+  "guncelleme": "2026-12-20T20:33:09.885Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -20934,7 +20934,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-20T20:03:11.829Z",
+  "guncelleme": "2026-12-20T20:33:10.604Z",
   "liste": [
    {
     "yol": "/haber/mersinli-genc-seflerden-3-altin-madalya-1mn7mq1/",
@@ -20989,6 +20989,10 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/kamu-ihalelerinde-usulsuzluk-iddiasi-mersin-de-de-operasyon-duzenlendi-hcwya/",
+    "sayi": 1
+   },
+   {
     "yol": "/bilgi/denizli-hakkinda-bilmeniz-gerekenler-tarihi-ve-ozellikleri/",
     "sayi": 1
    },
@@ -21011,7 +21015,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-20T20:03:59.529Z",
+  "guncelleme": "2026-12-20T20:33:12.274Z",
   "deniz": {
    "sicaklik": 17.5,
    "dalga": 0.06
@@ -21024,20 +21028,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-20T20:04:10.521Z",
+  "guncelleme": "2026-12-20T20:33:23.594Z",
   "giden": [
-   {
-    "no": [
-     "PC1860"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-20T20:20:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
-    "durum": "KONTUAR KAPALI",
-    "hat": "dis"
-   },
    {
     "no": [
      "PC2089"
@@ -21047,7 +21039,7 @@
     "planlanan": "2026-12-20T20:50:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21481,6 +21473,30 @@
     "kapi": "108",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3147"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-21T20:05:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1860"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-21T20:20:00.000Z",
+    "tahmini": null,
+    "kapi": "103",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
