@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T21:03:07.877Z",
+ "guncelleme": "2026-12-20T21:32:45.614Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 7,
@@ -42,12 +42,6 @@
    "durum": "Bulutlu",
    "gunler": [
     {
-     "tarih": "2026-12-20",
-     "min": 13,
-     "max": 13,
-     "durum": "Parçalı bulutlu"
-    },
-    {
      "tarih": "2026-12-21",
      "min": 9,
      "max": 16,
@@ -70,19 +64,19 @@
      "min": 12,
      "max": 19,
      "durum": "Parçalı bulutlu"
+    },
+    {
+     "tarih": "2026-12-25",
+     "min": 11,
+     "max": 18,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
   "aydincik": {
-   "sicaklik": 10,
+   "sicaklik": 9,
    "durum": "Sisli",
    "gunler": [
-    {
-     "tarih": "2026-12-20",
-     "min": 10,
-     "max": 10,
-     "durum": "Sisli"
-    },
     {
      "tarih": "2026-12-21",
      "min": 7,
@@ -106,6 +100,12 @@
      "min": 10,
      "max": 21,
      "durum": "Açık"
+    },
+    {
+     "tarih": "2026-12-25",
+     "min": 12,
+     "max": 19,
+     "durum": "Sağanak"
     }
    ]
   },
@@ -186,12 +186,6 @@
    "durum": "Açık",
    "gunler": [
     {
-     "tarih": "2026-12-20",
-     "min": 7,
-     "max": 7,
-     "durum": "Az bulutlu"
-    },
-    {
      "tarih": "2026-12-21",
      "min": 5,
      "max": 16,
@@ -214,6 +208,12 @@
      "min": 13,
      "max": 19,
      "durum": "Parçalı bulutlu"
+    },
+    {
+     "tarih": "2026-12-25",
+     "min": 12,
+     "max": 18,
+     "durum": "Yağmurlu"
     }
    ]
   },
@@ -291,14 +291,8 @@
   },
   "mut": {
    "sicaklik": 6,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-20",
-     "min": 6,
-     "max": 6,
-     "durum": "Sisli"
-    },
     {
      "tarih": "2026-12-21",
      "min": 4,
@@ -322,6 +316,12 @@
      "min": 8,
      "max": 19,
      "durum": "Az bulutlu"
+    },
+    {
+     "tarih": "2026-12-25",
+     "min": 8,
+     "max": 19,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -329,12 +329,6 @@
    "sicaklik": 6,
    "durum": "Sisli",
    "gunler": [
-    {
-     "tarih": "2026-12-20",
-     "min": 6,
-     "max": 6,
-     "durum": "Parçalı bulutlu"
-    },
     {
      "tarih": "2026-12-21",
      "min": 5,
@@ -358,6 +352,12 @@
      "min": 10,
      "max": 20,
      "durum": "Az bulutlu"
+    },
+    {
+     "tarih": "2026-12-25",
+     "min": 12,
+     "max": 18,
+     "durum": "Sağanak"
     }
    ]
   },
@@ -365,12 +365,6 @@
    "sicaklik": 4,
    "durum": "Açık",
    "gunler": [
-    {
-     "tarih": "2026-12-20",
-     "min": 4,
-     "max": 4,
-     "durum": "Parçalı bulutlu"
-    },
     {
      "tarih": "2026-12-21",
      "min": 2,
@@ -394,6 +388,12 @@
      "min": 7,
      "max": 20,
      "durum": "Parçalı bulutlu"
+    },
+    {
+     "tarih": "2026-12-25",
+     "min": 10,
+     "max": 18,
+     "durum": "Az bulutlu"
     }
    ]
   },
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-20T21:03:13.288Z",
+  "guncelleme": "2026-12-20T21:32:49.651Z",
   "liste": [
    {
     "ad": "Akgül Eczanesi",
@@ -685,16 +685,16 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-20T21:03:14.639Z",
+  "guncelleme": "2026-12-20T21:32:50.779Z",
   "liste": []
  },
  "piyasa": {
-  "guncelleme": "2026-12-20T21:03:18.874Z",
+  "guncelleme": "2026-12-20T21:32:52.883Z",
   "kalemler": {
    "gram": {
-    "alis": 6028.66,
-    "satis": 6029.72,
-    "degisim": 0
+    "alis": 6038.08,
+    "satis": 6039.03,
+    "degisim": 0.15
    },
    "ceyrek": {
     "alis": 9899,
@@ -702,9 +702,9 @@
     "degisim": -1.05
    },
    "gumus": {
-    "alis": 70.49,
-    "satis": 70.57,
-    "degisim": 0
+    "alis": 70.7,
+    "satis": 70.8,
+    "degisim": 0.33
    },
    "usd": {
     "alis": 51.4111,
@@ -712,9 +712,9 @@
     "degisim": 0.23
    },
    "eur": {
-    "alis": 54.8667,
-    "satis": 54.8823,
-    "degisim": -0.54
+    "alis": 54.7159,
+    "satis": 54.9575,
+    "degisim": -0.07
    },
    "bist": {
     "alis": null,
@@ -722,18 +722,18 @@
     "degisim": 1.09
    },
    "btc": {
-    "satis": 2394599,
-    "usd": 46593,
-    "degisim": -0.8
+    "satis": 2396881,
+    "usd": 46634,
+    "degisim": -1.16
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 6028.66,
-    "satis": 6029.72,
-    "degisim": 0
+    "alis": 6038.08,
+    "satis": 6039.03,
+    "degisim": 0.15
    },
    {
     "k": "CEYREKALTIN",
@@ -801,16 +801,16 @@
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5998.52,
-    "satis": 5999.57,
-    "degisim": 0
+    "alis": 6007.89,
+    "satis": 6008.83,
+    "degisim": 0.15
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 70.49,
-    "satis": 70.57,
-    "degisim": 0
+    "alis": 70.7,
+    "satis": 70.8,
+    "degisim": 0.33
    }
   ],
   "dovizler": [
@@ -824,9 +824,9 @@
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 54.8667,
-    "satis": 54.8823,
-    "degisim": -0.54
+    "alis": 54.7159,
+    "satis": 54.9575,
+    "degisim": -0.07
    },
    {
     "k": "GBP",
@@ -838,9 +838,9 @@
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.1114,
-    "satis": 59.1507,
-    "degisim": -0.07
+    "alis": 59.1204,
+    "satis": 59.1626,
+    "degisim": 0.02
    },
    {
     "k": "SAR",
@@ -857,10 +857,10 @@
     "degisim": 0.09
    }
   ],
-  "kaynakSaati": "2026-12-21 00:03:02"
+  "kaynakSaati": "2026-12-21 00:32:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-20T21:03:21.269Z",
+  "guncelleme": "2026-12-20T21:32:55.065Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -20768,7 +20768,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-20T21:03:21.599Z",
+  "guncelleme": "2026-12-20T21:32:55.413Z",
   "liste": [
    {
     "yol": "/haber/mersinli-genc-seflerden-3-altin-madalya-1mn7mq1/",
@@ -20853,7 +20853,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-20T21:04:32.086Z",
+  "guncelleme": "2026-12-20T21:32:57.650Z",
   "deniz": {
    "sicaklik": 17.5,
    "dalga": 0.06
@@ -20866,7 +20866,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-20T21:04:43.796Z",
+  "guncelleme": "2026-12-20T21:33:09.313Z",
   "giden": [
    {
     "no": [
@@ -21849,6 +21849,18 @@
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-21T19:55:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3014"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-21T21:20:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
