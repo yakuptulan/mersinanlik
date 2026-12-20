@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T05:02:41.523Z",
+ "guncelleme": "2026-12-20T05:33:05.110Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 7,
@@ -146,7 +146,7 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 2,
+   "sicaklik": 1,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -290,8 +290,8 @@
    ]
   },
   "mut": {
-   "sicaklik": 5,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 4,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-20",
@@ -327,7 +327,7 @@
   },
   "silifke": {
    "sicaklik": 7,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-20",
@@ -362,7 +362,7 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 5,
+   "sicaklik": 4,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-20T05:02:44.901Z",
+  "guncelleme": "2026-12-20T05:33:09.130Z",
   "liste": [
    {
     "ad": "Akgül Eczanesi",
@@ -740,7 +740,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-20T05:02:46.095Z",
+  "guncelleme": "2026-12-20T05:33:10.115Z",
   "liste": [
    {
     "tur": "su",
@@ -754,6 +754,22 @@
       "ad": "Erdemli",
       "mahalleler": [
        "Tömük"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus İlçesi Anıt Mahallesi ana isale hattında meydana gelen arızadan kaynaklı su kesintisi yaşanmaktadır, tahmini olarak saat 11.00'da su verilmesi planlanmaktadır",
+    "baslangic": "2026-12-20T05:10:00.000Z",
+    "bitis": "2026-12-20T08:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Anıt"
       ]
      }
     ]
@@ -816,7 +832,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-20T05:02:51.263Z",
+  "guncelleme": "2026-12-20T05:33:12.615Z",
   "kalemler": {
    "gram": {
     "alis": 6028.66,
@@ -849,9 +865,9 @@
     "degisim": 1.09
    },
    "btc": {
-    "satis": 2382659,
-    "usd": 46361,
-    "degisim": -1.09
+    "satis": 2381131,
+    "usd": 46331,
+    "degisim": -1.39
    }
   },
   "altinlar": [
@@ -984,10 +1000,10 @@
     "degisim": 0.09
    }
   ],
-  "kaynakSaati": "2026-12-20 08:02:01"
+  "kaynakSaati": "2026-12-20 08:33:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-20T05:02:53.556Z",
+  "guncelleme": "2026-12-20T05:33:14.334Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -20995,7 +21011,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-20T05:02:53.853Z",
+  "guncelleme": "2026-12-20T05:33:14.827Z",
   "liste": [
    {
     "yol": "/",
@@ -21088,7 +21104,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-20T05:03:40.716Z",
+  "guncelleme": "2026-12-20T05:33:16.206Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.04
@@ -21101,20 +21117,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-20T05:03:52.420Z",
+  "guncelleme": "2026-12-20T05:33:27.328Z",
   "giden": [
-   {
-    "no": [
-     "PC2081"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-20T05:10:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3011"
@@ -21124,7 +21128,7 @@
     "planlanan": "2026-12-20T06:05:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21136,7 +21140,7 @@
     "planlanan": "2026-12-20T06:15:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -21148,7 +21152,7 @@
     "planlanan": "2026-12-20T06:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21170,9 +21174,9 @@
     "havayolu": "SunExpress",
     "yer": "Frankfurt",
     "planlanan": "2026-12-20T06:50:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-20T07:10:00.000Z",
     "kapi": "104",
-    "durum": "KONTUAR AÇIK",
+    "durum": "GECİKME",
     "hat": "dis"
    },
    {
@@ -21196,7 +21200,7 @@
     "planlanan": "2026-12-20T08:25:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21333,18 +21337,6 @@
    },
    {
     "no": [
-     "XQ9207"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
-    "planlanan": "2026-12-20T15:25:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "TK2463"
     ],
     "havayolu": "THY",
@@ -21352,6 +21344,18 @@
     "planlanan": "2026-12-20T15:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ9207"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2026-12-20T15:25:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
     "durum": "",
     "hat": "ic"
    },
@@ -21399,7 +21403,7 @@
     "yer": "Antalya",
     "planlanan": "2026-12-20T17:30:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "104",
     "durum": "",
     "hat": "ic"
    },
@@ -21483,7 +21487,7 @@
     "yer": "İzmir",
     "planlanan": "2026-12-20T19:45:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "104",
     "durum": "",
     "hat": "ic"
    },
@@ -21543,7 +21547,7 @@
     "yer": "Düsseldorf",
     "planlanan": "2026-12-21T01:20:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "103",
     "durum": "",
     "hat": "dis"
    },
@@ -21555,7 +21559,7 @@
     "yer": "İstanbul",
     "planlanan": "2026-12-21T01:30:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "107",
     "durum": "",
     "hat": "ic"
    },
@@ -21567,7 +21571,7 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-21T01:45:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "109",
     "durum": "",
     "hat": "ic"
    },
@@ -21579,7 +21583,7 @@
     "yer": "Trabzon",
     "planlanan": "2026-12-21T02:50:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "105",
     "durum": "",
     "hat": "ic"
    },
@@ -21591,7 +21595,7 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-21T03:15:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "106",
     "durum": "",
     "hat": "ic"
    },
@@ -21603,24 +21607,48 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-21T03:40:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ7631"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Antalya",
+    "planlanan": "2026-12-21T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2081"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-21T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "109",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3143"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-21T05:15:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
     "durum": "",
     "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC3010"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-20T05:30:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2452"
@@ -21640,9 +21668,9 @@
     "havayolu": "SunExpress",
     "yer": "Antalya",
     "planlanan": "2026-12-20T05:50:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-20T06:30:00.000Z",
     "kapi": "",
-    "durum": "",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
@@ -22120,6 +22148,18 @@
     "havayolu": "SunExpress",
     "yer": "Antalya",
     "planlanan": "2026-12-21T04:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ9006"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2026-12-21T05:10:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
