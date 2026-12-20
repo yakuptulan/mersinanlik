@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T10:03:35.503Z",
+ "guncelleme": "2026-12-20T10:33:10.581Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 15,
@@ -362,7 +362,7 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Açık",
    "gunler": [
     {
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Açık",
    "gunler": [
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-20T10:03:39.210Z",
+  "guncelleme": "2026-12-20T10:33:13.346Z",
   "liste": [
    {
     "ad": "Akgül Eczanesi",
@@ -751,7 +751,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-20T10:03:40.348Z",
+  "guncelleme": "2026-12-20T10:33:14.312Z",
   "liste": [
    {
     "tur": "su",
@@ -766,6 +766,55 @@
       "mahalleler": [
        "Puğkaracadağ",
        "Yanpar"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Yenişehir İlçesi Bahçelievler Mahallesi 1818 sokak 100 acb arızası nedeniyle Bahçelievler ve Hürriyet Mahallelerinde saat 15.00'a kadar su kesintisi yaşanacaktır",
+    "baslangic": "2026-12-20T10:10:00.000Z",
+    "bitis": "2026-12-20T12:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "yenisehir",
+      "ad": "Yenişehir",
+      "mahalleler": [
+       "Bahçelievler",
+       "Hürriyet"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Yenişehir İlçesi 50. Yıl Mahallesi 21134 sokak 225 hdpe arızası nedeniyle saat 15.00'a kadar su kesintisi yaşanacaktır",
+    "baslangic": "2026-12-20T10:10:00.000Z",
+    "bitis": "2026-12-20T12:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "yenisehir",
+      "ad": "Yenişehir",
+      "mahalleler": [
+       "50. Yıl"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli ilçesi Tömük Mahallesi D-400 Karayolu altında içme suyu şebekesinde meydana gelen arıza nedeniyle saat 18:00’e kadar su kesintisi uygulanacaktır.",
+    "baslangic": "2026-12-20T10:11:59.000Z",
+    "bitis": "2026-12-20T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Tömük"
       ]
      }
     ]
@@ -789,26 +838,6 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "Mezitli İlçesi Davultepe Mahallesi altyapı çalışmaları Davultepe 1.000'lik depoda 160 lira bağlantılı montajı yapıldığından dolayı Şahin Tepesi bir kısmı Tece Mahallesi'nin bir kısmı Hürriyet Mahallesi'nin bir kısmı ve Deniz Mahallesi'nin bir kısmında tahmini 13.30'a kadar su kesintisi yaşanacaktır",
-    "baslangic": "2026-12-20T07:35:00.000Z",
-    "bitis": "2026-12-20T10:30:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "mezitli",
-      "ad": "Mezitli",
-      "mahalleler": [
-       "Davultepe",
-       "Deniz",
-       "Hürriyet",
-       "Şahin Tepesi",
-       "Tece"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
     "aciklama": "Mut ilçesi Çömelek mahallesi içmesuyu arızası kaynaklı sular kesilmiş olup arızanın giderilip suların verilmesi 17:00 olarak planlanmaktadır.",
     "baslangic": "2026-12-20T08:25:00.000Z",
     "bitis": "2026-12-20T14:00:00.000Z",
@@ -825,7 +854,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-20T10:03:43.710Z",
+  "guncelleme": "2026-12-20T10:33:16.645Z",
   "kalemler": {
    "gram": {
     "alis": 6028.66,
@@ -858,9 +887,9 @@
     "degisim": 1.09
    },
    "btc": {
-    "satis": 2386734,
-    "usd": 46440,
-    "degisim": -1.17
+    "satis": 2381856,
+    "usd": 46345,
+    "degisim": -1.34
    }
   },
   "altinlar": [
@@ -993,10 +1022,10 @@
     "degisim": 0.09
    }
   ],
-  "kaynakSaati": "2026-12-20 13:03:01"
+  "kaynakSaati": "2026-12-20 13:33:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-20T10:03:45.785Z",
+  "guncelleme": "2026-12-20T10:33:18.381Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -1821,7 +1850,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-20T10:03:49.013Z",
+  "guncelleme": "2026-12-20T10:33:20.461Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20741,7 +20770,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-20T10:04:32.572Z",
+    "guncelleme": "2026-12-20T10:34:01.934Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20823,7 +20852,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-20T10:04:33.851Z",
+    "guncelleme": "2026-12-20T10:34:03.146Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20905,7 +20934,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-20T10:04:35.145Z",
+    "guncelleme": "2026-12-20T10:34:04.365Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21004,7 +21033,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-20T10:03:46.166Z",
+  "guncelleme": "2026-12-20T10:33:19.094Z",
   "liste": [
    {
     "yol": "/trafik/",
@@ -21027,16 +21056,16 @@
     "sayi": 9
    },
    {
-    "yol": "/",
-    "sayi": 7
-   },
-   {
     "yol": "/haber/ormanin-kanunu-filminin-galasi-mersin-de-yapildi-lr5ose/",
     "sayi": 6
    },
    {
     "yol": "/haber/mersin-nobetci-eczaneler-19-aralik-cumartesi-e91ba5/",
     "sayi": 6
+   },
+   {
+    "yol": "/",
+    "sayi": 5
    },
    {
     "yol": "/son-depremler/erzurum/",
@@ -21093,7 +21122,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-20T10:04:36.346Z",
+  "guncelleme": "2026-12-20T10:34:05.566Z",
   "deniz": {
    "sicaklik": 17.3,
    "dalga": 0.04
@@ -21106,20 +21135,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-20T10:04:48.032Z",
+  "guncelleme": "2026-12-20T10:34:16.559Z",
   "giden": [
-   {
-    "no": [
-     "TK2457"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-20T10:30:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2087"
@@ -21129,7 +21146,7 @@
     "planlanan": "2026-12-20T10:35:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21153,7 +21170,7 @@
     "planlanan": "2026-12-20T12:10:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21620,7 +21637,7 @@
     "yer": "İstanbul",
     "planlanan": "2026-12-21T08:45:00.000Z",
     "tahmini": null,
-    "kapi": "108",
+    "kapi": "106",
     "durum": "",
     "hat": "ic"
    },
@@ -21645,6 +21662,18 @@
     "planlanan": "2026-12-21T09:20:00.000Z",
     "tahmini": null,
     "kapi": "107",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2457"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-21T10:30:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
     "durum": "",
     "hat": "ic"
    }
@@ -22185,6 +22214,18 @@
     "havayolu": "THY",
     "yer": "İstanbul",
     "planlanan": "2026-12-21T09:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3641"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Van",
+    "planlanan": "2026-12-21T10:05:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
