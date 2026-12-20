@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-20T07:32:52.993Z",
+ "guncelleme": "2026-12-20T08:02:35.772Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 12,
+   "sicaklik": 14,
    "durum": "Açık",
    "gunler": [
     {
@@ -74,7 +74,7 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 13,
+   "sicaklik": 14,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -146,7 +146,7 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 6,
+   "sicaklik": 7,
    "durum": "Açık",
    "gunler": [
     {
@@ -169,7 +169,7 @@
     },
     {
      "tarih": "2026-12-23",
-     "min": 1,
+     "min": 0,
      "max": 11,
      "durum": "Açık"
     },
@@ -290,8 +290,8 @@
    ]
   },
   "mut": {
-   "sicaklik": 8,
-   "durum": "Az bulutlu",
+   "sicaklik": 9,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-20",
@@ -751,24 +751,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-20T07:32:57.945Z",
+  "guncelleme": "2026-12-20T08:02:49.013Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Tarsus İlçesi Anıt Mahallesi ana isale hattında meydana gelen arızadan kaynaklı su kesintisi yaşanmaktadır, tahmini olarak saat 11.00'da su verilmesi planlanmaktadır",
-    "baslangic": "2026-12-20T05:10:00.000Z",
-    "bitis": "2026-12-20T08:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "tarsus",
-      "ad": "Tarsus",
-      "mahalleler": [
-       "Anıt"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -782,6 +766,22 @@
       "mahalleler": [
        "Puğkaracadağ",
        "Yanpar"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus İlçesi Yeşiltepe Mahallesi altyapı çalışmasında oluşan içme suyu arıza onarım faaliyetlerine bağlı 17:00'a kadar içme su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-20T07:55:00.000Z",
+    "bitis": "2026-12-20T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Yeşiltepe"
       ]
      }
     ]
@@ -864,7 +864,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-20T07:33:01.233Z",
+  "guncelleme": "2026-12-20T08:02:51.227Z",
   "kalemler": {
    "gram": {
     "alis": 6028.66,
@@ -897,9 +897,9 @@
     "degisim": 1.09
    },
    "btc": {
-    "satis": 2385995,
-    "usd": 46426,
-    "degisim": -1.47
+    "satis": 2391014,
+    "usd": 46523,
+    "degisim": -1.52
    }
   },
   "altinlar": [
@@ -1032,7 +1032,7 @@
     "degisim": 0.09
    }
   ],
-  "kaynakSaati": "2026-12-20 10:32:01"
+  "kaynakSaati": "2026-12-20 11:02:02"
  },
  "akaryakit": {
   "guncelleme": "2026-12-20T07:33:03.121Z",
@@ -1860,7 +1860,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-20T07:03:57.251Z",
+  "guncelleme": "2026-12-20T08:03:03.266Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20780,7 +20780,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-20T07:04:44.011Z",
+    "guncelleme": "2026-12-20T08:03:43.061Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20862,7 +20862,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-20T07:04:45.310Z",
+    "guncelleme": "2026-12-20T08:03:44.270Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20944,7 +20944,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-20T07:04:46.624Z",
+    "guncelleme": "2026-12-20T08:03:45.486Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21043,12 +21043,8 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-20T07:33:03.643Z",
+  "guncelleme": "2026-12-20T08:03:01.780Z",
   "liste": [
-   {
-    "yol": "/haber/unesco-listesi-ndeki-kizkalesi-nde-kis-sakinligi-deniz-temizlendi-reng-1e7kuy1/",
-    "sayi": 10
-   },
    {
     "yol": "/trafik/",
     "sayi": 10
@@ -21062,12 +21058,16 @@
     "sayi": 10
    },
    {
+    "yol": "/haber/mersinli-genc-seflerden-3-altin-madalya-1mn7mq1/",
+    "sayi": 10
+   },
+   {
     "yol": "/nobetci-eczane/",
     "sayi": 9
    },
    {
     "yol": "/",
-    "sayi": 8
+    "sayi": 7
    },
    {
     "yol": "/haber/ormanin-kanunu-filminin-galasi-mersin-de-yapildi-lr5ose/",
@@ -21087,7 +21087,7 @@
    },
    {
     "yol": "/menu/",
-    "sayi": 3
+    "sayi": 2
    },
    {
     "yol": "/haber/ihd-mersin-den-19-aralik-ve-taybet-inan-icin-adalet-cagrisi-11e7gg/",
@@ -21099,10 +21099,6 @@
    },
    {
     "yol": "/deprem/",
-    "sayi": 2
-   },
-   {
-    "yol": "/arsiv/2026-12/",
     "sayi": 2
    },
    {
@@ -21128,19 +21124,23 @@
    {
     "yol": "/is-ilanlari/meslek/asci/",
     "sayi": 1
+   },
+   {
+    "yol": "/arsiv/2026-12/",
+    "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-20T07:33:05.437Z",
+  "guncelleme": "2026-12-20T08:03:46.686Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.04
   },
   "hava": {
-   "aqi": 38,
-   "pm25": 13.9,
-   "pm10": 19.4,
+   "aqi": 34,
+   "pm25": 10.6,
+   "pm10": 15.9,
    "uvMax": 1.75
   }
  },
