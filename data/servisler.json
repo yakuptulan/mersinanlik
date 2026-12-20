@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T12:03:06.422Z",
+ "guncelleme": "2026-12-20T12:09:49.686Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 15,
@@ -38,13 +38,13 @@
    ]
   },
   "anamur": {
-   "sicaklik": 15,
+   "sicaklik": 14,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-20",
      "min": 12,
-     "max": 15,
+     "max": 14,
      "durum": "Bulutlu"
     },
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-20T12:03:10.064Z",
+  "guncelleme": "2026-12-20T12:09:52.855Z",
   "liste": [
    {
     "ad": "Akgül Eczanesi",
@@ -751,7 +751,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-20T12:03:11.236Z",
+  "guncelleme": "2026-12-20T12:09:53.824Z",
   "liste": [
    {
     "tur": "su",
@@ -789,6 +789,27 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Akdeniz İlçesi OSB2(Organize Sanayii) Depolarının seviye düşüklüğüne bağlı Bahçeli Aşağıburhan, Bahçeli Yukarıburhan, Bahçeli Kürkçü, Demirhisar Toroslar(Kısmi) ve Yanpar (kısmi) Mahallelerinde 22:00'a kadar içme su kesintisi ve basınç düşüklüğü yaşanacaktır.",
+    "baslangic": "2026-12-20T12:08:07.000Z",
+    "bitis": "2026-12-20T19:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "akdeniz",
+      "ad": "Akdeniz",
+      "mahalleler": [
+       "Bahçeli Aşağıburhan",
+       "Bahçeli Kürkçü",
+       "Bahçeli Yukarıburhan",
+       "Demirhisar",
+       "Toroslar",
+       "Yanpar"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "Akdeniz İlçesi Nusratiye Mahallesi 5013 sokak 110 hdpe arızası sebebiyle saat 16.00'a kadar su kesintisi yaşanacaktır",
     "baslangic": "2026-12-20T10:40:00.000Z",
     "bitis": "2026-12-20T13:00:00.000Z",
@@ -798,6 +819,22 @@
       "ad": "Akdeniz",
       "mahalleler": [
        "Nusratiye"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Yenişehir ilçesi Bahçelievler mahallesi 1818 sokakta oluşan arıza sebebiyle saat 17:00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-20T12:11:36.000Z",
+    "bitis": "2026-12-20T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "yenisehir",
+      "ad": "Yenişehir",
+      "mahalleler": [
+       "Bahçelievler"
       ]
      }
     ]
@@ -1008,7 +1045,7 @@
   "kaynakSaati": "2026-12-20 15:03:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-20T12:03:17.889Z",
+  "guncelleme": "2026-12-20T12:09:58.382Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -1833,7 +1870,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-20T12:03:20.415Z",
+  "guncelleme": "2026-12-20T12:10:00.147Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -2286,14 +2323,14 @@
      "sira": 9,
      "takim": "Halil Bayram İnşaat Karaköprü Belediyespor",
      "ham": "HALİL BAYRAM İNŞAAT KARAKÖPRÜ BELEDİYESPOR",
-     "o": 16,
-     "g": 8,
+     "o": 17,
+     "g": 9,
      "b": 2,
      "m": 6,
-     "a": 33,
-     "y": 25,
-     "av": 8,
-     "p": 26,
+     "a": 38,
+     "y": 26,
+     "av": 12,
+     "p": 29,
      "mersin": false
     },
     {
@@ -2314,13 +2351,13 @@
      "sira": 11,
      "takim": "Diyarbekir Spor",
      "ham": "DİYARBEKİR SPOR A.Ş.",
-     "o": 16,
+     "o": 17,
      "g": 6,
      "b": 1,
-     "m": 9,
-     "a": 19,
-     "y": 22,
-     "av": -3,
+     "m": 10,
+     "a": 20,
+     "y": 27,
+     "av": -7,
      "p": 19,
      "mersin": false
     },
@@ -2492,7 +2529,7 @@
      "tarih": "2026-12-20",
      "saat": "13:00",
      "ev": "Halil Bayram İnşaat Karaköprü Belediyespor",
-     "skor": null,
+     "skor": "5-1",
      "dep": "Diyarbekir Spor",
      "mersin": false
     }
@@ -8225,14 +8262,14 @@
       "sira": 1,
       "takim": "Seza Çimento Elazığspor",
       "ham": "SEZA ÇİMENTO ELAZIĞSPOR",
-      "o": 17,
-      "g": 13,
+      "o": 16,
+      "g": 12,
       "b": 3,
       "m": 1,
-      "a": 46,
+      "a": 43,
       "y": 10,
-      "av": 36,
-      "p": 42,
+      "av": 33,
+      "p": 39,
       "mersin": false
      },
      {
@@ -8365,13 +8402,13 @@
       "sira": 11,
       "takim": "Ankaraspor",
       "ham": "ANKARASPOR",
-      "o": 17,
+      "o": 16,
       "g": 7,
       "b": 1,
-      "m": 9,
+      "m": 8,
       "a": 28,
-      "y": 28,
-      "av": 0,
+      "y": 25,
+      "av": 3,
       "p": 22,
       "mersin": false
      },
@@ -8535,7 +8572,7 @@
       "tarih": "2026-12-20",
       "saat": "13:00",
       "ev": "Ankaraspor",
-      "skor": "0-3",
+      "skor": null,
       "dep": "Seza Çimento Elazığspor",
       "mersin": false
      },
@@ -9394,7 +9431,7 @@
       {
        "ev": "Ankaraspor",
        "dep": "Seza Çimento Elazığspor",
-       "skor": "0-3"
+       "skor": null
       },
       {
        "ev": "İnegöl Kafkas Spor",
@@ -10648,7 +10685,7 @@
     },
     "form": {
      "Seza Çimento Elazığspor": [
-      "G",
+      "B",
       "G",
       "G",
       "G",
@@ -10719,10 +10756,10 @@
      ],
      "Ankaraspor": [
       "M",
+      "M",
       "G",
       "G",
-      "G",
-      "M"
+      "G"
      ],
      "Somaspor": [
       "M",
@@ -10824,20 +10861,6 @@
      },
      {
       "sira": 4,
-      "takim": "Ankara Demirspor",
-      "ham": "ANKARA DEMİRSPOR",
-      "o": 16,
-      "g": 9,
-      "b": 2,
-      "m": 5,
-      "a": 38,
-      "y": 24,
-      "av": 14,
-      "p": 29,
-      "mersin": false
-     },
-     {
-      "sira": 5,
       "takim": "Akedaş Kahramanmaraş İstiklal Spor",
       "ham": "AKEDAŞ KAHRAMANMARAŞ İSTİKLAL SPOR",
       "o": 16,
@@ -10851,7 +10874,7 @@
       "mersin": false
      },
      {
-      "sira": 6,
+      "sira": 5,
       "takim": "Sakaryaspor",
       "ham": "SAKARYASPOR A.Ş.",
       "o": 15,
@@ -10862,6 +10885,20 @@
       "y": 18,
       "av": 11,
       "p": 29,
+      "mersin": false
+     },
+     {
+      "sira": 6,
+      "takim": "Ankara Demirspor",
+      "ham": "ANKARA DEMİRSPOR",
+      "o": 15,
+      "g": 8,
+      "b": 2,
+      "m": 5,
+      "a": 35,
+      "y": 22,
+      "av": 13,
+      "p": 26,
       "mersin": false
      },
      {
@@ -10980,13 +11017,13 @@
       "sira": 15,
       "takim": "Sultan Su İnegölspor",
       "ham": "SULTAN SU İNEGÖLSPOR",
-      "o": 16,
+      "o": 15,
       "g": 3,
       "b": 2,
-      "m": 11,
-      "a": 17,
-      "y": 30,
-      "av": -13,
+      "m": 10,
+      "a": 15,
+      "y": 27,
+      "av": -12,
       "p": 8,
       "mersin": false
      },
@@ -11048,7 +11085,7 @@
       "tarih": "2026-12-20",
       "saat": "13:00",
       "ev": "Ankara Demirspor",
-      "skor": "3-2",
+      "skor": null,
       "dep": "Sultan Su İnegölspor",
       "mersin": false
      },
@@ -12887,13 +12924,6 @@
       "G",
       "B"
      ],
-     "Ankara Demirspor": [
-      "G",
-      "M",
-      "G",
-      "G",
-      "M"
-     ],
      "Akedaş Kahramanmaraş İstiklal Spor": [
       "G",
       "M",
@@ -12907,6 +12937,13 @@
       "B",
       "M",
       "G"
+     ],
+     "Ankara Demirspor": [
+      "G",
+      "M",
+      "G",
+      "G",
+      "M"
      ],
      "Adana 01 Futbol Kulübü SK": [
       "M",
@@ -13078,6 +13115,20 @@
      },
      {
       "sira": 7,
+      "takim": "Silivrispor",
+      "ham": "SİLİVRİSPOR",
+      "o": 17,
+      "g": 7,
+      "b": 4,
+      "m": 6,
+      "a": 20,
+      "y": 16,
+      "av": 4,
+      "p": 25,
+      "mersin": false
+     },
+     {
+      "sira": 8,
       "takim": "Kartal Bulvar Kartalimen Spor",
       "ham": "KARTAL BULVAR KARTALİMEN SPOR A.Ş.",
       "o": 17,
@@ -13087,20 +13138,6 @@
       "a": 28,
       "y": 19,
       "av": 9,
-      "p": 24,
-      "mersin": false
-     },
-     {
-      "sira": 8,
-      "takim": "Silivrispor",
-      "ham": "SİLİVRİSPOR",
-      "o": 16,
-      "g": 7,
-      "b": 3,
-      "m": 6,
-      "a": 20,
-      "y": 16,
-      "av": 4,
       "p": 24,
       "mersin": false
      },
@@ -13164,14 +13201,14 @@
       "sira": 13,
       "takim": "Tokat Belediye Spor",
       "ham": "TOKAT BELEDİYE SPOR KULÜBÜ",
-      "o": 16,
+      "o": 17,
       "g": 5,
-      "b": 4,
+      "b": 5,
       "m": 7,
       "a": 18,
       "y": 21,
       "av": -3,
-      "p": 19,
+      "p": 20,
       "mersin": false
      },
      {
@@ -13298,7 +13335,7 @@
       "tarih": "2026-12-20",
       "saat": "13:00",
       "ev": "Tokat Belediye Spor",
-      "skor": null,
+      "skor": "0-0",
       "dep": "Silivrispor",
       "mersin": false
      },
@@ -15488,19 +15525,19 @@
       "B",
       "B"
      ],
-     "Kartal Bulvar Kartalimen Spor": [
-      "M",
-      "M",
-      "G",
-      "G",
-      "B"
-     ],
      "Silivrispor": [
       "G",
       "B",
       "G",
       "M",
       "G"
+     ],
+     "Kartal Bulvar Kartalimen Spor": [
+      "M",
+      "M",
+      "G",
+      "G",
+      "B"
      ],
      "İnkılap": [
       "G",
@@ -20753,7 +20790,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-20T12:04:04.153Z",
+    "guncelleme": "2026-12-20T12:10:47.105Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20835,7 +20872,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-20T12:04:05.404Z",
+    "guncelleme": "2026-12-20T12:10:48.346Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20917,7 +20954,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-20T12:04:06.666Z",
+    "guncelleme": "2026-12-20T12:10:49.594Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21016,7 +21053,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-20T12:03:18.966Z",
+  "guncelleme": "2026-12-20T12:09:58.765Z",
   "liste": [
    {
     "yol": "/trafik/",
@@ -21028,6 +21065,10 @@
    },
    {
     "yol": "/haber/mersinli-genc-seflerden-3-altin-madalya-1mn7mq1/",
+    "sayi": 10
+   },
+   {
+    "yol": "/haber/sarilar-tarim-15-markayla-ciftcilerin-ihtiyaclarina-yanit-veriyor-1pnc22p/",
     "sayi": 10
    },
    {
@@ -21056,10 +21097,6 @@
    },
    {
     "yol": "/menu/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/ihd-mersin-den-19-aralik-ve-taybet-inan-icin-adalet-cagrisi-11e7gg/",
     "sayi": 2
    },
    {
@@ -21109,7 +21146,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-20T12:04:07.867Z",
+  "guncelleme": "2026-12-20T12:10:50.795Z",
   "deniz": {
    "sicaklik": 17.4,
    "dalga": 0.04
@@ -21122,20 +21159,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-20T12:04:19.400Z",
+  "guncelleme": "2026-12-20T12:11:02.322Z",
   "giden": [
-   {
-    "no": [
-     "TK2459"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-20T12:10:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3013"
@@ -21181,7 +21206,7 @@
     "planlanan": "2026-12-20T15:05:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21649,6 +21674,18 @@
     "planlanan": "2026-12-21T10:40:00.000Z",
     "tahmini": null,
     "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2459"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-21T12:10:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
     "durum": "",
     "hat": "ic"
    }
