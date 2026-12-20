@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T14:33:12.490Z",
+ "guncelleme": "2026-12-20T15:02:57.230Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 13,
@@ -38,13 +38,13 @@
    ]
   },
   "anamur": {
-   "sicaklik": 14,
+   "sicaklik": 13,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-20",
      "min": 12,
-     "max": 14,
+     "max": 13,
      "durum": "Bulutlu"
     },
     {
@@ -110,13 +110,13 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 14,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 13,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-20",
      "min": 12,
-     "max": 14,
+     "max": 13,
      "durum": "Bulutlu"
     },
     {
@@ -182,13 +182,13 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 12,
+   "sicaklik": 10,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-20",
      "min": 7,
-     "max": 12,
+     "max": 10,
      "durum": "Açık"
     },
     {
@@ -362,13 +362,13 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 13,
+   "sicaklik": 10,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-20",
      "min": 4,
-     "max": 13,
+     "max": 10,
      "durum": "Açık"
     },
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-20T14:33:19.246Z",
+  "guncelleme": "2026-12-20T15:03:02.123Z",
   "liste": [
    {
     "ad": "Akgül Eczanesi",
@@ -751,41 +751,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-20T14:33:20.612Z",
+  "guncelleme": "2026-12-20T15:03:03.235Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Akdeniz İlçesi ana isale hat yenileme ve deplase çalışmasına bağlı Puğkaracadağ ve Yanpar Mahallelerinde 18:00 kadar içme su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-20T06:00:00.000Z",
-    "bitis": "2026-12-20T15:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "akdeniz",
-      "ad": "Akdeniz",
-      "mahalleler": [
-       "Puğkaracadağ",
-       "Yanpar"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Erdemli ilçesi Tömük Mahallesi D-400 Karayolu altında içme suyu şebekesinde meydana gelen arıza nedeniyle saat 18:00’e kadar su kesintisi uygulanacaktır.",
-    "baslangic": "2026-12-20T10:11:59.000Z",
-    "bitis": "2026-12-20T15:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "erdemli",
-      "ad": "Erdemli",
-      "mahalleler": [
-       "Tömük"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -806,11 +773,48 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Akdeniz İlçesi Pompa revizyon işlemlerine bağlı Adnan Menderes, Bahşiş, Gazi, Köselerli, Kulak Mahallelerinde 21:00 kadar içme su kesintisi ve basınç düşüklüğü yaşanacaktır.",
+    "baslangic": "2026-12-20T14:40:00.000Z",
+    "bitis": "2026-12-20T18:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "akdeniz",
+      "ad": "Akdeniz",
+      "mahalleler": [
+       "Adnan Menderes",
+       "Bahşiş",
+       "Gazi",
+       "Köselerli",
+       "Kulak"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Akdeniz İlçesi Pompa revizyon işlemlerine bağlı Tarsus İlçesi Atalar ve Köselerli Mahallelerinde 21:00 kadar içme su kesintisi ve basınç düşüklüğü yaşanacaktır.",
+    "baslangic": "2026-12-20T14:42:00.000Z",
+    "bitis": "2026-12-20T18:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Atalar",
+       "Köselerli"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-20T14:33:25.585Z",
+  "guncelleme": "2026-12-20T15:03:08.025Z",
   "kalemler": {
    "gram": {
     "alis": 6028.66,
@@ -843,9 +847,9 @@
     "degisim": 1.09
    },
    "btc": {
-    "satis": 2378283,
-    "usd": 46276,
-    "degisim": -2.01
+    "satis": 2374548,
+    "usd": 46203,
+    "degisim": -2.24
    }
   },
   "altinlar": [
@@ -978,10 +982,10 @@
     "degisim": 0.09
    }
   ],
-  "kaynakSaati": "2026-12-20 17:33:01"
+  "kaynakSaati": "2026-12-20 18:03:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-20T14:33:28.209Z",
+  "guncelleme": "2026-12-20T15:03:09.985Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -1806,7 +1810,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-20T14:33:31.292Z",
+  "guncelleme": "2026-12-20T15:03:12.195Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -2025,28 +2029,28 @@
      "sira": 16,
      "takim": "Samsunspor",
      "ham": "SAMSUNSPOR A.Ş.",
-     "o": 15,
+     "o": 16,
      "g": 4,
-     "b": 1,
+     "b": 2,
      "m": 10,
-     "a": 19,
-     "y": 36,
+     "a": 20,
+     "y": 37,
      "av": -17,
-     "p": 13,
+     "p": 14,
      "mersin": false
     },
     {
      "sira": 17,
      "takim": "Gaziantep",
      "ham": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
-     "o": 15,
+     "o": 16,
      "g": 2,
-     "b": 2,
+     "b": 3,
      "m": 11,
-     "a": 11,
-     "y": 27,
+     "a": 12,
+     "y": 28,
      "av": -16,
-     "p": 8,
+     "p": 9,
      "mersin": false
     },
     {
@@ -2117,7 +2121,7 @@
      "tarih": "2026-12-20",
      "saat": "16:00",
      "ev": "Samsunspor",
-     "skor": null,
+     "skor": "1-1",
      "dep": "Gaziantep",
      "mersin": false
     },
@@ -2753,28 +2757,28 @@
       "sira": 16,
       "takim": "Samsunspor",
       "ham": "SAMSUNSPOR A.Ş.",
-      "o": 15,
+      "o": 16,
       "g": 4,
-      "b": 1,
+      "b": 2,
       "m": 10,
-      "a": 19,
-      "y": 36,
+      "a": 20,
+      "y": 37,
       "av": -17,
-      "p": 13,
+      "p": 14,
       "mersin": false
      },
      {
       "sira": 17,
       "takim": "Gaziantep",
       "ham": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
-      "o": 15,
+      "o": 16,
       "g": 2,
-      "b": 2,
+      "b": 3,
       "m": 11,
-      "a": 11,
-      "y": 27,
+      "a": 12,
+      "y": 28,
       "av": -16,
-      "p": 8,
+      "p": 9,
       "mersin": false
      },
      {
@@ -2845,7 +2849,7 @@
       "tarih": "2026-12-20",
       "saat": "16:00",
       "ev": "Samsunspor",
-      "skor": null,
+      "skor": "1-1",
       "dep": "Gaziantep",
       "mersin": false
      },
@@ -3660,7 +3664,7 @@
       {
        "ev": "Samsunspor",
        "dep": "Gaziantep",
-       "skor": null
+       "skor": "1-1"
       },
       {
        "ev": "Beşiktaş",
@@ -5074,18 +5078,18 @@
       "B"
      ],
      "Samsunspor": [
-      "G",
       "M",
       "G",
       "M",
-      "G"
+      "G",
+      "B"
      ],
      "Gaziantep": [
       "M",
       "M",
       "M",
       "M",
-      "M"
+      "B"
      ],
      "Eyüpspor": [
       "M",
@@ -5131,6 +5135,20 @@
      },
      {
       "sira": 3,
+      "takim": "Alagöz Holding Iğdır",
+      "ham": "ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ",
+      "o": 19,
+      "g": 11,
+      "b": 5,
+      "m": 3,
+      "a": 26,
+      "y": 17,
+      "av": 9,
+      "p": 38,
+      "mersin": false
+     },
+     {
+      "sira": 4,
       "takim": "Batman Petrol Spor",
       "ham": "BATMAN PETROL SPOR A.Ş.",
       "o": 19,
@@ -5141,20 +5159,6 @@
       "y": 29,
       "av": 9,
       "p": 36,
-      "mersin": false
-     },
-     {
-      "sira": 4,
-      "takim": "Alagöz Holding Iğdır",
-      "ham": "ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ",
-      "o": 18,
-      "g": 10,
-      "b": 5,
-      "m": 3,
-      "a": 24,
-      "y": 17,
-      "av": 7,
-      "p": 35,
       "mersin": false
      },
      {
@@ -5313,20 +5317,6 @@
      },
      {
       "sira": 16,
-      "takim": "Artı Değer Van Spor",
-      "ham": "ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ",
-      "o": 18,
-      "g": 5,
-      "b": 4,
-      "m": 9,
-      "a": 20,
-      "y": 31,
-      "av": -11,
-      "p": 17,
-      "mersin": false
-     },
-     {
-      "sira": 17,
       "takim": "Orfa Yapı Pendikspor",
       "ham": "ORFA YAPI PENDİKSPOR FUTBOL A.Ş.",
       "o": 18,
@@ -5336,6 +5326,20 @@
       "a": 19,
       "y": 30,
       "av": -11,
+      "p": 17,
+      "mersin": false
+     },
+     {
+      "sira": 17,
+      "takim": "Artı Değer Van Spor",
+      "ham": "ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ",
+      "o": 19,
+      "g": 5,
+      "b": 4,
+      "m": 10,
+      "a": 20,
+      "y": 33,
+      "av": -13,
       "p": 17,
       "mersin": false
      },
@@ -5435,7 +5439,7 @@
       "tarih": "2026-12-20",
       "saat": "16:00",
       "ev": "Alagöz Holding Iğdır",
-      "skor": null,
+      "skor": "2-0",
       "dep": "Artı Değer Van Spor",
       "mersin": false
      },
@@ -8061,18 +8065,18 @@
       "G",
       "B"
      ],
-     "Batman Petrol Spor": [
-      "G",
-      "G",
-      "G",
-      "M",
-      "G"
-     ],
      "Alagöz Holding Iğdır": [
       "B",
       "B",
       "M",
       "G",
+      "G"
+     ],
+     "Batman Petrol Spor": [
+      "G",
+      "G",
+      "G",
+      "M",
       "G"
      ],
      "Turka Esenler Erokspor": [
@@ -8152,17 +8156,17 @@
       "M",
       "M"
      ],
-     "Artı Değer Van Spor": [
-      "G",
-      "M",
-      "B",
-      "M",
-      "M"
-     ],
      "Orfa Yapı Pendikspor": [
       "M",
       "M",
       "G",
+      "M",
+      "M"
+     ],
+     "Artı Değer Van Spor": [
+      "G",
+      "M",
+      "B",
       "M",
       "M"
      ],
@@ -9372,7 +9376,7 @@
       {
        "ev": "İnegöl Kafkas Spor",
        "dep": "Efor Çay Erbaaspor",
-       "skor": null
+       "skor": "2-1"
       }
      ],
      "18": [
@@ -10657,10 +10661,10 @@
      ],
      "İnegöl Kafkas Spor": [
       "G",
-      "G",
       "B",
       "M",
-      "M"
+      "M",
+      "G"
      ],
      "Çorlu Spor 1947": [
       "G",
@@ -10677,10 +10681,10 @@
       "M"
      ],
      "Efor Çay Erbaaspor": [
-      "M",
       "G",
       "G",
       "B",
+      "M",
       "M"
      ],
      "68 Aksaray Belediye Spor": [
@@ -10757,13 +10761,13 @@
       "sira": 1,
       "takim": "52 Orduspor FK",
       "ham": "52 ORDUSPOR FK",
-      "o": 15,
+      "o": 16,
       "g": 11,
       "b": 1,
-      "m": 3,
-      "a": 32,
-      "y": 15,
-      "av": 17,
+      "m": 4,
+      "a": 34,
+      "y": 18,
+      "av": 16,
       "p": 34,
       "mersin": false
      },
@@ -10827,13 +10831,13 @@
       "sira": 6,
       "takim": "Sakaryaspor",
       "ham": "SAKARYASPOR A.Ş.",
-      "o": 15,
+      "o": 16,
       "g": 9,
       "b": 2,
-      "m": 4,
+      "m": 5,
       "a": 29,
-      "y": 18,
-      "av": 11,
+      "y": 19,
+      "av": 10,
       "p": 29,
       "mersin": false
      },
@@ -10895,6 +10899,20 @@
      },
      {
       "sira": 11,
+      "takim": "Mke Ankaragücü",
+      "ham": "MKE ANKARAGÜCÜ",
+      "o": 16,
+      "g": 5,
+      "b": 5,
+      "m": 6,
+      "a": 27,
+      "y": 26,
+      "av": 1,
+      "p": 17,
+      "mersin": false
+     },
+     {
+      "sira": 12,
       "takim": "Kırklarelispor",
       "ham": "KIRKLARELİSPOR",
       "o": 16,
@@ -10908,7 +10926,7 @@
       "mersin": false
      },
      {
-      "sira": 12,
+      "sira": 13,
       "takim": "12 Bingöl Spor",
       "ham": "12 BİNGÖL SPOR",
       "o": 16,
@@ -10922,31 +10940,17 @@
       "mersin": false
      },
      {
-      "sira": 13,
-      "takim": "Mke Ankaragücü",
-      "ham": "MKE ANKARAGÜCÜ",
-      "o": 15,
-      "g": 4,
-      "b": 5,
-      "m": 6,
-      "a": 24,
-      "y": 24,
-      "av": 0,
-      "p": 14,
-      "mersin": false
-     },
-     {
       "sira": 14,
       "takim": "Fethiyespor",
       "ham": "FETHİYESPOR",
-      "o": 15,
-      "g": 4,
+      "o": 16,
+      "g": 5,
       "b": 2,
       "m": 9,
-      "a": 18,
+      "a": 19,
       "y": 30,
-      "av": -12,
-      "p": 14,
+      "av": -11,
+      "p": 17,
       "mersin": false
      },
      {
@@ -11045,7 +11049,7 @@
       "tarih": "2026-12-20",
       "saat": "15:30",
       "ev": "52 Orduspor FK",
-      "skor": null,
+      "skor": "2-3",
       "dep": "Mke Ankaragücü",
       "mersin": false
      },
@@ -11053,7 +11057,7 @@
       "tarih": "2026-12-20",
       "saat": "15:30",
       "ev": "Sakaryaspor",
-      "skor": null,
+      "skor": "0-1",
       "dep": "Fethiyespor",
       "mersin": false
      }
@@ -11803,22 +11807,22 @@
       {
        "ev": "12 Bingöl Spor",
        "dep": "Karacabey Belediye Spor",
-       "skor": null
+       "skor": "1-3"
       },
       {
        "ev": "Kırklarelispor",
        "dep": "Kütahyaspor",
-       "skor": null
+       "skor": "2-1"
       },
       {
        "ev": "52 Orduspor FK",
        "dep": "Mke Ankaragücü",
-       "skor": null
+       "skor": "2-3"
       },
       {
        "ev": "Sakaryaspor",
        "dep": "Fethiyespor",
-       "skor": null
+       "skor": "0-1"
       }
      ]
     },
@@ -12840,11 +12844,11 @@
     },
     "form": {
      "52 Orduspor FK": [
-      "G",
       "M",
       "G",
       "B",
-      "G"
+      "G",
+      "M"
      ],
      "Erzincan Futbol Yatırımları": [
       "M",
@@ -12876,10 +12880,10 @@
      ],
      "Sakaryaspor": [
       "G",
-      "G",
       "B",
       "M",
-      "G"
+      "G",
+      "M"
      ],
      "Adana 01 Futbol Kulübü SK": [
       "M",
@@ -12889,18 +12893,18 @@
       "B"
      ],
      "Karacabey Belediye Spor": [
-      "M",
       "G",
       "B",
       "B",
+      "G",
       "G"
      ],
      "Kütahyaspor": [
-      "G",
       "M",
       "G",
       "G",
-      "G"
+      "G",
+      "M"
      ],
      "Kct 1461 Trabzon FK": [
       "M",
@@ -12909,33 +12913,33 @@
       "M",
       "M"
      ],
+     "Mke Ankaragücü": [
+      "G",
+      "M",
+      "G",
+      "M",
+      "G"
+     ],
      "Kırklarelispor": [
-      "B",
       "G",
       "M",
       "B",
-      "M"
+      "M",
+      "G"
      ],
      "12 Bingöl Spor": [
       "M",
-      "M",
       "G",
       "M",
-      "B"
-     ],
-     "Mke Ankaragücü": [
       "B",
-      "G",
-      "M",
-      "G",
       "M"
      ],
      "Fethiyespor": [
-      "G",
       "M",
       "G",
       "M",
-      "M"
+      "M",
+      "G"
      ],
      "Sultan Su İnegölspor": [
       "M",
@@ -14147,12 +14151,12 @@
       {
        "ev": "Büyükçekmece Gücü FK Spor",
        "dep": "Amasyaspor FK",
-       "skor": null
+       "skor": "3-2"
       },
       {
        "ev": "Gölcükspor",
        "dep": "Kdz.ereğli 1980 Spor",
-       "skor": null
+       "skor": "3-1"
       }
      ],
      "18": [
@@ -15441,11 +15445,11 @@
       "G"
      ],
      "Amasyaspor FK": [
-      "B",
       "G",
       "G",
       "G",
-      "G"
+      "G",
+      "M"
      ],
      "Karabük İdmanyurdu Spor": [
       "G",
@@ -15512,10 +15516,10 @@
      ],
      "Gölcükspor": [
       "G",
-      "G",
       "M",
       "M",
-      "M"
+      "M",
+      "G"
      ],
      "Yalova FK 77 Spor": [
       "M",
@@ -15533,17 +15537,17 @@
      ],
      "Kdz.ereğli 1980 Spor": [
       "M",
-      "M",
       "B",
       "M",
-      "B"
+      "B",
+      "M"
      ],
      "Büyükçekmece Gücü FK Spor": [
       "M",
       "M",
       "M",
-      "M",
-      "B"
+      "B",
+      "G"
      ]
     }
    },
@@ -16734,12 +16738,12 @@
       {
        "ev": "Bucaspor 1928",
        "dep": "Eskişehirspor",
-       "skor": null
+       "skor": "1-3"
       },
       {
        "ev": "Karşıyaka",
        "dep": "1922 Akşehir Spor",
-       "skor": null
+       "skor": "3-1"
       }
      ],
      "18": [
@@ -18007,7 +18011,7 @@
     },
     "form": {
      "Eskişehirspor": [
-      "B",
+      "G",
       "G",
       "G",
       "G",
@@ -18023,8 +18027,8 @@
      "Karşıyaka": [
       "G",
       "G",
-      "G",
       "M",
+      "G",
       "G"
      ],
      "Gemlik Sümerbey Futbol Spor": [
@@ -18105,10 +18109,10 @@
       "G"
      ],
      "1922 Akşehir Spor": [
-      "M",
       "G",
       "G",
       "B",
+      "M",
       "M"
      ],
      "Denizli İdmanyurdu 1959 Spor": [
@@ -19306,12 +19310,12 @@
       {
        "ev": "1964 Silifke Spor",
        "dep": "Yeni Malatyaspor",
-       "skor": null
+       "skor": "3-0"
       },
       {
        "ev": "Karaman",
        "dep": "Yozgat Belediyesi Bozok Spor",
-       "skor": null
+       "skor": "1-3"
       },
       {
        "ev": "Eti Gübre Mazıdağı Fosfat Spor",
@@ -20671,18 +20675,18 @@
       "M"
      ],
      "1964 Silifke Spor": [
-      "M",
       "B",
       "M",
+      "G",
       "G",
       "G"
      ],
      "Yozgat Belediyesi Bozok Spor": [
-      "M",
       "G",
       "G",
       "M",
-      "M"
+      "M",
+      "G"
      ],
      "Ağrı 1970 Spor": [
       "M",
@@ -20701,9 +20705,9 @@
      "Karaman": [
       "M",
       "M",
-      "M",
       "B",
-      "G"
+      "G",
+      "M"
      ],
      "Adanaspor": [
       "G",
@@ -20726,7 +20730,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-20T14:34:25.237Z",
+    "guncelleme": "2026-12-20T15:03:59.486Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20808,7 +20812,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-20T14:34:26.511Z",
+    "guncelleme": "2026-12-20T15:04:00.763Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20890,7 +20894,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-20T14:34:27.800Z",
+    "guncelleme": "2026-12-20T15:04:02.054Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -20989,7 +20993,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-20T14:33:28.775Z",
+  "guncelleme": "2026-12-20T15:03:10.693Z",
   "liste": [
    {
     "yol": "/trafik/",
@@ -21074,33 +21078,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-20T14:34:29.000Z",
+  "guncelleme": "2026-12-20T15:04:03.254Z",
   "deniz": {
    "sicaklik": 17.4,
    "dalga": 0.04
   },
   "hava": {
-   "aqi": 51,
-   "pm25": 19.9,
-   "pm10": 30.9,
+   "aqi": 57,
+   "pm25": 31,
+   "pm10": 40.3,
    "uvMax": 1.95
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-20T14:34:40.720Z",
+  "guncelleme": "2026-12-20T15:04:14.881Z",
   "giden": [
-   {
-    "no": [
-     "XQ7631"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Antalya",
-    "planlanan": "2026-12-20T14:55:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1858"
@@ -21110,7 +21102,7 @@
     "planlanan": "2026-12-20T15:05:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "KONTUAR KAPALI",
+    "durum": "SON ÇAĞRI",
     "hat": "dis"
    },
    {
@@ -21122,7 +21114,7 @@
     "planlanan": "2026-12-20T15:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -21134,7 +21126,7 @@
     "planlanan": "2026-12-20T15:25:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR KAPALI",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -21146,7 +21138,7 @@
     "planlanan": "2026-12-20T15:45:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21180,9 +21172,9 @@
     "havayolu": "SunExpress",
     "yer": "Antalya",
     "planlanan": "2026-12-20T17:30:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-20T18:15:00.000Z",
     "kapi": "104",
-    "durum": "",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
@@ -21628,33 +21620,21 @@
     "kapi": "105",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1858"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-21T14:35:00.000Z",
+    "tahmini": null,
+    "kapi": "104",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "TK2462"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-20T14:40:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "XQ9206"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
-    "planlanan": "2026-12-20T14:55:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "VF4088"
@@ -22170,6 +22150,42 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "XQ6904"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Diyarbakir",
+    "planlanan": "2026-12-21T14:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2462"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-21T14:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2088"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-21T15:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
