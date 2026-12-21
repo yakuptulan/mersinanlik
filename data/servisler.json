@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T05:03:08.400Z",
+ "guncelleme": "2026-12-21T05:33:03.449Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 7,
@@ -182,12 +182,12 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 5,
+   "sicaklik": 6,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-21",
-     "min": 5,
+     "min": 6,
      "max": 16,
      "durum": "Açık"
     },
@@ -291,7 +291,7 @@
   },
   "mut": {
    "sicaklik": 4,
-   "durum": "Sisli",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-21",
@@ -326,7 +326,7 @@
    ]
   },
   "silifke": {
-   "sicaklik": 5,
+   "sicaklik": 4,
    "durum": "Açık",
    "gunler": [
     {
@@ -493,7 +493,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-21T05:03:12.618Z",
+  "guncelleme": "2026-12-21T05:33:08.129Z",
   "liste": [
    {
     "ad": "Berkay Eczanesi",
@@ -751,8 +751,30 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-21T05:03:13.960Z",
-  "liste": []
+  "guncelleme": "2026-12-21T05:33:09.378Z",
+  "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Silifke ilçesi Yeni, Mukaddem, Toros, Atik, Bahçe ve Çeltikçi Mahallesi şebeke arızasından dolayı saat 13:00 a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-21T05:14:00.000Z",
+    "bitis": "2026-12-21T10:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "silifke",
+      "ad": "Silifke",
+      "mahalleler": [
+       "Atik",
+       "Bahçe",
+       "Çeltikçi",
+       "Mukaddem",
+       "Toros",
+       "Yeni"
+      ]
+     }
+    ]
+   }
+  ]
  },
  "piyasa": {
   "guncelleme": "2026-12-21T04:02:42.741Z",
@@ -926,7 +948,7 @@
   "kaynakSaati": "2026-12-21 07:02:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-21T05:03:19.956Z",
+  "guncelleme": "2026-12-21T05:33:16.004Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -20834,7 +20856,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-21T05:03:20.285Z",
+  "guncelleme": "2026-12-21T05:33:16.368Z",
   "liste": [
    {
     "yol": "/haber/mersinli-genc-seflerden-3-altin-madalya-1mn7mq1/",
@@ -20907,7 +20929,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-21T05:04:22.893Z",
+  "guncelleme": "2026-12-21T05:33:18.333Z",
   "deniz": {
    "sicaklik": 17.6,
    "dalga": 0.14
@@ -20920,44 +20942,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-21T05:04:34.494Z",
+  "guncelleme": "2026-12-21T05:33:29.496Z",
   "giden": [
-   {
-    "no": [
-     "PC2081"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-21T05:10:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "XQ7631"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Antalya",
-    "planlanan": "2026-12-21T05:10:00.000Z",
-    "tahmini": null,
-    "kapi": "104",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF3143"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-21T05:15:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "XQ9007"
@@ -20967,7 +20953,7 @@
     "planlanan": "2026-12-21T05:50:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -20979,7 +20965,7 @@
     "planlanan": "2026-12-21T06:10:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -20991,7 +20977,7 @@
     "planlanan": "2026-12-21T06:10:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -21003,7 +20989,7 @@
     "planlanan": "2026-12-21T06:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21051,7 +21037,7 @@
     "planlanan": "2026-12-21T08:25:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21302,7 +21288,7 @@
     "yer": "Ercan",
     "planlanan": "2026-12-21T20:20:00.000Z",
     "tahmini": null,
-    "kapi": "103",
+    "kapi": "104",
     "durum": "",
     "hat": "dis"
    },
@@ -21377,21 +21363,45 @@
     "kapi": "105",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3601"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Antalya",
+    "planlanan": "2026-12-22T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "109",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2081"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-22T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ7631"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Antalya",
+    "planlanan": "2026-12-22T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "XQ9006"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
-    "planlanan": "2026-12-21T05:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3010"
@@ -21401,7 +21411,7 @@
     "planlanan": "2026-12-21T05:35:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -21413,7 +21423,7 @@
     "planlanan": "2026-12-21T05:35:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "dis"
    },
    {
@@ -21425,7 +21435,7 @@
     "planlanan": "2026-12-21T05:40:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -21879,6 +21889,18 @@
     "havayolu": "SunExpress",
     "yer": "Antalya",
     "planlanan": "2026-12-22T04:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3010"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-22T05:25:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
