@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T07:05:34.990Z",
+ "guncelleme": "2026-12-21T07:34:04.605Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -38,12 +38,12 @@
    ]
   },
   "anamur": {
-   "sicaklik": 11,
-   "durum": "Az bulutlu",
+   "sicaklik": 14,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-21",
-     "min": 11,
+     "min": 10,
      "max": 16,
      "durum": "Açık"
     },
@@ -63,7 +63,7 @@
      "tarih": "2026-12-24",
      "min": 13,
      "max": 19,
-     "durum": "Parçalı bulutlu"
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-25",
@@ -74,7 +74,7 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 10,
+   "sicaklik": 15,
    "durum": "Açık",
    "gunler": [
     {
@@ -751,8 +751,24 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-21T07:05:40.464Z",
+  "guncelleme": "2026-12-21T07:34:19.387Z",
   "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi Yeşilevler mahallesi ana isale hattında meydana gelen arıza sebebiyle su kesintisi yaşanmaktadır. Suların saat 12.00'da verilmesi planlanmaktadır.",
+    "baslangic": "2026-12-21T07:30:00.000Z",
+    "bitis": "2026-12-21T09:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Yeşilevler"
+      ]
+     }
+    ]
+   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -770,6 +786,44 @@
        "Mukaddem",
        "Toros",
        "Yeni"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Akdeniz İlçesi Enerjisa'nın bölgedeki enerji kesintisine bağlı Anadolu ve Sarıibrahimli (Kanalaltı) Mahallelerinde 17:00 kadar içme su kesintisi ve basınç düşüklüğü yaşanacaktır.",
+    "baslangic": "2026-12-21T07:40:00.000Z",
+    "bitis": "2026-12-21T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "akdeniz",
+      "ad": "Akdeniz",
+      "mahalleler": [
+       "Anadolu",
+       "Sarıibrahimli"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Akdeniz İlçesi Enerjisa'nın bölgedeki enerji kesintisine bağlı Adanalıoğlu,Adanalıoğlu Limonlu,Akdeniz,Evci,Sarıibrahimli ve Toroslar (Gizem-Irmak) Mahallelerinde 19:00 kadar içme su kesintisi ve basınç düşüklüğü yaşanacaktır.",
+    "baslangic": "2026-12-21T07:40:00.000Z",
+    "bitis": "2026-12-21T16:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "akdeniz",
+      "ad": "Akdeniz",
+      "mahalleler": [
+       "Adanalıoğlu",
+       "Adanalıoğlu Limonlu",
+       "Akdeniz",
+       "Evci",
+       "Sarıibrahimli",
+       "Toroslar"
       ]
      }
     ]
@@ -948,7 +1002,7 @@
   "kaynakSaati": "2026-12-21 10:05:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-21T07:05:47.345Z",
+  "guncelleme": "2026-12-21T07:34:26.099Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -20856,7 +20910,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-21T07:05:47.750Z",
+  "guncelleme": "2026-12-21T07:34:26.814Z",
   "liste": [
    {
     "yol": "/haber/mersinli-genc-seflerden-3-altin-madalya-1mn7mq1/",
@@ -20865,6 +20919,10 @@
    {
     "yol": "/haber/sarilar-tarim-15-markayla-ciftcilerin-ihtiyaclarina-yanit-veriyor-1pnc22p/",
     "sayi": 10
+   },
+   {
+    "yol": "/haber/mersin-is-ilanlari-iskur-da-bu-hafta-328-acik-ilan-839-kisilik-pozisyo-j2f2a8/",
+    "sayi": 9
    },
    {
     "yol": "/haber/kalorifer-kazaninin-patladigi-tavuk-ciftliginde-hasar-olustu-ghotvu/",
@@ -20907,6 +20965,10 @@
     "sayi": 1
    },
    {
+    "yol": "/okullar-tatil-mi/mersin/mut/",
+    "sayi": 1
+   },
+   {
     "yol": "/bilgi/denizli-hakkinda-bilmeniz-gerekenler-tarihi-ve-ozellikleri/",
     "sayi": 1
    },
@@ -20916,10 +20978,6 @@
    },
    {
     "yol": "/haber/uysal-mersin-in-konsolosluk-talebini-tbmm-ye-tasidi-11ygycx/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/meslek/asci/",
     "sayi": 1
    },
    {
@@ -20941,7 +20999,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-21T07:06:38.157Z",
+  "guncelleme": "2026-12-21T07:34:28.304Z",
   "deniz": {
    "sicaklik": 17.6,
    "dalga": 0.14
