@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T14:03:29.695Z",
+ "guncelleme": "2026-12-21T14:33:18.571Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 13,
@@ -38,13 +38,13 @@
    ]
   },
   "anamur": {
-   "sicaklik": 15,
+   "sicaklik": 14,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-21",
      "min": 10,
-     "max": 15,
+     "max": 14,
      "durum": "Açık"
     },
     {
@@ -74,13 +74,13 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 16,
+   "sicaklik": 14,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-21",
      "min": 10,
-     "max": 16,
+     "max": 14,
      "durum": "Açık"
     },
     {
@@ -290,13 +290,13 @@
    ]
   },
   "mut": {
-   "sicaklik": 13,
+   "sicaklik": 11,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-21",
      "min": 7,
-     "max": 13,
+     "max": 11,
      "durum": "Açık"
     },
     {
@@ -503,7 +503,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-21T14:03:33.007Z",
+  "guncelleme": "2026-12-21T14:33:21.506Z",
   "liste": [
    {
     "ad": "Berkay Eczanesi",
@@ -772,7 +772,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-21T14:03:33.951Z",
+  "guncelleme": "2026-12-21T14:33:22.460Z",
   "liste": [
    {
     "tur": "su",
@@ -818,23 +818,6 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "Akdeniz İlçesi Enerjisa'nın bölgedeki enerji kesintisine bağlı Anadolu ve Sarıibrahimli (Kanalaltı) Mahallelerinde 17:00 kadar içme su kesintisi ve basınç düşüklüğü yaşanacaktır.",
-    "baslangic": "2026-12-21T07:40:00.000Z",
-    "bitis": "2026-12-21T16:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "akdeniz",
-      "ad": "Akdeniz",
-      "mahalleler": [
-       "Anadolu",
-       "Sarıibrahimli"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
     "aciklama": "Erdemli ilçesi Koyuncu Mahallesi genelinde içme suyu şebeke arızası nedeniyle saat 19:00’a kadar su kesintisi uygulanacaktır.",
     "baslangic": "2026-12-21T13:59:36.000Z",
     "bitis": "2026-12-21T16:00:00.000Z",
@@ -860,6 +843,59 @@
       "ad": "Erdemli",
       "mahalleler": [
        "Koyuncu"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Akdeniz İlçesi Enerjisa'nın bölgedeki enerji kesintisine bağlı Anadolu ve Sarıibrahimli (Kanalaltı) Mahallelerinde 19:00 kadar içme su kesintisi ve basınç düşüklüğü yaşanacaktır.",
+    "baslangic": "2026-12-21T07:40:00.000Z",
+    "bitis": "2026-12-21T16:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "akdeniz",
+      "ad": "Akdeniz",
+      "mahalleler": [
+       "Anadolu",
+       "Sarıibrahimli"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Mezitli/Çankaya Mah meydana gelen şebeke arızası nedeniyle Eski Mezitli ,Çamlıca,Kuyuluk,Esenbağlar ve Çankaya mahallelerinde saat 20.00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-21T14:08:00.000Z",
+    "bitis": "2026-12-21T17:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mezitli",
+      "ad": "Mezitli",
+      "mahalleler": [
+       "Çamlıca",
+       "Çankaya",
+       "Esenbağlar",
+       "Eski Mezitli",
+       "Kuyuluk"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi Gazipaşa Mahallesi ana isale hattında meydana gelen arıza sebebiyle su kesintisi yaşanmaktadır. Suların saat 20.00'de verilmesi planlanmaktadır.",
+    "baslangic": "2026-12-21T14:15:00.000Z",
+    "bitis": "2026-12-21T17:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Gazipaşa"
       ]
      }
     ]
@@ -1038,7 +1074,7 @@
   "kaynakSaati": "2026-12-21 17:03:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-21T14:03:40.782Z",
+  "guncelleme": "2026-12-21T14:33:28.753Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -20946,7 +20982,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-21T14:03:41.478Z",
+  "guncelleme": "2026-12-21T14:33:29.336Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-iklime-direncli-tarim-icin-odun-sirkesi-egitimi-18cn0z8/",
@@ -21035,7 +21071,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-21T14:04:27.781Z",
+  "guncelleme": "2026-12-21T14:33:30.701Z",
   "deniz": {
    "sicaklik": 18,
    "dalga": 0.24
@@ -21048,7 +21084,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-21T14:04:38.777Z",
+  "guncelleme": "2026-12-21T14:33:41.829Z",
   "giden": [
    {
     "no": [
@@ -21059,7 +21095,7 @@
     "planlanan": "2026-12-21T14:35:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "dis"
    },
    {
@@ -21071,7 +21107,7 @@
     "planlanan": "2026-12-21T15:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21911,6 +21947,18 @@
     "havayolu": "Pegasus",
     "yer": "İzmir",
     "planlanan": "2026-12-22T13:15:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2100"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-22T14:20:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
