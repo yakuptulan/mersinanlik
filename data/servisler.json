@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T11:03:33.621Z",
+ "guncelleme": "2026-12-21T11:33:03.437Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 15,
@@ -26,20 +26,20 @@
     {
      "tarih": "2026-12-24",
      "min": 11,
-     "max": 20,
+     "max": 21,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-25",
-     "min": 12,
-     "max": 18,
-     "durum": "Az bulutlu"
+     "min": 14,
+     "max": 21,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
   "anamur": {
    "sicaklik": 16,
-   "durum": "Az bulutlu",
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-21",
@@ -67,9 +67,9 @@
     },
     {
      "tarih": "2026-12-25",
-     "min": 11,
-     "max": 18,
-     "durum": "Yağmurlu"
+     "min": 13,
+     "max": 19,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -386,13 +386,13 @@
     {
      "tarih": "2026-12-24",
      "min": 7,
-     "max": 20,
+     "max": 21,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-25",
-     "min": 10,
-     "max": 17,
+     "min": 11,
+     "max": 21,
      "durum": "Parçalı bulutlu"
     }
    ]
@@ -503,7 +503,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-21T11:03:37.358Z",
+  "guncelleme": "2026-12-21T11:33:07.321Z",
   "liste": [
    {
     "ad": "Berkay Eczanesi",
@@ -871,7 +871,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-21T11:03:38.467Z",
+  "guncelleme": "2026-12-21T11:33:08.254Z",
   "liste": [
    {
     "tur": "su",
@@ -943,6 +943,26 @@
       "ad": "Tarsus",
       "mahalleler": [
        "Boğazpınar"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "MEZİTLİ İLÇESİ ÇANKAYA MAHALLESİNDE MEYDANA GELEN ŞEBEKE ARIZASI NEDENİYLE ESKİ MEZİTLİ, ESENBAĞLAR, KUYULUK, ÇAMLICA VE ÇANKAYA MAHALLELERİNDE SAAT 17:00 A KADAR BİR KISIM SU KESİNTİSİ YAŞANACAKTIR.",
+    "baslangic": "2026-12-21T11:09:53.000Z",
+    "bitis": "2026-12-21T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mezitli",
+      "ad": "Mezitli",
+      "mahalleler": [
+       "Çamlıca",
+       "Çankaya",
+       "Esenbağlar",
+       "Eski Mezitli",
+       "Kuyuluk"
       ]
      }
     ]
@@ -1121,7 +1141,7 @@
   "kaynakSaati": "2026-12-21 13:15:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-21T11:03:45.958Z",
+  "guncelleme": "2026-12-21T11:33:14.917Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.77,
@@ -21029,7 +21049,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-21T11:03:46.607Z",
+  "guncelleme": "2026-12-21T11:33:15.552Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-iklime-direncli-tarim-icin-odun-sirkesi-egitimi-18cn0z8/",
@@ -21110,17 +21130,13 @@
    {
     "yol": "/kategori/egitim/",
     "sayi": 1
-   },
-   {
-    "yol": "/haber/tarsus-ta-yilbasi-coskusu-basladi-1wcppfd/",
-    "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-21T11:04:37.280Z",
+  "guncelleme": "2026-12-21T11:33:16.832Z",
   "deniz": {
-   "sicaklik": 17.8,
+   "sicaklik": 17.9,
    "dalga": 0.16
   },
   "hava": {
@@ -21131,7 +21147,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-21T11:04:48.959Z",
+  "guncelleme": "2026-12-21T11:33:28.118Z",
   "giden": [
    {
     "no": [
@@ -21142,7 +21158,7 @@
     "planlanan": "2026-12-21T12:10:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21154,7 +21170,7 @@
     "planlanan": "2026-12-21T12:20:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21567,30 +21583,6 @@
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "TK2458"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-21T11:25:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC2086"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-21T11:30:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2460"
@@ -22018,6 +22010,18 @@
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-22T10:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2458"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-22T11:25:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
