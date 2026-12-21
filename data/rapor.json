@@ -2989,14 +2989,15 @@
    ]
   },
   "2026-12-22": {
-   "guncelleme": "2026-12-21T21:09:03.253Z",
-   "mersinHaber": 2,
-   "kendiYazimiz": 2,
-   "turkiyeDunya": 0,
-   "otomatik": 2,
+   "guncelleme": "2026-12-21T21:34:29.938Z",
+   "mersinHaber": 4,
+   "kendiYazimiz": 4,
+   "turkiyeDunya": 4,
+   "otomatik": 3,
    "otomatikTurler": {
     "okul": 1,
-    "ucus": 1
+    "ucus": 1,
+    "yakit": 1
    },
    "otomatikBasliklar": [
     {
@@ -3008,17 +3009,19 @@
      "baslik": "Çukurova Havalimanı'nda bugün 2 sefer iptal edildi",
      "tur": "ucus",
      "saat": "00:08"
+    },
+    {
+     "baslik": "Benzin ve motorine zam geldi: İstanbul, Ankara, İzmir ve Mersin'de güncel akaryakıt fiyatları",
+     "tur": "yakit",
+     "saat": "00:34"
     }
    ],
-   "gorsel": 0,
+   "gorsel": 1,
    "bilgi": 0,
    "gezi": 0,
    "kaynakHatalari": [
     "tarim-mersin (fetch failed)",
-    "tarsus-universitesi (fetch failed)",
-    "mersinportal (This operation was aborted)",
-    "mersinobjektif (This operation was aborted)",
-    "cukurova (This operation was aborted)"
+    "tarsus-universitesi (fetch failed)"
    ]
   }
  }
