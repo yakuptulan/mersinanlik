@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T09:03:56.763Z",
+ "guncelleme": "2026-12-22T09:34:13.366Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 15,
@@ -39,7 +39,7 @@
   },
   "anamur": {
    "sicaklik": 15,
-   "durum": "Hafif yağmurlu",
+   "durum": "Hafif sağanak",
    "gunler": [
     {
      "tarih": "2026-12-22",
@@ -74,8 +74,8 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 16,
-   "durum": "Bulutlu",
+   "sicaklik": 15,
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-22",
@@ -147,7 +147,7 @@
   },
   "camliyayla": {
    "sicaklik": 9,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-22",
@@ -183,7 +183,7 @@
   },
   "erdemli": {
    "sicaklik": 15,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-22",
@@ -254,8 +254,8 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 16,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 15,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-22",
@@ -326,8 +326,8 @@
    ]
   },
   "silifke": {
-   "sicaklik": 15,
-   "durum": "Bulutlu",
+   "sicaklik": 16,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-22",
@@ -362,7 +362,7 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 13,
+   "sicaklik": 14,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -772,7 +772,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-22T09:04:02.399Z",
+  "guncelleme": "2026-12-22T09:34:28.985Z",
   "liste": [
    {
     "tur": "su",
@@ -822,179 +822,211 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Gülnar ilçesi, Saray Mahallesini besleyen içme suyu şebeke hattında arıza kaynaklı saat 17:00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-22T09:17:00.000Z",
+    "bitis": "2026-12-22T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "gulnar",
+      "ad": "Gülnar",
+      "mahalleler": [
+       "Saray"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "MUT İLÇESİ EVREN MAHALLESİ AZMAK MEVKİSİNDE POMPA ARIZASINDAN DOLAYI 18:00 KADAR SU KESİNTİSİ YAŞACAKTIR.",
+    "baslangic": "2026-12-22T09:10:00.000Z",
+    "bitis": "2026-12-22T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mut",
+      "ad": "Mut",
+      "mahalleler": [
+       "Evren"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-22T08:33:43.280Z",
+  "guncelleme": "2026-12-22T09:34:32.487Z",
   "kalemler": {
    "gram": {
-    "alis": 5949.33,
-    "satis": 5950.35,
-    "degisim": -0.56
+    "alis": 5944.81,
+    "satis": 5945.8,
+    "degisim": -0.63
    },
    "ceyrek": {
-    "alis": 9772,
-    "satis": 9861,
-    "degisim": -0.56
+    "alis": 9766,
+    "satis": 9859,
+    "degisim": -0.58
    },
    "gumus": {
-    "alis": 68.24,
-    "satis": 68.32,
-    "degisim": -1.73
+    "alis": 68.4,
+    "satis": 68.5,
+    "degisim": -1.47
    },
    "usd": {
-    "alis": 51.4616,
+    "alis": 51.4617,
     "satis": 51.4733,
     "degisim": 0.05
    },
    "eur": {
-    "alis": 55.135,
-    "satis": 55.1538,
-    "degisim": 0.14
+    "alis": 55.1657,
+    "satis": 55.1772,
+    "degisim": 0.19
    },
    "bist": {
     "alis": null,
-    "satis": 11008.36,
-    "degisim": -0.81
+    "satis": 11011.5,
+    "degisim": -0.78
    },
    "btc": {
-    "satis": 2329120,
-    "usd": 45257,
-    "degisim": -0.58
+    "satis": 2344294,
+    "usd": 45560,
+    "degisim": 0.45
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 5949.33,
-    "satis": 5950.35,
-    "degisim": -0.56
+    "alis": 5944.81,
+    "satis": 5945.8,
+    "degisim": -0.63
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9772,
-    "satis": 9861,
-    "degisim": -0.56
+    "alis": 9766,
+    "satis": 9859,
+    "degisim": -0.58
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19358,
-    "satis": 19711,
-    "degisim": -0.56
+    "alis": 19346,
+    "satis": 19705,
+    "degisim": -0.59
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 38800,
-    "satis": 39265,
-    "degisim": -0.59
+    "alis": 38775,
+    "satis": 39254,
+    "degisim": -0.62
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 40091,
-    "satis": 40320,
-    "degisim": -0.56
+    "alis": 40066,
+    "satis": 40308,
+    "degisim": -0.59
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 40091,
-    "satis": 40320,
-    "degisim": -0.56
+    "alis": 40066,
+    "satis": 40308,
+    "degisim": -0.59
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 40091,
-    "satis": 40320,
-    "degisim": -0.56
+    "alis": 40066,
+    "satis": 40308,
+    "degisim": -0.59
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5463.58,
-    "satis": 5646.66,
-    "degisim": -0.56
+    "alis": 5460.13,
+    "satis": 5645.1,
+    "degisim": -0.59
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4140,
-    "satis": 4830,
-    "degisim": -0.51
+    "alis": 4136,
+    "satis": 4825,
+    "degisim": -0.62
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3273.44,
-    "satis": 4418.44,
-    "degisim": -0.5
+    "alis": 3271.31,
+    "satis": 4417.36,
+    "degisim": -0.52
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5919.58,
-    "satis": 5920.6,
-    "degisim": -0.56
+    "alis": 5915.08,
+    "satis": 5916.07,
+    "degisim": -0.63
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 68.24,
-    "satis": 68.32,
-    "degisim": -1.73
+    "alis": 68.4,
+    "satis": 68.5,
+    "degisim": -1.47
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.4616,
+    "alis": 51.4617,
     "satis": 51.4733,
     "degisim": 0.05
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.135,
-    "satis": 55.1538,
-    "degisim": 0.14
+    "alis": 55.1657,
+    "satis": 55.1772,
+    "degisim": 0.19
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 65.7947,
-    "satis": 65.8046,
-    "degisim": 0.07
+    "alis": 65.8087,
+    "satis": 65.8191,
+    "degisim": 0.09
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.4639,
-    "satis": 59.4887,
-    "degisim": 0.17
+    "alis": 59.4452,
+    "satis": 59.4792,
+    "degisim": 0.14
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.7189,
+    "alis": 13.719,
     "satis": 13.7234,
     "degisim": 0.05
    },
    {
     "k": "RUB",
     "ad": "Rus rublesi",
-    "alis": 0.6205,
-    "satis": 0.622,
-    "degisim": -0.22
+    "alis": 0.6225,
+    "satis": 0.6233,
+    "degisim": 0.05
    }
   ],
-  "kaynakSaati": "2026-12-22 11:33:02"
+  "kaynakSaati": "2026-12-22 12:34:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-22T09:04:06.803Z",
@@ -21205,7 +21237,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-22T09:04:07.325Z",
+  "guncelleme": "2026-12-22T09:34:43.343Z",
   "liste": [
    {
     "yol": "/haber/mersin-in-ulasiminda-yeni-gelisme-33-4-milyar-liralik-yol-ihalesi-tama-133g25a/",
@@ -21288,6 +21320,10 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/bakan-ciftci-den-8-dem-li-belediyeye-iliskin-dikkat-ceken-aciklama-akd-1dcu93z/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/mersin-de-dogal-gaz-limiti-kac-metrekup-pw4fyz/",
     "sayi": 1
    },
@@ -21334,7 +21370,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-22T09:04:56.418Z",
+  "guncelleme": "2026-12-22T09:34:45.524Z",
   "deniz": {
    "sicaklik": 18.1,
    "dalga": 0.22
