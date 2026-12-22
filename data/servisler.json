@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T20:33:12.030Z",
+ "guncelleme": "2026-12-22T21:03:42.698Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 10,
@@ -114,12 +114,6 @@
    "durum": "Açık",
    "gunler": [
     {
-     "tarih": "2026-12-22",
-     "min": 9,
-     "max": 9,
-     "durum": "Açık"
-    },
-    {
      "tarih": "2026-12-23",
      "min": 8,
      "max": 18,
@@ -142,6 +136,12 @@
      "min": 12,
      "max": 17,
      "durum": "Hafif sağanak"
+    },
+    {
+     "tarih": "2026-12-27",
+     "min": 10,
+     "max": 16,
+     "durum": "Az bulutlu"
     }
    ]
   },
@@ -186,12 +186,6 @@
    "durum": "Açık",
    "gunler": [
     {
-     "tarih": "2026-12-22",
-     "min": 11,
-     "max": 11,
-     "durum": "Açık"
-    },
-    {
      "tarih": "2026-12-23",
      "min": 7,
      "max": 18,
@@ -214,6 +208,12 @@
      "min": 11,
      "max": 16,
      "durum": "Az bulutlu"
+    },
+    {
+     "tarih": "2026-12-27",
+     "min": 11,
+     "max": 15,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -221,12 +221,6 @@
    "sicaklik": 5,
    "durum": "Açık",
    "gunler": [
-    {
-     "tarih": "2026-12-22",
-     "min": 5,
-     "max": 5,
-     "durum": "Açık"
-    },
     {
      "tarih": "2026-12-23",
      "min": 4,
@@ -250,6 +244,12 @@
      "min": 6,
      "max": 11,
      "durum": "Parçalı bulutlu"
+    },
+    {
+     "tarih": "2026-12-27",
+     "min": 5,
+     "max": 9,
+     "durum": "Az bulutlu"
     }
    ]
   },
@@ -294,12 +294,6 @@
    "durum": "Açık",
    "gunler": [
     {
-     "tarih": "2026-12-22",
-     "min": 7,
-     "max": 7,
-     "durum": "Açık"
-    },
-    {
      "tarih": "2026-12-23",
      "min": 5,
      "max": 15,
@@ -322,6 +316,12 @@
      "min": 10,
      "max": 16,
      "durum": "Bulutlu"
+    },
+    {
+     "tarih": "2026-12-27",
+     "min": 8,
+     "max": 14,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -329,12 +329,6 @@
    "sicaklik": 8,
    "durum": "Açık",
    "gunler": [
-    {
-     "tarih": "2026-12-22",
-     "min": 8,
-     "max": 8,
-     "durum": "Açık"
-    },
     {
      "tarih": "2026-12-23",
      "min": 5,
@@ -357,6 +351,12 @@
      "tarih": "2026-12-26",
      "min": 11,
      "max": 17,
+     "durum": "Parçalı bulutlu"
+    },
+    {
+     "tarih": "2026-12-27",
+     "min": 9,
+     "max": 15,
      "durum": "Parçalı bulutlu"
     }
    ]
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-22T20:33:16.240Z",
+  "guncelleme": "2026-12-22T21:03:47.040Z",
   "liste": [
    {
     "ad": "Arzu Eczanesi",
@@ -582,28 +582,6 @@
     "saat": "22.12.2026 18:00 / 23.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Hazal Eczanesi",
-    "bolge": "YENİŞEHİR",
-    "ilce": "yenisehir",
-    "adres": "HÜRRİYET MH. 1742 SK. NO: 39-A",
-    "tarif": "HÜRRİYET MH.DEMOKRASİ BATTI ÇIKTI YANINDAKİ MİGROS MARKET ARKA SOKAĞI HÜRRİYET ASM KARŞISI/YENİŞEHİR",
-    "telefon": "03243262599",
-    "lat": 36.794194,
-    "lon": 34.600659,
-    "saat": "22.12.2026 18:00 / 23.12.2026 00:00 nöbetçidir."
-   },
-   {
-    "ad": "İrem Eczanesi",
-    "bolge": "AKDENİZ",
-    "ilce": "akdeniz",
-    "adres": "GÜNEŞ MH. 5822 SK. NO:5/A",
-    "tarif": "SELAHATTİN EYYUBİ SAĞLIK OCAĞI YANI",
-    "telefon": "03242357656",
-    "lat": 36.822698,
-    "lon": 34.637589,
-    "saat": "22.12.2026 18:00 / 23.12.2026 00:00 nöbetçidir."
-   },
-   {
     "ad": "Özcan Eczanesi",
     "bolge": "TOROSLAR",
     "ilce": "toroslar",
@@ -648,17 +626,6 @@
     "saat": "22.12.2026 18:00 / 23.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Hülya Eczanesi",
-    "bolge": "TARSUS",
-    "ilce": "tarsus",
-    "adres": "RESADIYE MAH.3049 SOK.NO:15",
-    "tarif": "Reşadiye Mh. Sağlık Meslek Lisesi karşısı",
-    "telefon": "03246140723",
-    "lat": 36.920665,
-    "lon": 34.899719,
-    "saat": "22.12.2026 18:00 / 23.12.2026 00:00 nöbetçidir."
-   },
-   {
     "ad": "Meltem Eczanesi",
     "bolge": "TARSUS",
     "ilce": "tarsus",
@@ -668,28 +635,6 @@
     "lat": 36.914306,
     "lon": 34.912756,
     "saat": "22.12.2026 18:00 / 23.12.2026 08:00 nöbetçidir."
-   },
-   {
-    "ad": "Zülal Eczanesi",
-    "bolge": "TARSUS",
-    "ilce": "tarsus",
-    "adres": "ERGENEKON MH. 1240 SK. NO:9A",
-    "tarif": "ŞEHİT YURDAKUL ALCAN OKULU KARŞISI",
-    "telefon": "03246275755",
-    "lat": 36.930416,
-    "lon": 34.859794,
-    "saat": "22.12.2026 18:00 / 23.12.2026 00:00 nöbetçidir."
-   },
-   {
-    "ad": "Fırat Eczanesi",
-    "bolge": "SİLİFKE",
-    "ilce": "silifke",
-    "adres": "Taşucu Mah.İsmet İnönü Cad. 16/H",
-    "tarif": "CUMHURRIYET MAH.MUTLULAR IS HANI NO.16/H",
-    "telefon": "03247412600",
-    "lat": 36.319363,
-    "lon": 33.879895,
-    "saat": "22.12.2026 18:00 / 23.12.2026 00:00 nöbetçidir."
    },
    {
     "ad": "Silifke Eczanesi",
@@ -723,17 +668,6 @@
     "lat": 36.338409,
     "lon": 33.402806,
     "saat": "22.12.2026 18:00 / 23.12.2026 08:00 nöbetçidir."
-   },
-   {
-    "ad": "Levent Eczanesi",
-    "bolge": "ERDEMLİ",
-    "ilce": "erdemli",
-    "adres": "MERKEZ MH.ALPARSLAN TÜRKEŞ BULV. IŞIK İŞ HANI NO:605/A",
-    "tarif": "MERKEZ MAH.ISIK ISHANI",
-    "telefon": "03245156524",
-    "lat": 36.607121,
-    "lon": 34.312191,
-    "saat": "22.12.2026 18:00 / 23.12.2026 00:00 nöbetçidir."
    },
    {
     "ad": "Meryem Eczanesi",
@@ -782,7 +716,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-22T20:33:17.325Z",
+  "guncelleme": "2026-12-22T21:03:48.268Z",
   "liste": [
    {
     "tur": "su",
@@ -804,32 +738,32 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-22T18:35:33.706Z",
+  "guncelleme": "2026-12-22T21:03:52.491Z",
   "kalemler": {
    "gram": {
-    "alis": 5938.36,
-    "satis": 5939.18,
-    "degisim": -0.75
+    "alis": 5953.7,
+    "satis": 5954.73,
+    "degisim": -0.03
    },
    "ceyrek": {
-    "alis": 9769,
-    "satis": 9881,
-    "degisim": -0.36
+    "alis": 9794,
+    "satis": 9906,
+    "degisim": -0.03
    },
    "gumus": {
-    "alis": 68.01,
-    "satis": 68.09,
-    "degisim": -2.07
+    "alis": 68.48,
+    "satis": 68.58,
+    "degisim": -0.07
    },
    "usd": {
-    "alis": 51.4616,
-    "satis": 51.4707,
-    "degisim": 0.05
+    "alis": 51.4563,
+    "satis": 51.4697,
+    "degisim": 0
    },
    "eur": {
-    "alis": 55.1179,
-    "satis": 55.1264,
-    "degisim": 0.1
+    "alis": 55.1114,
+    "satis": 55.1278,
+    "degisim": -0.01
    },
    "bist": {
     "alis": null,
@@ -837,132 +771,132 @@
     "degisim": -1.52
    },
    "btc": {
-    "satis": 2326882,
-    "usd": 45207,
-    "degisim": 0.94
+    "satis": 2410367,
+    "usd": 46845,
+    "degisim": 4.71
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 5938.36,
-    "satis": 5939.18,
-    "degisim": -0.75
+    "alis": 5953.7,
+    "satis": 5954.73,
+    "degisim": -0.03
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9769,
-    "satis": 9881,
-    "degisim": -0.36
+    "alis": 9794,
+    "satis": 9906,
+    "degisim": -0.03
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19363,
-    "satis": 19749,
-    "degisim": -0.37
+    "alis": 19413,
+    "satis": 19799,
+    "degisim": -0.03
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 38786,
-    "satis": 39341,
-    "degisim": -0.4
+    "alis": 38885,
+    "satis": 39441,
+    "degisim": -0.03
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 40077,
-    "satis": 40398,
-    "degisim": -0.37
+    "alis": 40179,
+    "satis": 40500,
+    "degisim": -0.03
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 40077,
-    "satis": 40398,
-    "degisim": -0.37
+    "alis": 40179,
+    "satis": 40500,
+    "degisim": -0.03
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 40077,
-    "satis": 40398,
-    "degisim": -0.37
+    "alis": 40179,
+    "satis": 40500,
+    "degisim": -0.03
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5461.7,
-    "satis": 5657.66,
-    "degisim": -0.37
+    "alis": 5475.65,
+    "satis": 5672.07,
+    "degisim": -0.03
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4144,
-    "satis": 4835,
-    "degisim": -0.41
+    "alis": 4155,
+    "satis": 4850,
+    "degisim": 0.1
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3272.28,
-    "satis": 4426.04,
-    "degisim": -0.33
+    "alis": 3280.86,
+    "satis": 4436,
+    "degisim": -0.03
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5908.67,
-    "satis": 5909.48,
-    "degisim": -0.75
+    "alis": 5923.93,
+    "satis": 5924.96,
+    "degisim": -0.03
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 68.01,
-    "satis": 68.09,
-    "degisim": -2.07
+    "alis": 68.48,
+    "satis": 68.58,
+    "degisim": -0.07
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.4616,
-    "satis": 51.4707,
-    "degisim": 0.05
+    "alis": 51.4563,
+    "satis": 51.4697,
+    "degisim": 0
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.1179,
-    "satis": 55.1264,
-    "degisim": 0.1
+    "alis": 55.1114,
+    "satis": 55.1278,
+    "degisim": -0.01
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 65.882,
-    "satis": 65.8918,
-    "degisim": 0.21
+    "alis": 65.8886,
+    "satis": 65.8999,
+    "degisim": 0
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.5001,
-    "satis": 59.5312,
-    "degisim": 0.23
+    "alis": 59.4664,
+    "satis": 59.5027,
+    "degisim": 0.01
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.7193,
-    "satis": 13.723,
-    "degisim": 0.05
+    "alis": 13.7179,
+    "satis": 13.7228,
+    "degisim": 0
    },
    {
     "k": "RUB",
@@ -972,10 +906,10 @@
     "degisim": 0.04
    }
   ],
-  "kaynakSaati": "2026-12-22 21:35:03"
+  "kaynakSaati": "2026-12-23 00:03:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-22T20:33:21.466Z",
+  "guncelleme": "2026-12-22T21:03:54.922Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.87,
@@ -1070,19 +1004,9 @@
   "degisim": "2026-12-21T21:33:29.661Z"
  },
  "namaz": {
-  "guncelleme": "2026-12-21T21:33:27.709Z",
+  "guncelleme": "2026-12-22T21:03:52.492Z",
   "bolgeler": {
    "9731": [
-    {
-     "tarih": "2026-12-22",
-     "imsak": "06:24",
-     "gunes": "07:49",
-     "ogle": "12:52",
-     "ikindi": "15:24",
-     "aksam": "17:45",
-     "yatsi": "19:05",
-     "hicri": "13 Recep 1448"
-    },
     {
      "tarih": "2026-12-23",
      "imsak": "06:24",
@@ -1156,16 +1080,6 @@
    ],
    "9732": [
     {
-     "tarih": "2026-12-22",
-     "imsak": "06:22",
-     "gunes": "07:47",
-     "ogle": "12:50",
-     "ikindi": "15:22",
-     "aksam": "17:43",
-     "yatsi": "19:03",
-     "hicri": "13 Recep 1448"
-    },
-    {
      "tarih": "2026-12-23",
      "imsak": "06:22",
      "gunes": "07:48",
@@ -1237,16 +1151,6 @@
     }
    ],
    "9733": [
-    {
-     "tarih": "2026-12-22",
-     "imsak": "06:23",
-     "gunes": "07:48",
-     "ogle": "12:51",
-     "ikindi": "15:24",
-     "aksam": "17:44",
-     "yatsi": "19:04",
-     "hicri": "13 Recep 1448"
-    },
     {
      "tarih": "2026-12-23",
      "imsak": "06:24",
@@ -1320,16 +1224,6 @@
    ],
    "9734": [
     {
-     "tarih": "2026-12-22",
-     "imsak": "06:18",
-     "gunes": "07:45",
-     "ogle": "12:45",
-     "ikindi": "15:14",
-     "aksam": "17:35",
-     "yatsi": "18:56",
-     "hicri": "13 Recep 1448"
-    },
-    {
      "tarih": "2026-12-23",
      "imsak": "06:19",
      "gunes": "07:45",
@@ -1401,16 +1295,6 @@
     }
    ],
    "9735": [
-    {
-     "tarih": "2026-12-22",
-     "imsak": "06:19",
-     "gunes": "07:44",
-     "ogle": "12:46",
-     "ikindi": "15:17",
-     "aksam": "17:38",
-     "yatsi": "18:58",
-     "hicri": "13 Recep 1448"
-    },
     {
      "tarih": "2026-12-23",
      "imsak": "06:19",
@@ -1484,16 +1368,6 @@
    ],
    "9736": [
     {
-     "tarih": "2026-12-22",
-     "imsak": "06:22",
-     "gunes": "07:47",
-     "ogle": "12:50",
-     "ikindi": "15:21",
-     "aksam": "17:42",
-     "yatsi": "19:02",
-     "hicri": "13 Recep 1448"
-    },
-    {
      "tarih": "2026-12-23",
      "imsak": "06:22",
      "gunes": "07:48",
@@ -1565,16 +1439,6 @@
     }
    ],
    "9737": [
-    {
-     "tarih": "2026-12-22",
-     "imsak": "06:18",
-     "gunes": "07:44",
-     "ogle": "12:45",
-     "ikindi": "15:15",
-     "aksam": "17:36",
-     "yatsi": "18:57",
-     "hicri": "13 Recep 1448"
-    },
     {
      "tarih": "2026-12-23",
      "imsak": "06:18",
@@ -1648,16 +1512,6 @@
    ],
    "9738": [
     {
-     "tarih": "2026-12-22",
-     "imsak": "06:22",
-     "gunes": "07:48",
-     "ogle": "12:50",
-     "ikindi": "15:20",
-     "aksam": "17:41",
-     "yatsi": "19:02",
-     "hicri": "13 Recep 1448"
-    },
-    {
      "tarih": "2026-12-23",
      "imsak": "06:23",
      "gunes": "07:49",
@@ -1730,16 +1584,6 @@
    ],
    "9739": [
     {
-     "tarih": "2026-12-22",
-     "imsak": "06:20",
-     "gunes": "07:45",
-     "ogle": "12:48",
-     "ikindi": "15:19",
-     "aksam": "17:40",
-     "yatsi": "19:00",
-     "hicri": "13 Recep 1448"
-    },
-    {
      "tarih": "2026-12-23",
      "imsak": "06:20",
      "gunes": "07:46",
@@ -1811,16 +1655,6 @@
     }
    ],
    "9740": [
-    {
-     "tarih": "2026-12-22",
-     "imsak": "06:17",
-     "gunes": "07:43",
-     "ogle": "12:44",
-     "ikindi": "15:14",
-     "aksam": "17:35",
-     "yatsi": "18:56",
-     "hicri": "13 Recep 1448"
-    },
     {
      "tarih": "2026-12-23",
      "imsak": "06:17",
@@ -21166,28 +21000,28 @@
   }
  },
  "burc": {
-  "tarih": "2026-12-22",
+  "tarih": "2026-12-23",
   "yorumlar": {
-   "koc": "Sevgili Koç, bugün iş yerindeki liderlik özelliklerinle dikkat çekebilir, projelerinde harika bir ivme yakalayabilirsin. Ekip arkadaşlarınla yapacağın küçük fikir alışverişleri gününü daha da keyifli hale getirebilir.",
-   "boga": "Sevgili Boğa, evinde yapacağın ufak ve neşeli düzenlemeler ruhuna çok iyi gelecektir. Akşam saatlerinde kendine lezzetli bir kahve yapıp en sevdiğin kitabın sayfalarına karışarak huzur bulabilirsin.",
-   "ikizler": "Sevgili İkizler, iletişim trafiğinin oldukça yoğun olduğu, sosyal açıdan hareketli bir gün seni bekliyor. Eski dostlardan alacağın tatlı bir haber yüzünü güldürebilir, yeni planlar yapman için ilham verebilir.",
-   "yengec": "Sevgili Yengeç, aile ilişkilerine odaklanmak ve sevdiklerinle sıcak sohbetler etmek bugün sana büyük bir mutluluk getirebilir. Birlikte hazırlayacağınız akşam yemeği bağlarınızı daha da güçlendirecektir.",
-   "aslan": "Sevgili Aslan, enerjin ve neşenle etrafındaki herkese adeta güneş gibi doğabilirsin. Yaratıcılığını konuşturabileceğin küçük sanat veya tasarım projelerine zaman ayırmak sana çok iyi gelecektir.",
-   "basak": "Sevgili Başak, günün koşturmacası arasında kendine şefkat göstermeyi ve dinlenmeyi sakın ihmal etme. Zihnini boşaltacak doğa yürüyüşleri yapmak ve temiz hava almak enerjini tazeleyebilir.",
-   "terazi": "Sevgili Terazi, estetik ve sanat dolu ortamlarda bulunmak ruhunu besleyebilir, harika insanlarla yollarını kesiştirebilir. Gönlünden geçen güzellikleri hayata geçirmek için harika bir gün.",
-   "akrep": "Sevgili Akrep, uzun süredir ertelediğin içsel konuları çözmek ve zihnini berraklaştırmak için harika bir fırsatın var. Kendine yapacağın kısa bir gün batımı yürüyüşü düşüncelerini toparlamana yardımcı olabilir.",
-   "yay": "Sevgili Yay, yeni bir hobi edinme fikri bugün zihnini meşgul edebilir ve seni oldukça heyecanlandırabilir. Uzaklardaki bir dostla yapılacak neşeli bir telefon görüşmesi gününün neşesini katlayabilir.",
-   "oglak": "Sevgili Oğlak, kariyerindeki küçük başarılar seni motive ederken, sevdiklerinle kutlama yapmak için harika bir akşam planlayabilirsin. Planlı yapın sayesinde gününü hem verimli hem de huzurlu tamamlayacaksın.",
-   "kova": "Sevgili Kova, yenilikçi fikirlerinle çevrendeki insanlara ilham vermen işten bile değil. Teknolojiden uzaklaşıp biraz müzik dinlemek ve hayal kurmak günün yorgunluğunu üzerimden alabilir.",
-   "balik": "Sevgili Balık, iç dünyandaki yaratıcı dalgalanmaları yazarak veya resmederek dışa vurmak için mükemmel bir gün. Sevdiklerinle paylaşacağın samimi bir akşam çayı ruhunu sıcacık saracaktır."
+   "koc": "Sevgili Koç, bugün iş yerindeki projelerinde liderliğini konuşturmak için harika bir gün. Ekip arkadaşlarınla uyumlu çalışarak uzun zamandır beklediğin takdiri toplayabilirsin. Akşam saatlerinde enerjini toplamak için kısa bir yürüyüş iyi gelebilir.",
+   "boga": "Sevgili Boğa, evinin dekorasyonunda yapacağın küçük değişiklikler ruhuna çok iyi gelecek. Eski eşyaları ayıklamak ve yeni bir düzen kurmak sana taze bir nefes aldıracak. Günün sonunda sevdiğin bir bitkiyi sulamak bile huzur verebilir.",
+   "ikizler": "Sevgili İkizler, iletişim becerilerinin zirvesinde olduğun bu gün, dostlarınla yapacağın keyifli sohbetler gününe neşe katacak. Yeni bir kurs veya eğitim programına başlama fikrini değerlendirmek için doğru bir zamandasın. Meraklı yapını beslemek seni mutlu edecek.",
+   "yengec": "Sevgili Yengeç, aile üyeleriyle birlikte geçireceğin kaliteli zaman aranızdaki bağları daha da güçlendirebilir. Mutfağa girip sevdiklerine yeni bir tarif denemek günün en keyifli anı olabilir. Duygusal olarak kendini oldukça güvende hissedeceksin.",
+   "aslan": "Sevgili Aslan, bugün yaratıcı yönünü ortaya koyabileceğin sanatsal faaliyetlere odaklanabilirsin. Kendini ifade ederken kullandığın özgüvenli tarzın çevrendekilerin hayranlığını kazanacak. Kendine zaman ayırıp sahne ışıklarının tadını çıkar.",
+   "basak": "Sevgili Başak, günlük rutinini organize etmek ve yaşam alanını sadeleştirmek sana büyük bir rahatlama getirecek. Detaylara gösterdiğin özen sayesinde işlerini hızlıca yoluna koyabilirsin. Akşam saatlerinde zihnini boşaltmak için kitap okumayı tercih edebilirsin.",
+   "terazi": "Sevgili Terazi, sosyal çevrende yeni ve ilginç insanlarla tanışabileceğin keyifli davetler gündeme gelebilir. Estetik duyarlılığını artıracak sergi veya müze ziyaretleri gününe renk katacak. Dengeyi bulmak ve uyumu yakalamak senin için oldukça kolay olacak.",
+   "akrep": "Sevgili Akrep, iç dünyanı keşfetmek ve kişisel gelişimine odaklanmak için harika bir gün seni bekliyor. Uzun süredir ertelediğin bir konuda iç sesini dinleyerek önemli bir karar alabilirsin. Akşam meditasyon veya nefes egzersizi yapmak ruhunu dinlendirecek.",
+   "yay": "Sevgili Yay, yeni kültürler tanımak ve seyahat planları yapmak bugün en büyük motivasyon kaynağın olabilir. Uzaktaki bir dostundan alacağın sürpriz bir haber yüzünü güldürebilir. Macera dolu hayaller kurarak günün enerjisini yükseltebilirsin.",
+   "oglak": "Sevgili Oğlak, kariyerindeki hedeflerine ulaşmak için attığın planlı adımlar meyvelerini vermeye başlıyor. Disiplinli çalışmanın karşılığını alırken, sevdiklerinle de vakit geçirmeyi ihmal etme. Başarılarını kutlamak için akşam kendine güzel bir ziyafet çekebilirsin.",
+   "kova": "Sevgili Kova, yenilikçi fikirlerinle çevrendekilere ilham vereceğin harika bir gün seni bekliyor. Teknoloji veya bilimle ilgili konulara merak salarak yeni şeyler öğrenebilirsin. Arkadaş grubunla ortak bir sosyal sorumluluk projesine adım atabilirsiniz.",
+   "balik": "Sevgili Balık, hayal gücünün en üst seviyede olduğu bugün, müzik dinlemek veya resim yapmak ruhuna şifa gibi gelecek. İçsel huzurunu korumak için doğayla iç içe olabileceğin sakin bir köşe bulabilirsin. Duygusal paylaşımlar kalbini ısıtacak."
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-22T20:33:22.440Z",
+  "guncelleme": "2026-12-22T21:03:55.732Z",
   "liste": [
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
-    "sayi": 12
+    "sayi": 13
    },
    {
     "yol": "/haber/asim-in-nesli-akif-in-izinde-w00c1n/",
@@ -21264,20 +21098,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-22T20:34:18.146Z",
+  "guncelleme": "2026-12-22T21:04:09.228Z",
   "deniz": {
    "sicaklik": 18.1,
    "dalga": 0.22
   },
   "hava": {
-   "aqi": 45,
-   "pm25": 24.1,
-   "pm10": 35.6,
-   "uvMax": 1.7
+   "aqi": 44,
+   "pm25": 21.9,
+   "pm10": 30.3,
+   "uvMax": 2
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-22T20:34:29.140Z",
+  "guncelleme": "2026-12-22T21:04:20.858Z",
   "giden": [
    {
     "no": [
@@ -21288,7 +21122,7 @@
     "planlanan": "2026-12-22T21:20:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
