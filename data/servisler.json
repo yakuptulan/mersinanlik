@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T14:12:40.613Z",
+ "guncelleme": "2026-12-22T14:36:02.199Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 14,
@@ -38,13 +38,13 @@
    ]
   },
   "anamur": {
-   "sicaklik": 16,
-   "durum": "Az bulutlu",
+   "sicaklik": 15,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-22",
      "min": 10,
-     "max": 16,
+     "max": 15,
      "durum": "Açık"
     },
     {
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-22T14:12:44.410Z",
+  "guncelleme": "2026-12-22T14:36:07.539Z",
   "liste": [
    {
     "ad": "Arzu Eczanesi",
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-22T14:12:45.354Z",
+  "guncelleme": "2026-12-22T14:36:08.903Z",
   "liste": [
    {
     "tur": "su",
@@ -830,6 +830,22 @@
       "mahalleler": [
        "Gökçebelen",
        "Kocavilayet"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Gülnar İlçesi ; Saray Mahallemizde, bölgede meydana gelen şebeke arızası sebebiyle saat 19.00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-22T14:30:00.000Z",
+    "bitis": "2026-12-22T16:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "gulnar",
+      "ad": "Gülnar",
+      "mahalleler": [
+       "Saray"
       ]
      }
     ]
@@ -1078,7 +1094,7 @@
   "kaynakSaati": "2026-12-22 17:12:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-22T14:12:51.427Z",
+  "guncelleme": "2026-12-22T14:36:18.774Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.87,
@@ -21286,7 +21302,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-22T14:12:51.994Z",
+  "guncelleme": "2026-12-22T14:36:19.215Z",
   "liste": [
    {
     "yol": "/haber/evde-cikan-yanginda-hayatini-kaybetti-1cegckk/",
@@ -21302,7 +21318,7 @@
    },
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
-    "sayi": 7
+    "sayi": 8
    },
    {
     "yol": "/haber/ajet-ten-11-avroya-yurt-disi-bilet-kampanyasi-vnm0k/",
@@ -21310,6 +21326,10 @@
    },
    {
     "yol": "/haber/tarsus-ta-futbola-kadin-eli-degdi-kz028e/",
+    "sayi": 6
+   },
+   {
+    "yol": "/haber/mersin-de-is-kazasi-can-aldi-teq9kz/",
     "sayi": 6
    },
    {
@@ -21333,10 +21353,6 @@
     "sayi": 1
    },
    {
-    "yol": "/trafik/",
-    "sayi": 1
-   },
-   {
     "yol": "/spor/takim/kasimpasa/",
     "sayi": 1
    },
@@ -21345,7 +21361,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/erdemli-belediyesinin-fuardaki-yoruk-kil-cadiri-ilgi-odagi-oldu-1gg7uxh/",
+    "yol": "/trafik/",
     "sayi": 1
    },
    {
@@ -21366,6 +21382,10 @@
    },
    {
     "yol": "/arsiv/2026-11/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/erdemli-belediyesinin-fuardaki-yoruk-kil-cadiri-ilgi-odagi-oldu-1gg7uxh/",
     "sayi": 1
    },
    {
@@ -21427,7 +21447,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-22T14:13:39.464Z",
+  "guncelleme": "2026-12-22T14:36:21.931Z",
   "deniz": {
    "sicaklik": 18.1,
    "dalga": 0.3
@@ -21440,7 +21460,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-22T14:13:50.457Z",
+  "guncelleme": "2026-12-22T14:36:33.424Z",
   "giden": [
    {
     "no": [
@@ -21451,7 +21471,7 @@
     "planlanan": "2026-12-22T15:10:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "KONTUAR KAPALI",
+    "durum": "SON ÇAĞRI",
     "hat": "dis"
    },
    {
@@ -21463,7 +21483,7 @@
     "planlanan": "2026-12-22T15:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21475,7 +21495,7 @@
     "planlanan": "2026-12-22T15:25:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -21885,21 +21905,21 @@
     "kapi": "105",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1858"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-23T14:35:00.000Z",
+    "tahmini": null,
+    "kapi": "104",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC2100"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-22T14:20:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2462"
@@ -21909,7 +21929,7 @@
     "planlanan": "2026-12-22T14:40:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
