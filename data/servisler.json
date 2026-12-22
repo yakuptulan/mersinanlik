@@ -1,19 +1,19 @@
 {
- "guncelleme": "2026-12-22T19:32:59.994Z",
+ "guncelleme": "2026-12-22T20:03:20.104Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 8,
+   "sicaklik": 10,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-22",
-     "min": 8,
-     "max": 9,
+     "min": 10,
+     "max": 10,
      "durum": "Açık"
     },
     {
      "tarih": "2026-12-23",
-     "min": 7,
+     "min": 8,
      "max": 18,
      "durum": "Parçalı bulutlu"
     },
@@ -25,7 +25,7 @@
     },
     {
      "tarih": "2026-12-25",
-     "min": 14,
+     "min": 15,
      "max": 21,
      "durum": "Parçalı bulutlu"
     },
@@ -43,7 +43,7 @@
    "gunler": [
     {
      "tarih": "2026-12-22",
-     "min": 10,
+     "min": 11,
      "max": 11,
      "durum": "Açık"
     },
@@ -56,14 +56,14 @@
     {
      "tarih": "2026-12-24",
      "min": 12,
-     "max": 20,
+     "max": 19,
      "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-25",
      "min": 13,
-     "max": 19,
-     "durum": "Parçalı bulutlu"
+     "max": 20,
+     "durum": "Açık"
     },
     {
      "tarih": "2026-12-26",
@@ -362,13 +362,13 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 6,
+   "sicaklik": 7,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-22",
-     "min": 6,
-     "max": 6,
+     "min": 7,
+     "max": 8,
      "durum": "Açık"
     },
     {
@@ -380,14 +380,14 @@
     {
      "tarih": "2026-12-24",
      "min": 7,
-     "max": 20,
+     "max": 21,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-25",
-     "min": 11,
+     "min": 12,
      "max": 21,
-     "durum": "Parçalı bulutlu"
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-26",
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-22T19:33:04.635Z",
+  "guncelleme": "2026-12-22T20:03:23.469Z",
   "liste": [
    {
     "ad": "Arzu Eczanesi",
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-22T19:33:05.795Z",
+  "guncelleme": "2026-12-22T20:03:24.596Z",
   "liste": [
    {
     "tur": "su",
@@ -975,7 +975,7 @@
   "kaynakSaati": "2026-12-22 21:35:03"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-22T19:33:12.367Z",
+  "guncelleme": "2026-12-22T20:03:30.937Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.87,
@@ -21183,7 +21183,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-22T19:33:14.263Z",
+  "guncelleme": "2026-12-22T20:03:31.651Z",
   "liste": [
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
@@ -21272,33 +21272,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-22T19:34:23.718Z",
+  "guncelleme": "2026-12-22T20:03:33.549Z",
   "deniz": {
    "sicaklik": 18.1,
    "dalga": 0.24
   },
   "hava": {
-   "aqi": 46,
-   "pm25": 26,
-   "pm10": 38.5,
+   "aqi": 45,
+   "pm25": 24.1,
+   "pm10": 35.6,
    "uvMax": 1.7
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-22T19:34:35.229Z",
+  "guncelleme": "2026-12-22T20:03:44.636Z",
   "giden": [
-   {
-    "no": [
-     "TK2471"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-22T20:00:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "VF3147"
@@ -21308,7 +21296,7 @@
     "planlanan": "2026-12-22T20:05:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "SON ÇAĞRI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21322,6 +21310,18 @@
     "kapi": "108",
     "durum": "KONTUAR AÇIK",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ1702"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Stuttgart",
+    "planlanan": "2026-12-23T01:10:00.000Z",
+    "tahmini": null,
+    "kapi": "103",
+    "durum": "",
+    "hat": "dis"
    },
    {
     "no": [
@@ -21344,18 +21344,6 @@
     "planlanan": "2026-12-23T01:10:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "XQ1702"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Stuttgart",
-    "planlanan": "2026-12-23T01:10:00.000Z",
-    "tahmini": null,
-    "kapi": "103",
     "durum": "",
     "hat": "dis"
    },
@@ -21752,6 +21740,30 @@
     "planlanan": "2026-12-23T19:25:00.000Z",
     "tahmini": null,
     "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ9307"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2026-12-23T19:45:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2471"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-23T20:00:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
     "durum": "",
     "hat": "ic"
    }
