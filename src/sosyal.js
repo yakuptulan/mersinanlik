@@ -80,6 +80,37 @@ async function hesaplar() {
   return { sayfa, ig: sayfa.instagram_business_account || null };
 }
 
+// --- "AI içeriği" etiketi (23 Ara 2026) ---
+// Meta, gerçekçi yapay zekâ görseli etiketsizse gönderiyi önerilerden çıkarıyor.
+// Kapak yapay zekâ üretimi mi (kurum/stok/yer fotoğrafı ve çizim kapak sayılmaz)
+function yzKapakMi(h) {
+  const k = kapakAdresi(h);
+  return !k.kurum && !k.kapak && /\/uretilen\//.test(k.src) && (!h.gorselKaynak || h.gorselKaynak === 'yz');
+}
+// Instagram kartında dikey üretilmiş görsel varsa o kullanılır, o da yapay zekâ üretimidir
+const yzKartMi = (h) => fs.existsSync(path.join('public/uretilen/dikey', `${h.id}.webp`)) || yzKapakMi(h);
+
+// Instagram konteyneri: etiketle oluşturur; Meta etiketi kabul etmezse yayın kaçmasın diye etiketsiz dener
+async function igKonteyner(ig, govde, yz) {
+  if (!yz) return graph(`/${ig.id}/media`, { method: 'POST', govde });
+  try { return await graph(`/${ig.id}/media`, { method: 'POST', govde: { ...govde, is_ai_generated: 'true' } }); } catch (e) {
+    if (!/is_ai_generated|param/i.test(e.message)) throw e;
+    console.log('Instagram AI etiketi kabul edilmedi, etiketsiz deneniyor:', e.message);
+    return graph(`/${ig.id}/media`, { method: 'POST', govde });
+  }
+}
+
+// Facebook: etiket yayından sonra gönderiye eklenir (v27); hata olursa gönderi etkilenmez, yalnızca kayda yazılır
+async function fbEtiketle(sayfa, gonderi) {
+  try {
+    const r = await fetch(`https://graph.facebook.com/v27.0/${gonderi}`, { method: 'POST', body: new URLSearchParams({ is_ai_generated: 'true', access_token: sayfa.access_token }) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || j.error) throw new Error(j.error?.message || `HTTP ${r.status}`);
+    console.log('Facebook AI etiketi eklendi:', gonderi);
+    return true;
+  } catch (e) { console.log('Facebook AI etiketi eklenemedi:', e.message); return false; }
+}
+
 function haberler() {
   const veri = JSON.parse(fs.readFileSync('data/haberler.json', 'utf8'));
   return veri.hikayeler || [];
@@ -290,7 +321,7 @@ export async function kartCiz(h, cikti, tasarim = AYAR.tasarim) {
   const satirYuk = Math.round(boyut * 1.2);
   const sonSatir = 890; // başlığın son satırı lacivert alanda biter
   const ilkSatir = sonSatir - (satir.length - 1) * satirYuk;
-  const yapayZeka = !kapak.kurum && !kapak.kapak && /\/uretilen\//.test(kapak.src) && (!h.gorselKaynak || h.gorselKaynak === 'yz');
+  const yapayZeka = yzKapakMi(h);
   const tarih = new Intl.DateTimeFormat('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: 'long' }).format(Date.parse(h.ilkGorulme));
   const katAd = kat.ad.toLocaleUpperCase('tr-TR');
   const ozetSatir = ozetSatirlari(h.ozet, 31, W - 150, 3);
@@ -1144,6 +1175,7 @@ ${alt(0)}</svg>`, '1-kapak.jpg'));
       .sort((a, b) => ((skor[b.id]?.s ?? 5) * 2 + (b.kaynaklar?.length || 1)) - ((skor[a.id]?.s ?? 5) * 2 + (a.kaynaklar?.length || 1)));
     const sec = [];
     for (const h of adaylar) { if (sec.length >= 3) break; if (!sec.some((x) => benzerMi(x, h))) sec.push(h); }
+    v.yzGorsel = sec.some(yzKapakMi); // haber sayfasındaki küçük görseller
     let y = 268, out = '';
     const KH = 236;
     for (const h of sec) {
@@ -1280,6 +1312,7 @@ async function hazirla() {
       try {
         const dosyalar = await sabahAppleCiz(v, path.join(KART_KLASORU, `sabah-${v.bugun}`), { harman: true });
         d.kuyruk.sabah.sayfalar = dosyalar.map((f) => path.basename(f));
+        d.kuyruk.sabah.yz = !!v.yzGorsel;
       } catch (e) {
         console.log('Sabah carousel çizilemedi, tek kart kullanılacak:', e.message);
       }
@@ -1369,7 +1402,8 @@ async function paylas() {
           await ikiKez(async () => {
             const idler = [];
             for (const u of sayfaUrl) idler.push((await graph(`/${sayfa.id}/photos`, { method: 'POST', govde: { url: u, published: 'false' }, token: sayfa.access_token })).id);
-            await graph(`/${sayfa.id}/feed`, { method: 'POST', govde: { message: sabahMetni(v, 'facebook'), attached_media: JSON.stringify(idler.map((id) => ({ media_fbid: id }))) }, token: sayfa.access_token });
+            const fg = await graph(`/${sayfa.id}/feed`, { method: 'POST', govde: { message: sabahMetni(v, 'facebook'), attached_media: JSON.stringify(idler.map((id) => ({ media_fbid: id }))) }, token: sayfa.access_token });
+            if (kuyruk.sabah.yz) await fbEtiketle(sayfa, fg.id);
           });
         } else await ikiKez(() => graph(`/${sayfa.id}/photos`, { method: 'POST', govde: { url: gorsel, caption: sabahMetni(v, 'facebook') }, token: sayfa.access_token }));
         d.sabah.facebook = kuyruk.sabah.gun;
@@ -1409,7 +1443,7 @@ async function paylas() {
                 await bekle(c.id);
                 cocuklar.push(c.id);
               }
-              kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { media_type: 'CAROUSEL', children: cocuklar.join(','), caption: sabahMetni(v, 'instagram') } });
+              kap = await igKonteyner(ig, { media_type: 'CAROUSEL', children: cocuklar.join(','), caption: sabahMetni(v, 'instagram') }, kuyruk.sabah.yz);
             } else kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { image_url: gorsel, caption: sabahMetni(v, 'instagram') } });
             for (let i = 0; i < 10; i++) {
               const st = await graph(`/${kap.id}?fields=status_code`);
@@ -1433,8 +1467,10 @@ async function paylas() {
     const h = tum[kuyruk.facebook];
     try {
       const r = await graph(`/${sayfa.id}/feed`, { method: 'POST', govde: { message: facebookMetni(h), link: SITE.url + haberYolu(h) }, token: sayfa.access_token });
-      (d.facebook ||= []).push({ id: h.id, zaman: new Date().toISOString(), gonderi: r.id });
+      const kayit = { id: h.id, zaman: new Date().toISOString(), gonderi: r.id };
+      (d.facebook ||= []).push(kayit);
       console.log('Facebook paylaşıldı:', h.baslik);
+      if (yzKapakMi(h)) kayit.yz = await fbEtiketle(sayfa, r.id);
     } catch (e) {
       console.log('Facebook paylaşılamadı:', e.message);
     }
@@ -1452,7 +1488,7 @@ async function paylas() {
     } else if (neden) {
       console.log('Instagram atlandı:', neden);
     } else try {
-      const kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { image_url: gorsel, caption: instagramMetni(h) } });
+      const kap = await igKonteyner(ig, { image_url: gorsel, caption: instagramMetni(h) }, yzKartMi(h));
       // Medya hazır olana kadar kısa bekleme
       for (let i = 0; i < 10; i++) {
         const s = await graph(`/${kap.id}?fields=status_code`);
@@ -1461,8 +1497,12 @@ async function paylas() {
         await new Promise((r) => setTimeout(r, 3000));
       }
       const r = await graph(`/${ig.id}/media_publish`, { method: 'POST', govde: { creation_id: kap.id } });
-      (d.instagram ||= []).push({ id: h.id, zaman: new Date().toISOString(), gonderi: r.id, tasarim: kuyruk.tasarim || AYAR.tasarim });
+      const kayit = { id: h.id, zaman: new Date().toISOString(), gonderi: r.id, tasarim: kuyruk.tasarim || AYAR.tasarim };
+      (d.instagram ||= []).push(kayit);
       console.log('Instagram paylaşıldı:', h.baslik);
+      if (yzKartMi(h)) {
+        try { kayit.yz = (await graph(`/${r.id}?fields=is_ai_generated`)).is_ai_generated === true; console.log('Instagram AI etiketi:', kayit.yz); } catch (e) { console.log('Instagram AI etiketi okunamadı:', e.message); }
+      }
       if (d.hata) delete d.hata.instagram;
     } catch (e) {
       console.log('Instagram paylaşılamadı:', e.message);
