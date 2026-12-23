@@ -93,18 +93,28 @@ function yzKapakMi(h) {
 const yzKartMi = (h) => fs.existsSync(path.join('public/uretilen/dikey', `${h.id}.webp`)) || yzKapakMi(h);
 
 // Instagram konteyneri: etiketle oluşturur; Meta etiketi kabul etmezse yayın kaçmasın diye etiketsiz dener
+// Meta görseli henüz çekemediyse (9004) konteyner hiç oluşmaz, yani kopya riski yoktur: 30 sn arayla 3 kez daha dener
+async function konteynerAc(ig, govde) {
+  for (let i = 0; ; i++) {
+    try { return await graph(`/${ig.id}/media`, { method: 'POST', govde }); } catch (e) {
+      if (i >= 3 || !/kod 9004/.test(e.message)) throw e;
+      console.log('Instagram görseli çekemedi (9004), 30 sn sonra yeniden denenecek');
+      await new Promise((r) => setTimeout(r, 30000));
+    }
+  }
+}
 async function igKonteyner(ig, govde, yz) {
-  if (!yz) return graph(`/${ig.id}/media`, { method: 'POST', govde });
-  try { return await graph(`/${ig.id}/media`, { method: 'POST', govde: { ...govde, is_ai_generated: 'true' } }); } catch (e) {
+  if (!yz) return konteynerAc(ig, govde);
+  try { return await konteynerAc(ig, { ...govde, is_ai_generated: 'true' }); } catch (e) {
     if (!/is_ai_generated|param/i.test(e.message)) throw e;
     console.log('Instagram AI etiketi kabul edilmedi, etiketsiz deneniyor:', e.message);
-    return graph(`/${ig.id}/media`, { method: 'POST', govde });
+    return konteynerAc(ig, govde);
   }
 }
 
 // Instagram hikâyesi: konteyner hazır olunca bir kez yayınlanır (dene: yayınlamadan yalnızca hazırlanır)
 async function igHikaye(ig, url, { dene = false } = {}) {
-  const kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { media_type: 'STORIES', image_url: url } });
+  const kap = await konteynerAc(ig, { media_type: 'STORIES', image_url: url });
   let durum = '';
   for (let i = 0; i < 15 && durum !== 'FINISHED'; i++) {
     durum = (await graph(`/${kap.id}?fields=status_code`)).status_code;
@@ -1461,12 +1471,12 @@ async function paylas() {
             if (sayfaUrl.length > 1) {
               const cocuklar = [];
               for (const u of sayfaUrl) {
-                const c = await graph(`/${ig.id}/media`, { method: 'POST', govde: { image_url: u, is_carousel_item: 'true' } });
+                const c = await konteynerAc(ig, { image_url: u, is_carousel_item: 'true' });
                 await bekle(c.id);
                 cocuklar.push(c.id);
               }
               kap = await igKonteyner(ig, { media_type: 'CAROUSEL', children: cocuklar.join(','), caption: sabahMetni(v, 'instagram') }, kuyruk.sabah.yz);
-            } else kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { image_url: gorsel, caption: sabahMetni(v, 'instagram') } });
+            } else kap = await konteynerAc(ig, { image_url: gorsel, caption: sabahMetni(v, 'instagram') });
             for (let i = 0; i < 10; i++) {
               const st = await graph(`/${kap.id}?fields=status_code`);
               if (st.status_code === 'FINISHED') break;
