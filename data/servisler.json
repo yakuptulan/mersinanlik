@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-23T07:47:07.910Z",
+ "guncelleme": "2026-12-23T08:04:08.613Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 12,
+   "sicaklik": 15,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-23T07:47:11.481Z",
+  "guncelleme": "2026-12-23T08:04:12.769Z",
   "liste": [
    {
     "ad": "Batıkent Eczanesi",
@@ -782,25 +782,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-23T07:47:12.448Z",
+  "guncelleme": "2026-12-23T08:04:14.082Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Anamur İlçesi ; Emirşah ve Karadere Mahallelerimizde, bölgeyi besleyen sondaj kuyusunda bulunan motorun arızalanması nedeniyle yarın(23.12.2026), saat 11.00'a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-22T12:40:00.000Z",
-    "bitis": "2026-12-23T08:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "anamur",
-      "ad": "Anamur",
-      "mahalleler": [
-       "Emirşah",
-       "Karadere"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -1078,7 +1061,7 @@
   "kaynakSaati": "2026-12-23 10:47:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-23T07:47:19.030Z",
+  "guncelleme": "2026-12-23T08:04:19.653Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.87,
@@ -21186,11 +21169,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-23T07:47:19.471Z",
+  "guncelleme": "2026-12-23T08:04:21.248Z",
   "liste": [
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
-    "sayi": 14
+    "sayi": 13
    },
    {
     "yol": "/haber/gulnar-da-su-kesintisi-23-aralik-akdeniz-6-saat-surecek-s2f1fc/",
@@ -21237,15 +21220,15 @@
     "sayi": 3
    },
    {
+    "yol": "/",
+    "sayi": 2
+   },
+   {
     "yol": "/gezi/silifke-taskopru/",
     "sayi": 1
    },
    {
     "yol": "/haber/ismetpasa-mahallesi-nde-insaat-ne-zaman-bitecek-baskan-boltac-acikladi-1kq0nxz/",
-    "sayi": 1
-   },
-   {
-    "yol": "/",
     "sayi": 1
    },
    {
@@ -21271,20 +21254,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-23T07:47:20.812Z",
+  "guncelleme": "2026-12-23T08:04:23.780Z",
   "deniz": {
    "sicaklik": 18.1,
    "dalga": 0.22
   },
   "hava": {
    "aqi": 40,
-   "pm25": 9.2,
-   "pm10": 15.3,
+   "pm25": 8.3,
+   "pm10": 14.2,
    "uvMax": 2
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-23T07:47:31.965Z",
+  "guncelleme": "2026-12-23T08:04:35.391Z",
   "giden": [
    {
     "no": [
@@ -21295,7 +21278,7 @@
     "planlanan": "2026-12-23T08:25:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "KONTUAR KAPALI",
+    "durum": "SON ÇAĞRI",
     "hat": "dis"
    },
    {
@@ -21686,30 +21669,6 @@
   "gelen": [
    {
     "no": [
-     "PC1851"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-23T07:50:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "TK2454"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-23T08:00:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "VF3142"
     ],
     "havayolu": "AJet",
@@ -21717,7 +21676,7 @@
     "planlanan": "2026-12-23T08:20:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -22091,6 +22050,18 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2454"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-24T08:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
