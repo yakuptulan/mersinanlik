@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T10:05:10.176Z",
+ "guncelleme": "2026-12-23T10:32:43.496Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 17,
@@ -39,7 +39,7 @@
   },
   "anamur": {
    "sicaklik": 18,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-23",
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-23T10:05:14.264Z",
+  "guncelleme": "2026-12-23T10:32:46.943Z",
   "liste": [
    {
     "ad": "Batıkent Eczanesi",
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-23T10:05:15.280Z",
+  "guncelleme": "2026-12-23T10:32:47.865Z",
   "liste": [
    {
     "tur": "su",
@@ -839,6 +839,23 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "MUT İLÇESİ YAPINTI VE GENÇALİ MAHALLESİNİ BESLEYEN ANA HATTAKİ OLUŞAN ARIZADAN KAYNAKLI 17:00 KADAR SU KESİNTİSİ YAŞANACAKTIR.",
+    "baslangic": "2026-12-23T10:30:00.000Z",
+    "bitis": "2026-12-23T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mut",
+      "ad": "Mut",
+      "mahalleler": [
+       "Gençali",
+       "Yapıntı"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "Anamur ilçesi motor değişimi sebebiyle; Emirşah, Karadere, Alataş ve Kızılaliler mahallelerinde 23 Aralık (Bugün) Saat 17:00'a kadar zorunlu su kesintisi yapılmıştır.",
     "baslangic": "2026-12-23T07:10:00.000Z",
     "bitis": "2026-12-23T14:00:00.000Z",
@@ -883,6 +900,22 @@
       "ad": "Erdemli",
       "mahalleler": [
        "Ayaş"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "ERDEMLİ İLÇESİNE BAĞLI KARGIPINARI MAHALLESİ D-400 KARAYOLU ÜST KISMI KUZEY TARAFI GENELİ ARIZA NEDENİ İLE SAAT 17:00 E KADAR İÇME SUYU KESİNTİSİ YAŞANACAKTIR",
+    "baslangic": "2026-12-23T10:41:00.000Z",
+    "bitis": "2026-12-23T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Kargıpınarı"
       ]
      }
     ]
@@ -1061,7 +1094,7 @@
   "kaynakSaati": "2026-12-23 13:05:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-23T10:05:27.217Z",
+  "guncelleme": "2026-12-23T10:32:52.025Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.87,
@@ -1986,7 +2019,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-23T09:32:56.923Z",
+  "guncelleme": "2026-12-23T10:32:54.122Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20906,7 +20939,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-23T09:33:39.116Z",
+    "guncelleme": "2026-12-23T10:33:34.300Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20988,7 +21021,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-23T09:33:40.354Z",
+    "guncelleme": "2026-12-23T10:33:35.513Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21070,7 +21103,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-23T09:33:41.602Z",
+    "guncelleme": "2026-12-23T10:33:36.732Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21169,7 +21202,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-23T10:05:27.970Z",
+  "guncelleme": "2026-12-23T10:32:52.485Z",
   "liste": [
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
@@ -21208,19 +21241,15 @@
     "sayi": 4
    },
    {
-    "yol": "/trafik/",
-    "sayi": 4
-   },
-   {
     "yol": "/haber/elektrikli-sobadan-cikan-yangin-yasli-adamin-olumune-neden-oldu-bb1vkb/",
     "sayi": 4
    },
    {
-    "yol": "/haber/evde-egitimin-iki-guclu-kahramani-10-yasindaki-1qegnrp/",
-    "sayi": 2
+    "yol": "/trafik/",
+    "sayi": 3
    },
    {
-    "yol": "/nobetci-eczane/",
+    "yol": "/haber/evde-egitimin-iki-guclu-kahramani-10-yasindaki-1qegnrp/",
     "sayi": 2
    },
    {
@@ -21232,6 +21261,10 @@
     "sayi": 2
    },
    {
+    "yol": "/nobetci-eczane/",
+    "sayi": 2
+   },
+   {
     "yol": "/kesintiler/",
     "sayi": 2
    },
@@ -21240,15 +21273,11 @@
     "sayi": 1
    },
    {
-    "yol": "/bilgi/soloturk-nedir-turk-hava-kuvvetlerinin-gururu-hakkinda-bilinenler/",
-    "sayi": 1
-   },
-   {
-    "yol": "/gezi/akkum-plaji/",
-    "sayi": 1
-   },
-   {
     "yol": "/menu/",
+    "sayi": 1
+   },
+   {
+    "yol": "/bilgi/soloturk-nedir-turk-hava-kuvvetlerinin-gururu-hakkinda-bilinenler/",
     "sayi": 1
    },
    {
@@ -21256,11 +21285,11 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/ismetpasa-mahallesi-nde-insaat-ne-zaman-bitecek-baskan-boltac-acikladi-1kq0nxz/",
+    "yol": "/gezi/akkum-plaji/",
     "sayi": 1
    },
    {
-    "yol": "/video/mersin-yasanabilirlik/",
+    "yol": "/haber/ismetpasa-mahallesi-nde-insaat-ne-zaman-bitecek-baskan-boltac-acikladi-1kq0nxz/",
     "sayi": 1
    },
    {
@@ -21268,7 +21297,11 @@
     "sayi": 1
    },
    {
-    "yol": "/spor/",
+    "yol": "/is-ilanlari/bozyazi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/video/mersin-yasanabilirlik/",
     "sayi": 1
    },
    {
@@ -21276,11 +21309,19 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/toroslar-belediyesi-tarafindan-yeni-yil-pazari-kurularak-etkinlikler-d-117xrjr/",
+    "yol": "/spor/",
     "sayi": 1
    },
    {
     "yol": "/gezi/silifke-taskopru/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/toroslar-belediyesi-tarafindan-yeni-yil-pazari-kurularak-etkinlikler-d-117xrjr/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mezitli-agiz-ve-dis-sagligi-merkezine-bashekim-atandi-1dp3oae/",
     "sayi": 1
    },
    {
@@ -21290,9 +21331,9 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-23T10:05:30.823Z",
+  "guncelleme": "2026-12-23T10:33:37.933Z",
   "deniz": {
-   "sicaklik": 18.1,
+   "sicaklik": 18.2,
    "dalga": 0.22
   },
   "hava": {
@@ -21303,20 +21344,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-23T10:05:41.814Z",
+  "guncelleme": "2026-12-23T10:33:48.927Z",
   "giden": [
-   {
-    "no": [
-     "TK2457"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-23T10:30:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3601"
@@ -21326,7 +21355,7 @@
     "planlanan": "2026-12-23T10:40:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR KAPALI",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21338,7 +21367,7 @@
     "planlanan": "2026-12-23T10:50:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21350,7 +21379,7 @@
     "planlanan": "2026-12-23T11:15:00.000Z",
     "tahmini": "2026-12-23T11:35:00.000Z",
     "kapi": "103",
-    "durum": "GECİKME",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -21362,7 +21391,7 @@
     "planlanan": "2026-12-23T12:10:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21686,6 +21715,30 @@
     "planlanan": "2026-12-24T09:55:00.000Z",
     "tahmini": null,
     "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3601"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Antalya",
+    "planlanan": "2026-12-24T10:10:00.000Z",
+    "tahmini": null,
+    "kapi": "104",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2457"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-24T10:30:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
     "durum": "",
     "hat": "ic"
    }
