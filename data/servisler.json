@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T17:35:39.680Z",
+ "guncelleme": "2026-12-23T18:03:31.090Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -189,7 +189,7 @@
      "tarih": "2026-12-23",
      "min": 13,
      "max": 13,
-     "durum": "Parçalı bulutlu"
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-24",
@@ -362,7 +362,7 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 9,
+   "sicaklik": 8,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-23T17:35:43.040Z",
+  "guncelleme": "2026-12-23T18:03:34.649Z",
   "liste": [
    {
     "ad": "Batıkent Eczanesi",
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-23T17:35:44.029Z",
+  "guncelleme": "2026-12-23T18:03:35.849Z",
   "liste": [
    {
     "tur": "su",
@@ -836,22 +836,6 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "Tarsus İlçesi Kulak Mahallesi Tedaş kaynaklı enerji arızasına bağlı 21:00'a kadar içme su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-23T10:40:00.000Z",
-    "bitis": "2026-12-23T18:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "tarsus",
-      "ad": "Tarsus",
-      "mahalleler": [
-       "Kulak"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
     "aciklama": "Silifke İlçesi Atayurt mahallesi Karadedeli mevki ve Ergenekon Caddesi elektrik kesintiden kaynaklı saat 22:00 a kadar su kesintisi yaşanacaktır.",
     "baslangic": "2026-12-23T12:25:00.000Z",
     "bitis": "2026-12-23T19:00:00.000Z",
@@ -885,32 +869,32 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-23T17:35:46.298Z",
+  "guncelleme": "2026-12-23T18:03:40.382Z",
   "kalemler": {
    "gram": {
-    "alis": 5962.39,
-    "satis": 5963.33,
-    "degisim": 0.11
+    "alis": 5973.53,
+    "satis": 5974.37,
+    "degisim": 0.29
    },
    "ceyrek": {
-    "alis": 9837,
-    "satis": 9944,
-    "degisim": 0.35
+    "alis": 9856,
+    "satis": 9963,
+    "degisim": 0.54
    },
    "gumus": {
-    "alis": 68.83,
-    "satis": 68.91,
-    "degisim": 0.4
+    "alis": 69.07,
+    "satis": 69.15,
+    "degisim": 0.76
    },
    "usd": {
-    "alis": 51.4777,
-    "satis": 51.4929,
+    "alis": 51.4775,
+    "satis": 51.4898,
     "degisim": 0.04
    },
    "eur": {
-    "alis": 55.0794,
-    "satis": 55.1586,
-    "degisim": -0.01
+    "alis": 55.091,
+    "satis": 55.1572,
+    "degisim": 0
    },
    "bist": {
     "alis": null,
@@ -918,132 +902,132 @@
     "degisim": 0.18
    },
    "btc": {
-    "satis": 2407865,
-    "usd": 46769,
-    "degisim": 3.96
+    "satis": 2413715,
+    "usd": 46883,
+    "degisim": 4.09
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 5962.39,
-    "satis": 5963.33,
-    "degisim": 0.11
+    "alis": 5973.53,
+    "satis": 5974.37,
+    "degisim": 0.29
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9837,
-    "satis": 9944,
-    "degisim": 0.35
+    "alis": 9856,
+    "satis": 9963,
+    "degisim": 0.54
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19504,
-    "satis": 19875,
-    "degisim": 0.35
+    "alis": 19542,
+    "satis": 19914,
+    "degisim": 0.55
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 39056,
-    "satis": 39605,
-    "degisim": 0.39
+    "alis": 39133,
+    "satis": 39683,
+    "degisim": 0.58
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 40356,
-    "satis": 40657,
-    "degisim": 0.36
+    "alis": 40436,
+    "satis": 40736,
+    "degisim": 0.55
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 40356,
-    "satis": 40657,
-    "degisim": 0.36
+    "alis": 40436,
+    "satis": 40736,
+    "degisim": 0.55
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 40356,
-    "satis": 40657,
-    "degisim": 0.36
+    "alis": 40436,
+    "satis": 40736,
+    "degisim": 0.55
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5499.8,
-    "satis": 5694.1,
-    "degisim": 0.36
+    "alis": 5510.56,
+    "satis": 5705.24,
+    "degisim": 0.55
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4168,
-    "satis": 4875,
-    "degisim": 0.62
+    "alis": 4177,
+    "satis": 4885,
+    "degisim": 0.83
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3295.72,
-    "satis": 4451.24,
-    "degisim": 0.32
+    "alis": 3302.34,
+    "satis": 4458.95,
+    "degisim": 0.49
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5932.58,
-    "satis": 5933.52,
-    "degisim": 0.11
+    "alis": 5943.66,
+    "satis": 5944.5,
+    "degisim": 0.29
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 68.83,
-    "satis": 68.91,
-    "degisim": 0.4
+    "alis": 69.07,
+    "satis": 69.15,
+    "degisim": 0.76
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.4777,
-    "satis": 51.4929,
+    "alis": 51.4775,
+    "satis": 51.4898,
     "degisim": 0.04
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.0794,
-    "satis": 55.1586,
-    "degisim": -0.01
+    "alis": 55.091,
+    "satis": 55.1572,
+    "degisim": 0
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 65.7891,
-    "satis": 65.9483,
-    "degisim": -0.04
+    "alis": 65.8077,
+    "satis": 65.9705,
+    "degisim": 0
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.4291,
-    "satis": 59.4677,
-    "degisim": -0.06
+    "alis": 59.4497,
+    "satis": 59.4845,
+    "degisim": -0.02
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.7177,
-    "satis": 13.7284,
-    "degisim": 0.02
+    "alis": 13.7175,
+    "satis": 13.7277,
+    "degisim": 0.01
    },
    {
     "k": "RUB",
@@ -1053,10 +1037,10 @@
     "degisim": -0.61
    }
   ],
-  "kaynakSaati": "2026-12-23 20:35:01"
+  "kaynakSaati": "2026-12-23 21:03:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-23T17:35:48.027Z",
+  "guncelleme": "2026-12-23T18:03:42.509Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.87,
@@ -21164,7 +21148,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-23T17:35:49.001Z",
+  "guncelleme": "2026-12-23T18:03:43.961Z",
   "liste": [
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
@@ -21187,7 +21171,7 @@
     "sayi": 6
    },
    {
-    "yol": "/trafik/",
+    "yol": "/kesintiler/",
     "sayi": 2
    },
    {
@@ -21223,11 +21207,11 @@
     "sayi": 2
    },
    {
-    "yol": "/kesintiler/",
-    "sayi": 2
+    "yol": "/piyasalar/",
+    "sayi": 1
    },
    {
-    "yol": "/piyasalar/",
+    "yol": "/trafik/",
     "sayi": 1
    },
    {
@@ -21293,33 +21277,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-23T17:36:51.672Z",
+  "guncelleme": "2026-12-23T18:03:46.039Z",
   "deniz": {
    "sicaklik": 18.1,
    "dalga": 0.26
   },
   "hava": {
    "aqi": 46,
-   "pm25": 24.7,
-   "pm10": 41.1,
+   "pm25": 25.8,
+   "pm10": 41.5,
    "uvMax": 2
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-23T17:37:02.665Z",
+  "guncelleme": "2026-12-23T18:03:57.648Z",
   "giden": [
-   {
-    "no": [
-     "PC3015"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-23T17:55:00.000Z",
-    "tahmini": null,
-    "kapi": "104",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2467"
@@ -21329,7 +21301,7 @@
     "planlanan": "2026-12-23T18:20:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21341,7 +21313,7 @@
     "planlanan": "2026-12-23T18:25:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21351,9 +21323,9 @@
     "havayolu": "Pegasus",
     "yer": "Antalya",
     "planlanan": "2026-12-23T19:05:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-23T19:20:00.000Z",
     "kapi": "109",
-    "durum": "KONTUAR AÇIK",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
@@ -21377,7 +21349,7 @@
     "planlanan": "2026-12-23T19:45:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21720,26 +21692,14 @@
   "gelen": [
    {
     "no": [
-     "VF4088"
-    ],
-    "havayolu": "AJet",
-    "yer": "Ankara",
-    "planlanan": "2026-12-23T17:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "PC3602"
     ],
     "havayolu": "Pegasus",
     "yer": "Antalya",
     "planlanan": "2026-12-23T18:25:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-23T18:45:00.000Z",
     "kapi": "",
-    "durum": "",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
@@ -21984,18 +21944,6 @@
    },
    {
     "no": [
-     "TK2458"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-24T11:25:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İPTAL",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "PC2086"
     ],
     "havayolu": "Pegasus",
@@ -22004,6 +21952,18 @@
     "tahmini": null,
     "kapi": "",
     "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2458"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-24T11:25:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "İPTAL",
     "hat": "ic"
    },
    {
@@ -22137,6 +22097,18 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "VF4090"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2026-12-24T17:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
