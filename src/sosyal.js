@@ -1488,6 +1488,9 @@ async function paylas() {
     } else if (neden) {
       console.log('Instagram atlandı:', neden);
     } else try {
+      // Kart sitede görünmeden Meta'ya verilirse 9004 hatası dönüyor (23 Ara 2026): en fazla 2 dakika yayına girmesini bekle
+      const yayinda = async () => { try { const r = await fetch(gorsel, { method: 'HEAD', signal: AbortSignal.timeout(20000) }); return r.ok && /^image\//.test(r.headers.get('content-type') || ''); } catch { return false; } };
+      for (let i = 0; i < 12 && !(await yayinda()); i++) { console.log('Instagram kartı henüz sitede değil, bekleniyor'); await new Promise((r) => setTimeout(r, 10000)); }
       const kap = await igKonteyner(ig, { image_url: gorsel, caption: instagramMetni(h) }, yzKartMi(h));
       // Medya hazır olana kadar kısa bekleme
       for (let i = 0; i < 10; i++) {
