@@ -46,6 +46,7 @@ Kurallar:
 - Kurum duyurularındaki övgü ve slogan dilini kullanma.
 - "Muhabirimiz", "DHA", "İHA", "AA", "haber merkezi", "sitemize" gibi kaynak sitenin kendisine ait ifadeleri kullanma.
 - Suç, kaza ve adli olaylarda kişilerin tam adını yazma (baş harfleri kullanılabilir); resmî görevlileri görevleriyle an.
+- 18 yaşından küçük kişiler: hastalık, engellilik, kaza, şiddet, istismar, ölüm ya da adli olay haberlerinde adını ve soyadını hiç yazma, "10 yaşındaki öğrenci" gibi an; anne-baba adını da yazma. (Başarı, spor, sanat haberlerinde ad yazılabilir.)
 - Suç örgütlerini soyadından ya da aile adından türeyen adlarıyla anma (ör. "'X'ler suç örgütü" yazma); yalnızca "suç örgütü" de.
 - Yalnızca JSON döndür: [{"no": 1, "ozet": "...", "metin": "...", "detay": "..."}, ...]`;
 
@@ -176,7 +177,8 @@ export async function jsonYaz(talimat, icerik, { sicaklik = 0.7, sadeceGemini = 
             contents: [{ role: 'user', parts: [{ text: icerik }] }],
             generationConfig: { temperature: sicaklik, responseMimeType: 'application/json' },
           }),
-        });
+          signal: AbortSignal.timeout(90000), // yanıt gelmezse iş akışı saatlerce asılı kalmasın
+        }).catch((e) => ({ ok: false, status: 503, hata: e.message }));
         if (res.ok) {
           try {
             return cozum((await res.json())?.candidates?.[0]?.content?.parts?.[0]?.text);

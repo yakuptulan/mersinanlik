@@ -15,7 +15,8 @@ import { AYAR } from './config.js';
 import { gorselUretimHazirMi, premiumHazirMi, ucretsizHazirMi, gorselUret, gorselAdaylari, sahipsizleriSil, kurumFotosuIndir } from './lib/gorsel-uret.js';
 import { kurumOku, kurumMetniGetir } from './lib/kurum.js';
 import { trendGetir, trendEslesir } from './lib/trend.js';
-import { kucuk } from './lib/text.js';
+import { kucuk, kelimeler } from './lib/text.js';
+import { baslikSorunu, temizKaynakBasligi, cocukAdiGizle, yeniBaslikGecerliMi, BASLIK_TALIMAT } from './lib/baslik.js';
 
 // Hikâyenin bir kurum kaynağı varsa (belediye vb.) o kaynağı ve kaydını döndürür
 function kurumKaynagi(h) {
@@ -38,6 +39,41 @@ function durumYukle() {
     return JSON.parse(fs.readFileSync(DURUM_DOSYASI, 'utf8'));
   } catch {
     return { telegramOffset: 0, kaynakHatalari: {} };
+  }
+}
+
+async function basliklariDuzelt(veri) {
+  const degistir = (h, yeni) => {
+    const eski = haberYolu(h);
+    h.baslik = yeni;
+    delete h.baslikBuyuk;
+    if (haberYolu(h) !== eski) h.eskiYollar = [...new Set([...(h.eskiYollar || []), eski])];
+  };
+  const liste = [];
+  for (const h of veri.hikayeler) {
+    if (h.durum === 'reddedildi' || h.baslikDenetim === h.baslik) continue;
+    cocukAdiGizle(h);
+    const temiz = temizKaynakBasligi(h);
+    if (temiz) degistir(h, temiz);
+    if (baslikSorunu(h) && (h.baslikDeneme || 0) < 3 && (!h.genel || onemliMi(h))) liste.push(h);
+  }
+  if (!liste.length || !geminiHazirMi()) return;
+  const is = liste.sort((a, b) => new Date(b.ilkGorulme) - new Date(a.ilkGorulme)).slice(0, 30);
+  for (let i = 0; i < is.length; i += 15) {
+    const parca = is.slice(i, i + 15);
+    try {
+      const j = await jsonYaz(BASLIK_TALIMAT, parca.map((h, n) => `${n + 1}) Başlık: ${h.baslik}\nKaynak başlıkları: ${h.kaynaklar.slice(0, 3).map((k) => k.baslik.slice(0, 220)).join(' | ')}\nÖzet: ${(h.ozet || h.metin || '').slice(0, 400)}`).join('\n\n'), { sicaklik: 0.2 });
+      for (const [n, h] of parca.entries()) {
+        h.baslikDeneme = (h.baslikDeneme || 0) + 1;
+        const yeni = String((Array.isArray(j) ? j : []).find((x) => Number(x.no) === n + 1)?.baslik || '').trim().replace(/\.$/, '');
+        if (!yeniBaslikGecerliMi(yeni)) continue;
+        console.log(`✏️  Başlık düzeltildi (${baslikSorunu(h)}): ${h.baslik.slice(0, 60)} → ${yeni}`);
+        degistir(h, yeni);
+        h.baslikDenetim = yeni;
+      }
+    } catch (e) {
+      console.warn(`! Başlık düzeltme: ${e.message.slice(0, 160)}`);
+    }
   }
 }
 
@@ -108,11 +144,11 @@ async function main() {
     });
   }
   veri.hikayeler = veri.hikayeler.filter((h) => h.kaynaklar.length);
-  // Başlığa haberin spotu da yapışmışsa kes ("... buldu Hakkında ...")
+  // Eskiden tek-iki kelimelik başlık yüzünden birleşmiş ilgisiz kaynakları ayır (metinle en az 3 ortak kelime yoksa)
   for (const h of veri.hikayeler) {
-    if (h.baslik.length <= 110) continue;
-    const m = h.baslik.slice(40).search(/[a-zçğıöşü0-9] [A-ZÇĞİÖŞÜ][a-zçğıöşü]/);
-    if (m > -1) h.baslik = h.baslik.slice(0, 40 + m + 1);
+    if (h.kaynaklar.length < 2 || !h.metin || !h.kaynaklar.some((k) => kelimeler(k.baslik).size < 3)) continue;
+    const govde = kelimeler(`${h.ozet || ''} ${h.metin}`);
+    h.kaynaklar = h.kaynaklar.filter((k, i) => i === 0 || [...kelimeler(k.baslik)].filter((w) => govde.has(w)).length >= 3);
   }
   const durum = durumYukle();
   const yeniRiskliler = [];
@@ -290,6 +326,9 @@ async function main() {
     if (bekleyen.length) console.log(`✍️  Haber yazısı: ${bekleyen.filter((h) => h.metin).length}/${bekleyen.length}`);
   }
 
+  // 3b) Sorunlu başlıklar: yarım, tek kelime, spotu yapışmış, isimleri küçük harfe dönmüş
+  await basliklariDuzelt(veri);
+
   // 4a) Kurum fotoğrafları
   for (const { hikaye, url, ad } of fotoKuyrugu) {
     try {
@@ -334,6 +373,7 @@ async function main() {
   for (const h of veri.hikayeler) {
     const eskiYol = haberYolu(h);
     hikayeTemizle(h);
+    cocukAdiGizle(h);
     if (haberYolu(h) !== eskiYol) h.eskiYollar = [...new Set([...(h.eskiYollar || []), eskiYol])];
   }
   kaydet(veri);

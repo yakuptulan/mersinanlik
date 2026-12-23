@@ -23,8 +23,9 @@ async function sayfaGetir(url) {
 }
 
 const meta = (html, ad) =>
-  html.match(new RegExp(`<meta[^>]+(?:property|name)=["']${ad}["'][^>]+content=["']([^"']*)`, 'i'))?.[1] ||
-  html.match(new RegExp(`<meta[^>]+content=["']([^"']*)["'][^>]+(?:property|name)=["']${ad}["']`, 'i'))?.[1];
+  // İçerik, açıldığı tırnakla kapanır: içindeki kesme işareti ("Toroslar'da...") değeri yarıda kesmesin (23 Ara 2026)
+  html.match(new RegExp(`<meta[^>]+(?:property|name)=["']${ad}["'][^>]+?content=(["'])([\\s\\S]*?)\\1`, 'i'))?.[2] ||
+  html.match(new RegExp(`<meta[^>]+?content=(?:"([^"]*)"|'([^']*)')[^>]+(?:property|name)=["']${ad}["']`, 'i'))?.slice(1).find(Boolean);
 
 function mutlak(src, taban, kokten = false) {
   try {
@@ -114,7 +115,10 @@ export function detayCoz(html, link, kaynak) {
     if (jsonGovde.length > govde.length) govde = jsonGovde.slice(0, 5000);
     if (govde.length < 140 && aciklama.length > govde.length) govde = aciklama;
   }
-  return { baslik, aciklama, govde, link, tarih, foto: foto ? mutlak(foto, link, kaynak.gorselKokten) : null };
+  // Tamamı büyük harf yazılmış başlık küçültülünce kişi adları da küçülüyor: sonra düzeltilsin diye işaretle
+  const hf = duzMetin(baslikHam).replace(/[^A-Za-zÇĞİÖŞÜçğıöşü]/g, '');
+  const baslikBuyuk = hf.length >= 8 && hf.replace(/[^A-ZÇĞİÖŞÜ]/g, '').length / hf.length >= 0.8;
+  return { baslik, ...(baslikBuyuk ? { baslikBuyuk } : {}), aciklama, govde, link, tarih, foto: foto ? mutlak(foto, link, kaynak.gorselKokten) : null };
 }
 
 // Kayıtlı bir kurum haberinin metnini sonradan almak için (eski kayıtlar)

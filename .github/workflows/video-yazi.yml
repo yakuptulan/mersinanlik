@@ -16,6 +16,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash
       - name: Kaydet
+        if: always()
         run: |
           git config user.name "mersinanlik-bot"; git config user.email "bot@mersinanlik.com"
           git add data/video.json

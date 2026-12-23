@@ -16,6 +16,7 @@ import { aktifSuKesintileri, mansetleriSec } from './templates/sayfalar.js';
 import { premiumHazirMi, premiumUret, premiumYolu } from './lib/gorsel-uret.js';
 import { jsonYaz } from './lib/gemini.js';
 import { onemPuani, bultenMi } from './lib/onem.js';
+import { baslikHazirMi } from './lib/baslik.js';
 
 const API = 'https://graph.facebook.com/v23.0';
 const TOKEN = process.env.META_TOKEN;
@@ -23,9 +24,10 @@ const DURUM_DOSYASI = 'data/sosyal.json';
 const KART_KLASORU = 'dist/sosyal';
 
 export const AYAR = {
-  facebook: { baslangic: '2026-11-23T09:00:00+03:00', gunluk: 8, araDakika: 75 },
-  // Yeni hesabı korumak için ilk 3 gün günde 2 gönderi, sonra 3
-  instagram: { baslangic: '2026-11-23T09:00:00+03:00', gunluk: 5, temelGunluk: 3, ekPuan: 8, ilkGunlerGunluk: 2, ilkGunlerBitis: '2026-11-26T00:00:00+03:00', araDakika: 150 },
+  // 23 Ara 2026: Facebook'ta günde en fazla 4 gönderi (sabah kartı + Reels + 2 haber)
+  facebook: { baslangic: '2026-11-23T09:00:00+03:00', gunluk: 2, araDakika: 300 },
+  // 23 Ara 2026: Instagram'da günde en fazla 3 haber ve yalnızca merak puanı 7+ olanlar
+  instagram: { baslangic: '2026-11-23T09:00:00+03:00', gunluk: 3, enAzPuan: 7, araDakika: 180 },
   sessizBas: 23, // 23:00 – 08:00 arası paylaşım yok
   sessizBit: 8,
   enEskiSaat: 6, // bundan eski haber paylaşılmaz
@@ -100,6 +102,19 @@ async function igKonteyner(ig, govde, yz) {
   }
 }
 
+// Instagram hikâyesi: konteyner hazır olunca bir kez yayınlanır (dene: yayınlamadan yalnızca hazırlanır)
+async function igHikaye(ig, url, { dene = false } = {}) {
+  const kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { media_type: 'STORIES', image_url: url } });
+  let durum = '';
+  for (let i = 0; i < 15 && durum !== 'FINISHED'; i++) {
+    durum = (await graph(`/${kap.id}?fields=status_code`)).status_code;
+    if (durum === 'ERROR') throw new Error('Instagram hikâye görselini işleyemedi');
+    if (durum !== 'FINISHED') await new Promise((r) => setTimeout(r, 3000));
+  }
+  if (dene) return durum;
+  return (await graph(`/${ig.id}/media_publish`, { method: 'POST', govde: { creation_id: kap.id } })).id;
+}
+
 // Facebook: etiket yayından sonra gönderiye eklenir (v27); hata olursa gönderi etkilenmez, yalnızca kayda yazılır
 async function fbEtiketle(sayfa, gonderi) {
   try {
@@ -120,7 +135,7 @@ function uygun(h) {
   if (h.durum !== 'yayinda' || h.genel) return false;
   if ((h.riskNedenleri || []).length && !h.onaylandi) return false;
   if (AYAR.haricKategori.has(h.kategori)) return false;
-  if (!h.baslik || h.baslik.length < 20) return false;
+  if (!h.baslik || h.baslik.length < 20 || !baslikHazirMi(h)) return false; // yarım/sorunlu başlık paylaşılmaz
   if (baskaIlHaberi(h)) return false;
   const yas = Date.now() - Date.parse(h.ilkGorulme);
   return yas >= 0 && yas < AYAR.enEskiSaat * 36e5;
@@ -147,7 +162,7 @@ function siraGeldi(platform, d, simdi = Date.now()) {
   if (saat >= AYAR.sessizBas || saat < AYAR.sessizBit) return 'gece saatleri';
   const gecmis = d[platform] || [];
   const bugun = gecmis.filter((x) => trGun(Date.parse(x.zaman)) === trGun(simdi)).length;
-  const sinir = a.ilkGunlerBitis && simdi < Date.parse(a.ilkGunlerBitis) ? a.ilkGunlerGunluk : a.gunluk;
+  const sinir = a.gunluk;
   if (bugun >= sinir) return `günlük sınır doldu (${bugun})`;
   const son = gecmis.at(-1);
   if (son && simdi - Date.parse(son.zaman) < a.araDakika * 6e4) return 'iki paylaşım arası bekleme';
@@ -177,18 +192,17 @@ function aday(platform, d, haric = new Set()) {
   const sonHava = (d[platform] || []).some((x) => Date.now() - Date.parse(x.zaman) < 48 * 36e5 && /yağmur|yağış|fırtına|kar yağ|don |sağanak|hava/i.test(tum.find((h) => h.id === x.id)?.baslik || x.baslik || ''));
   const liste = tum.filter((h) => uygun(h) && icerikVar(h) && !paylasilan.has(h.id) && !(sonHava && h.kategori === 'hava') && !haric.has(h.id) && !sonPaylasilan.some((p) => benzerMi(h, p))
     && !(platform === 'instagram' && LISTE_ICERIK.test(h.baslik)));
+  const skor = igSkorOku();
+  const igPuan = (h) => puan(h) + ((skor[h.id]?.s ?? 6) - 6) * 3;
   if (platform === 'instagram') {
     // Instagram'da görsel şart; belediye bülteni paylaşılmaz (az ama gerçek haber, bülten yığınından iyidir).
-    // Yapay zekânın "durdurup okutur mu" puanı (igSkorOku) varsa: 6'nın altı elenir, yüksek olan öne geçer.
-    const skor = igSkorOku();
-    const igPuan = (h) => puan(h) + ((skor[h.id]?.s ?? 6) - 6) * 3;
-    // Günün ilk 3 haberi 6+ puanla; 4. ve 5. haber yalnızca 8+ puanlı gerçekten merak uyandıran haberlerden (16 Ara 2026)
-    const bugun = (d.instagram || []).filter((x) => trGun(Date.parse(x.zaman)) === trGun()).length;
-    const esik = bugun >= AYAR.instagram.temelGunluk ? AYAR.instagram.ekPuan : 6;
+    // Yapay zekânın "durdurup okutur mu" puanı enAzPuan altındaysa ya da puan yoksa paylaşılmaz (23 Ara 2026)
     // Suç, ölüm, kaza haberleri Instagram'da ikinci planda: yalnızca yapay zekâ "çok büyük olay" dediyse (16 Ara 2026)
-    return igListe(liste).filter((h) => (skor[h.id]?.s ?? 6) >= esik && (bugun < AYAR.instagram.temelGunluk || skor[h.id]) && (!karanlikMi(h) || skor[h.id]?.buyuk === true)).sort((a, b) => igPuan(b) - igPuan(a))[0] || null;
+    return igListe(liste).filter((h) => (skor[h.id]?.s ?? 0) >= AYAR.instagram.enAzPuan && (!karanlikMi(h) || skor[h.id]?.buyuk === true)).sort((a, b) => igPuan(b) - igPuan(a))[0] || null;
   }
-  return liste.sort((a, b) => puan(b) - puan(a))[0] || null;
+  // Facebook'ta günde 2 haber: önce merak puanı yüksek, liste/bülten olmayan haberler; yoksa en önemli haber
+  const iyi = liste.filter((h) => (skor[h.id]?.s ?? 0) >= 6 && !LISTE_ICERIK.test(h.baslik) && !bultenMi(h));
+  return (iyi.length ? iyi.sort((a, b) => igPuan(b) - igPuan(a)) : liste.sort((a, b) => puan(b) - puan(a)))[0] || null;
 }
 
 // Suç, ölüm, kaza, şiddet haberi mi? (Instagram'da ancak çok büyük olaysa paylaşılır)
@@ -1068,8 +1082,7 @@ ${alt(baslangicIndeksi + si)}</svg>`, `2-eczane${sayfalar.length > 1 ? '-' + (si
       [P.kirmizi, 'liste', 'Günün haberleri', 've bu akşamın etkinliği'],
     ];
     const ly = 818, RH = 98;
-    cikti.push(await ciz(`${svgAc}
-<defs><linearGradient id="hv" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="${harman ? '#1C7FD6' : koyu ? '#2B6FD8' : '#3D8BFF'}"/><stop offset="1" stop-color="${harman ? '#123A8F' : koyu ? '#0E3C9A' : '#1A5BD6'}"/></linearGradient></defs>
+    const kapak = (hikaye) => `<defs><linearGradient id="hv" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="${harman ? '#1C7FD6' : koyu ? '#2B6FD8' : '#3D8BFF'}"/><stop offset="1" stop-color="${harman ? '#123A8F' : koyu ? '#0E3C9A' : '#1A5BD6'}"/></linearGradient></defs>
 ${rozet}
 ${t(58, 92, 'Mersin\'de Bugün', 26, GRI, 600)}
 ${td(54, 172, v.gunAd, 70, SIYAH, 700, 'letter-spacing="-2"')}
@@ -1079,8 +1092,15 @@ ${v.hava ? `${t(96, 470, `${v.hava.max}°`, 190, '#FFFFFF', 400, 'letter-spacing
 <rect x="96" y="600" width="${hw - 80}" height="1.5" fill="#FFFFFF" fill-opacity="0.3"/>
 ${tahmin}
 ${kart(56, ly, hw, RH * 4 + 20, 40)}
-${satirlar.map(([r, ik, b, a], k) => { const y = ly + 10 + k * RH; return `${ikon(84, y + 20, r, ik)}${t(172, y + 50, b, 32, SIYAH, 600)}${t(172, y + 84, a, 24, GRI, 500)}<path d="M${W - 92} ${y + 42} l10 10 l-10 10" stroke="${P.ok}" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${k < 3 ? `<rect x="172" y="${y + RH - 1}" width="${hw - 140}" height="1.5" fill="${CIZGI}" fill-opacity="${P.cizgiOp ?? 1}"/>` : ''}`; }).join('')}
-${alt(0)}</svg>`, '1-kapak.jpg'));
+${satirlar.map(([r, ik, b, a], k) => { const y = ly + 10 + k * RH; return `${ikon(84, y + 20, r, ik)}${t(172, y + 50, b, 32, SIYAH, 600)}${t(172, y + 84, a, 24, GRI, 500)}<path d="M${W - 92} ${y + 42} l10 10 l-10 10" stroke="${P.ok}" stroke-width="${hikaye ? 0 : 4}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${k < 3 ? `<rect x="172" y="${y + RH - 1}" width="${hw - 140}" height="1.5" fill="${CIZGI}" fill-opacity="${P.cizgiOp ?? 1}"/>` : ''}`; }).join('')}`;
+    cikti.push(await ciz(`${svgAc}\n${kapak(false)}\n${alt(0)}</svg>`, '1-kapak.jpg'));
+    // Instagram hikâyesi (9:16): aynı kapak, üstte ve altta Instagram arayüzüne boşluk, "Kaydır" ve noktalar yok
+    if (harman) {
+      const HH = 1920;
+      const zemin = svgAc.replace(`height="${H}" viewBox="0 0 ${W} ${H}"`, `height="${HH}" viewBox="0 0 ${W} ${HH}"`).replace(`<rect width="${W}" height="${H}"`, `<rect width="${W}" height="${HH}"`).replace(`cy="${H - 60}"`, `cy="${HH - 160}"`);
+      await ciz(`${zemin}<g transform="translate(0,205)">${kapak(true)}</g>${t(W / 2, 1500, 'Eczaneler, kesintiler ve fiyatların listesi bugünkü gönderimizde', 30, SIYAH, 600, 'text-anchor="middle"')}<image href="data:image/png;base64,${logo}" x="${W / 2 - 66}" y="1528" width="132" height="88"/></svg>`, 'hikaye.jpg');
+      v.hikaye = 'hikaye.jpg';
+    }
   }
 
   await eczCiz(1);
@@ -1313,6 +1333,7 @@ async function hazirla() {
         const dosyalar = await sabahAppleCiz(v, path.join(KART_KLASORU, `sabah-${v.bugun}`), { harman: true });
         d.kuyruk.sabah.sayfalar = dosyalar.map((f) => path.basename(f));
         d.kuyruk.sabah.yz = !!v.yzGorsel;
+        if (v.hikaye) d.kuyruk.sabah.hikaye = v.hikaye;
       } catch (e) {
         console.log('Sabah carousel çizilemedi, tek kart kullanılacak:', e.message);
       }
@@ -1321,6 +1342,7 @@ async function hazirla() {
   const sabahta = (p) => d.kuyruk.sabah?.platformlar.includes(p);
   const fbNeden = sabahta('facebook') ? 'sabah kartı sırada' : siraGeldi('facebook', d);
   if (!fbNeden) {
+    await igPuanla(d);
     const h = aday('facebook', d);
     if (h) d.kuyruk.facebook = h.id;
   }
@@ -1454,6 +1476,13 @@ async function paylas() {
           });
           d.sabah.instagram = kuyruk.sabah.gun;
           console.log('Instagram sabah kartı paylaşıldı');
+          if (kuyruk.sabah.hikaye && d.sabah.hikaye !== kuyruk.sabah.gun) {
+            try {
+              await igHikaye(ig, `${SITE.url}/sosyal/sabah-${kuyruk.sabah.gun}/${kuyruk.sabah.hikaye}`);
+              d.sabah.hikaye = kuyruk.sabah.gun;
+              console.log('Instagram sabah hikâyesi paylaşıldı');
+            } catch (e) { console.log('Instagram sabah hikâyesi paylaşılamadı:', e.message); }
+          }
         } catch (e) {
           console.log('Instagram sabah kartı paylaşılamadı (sonra yeniden denenecek):', e.message);
           if (await zatenVar()) d.sabah.instagram = kuyruk.sabah.gun;
@@ -1564,7 +1593,7 @@ if (mod === '--sabah-kart') {
   }
 } else if (mod === '--gorsel') {
   try { await gorselYukselt(); } catch (e) { console.log('Kaliteli görsel hata:', e.message); }
-} else if (['--kontrol', '--hazirla', '--paylas', '--karsilastir'].includes(mod)) {
+} else if (['--kontrol', '--hazirla', '--paylas', '--karsilastir', '--hikaye-dene'].includes(mod)) {
   if (!TOKEN) {
     console.log('Sosyal: META_TOKEN yok, atlandı.');
     process.exit(0);
@@ -1574,6 +1603,10 @@ if (mod === '--sabah-kart') {
     if (mod === '--hazirla') await hazirla();
     if (mod === '--paylas') await paylas();
     if (mod === '--karsilastir') await karsilastir();
+    if (mod === '--hikaye-dene') {
+      const { ig } = await hesaplar();
+      console.log('Hikâye denemesi (yayınlanmadı):', await igHikaye(ig, `${SITE.url}${process.argv[3]}`, { dene: true }));
+    }
   } catch (e) {
     console.log('Sosyal hata:', e.message);
   }

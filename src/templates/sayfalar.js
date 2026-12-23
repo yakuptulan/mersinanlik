@@ -513,7 +513,7 @@ ${kat.slug === 'spor' ? sporYan(servis, tumHaberler || ilgili) : kategoriYan(kat
 </main>`;
   return sayfa({
     baslik: hikaye.baslik,
-    aciklama: (hikaye.ozet || hikaye.metin || hikaye.baslik).slice(0, 160),
+    aciklama: haberAciklamasi(hikaye),
     yol,
     aktif: `/kategori/${kat.slug === 'genel' ? 'turkiye-dunya' : kat.slug}/`,
     // Türkiye-dünya haberleri ulusal sitelerin konusu: Google'a kapalı, site Mersin odağını korusun
@@ -827,6 +827,15 @@ export function depremSayfasi({ servis }) {
         : '<div class="bos">Son 7 günde bölgede kayıtlı deprem yok.</div>'
     }<p style="color:var(--ikincil);font-size:15px">Veri: <a href="${RESMI.afad}" rel="noopener" target="_blank">AFAD</a>.</p><p><a class="bolum-link" href="/son-depremler/">Türkiye genelinde son depremler →</a></p></div></main>`,
   });
+}
+
+// Google açıklaması: su kesintisi haberlerinin özeti hep aynı cümle, bu yüzden mahalle, tarih ve saatle yazılır
+function haberAciklamasi(hikaye) {
+  if (hikaye.kaynaklar?.[0]?.ad === 'MESKİ' && /su kesintisi/i.test(hikaye.baslik)) {
+    const bitis = String(hikaye.metin || '').match(/Suyun (.+? saat [\d.:]+) civarında/)?.[1];
+    return `${hikaye.baslik}.${bitis ? ` Su ${bitis} civarında verilecek.` : ''} Etkilenen mahalleler ve MESKİ duyurusu.`.slice(0, 200);
+  }
+  return (hikaye.ozet || hikaye.metin || hikaye.baslik).slice(0, 160);
 }
 
 function bilgiSayfasi({ yol, baslik, aciklama, govde }) {

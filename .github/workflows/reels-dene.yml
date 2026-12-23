@@ -1,12 +1,15 @@
-name: Reels deneme (yayınlamadan)
+name: Reels ve hikâye deneme (yayınlamadan)
 on: workflow_dispatch
 jobs:
   dene:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      META_TOKEN: ${{ secrets.META_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
       - run: node src/reels.js --dene
-        env:
-          META_TOKEN: ${{ secrets.META_TOKEN }}
+      - run: node src/sosyal.js --hikaye-dene /reels/mertim.jpg

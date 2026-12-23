@@ -235,6 +235,7 @@ a.satir:hover { color: var(--derin-mavi); }
 @media (max-width: 600px) { .logo img { height: 52px; } }
 @media (max-width: 900px) {
   .kap { padding: 0 16px; }
+  .kap.govde { padding-top: 24px; padding-bottom: 24px; }
   .menu { display: none; }
   .widgetlar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .widget { padding: 18px; border-radius: 26px; min-height: 0; }

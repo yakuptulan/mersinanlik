@@ -70,10 +70,13 @@ export function hikayeyeEkle(veri, haber, kaynak) {
   const pencere = AYAR.birlestirmeSaat * 3600 * 1000;
   let enIyi = null;
   let enIyiSkor = 0;
-  for (const h of veri.hikayeler) {
+  // Tek-iki kelimelik başlık ("Mezitli Belediyesi") benzerlikle eşleştirilmez, ilgisiz haberler birleşiyordu
+  if (k1.size >= 3) for (const h of veri.hikayeler) {
     if (simdi - new Date(h.sonGuncelleme).getTime() > pencere) continue;
     for (const kk of h.kaynaklar) {
-      const skor = benzerlik(k1, kelimeler(kk.baslik));
+      const k2 = kelimeler(kk.baslik);
+      if (k2.size < 3) continue;
+      const skor = benzerlik(k1, k2);
       if (skor > enIyiSkor) {
         enIyiSkor = skor;
         enIyi = h;
@@ -111,6 +114,7 @@ export function hikayeyeEkle(veri, haber, kaynak) {
   const hikaye = {
     id: kisaKimlik(haber.link),
     baslik: haber.baslik,
+    ...(haber.baslikBuyuk ? { baslikBuyuk: true } : {}),
     ozet: null,
     ozetIcinMetin: kaynak.yapayZekaOzeti ? haber.govde || haber.aciklama || null : null,
     ...(kaynak.kapsam === 'kurum' ? { kurum: kaynak.ad } : {}),
