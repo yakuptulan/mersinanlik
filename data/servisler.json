@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T07:33:51.548Z",
+ "guncelleme": "2026-12-23T07:47:07.910Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -38,8 +38,8 @@
    ]
   },
   "anamur": {
-   "sicaklik": 14,
-   "durum": "Bulutlu",
+   "sicaklik": 15,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-23",
@@ -50,20 +50,20 @@
     {
      "tarih": "2026-12-24",
      "min": 12,
-     "max": 19,
-     "durum": "Bulutlu"
+     "max": 20,
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-25",
-     "min": 13,
-     "max": 19,
-     "durum": "Parçalı bulutlu"
+     "min": 12,
+     "max": 20,
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-26",
      "min": 12,
      "max": 18,
-     "durum": "Hafif sağanak"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-27",
@@ -74,12 +74,12 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 15,
+   "sicaklik": 16,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-23",
-     "min": 12,
+     "min": 11,
      "max": 20,
      "durum": "Parçalı bulutlu"
     },
@@ -87,19 +87,19 @@
      "tarih": "2026-12-24",
      "min": 11,
      "max": 22,
-     "durum": "Bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-25",
      "min": 14,
      "max": 19,
-     "durum": "Parçalı bulutlu"
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-26",
      "min": 12,
      "max": 17,
-     "durum": "Parçalı bulutlu"
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-27",
@@ -326,12 +326,12 @@
    ]
   },
   "silifke": {
-   "sicaklik": 13,
+   "sicaklik": 14,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-23",
-     "min": 10,
+     "min": 11,
      "max": 18,
      "durum": "Parçalı bulutlu"
     },
@@ -351,7 +351,7 @@
      "tarih": "2026-12-26",
      "min": 11,
      "max": 17,
-     "durum": "Az bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-27",
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-23T07:03:46.683Z",
+  "guncelleme": "2026-12-23T07:47:11.481Z",
   "liste": [
    {
     "ad": "Batıkent Eczanesi",
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-23T07:34:06.134Z",
+  "guncelleme": "2026-12-23T07:47:12.448Z",
   "liste": [
    {
     "tur": "su",
@@ -887,182 +887,198 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli ilçesi Ayaş Mahallesi genelinde içme suyu şebekesinde meydana gelen arıza nedeniyle saat 17:00’ye kadar su kesintisi uygulanacaktır.",
+    "baslangic": "2026-12-23T07:46:03.000Z",
+    "bitis": "2026-12-23T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Ayaş"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-23T07:03:52.836Z",
+  "guncelleme": "2026-12-23T07:47:17.203Z",
   "kalemler": {
    "gram": {
-    "alis": 5955.48,
-    "satis": 5956.34,
-    "degisim": -0.01
+    "alis": 5972.36,
+    "satis": 5973.42,
+    "degisim": 0.28
    },
    "ceyrek": {
-    "alis": 9800,
-    "satis": 9900,
-    "degisim": -0.09
+    "alis": 9824,
+    "satis": 9924,
+    "degisim": 0.15
    },
    "gumus": {
-    "alis": 68.16,
-    "satis": 68.24,
-    "degisim": -0.57
+    "alis": 68.55,
+    "satis": 68.65,
+    "degisim": 0.03
    },
    "usd": {
-    "alis": 51.4854,
-    "satis": 51.4995,
+    "alis": 51.4865,
+    "satis": 51.4981,
     "degisim": 0.06
    },
    "eur": {
-    "alis": 55.153,
-    "satis": 55.1743,
+    "alis": 55.151,
+    "satis": 55.1659,
     "degisim": 0.07
    },
    "bist": {
     "alis": null,
-    "satis": 10929.59,
-    "degisim": 0
+    "satis": 10971.58,
+    "degisim": 0.38
    },
    "btc": {
-    "satis": 2434238,
-    "usd": 47276,
-    "degisim": 5.73
+    "satis": 2437462,
+    "usd": 47323,
+    "degisim": 5.57
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 5955.48,
-    "satis": 5956.34,
-    "degisim": -0.01
+    "alis": 5972.36,
+    "satis": 5973.42,
+    "degisim": 0.28
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9800,
-    "satis": 9900,
-    "degisim": -0.09
+    "alis": 9824,
+    "satis": 9924,
+    "degisim": 0.15
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19431,
-    "satis": 19787,
-    "degisim": -0.09
+    "alis": 19479,
+    "satis": 19836,
+    "degisim": 0.16
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 38910,
-    "satis": 39417,
-    "degisim": -0.09
+    "alis": 39006,
+    "satis": 39514,
+    "degisim": 0.15
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 40205,
-    "satis": 40476,
-    "degisim": -0.09
+    "alis": 40304,
+    "satis": 40575,
+    "degisim": 0.15
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 40205,
-    "satis": 40476,
-    "degisim": -0.09
+    "alis": 40304,
+    "satis": 40575,
+    "degisim": 0.15
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 40205,
-    "satis": 40476,
-    "degisim": -0.09
+    "alis": 40304,
+    "satis": 40575,
+    "degisim": 0.15
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5479.11,
-    "satis": 5668.68,
-    "degisim": -0.09
+    "alis": 5492.65,
+    "satis": 5682.62,
+    "degisim": 0.16
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4147,
-    "satis": 4845,
-    "degisim": 0
+    "alis": 4157,
+    "satis": 4860,
+    "degisim": 0.31
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3282.99,
-    "satis": 4433.66,
-    "degisim": -0.08
+    "alis": 3291.32,
+    "satis": 4443.3,
+    "degisim": 0.14
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5925.71,
-    "satis": 5926.56,
-    "degisim": -0.01
+    "alis": 5942.49,
+    "satis": 5943.55,
+    "degisim": 0.28
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 68.16,
-    "satis": 68.24,
-    "degisim": -0.57
+    "alis": 68.55,
+    "satis": 68.65,
+    "degisim": 0.03
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.4854,
-    "satis": 51.4995,
+    "alis": 51.4865,
+    "satis": 51.4981,
     "degisim": 0.06
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.153,
-    "satis": 55.1743,
+    "alis": 55.151,
+    "satis": 55.1659,
     "degisim": 0.07
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 65.9554,
-    "satis": 66.0013,
-    "degisim": 0.13
+    "alis": 65.9636,
+    "satis": 65.9719,
+    "degisim": 0.12
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.4382,
-    "satis": 59.4682,
-    "degisim": -0.05
+    "alis": 59.3985,
+    "satis": 59.4323,
+    "degisim": -0.11
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.724,
-    "satis": 13.732,
-    "degisim": 0.05
+    "alis": 13.7239,
+    "satis": 13.7295,
+    "degisim": 0.04
    },
    {
     "k": "RUB",
     "ad": "Rus rublesi",
-    "alis": 0.6255,
-    "satis": 0.6259,
-    "degisim": 0.46
+    "alis": 0.6242,
+    "satis": 0.6244,
+    "degisim": 0.23
    }
   ],
-  "kaynakSaati": "2026-12-23 10:03:01"
+  "kaynakSaati": "2026-12-23 10:47:02"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-23T07:34:12.738Z",
+  "guncelleme": "2026-12-23T07:47:19.030Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.87,
@@ -21170,11 +21186,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-23T07:34:13.458Z",
+  "guncelleme": "2026-12-23T07:47:19.471Z",
   "liste": [
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
-    "sayi": 15
+    "sayi": 14
    },
    {
     "yol": "/haber/gulnar-da-su-kesintisi-23-aralik-akdeniz-6-saat-surecek-s2f1fc/",
@@ -21182,6 +21198,10 @@
    },
    {
     "yol": "/haber/evde-cikan-yanginda-hayatini-kaybetti-1cegckk/",
+    "sayi": 10
+   },
+   {
+    "yol": "/haber/alzheimer-teshisi-sonrasi-universiteyi-kazandi-71-yasinda-hayallerinin-ei9tea/",
     "sayi": 10
    },
    {
@@ -21251,7 +21271,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-23T07:35:02.145Z",
+  "guncelleme": "2026-12-23T07:47:20.812Z",
   "deniz": {
    "sicaklik": 18.1,
    "dalga": 0.22
@@ -21264,7 +21284,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-23T07:35:13.776Z",
+  "guncelleme": "2026-12-23T07:47:31.965Z",
   "giden": [
    {
     "no": [
@@ -21287,7 +21307,7 @@
     "planlanan": "2026-12-23T08:45:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21673,7 +21693,7 @@
     "planlanan": "2026-12-23T07:50:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "dis"
    },
    {
