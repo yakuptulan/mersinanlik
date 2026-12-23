@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T10:32:43.496Z",
+ "guncelleme": "2026-12-23T11:04:13.706Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 17,
@@ -218,8 +218,8 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 14,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 15,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-23",
@@ -327,7 +327,7 @@
   },
   "silifke": {
    "sicaklik": 18,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-23",
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 17,
+   "sicaklik": 18,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -434,7 +434,7 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 17,
+   "sicaklik": 18,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-23T10:32:46.943Z",
+  "guncelleme": "2026-12-23T11:04:18.303Z",
   "liste": [
    {
     "ad": "Batıkent Eczanesi",
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-23T10:32:47.865Z",
+  "guncelleme": "2026-12-23T11:04:19.670Z",
   "liste": [
    {
     "tur": "su",
@@ -849,6 +849,22 @@
       "mahalleler": [
        "Gençali",
        "Yapıntı"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus İlçesi Kulak Mahallesi Tedaş kaynaklı enerji arızasına bağlı 19:00 kadar içme su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-23T10:40:00.000Z",
+    "bitis": "2026-12-23T16:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Kulak"
       ]
      }
     ]
@@ -1094,7 +1110,7 @@
   "kaynakSaati": "2026-12-23 13:05:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-23T10:32:52.025Z",
+  "guncelleme": "2026-12-23T11:04:27.759Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 76.87,
@@ -21202,7 +21218,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-23T10:32:52.485Z",
+  "guncelleme": "2026-12-23T11:04:28.227Z",
   "liste": [
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
@@ -21273,11 +21289,15 @@
     "sayi": 1
    },
    {
+    "yol": "/bilgi/soloturk-nedir-turk-hava-kuvvetlerinin-gururu-hakkinda-bilinenler/",
+    "sayi": 1
+   },
+   {
     "yol": "/menu/",
     "sayi": 1
    },
    {
-    "yol": "/bilgi/soloturk-nedir-turk-hava-kuvvetlerinin-gururu-hakkinda-bilinenler/",
+    "yol": "/haber/mersinli-akademisyen-cihan-yetkin-mhp-siyaset-ve-liderlik-okulu-ndan-m-1yn2msp/",
     "sayi": 1
    },
    {
@@ -21331,45 +21351,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-23T10:33:37.933Z",
+  "guncelleme": "2026-12-23T11:04:30.819Z",
   "deniz": {
    "sicaklik": 18.2,
-   "dalga": 0.22
+   "dalga": 0.24
   },
   "hava": {
    "aqi": 39,
-   "pm25": 8.5,
-   "pm10": 15.4,
+   "pm25": 8.7,
+   "pm10": 15.5,
    "uvMax": 2
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-23T10:33:48.927Z",
+  "guncelleme": "2026-12-23T11:04:42.521Z",
   "giden": [
-   {
-    "no": [
-     "PC3601"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Antalya",
-    "planlanan": "2026-12-23T10:40:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC2085"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-23T10:50:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
    {
     "no": [
      "XQ1610"
@@ -21379,7 +21375,7 @@
     "planlanan": "2026-12-23T11:15:00.000Z",
     "tahmini": "2026-12-23T11:35:00.000Z",
     "kapi": "103",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "dis"
    },
    {
@@ -21739,6 +21735,18 @@
     "planlanan": "2026-12-24T10:30:00.000Z",
     "tahmini": null,
     "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2085"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-24T10:40:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
     "durum": "",
     "hat": "ic"
    }
