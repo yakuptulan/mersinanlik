@@ -24,8 +24,18 @@ async function erisilebilir(url) {
 }
 
 async function instagram(ig, x) {
-  const kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: {
-    media_type: 'REELS', video_url: SITE + x.video, caption: x.aciklama, share_to_feed: 'true', ...(x.kapak ? { cover_url: SITE + x.kapak } : {}) } });
+  // Seslendirme ve görseller yapay zekâ ile üretildiği için "AI içeriği" etiketi varsayılan açık; kuyrukta "ai": false ile kapatılır.
+  const govde = { media_type: 'REELS', video_url: SITE + x.video, caption: x.aciklama, share_to_feed: 'true', ...(x.kapak ? { cover_url: SITE + x.kapak } : {}) };
+  let kap;
+  if (x.ai === false) kap = await graph(`/${ig.id}/media`, { method: 'POST', govde });
+  else {
+    try { kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { ...govde, is_ai_generated: 'true' } }); }
+    catch (e) {
+      if (!/is_ai_generated|param/i.test(e.message)) throw e;
+      console.log('Reels: AI etiketi kabul edilmedi, etiketsiz deneniyor:', e.message);   // etiket yüzünden yayın kaçmasın
+      kap = await graph(`/${ig.id}/media`, { method: 'POST', govde });
+    }
+  }
   for (let i = 0; i < 60; i++) {           // en fazla 5 dakika işlenmesini bekle
     const s = await graph(`/${kap.id}?fields=status_code,status`);
     if (s.status_code === 'FINISHED') break;
@@ -42,15 +52,24 @@ async function facebook(sayfa, x) {
     method: 'POST', headers: { Authorization: `OAuth ${sayfa.access_token}`, file_url: SITE + x.video } });
   const uj = await up.json().catch(() => ({}));
   if (!up.ok || !uj.success) throw new Error('Facebook yükleme: ' + JSON.stringify(uj).slice(0, 200));
-  await graph(`/${sayfa.id}/video_reels`, { method: 'POST', token: sayfa.access_token, govde: {
-    upload_phase: 'finish', video_id: bas.video_id, video_state: 'PUBLISHED', description: x.aciklama } });
+  const bitir = (ek) => graph(`/${sayfa.id}/video_reels`, { method: 'POST', token: sayfa.access_token, govde: {
+    upload_phase: 'finish', video_id: bas.video_id, video_state: 'PUBLISHED', description: x.aciklama, ...ek } });
+  if (x.ai === false) await bitir({});
+  else {
+    try { await bitir({ is_ai_generated: 'true' }); }
+    catch (e) {
+      if (!/is_ai_generated|param/i.test(e.message)) throw e;
+      console.log('Reels: Facebook AI etiketi kabul edilmedi, etiketsiz deneniyor:', e.message);
+      await bitir({});
+    }
+  }
   return bas.video_id;
 }
 
 const DENE = process.argv.includes('--dene');
 
 async function dene(ig, x) {   // yayınlamadan: Instagram konteyneri oluştur, işlenmesini bekle
-  const kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { media_type: 'REELS', video_url: SITE + x.video, caption: 'deneme', share_to_feed: 'false' } });
+  const kap = await graph(`/${ig.id}/media`, { method: 'POST', govde: { media_type: 'REELS', video_url: SITE + x.video, caption: 'deneme', share_to_feed: 'false', is_ai_generated: 'true' } });
   for (let i = 0; i < 60; i++) {
     const s = await graph(`/${kap.id}?fields=status_code,status`);
     console.log('Deneme durum:', s.status_code, s.status || '');
@@ -89,6 +108,10 @@ async function main() {
         const id = p === 'instagram' ? await instagram(ig, x) : await facebook(sayfa, x);
         x.durum[p] = { id, zaman: new Date().toISOString() };
         console.log(`Reels ${p} paylaşıldı:`, x.id, id);
+        if (p === 'instagram') {
+          try { x.durum[p].ai = (await graph(`/${id}?fields=is_ai_generated`)).is_ai_generated === true; console.log('AI etiketi:', x.durum[p].ai); }
+          catch (e) { console.log('AI etiketi okunamadı:', e.message); }
+        }
       } catch (e) {
         x.durum[p + '_hata'] = { mesaj: e.message, zaman: new Date().toISOString() };
         console.log(`Reels ${p} paylaşılamadı:`, e.message);
