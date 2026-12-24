@@ -15,16 +15,20 @@
   },
   "tarim-mersin": {
    "hata": "fetch failed",
-   "zaman": "2026-12-24T19:32:30.865Z"
+   "zaman": "2026-12-24T20:02:13.912Z"
   },
   "tarsus-universitesi": {
    "hata": "fetch failed",
-   "zaman": "2026-12-24T19:32:41.358Z"
+   "zaman": "2026-12-24T20:02:24.404Z"
+  },
+  "mersin-universitesi": {
+   "hata": "fetch failed",
+   "zaman": "2026-12-24T20:02:03.780Z"
   }
  },
  "gorsel": {
   "gun": "2026-12-24",
-  "adet": 52,
+  "adet": 53,
   "premium": 48
  },
  "kurumGorulen": {
@@ -220,8 +224,6 @@
    "https://mut.bel.tr/haberler/kooperatifciler-gunu-kutlu-olsun"
   ],
   "dha-mersin": [
-   "https://www.dha.com.tr/yerel-haberler/mersin/toroslar/toroslarda-kadin-dayanismasi-buyuyor-2983925",
-   "https://www.dha.com.tr/yerel-haberler/mersin/yenisehir/kiyafet-evinde-kislik-kiyafetler-raflardaki-yer-2983919",
    "https://www.dha.com.tr/yerel-haberler/mersin/akdeniz/akdenizin-yol-ve-kaldirimlarinda-yenileme-cali-2984066",
    "https://www.dha.com.tr/yerel-haberler/mersin/mezitli/mide-balonu-operasyonunda-olen-ali-canin-dokto-2984214",
    "https://www.dha.com.tr/yerel-haberler/mersin/tarsus/otomobil-ile-kamyon-carpisti-1-olu-2-yarali-2984228",
@@ -419,12 +421,12 @@
    "https://www.dha.com.tr/yerel-haberler/mersin/yenisehir/mersinde-asgari-ucret-artisi-sonrasi-fahis-fiy-3006258",
    "https://www.dha.com.tr/yerel-haberler/mersin/tarsus/tabancayla-basindan-vurulan-16-yasindaki-alpas-3006307",
    "https://www.dha.com.tr/yerel-haberler/mersin/mezitli/mezitlide-yeni-yil-festivali-basliyor-3006364",
-   "https://www.dha.com.tr/yerel-haberler/mersin/anamur/kanala-yuvarlanan-otomobildeki-dayi-ile-yegeni-3006600"
+   "https://www.dha.com.tr/yerel-haberler/mersin/anamur/kanala-yuvarlanan-otomobildeki-dayi-ile-yegeni-3006600",
+   "https://www.dha.com.tr/yerel-haberler/mersin/tarsus/tarsusta-devrilen-motosikletin-surucusu-oldu-3006714",
+   "https://www.dha.com.tr/yerel-haberler/mersin/akdeniz/mersinde-ortodoks-kilisesinde-noel-ayini-3006710"
   ],
   "iha-mersin": [],
   "haberturk-mersin": [
-   "https://yerel-haberler.haberturk.com/mersin-haberleri/mersin-il-emniyet-muduru-fahri-aktastan-organize-sanayi-bolgesine-ziyaret-119550080",
-   "https://yerel-haberler.haberturk.com/mersin-haberleri/donus-yapan-minibus-carptigi-kadinin-uzerinden-gecti-mersindeki-kazada-agir-yaralanan-75-119550070",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/halkbank-kadinlar-basketbol-super-ligi-119550199",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/minibusun-carptigi-yaya-oldu-kaza-kamerada-119550186",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/metruk-evden-alevler-yukseldi-ekiplerin-mudahalesiyle-sonduruldu-119550166",
@@ -622,7 +624,9 @@
    "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-otomobil-carptigi-polis-aracinin-uzerine-cikti-119561490",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/kanala-yuvarlanan-otomobildeki-dayi-ile-yegeni-oldu-119561518",
    "https://yerel-haberler.haberturk.com/mersin-haberleri/otomobil-carptigi-park-halindeki-polis-aracinin-uzerine-cikti-119561561",
-   "https://yerel-haberler.haberturk.com/mersin-haberleri/motosiklet-kazasinda-yaralanan-surucu-hayatini-kaybetti-119561607"
+   "https://yerel-haberler.haberturk.com/mersin-haberleri/motosiklet-kazasinda-yaralanan-surucu-hayatini-kaybetti-119561607",
+   "https://yerel-haberler.haberturk.com/mersin-haberleri/tarsusta-devrilen-motosikletin-surucusu-oldu-119561664",
+   "https://yerel-haberler.haberturk.com/mersin-haberleri/mersinde-ortodoks-kilisesinde-noel-ayini-119561662"
   ],
   "trt-mersin": [
    "https://www.trthaber.com/haber/turkiye/mersinde-selden-etkilenen-vatandaslara-11-milyon-liralik-kaynak-962068.html",
@@ -992,11 +996,27 @@
   ]
  },
  "trendler": {
-  "guncelleme": "2026-12-24T19:32:53.706Z",
+  "guncelleme": "2026-12-24T20:02:34.036Z",
   "liste": [
    {
-    "baslik": "mükemmel anneler",
+    "baslik": "zelal",
     "trafik": 200
+   },
+   {
+    "baslik": "denetim",
+    "trafik": 200
+   },
+   {
+    "baslik": "beşiktaş puan durumu",
+    "trafik": 200
+   },
+   {
+    "baslik": "sam altman",
+    "trafik": 200
+   },
+   {
+    "baslik": "mükemmel anneler",
+    "trafik": 500
    },
    {
     "baslik": "yenibelde neresi",
@@ -1004,34 +1024,18 @@
    },
    {
     "baslik": "manisa büyükşehir belediyesi",
-    "trafik": 100
-   },
-   {
-    "baslik": "botaş spor",
     "trafik": 200
    },
    {
+    "baslik": "selma konak",
+    "trafik": 500
+   },
+   {
+    "baslik": "botaş spor",
+    "trafik": 500
+   },
+   {
     "baslik": "سيراميكا كليوباترا ضد الأهلي",
-    "trafik": 500
-   },
-   {
-    "baslik": "وضعیت هوای فردا",
-    "trafik": 2000
-   },
-   {
-    "baslik": "погода завтра",
-    "trafik": 2000
-   },
-   {
-    "baslik": "polis meslek eğitim merkezi",
-    "trafik": 500
-   },
-   {
-    "baslik": "sevdiğim sensin neden final yapıyor",
-    "trafik": 1000
-   },
-   {
-    "baslik": "atv izle",
     "trafik": 500
    }
   ]
