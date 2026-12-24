@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-24T10:02:44.327Z",
+ "guncelleme": "2026-12-24T10:18:04.042Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 18,
+   "sicaklik": 19,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -218,7 +218,7 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 16,
+   "sicaklik": 17,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -290,7 +290,7 @@
    ]
   },
   "mut": {
-   "sicaklik": 17,
+   "sicaklik": 18,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -362,7 +362,7 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 18,
+   "sicaklik": 19,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 18,
+   "sicaklik": 19,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -434,7 +434,7 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 18,
+   "sicaklik": 19,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -513,7 +513,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-24T10:02:48.437Z",
+  "guncelleme": "2026-12-24T10:18:07.943Z",
   "liste": [
    {
     "ad": "Bal Eczanesi",
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-24T10:02:49.453Z",
+  "guncelleme": "2026-12-24T10:18:08.959Z",
   "liste": [
    {
     "tur": "su",
@@ -836,6 +836,23 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "TOROSLAR İLÇESİ ZEKİ AYAN MAHALLESİ MEZARLIK CADDESİNDE 160 LIK PVC BORU ARIZASI NEDENİYLE ZEKİ AYAN VE YUSUF KILIÇ MAHALLELERİNDE SAAT 15.00 A KADAR SU KESİNTİSİ YAŞANACAKTIR.",
+    "baslangic": "2026-12-24T10:15:02.000Z",
+    "bitis": "2026-12-24T12:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "toroslar",
+      "ad": "Toroslar",
+      "mahalleler": [
+       "Yusuf Kılıç",
+       "Zeki Ayan"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "ERDEMLİ İLÇESİ,ÇERÇİLİ MAHALLESİNE BAĞLI ÇUBUK SOKAK İÇME SUYU HATTI YENİLEME ÇALIŞMASI NEDENİ İLE SAAT 17:00 E KADAR SU KESİNTİSİ YAŞANACAKTIR",
     "baslangic": "2026-12-24T09:12:00.000Z",
     "bitis": "2026-12-24T14:00:00.000Z",
@@ -852,178 +869,178 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-24T10:02:53.538Z",
+  "guncelleme": "2026-12-24T10:18:12.735Z",
   "kalemler": {
    "gram": {
-    "alis": 6065.67,
-    "satis": 6066.7,
-    "degisim": 1.23
+    "alis": 6061.02,
+    "satis": 6061.88,
+    "degisim": 1.15
    },
    "ceyrek": {
-    "alis": 9936,
-    "satis": 10032,
-    "degisim": 0.38
+    "alis": 9930,
+    "satis": 10021,
+    "degisim": 0.27
    },
    "gumus": {
-    "alis": 70.69,
-    "satis": 70.79,
-    "degisim": 1.78
+    "alis": 70.63,
+    "satis": 70.73,
+    "degisim": 1.69
    },
    "usd": {
-    "alis": 51.6258,
-    "satis": 51.6304,
+    "alis": 51.6233,
+    "satis": 51.6324,
     "degisim": 0.28
    },
    "eur": {
-    "alis": 55.1855,
-    "satis": 55.2006,
-    "degisim": 0.13
+    "alis": 55.191,
+    "satis": 55.2114,
+    "degisim": 0.14
    },
    "bist": {
     "alis": null,
-    "satis": 11108.62,
-    "degisim": 1.45
+    "satis": 11100.18,
+    "degisim": 1.38
    },
    "btc": {
-    "satis": 2488431,
-    "usd": 48199,
-    "degisim": 2.66
+    "satis": 2487648,
+    "usd": 48177,
+    "degisim": 2.2
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 6065.67,
-    "satis": 6066.7,
-    "degisim": 1.23
+    "alis": 6061.02,
+    "satis": 6061.88,
+    "degisim": 1.15
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9936,
-    "satis": 10032,
-    "degisim": 0.38
+    "alis": 9930,
+    "satis": 10021,
+    "degisim": 0.27
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19708,
-    "satis": 20051,
-    "degisim": 0.38
+    "alis": 19696,
+    "satis": 20030,
+    "degisim": 0.28
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 39453,
-    "satis": 39955,
-    "degisim": 0.38
+    "alis": 39428,
+    "satis": 39914,
+    "degisim": 0.28
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 40766,
-    "satis": 41010,
-    "degisim": 0.36
+    "alis": 40740,
+    "satis": 40967,
+    "degisim": 0.26
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 40766,
-    "satis": 41010,
-    "degisim": 0.36
+    "alis": 40740,
+    "satis": 40967,
+    "degisim": 0.26
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 40766,
-    "satis": 41010,
-    "degisim": 0.36
+    "alis": 40740,
+    "satis": 40967,
+    "degisim": 0.26
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5555.56,
-    "satis": 5744.55,
-    "degisim": 0.38
+    "alis": 5552.31,
+    "satis": 5738.79,
+    "degisim": 0.28
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4208,
-    "satis": 4915,
-    "degisim": 0.2
+    "alis": 4204,
+    "satis": 4910,
+    "degisim": 0.1
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3330.04,
-    "satis": 4486.13,
-    "degisim": 0.34
+    "alis": 3328.04,
+    "satis": 4482.14,
+    "degisim": 0.25
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 6035.34,
-    "satis": 6036.37,
-    "degisim": 1.23
+    "alis": 6030.71,
+    "satis": 6031.57,
+    "degisim": 1.15
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 70.69,
-    "satis": 70.79,
-    "degisim": 1.78
+    "alis": 70.63,
+    "satis": 70.73,
+    "degisim": 1.69
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.6258,
-    "satis": 51.6304,
+    "alis": 51.6233,
+    "satis": 51.6324,
     "degisim": 0.28
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.1855,
-    "satis": 55.2006,
-    "degisim": 0.13
+    "alis": 55.191,
+    "satis": 55.2114,
+    "degisim": 0.14
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 66.024,
-    "satis": 66.0362,
+    "alis": 66.0251,
+    "satis": 66.0368,
     "degisim": 0.21
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.6623,
-    "satis": 59.6883,
-    "degisim": 0.33
+    "alis": 59.6543,
+    "satis": 59.6753,
+    "degisim": 0.31
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.7568,
-    "satis": 13.7641,
+    "alis": 13.7573,
+    "satis": 13.764,
     "degisim": 0.26
    },
    {
     "k": "RUB",
     "ad": "Rus rublesi",
-    "alis": 0.6287,
-    "satis": 0.629,
-    "degisim": 1.4
+    "alis": 0.6288,
+    "satis": 0.6292,
+    "degisim": 1.42
    }
   ],
-  "kaynakSaati": "2026-12-24 13:02:01"
+  "kaynakSaati": "2026-12-24 13:18:01"
  },
  "akaryakit": {
-  "guncelleme": "2026-12-24T10:02:55.070Z",
+  "guncelleme": "2026-12-24T10:18:14.712Z",
   "ilceler": {
    "akdeniz": {
     "benzin": 79.14,
@@ -21031,7 +21048,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-24T10:02:56.355Z",
+  "guncelleme": "2026-12-24T10:18:15.332Z",
   "liste": [
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
@@ -21042,7 +21059,7 @@
     "sayi": 4
    },
    {
-    "yol": "/is-ilanlari/bozyazi/",
+    "yol": "/is-ilanlari/",
     "sayi": 3
    },
    {
@@ -21054,11 +21071,11 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-is-ilanlari-iskur-da-bu-hafta-328-acik-ilan-839-kisilik-pozisyo-j2f2a8/",
+    "yol": "/is-ilanlari/bozyazi/",
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/",
+    "yol": "/haber/mersin-is-ilanlari-iskur-da-bu-hafta-328-acik-ilan-839-kisilik-pozisyo-j2f2a8/",
     "sayi": 2
    },
    {
@@ -21124,7 +21141,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-24T10:02:58.947Z",
+  "guncelleme": "2026-12-24T10:18:16.626Z",
   "deniz": {
    "sicaklik": 18,
    "dalga": 0.3
@@ -21137,20 +21154,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-24T10:03:09.937Z",
+  "guncelleme": "2026-12-24T10:18:27.819Z",
   "giden": [
-   {
-    "no": [
-     "PC3601"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Antalya",
-    "planlanan": "2026-12-24T10:10:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "BOARDING",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2457"
@@ -21160,7 +21165,7 @@
     "planlanan": "2026-12-24T10:30:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21172,7 +21177,7 @@
     "planlanan": "2026-12-24T10:40:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21208,7 +21213,7 @@
     "planlanan": "2026-12-24T12:15:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21642,21 +21647,21 @@
     "kapi": "106",
     "durum": "",
     "hat": "ic"
-   }
-  ],
-  "gelen": [
+   },
    {
     "no": [
-     "PC2086"
+     "PC2101"
     ],
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-24T11:25:00.000Z",
+    "planlanan": "2026-12-25T10:15:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "105",
     "durum": "",
     "hat": "ic"
-   },
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "TK2458"
@@ -21667,6 +21672,18 @@
     "tahmini": null,
     "kapi": "",
     "durum": "İPTAL",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2086"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-24T11:25:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
     "hat": "ic"
    },
    {
@@ -22136,6 +22153,30 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3641"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Van",
+    "planlanan": "2026-12-25T10:05:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ1571"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Köln",
+    "planlanan": "2026-12-25T10:15:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
    }
   ]
  },
