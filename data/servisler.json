@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T13:03:19.565Z",
+ "guncelleme": "2026-12-25T13:20:09.145Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 16,
@@ -326,7 +326,7 @@
    ]
   },
   "silifke": {
-   "sicaklik": 16,
+   "sicaklik": 17,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -802,7 +802,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-25T13:03:24.523Z",
+  "guncelleme": "2026-12-25T13:20:23.689Z",
   "liste": [
    {
     "tur": "su",
@@ -871,6 +871,22 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli İlçesi Kızkalesi Mahallesi D400 karayolu üstünü besleyen içme suyu tesisinde oluşan arızadan kaynaklı 26/12/2026 saat 12.00 a kadar D400 karayolu üstünde yüksek kotlarda bulunan hanelerde su rezerv yetersizliği yaşanacaktır.",
+    "baslangic": "2026-12-25T13:30:00.000Z",
+    "bitis": "2026-12-26T09:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Kızkalesi"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "ERDEMLİ İLÇESİ,KOYUNCU MAHALLESİNE BAĞLI GÜZELOLUK CADDESİ,CABBARLI SOKAK ELEKTRİK HATTI ÇALIŞMASI NEDENİ İLE SAAT 17:00 E KADAR SU KESİNTİSİ YAŞANACAKTIR",
     "baslangic": "2026-12-25T10:55:00.000Z",
     "bitis": "2026-12-25T14:00:00.000Z",
@@ -905,12 +921,12 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-25T13:03:28.183Z",
+  "guncelleme": "2026-12-25T13:20:27.931Z",
   "kalemler": {
    "gram": {
-    "alis": 6027.05,
-    "satis": 6028.14,
-    "degisim": -0.12
+    "alis": 6026.2,
+    "satis": 6027.3,
+    "degisim": -0.14
    },
    "ceyrek": {
     "alis": 9837,
@@ -918,14 +934,14 @@
     "degisim": -0.58
    },
    "gumus": {
-    "alis": 70.69,
-    "satis": 70.8,
-    "degisim": -0.15
+    "alis": 70.68,
+    "satis": 70.79,
+    "degisim": -0.16
    },
    "usd": {
-    "alis": 51.4831,
-    "satis": 51.6198,
-    "degisim": -0.12
+    "alis": 51.469,
+    "satis": 51.6194,
+    "degisim": -0.14
    },
    "eur": {
     "alis": 55.2617,
@@ -934,22 +950,22 @@
    },
    "bist": {
     "alis": null,
-    "satis": 11076.45,
-    "degisim": -0.16
+    "satis": 11077.51,
+    "degisim": -0.15
    },
    "btc": {
-    "satis": 2580409,
-    "usd": 49984,
-    "degisim": 2.75
+    "satis": 2553739,
+    "usd": 49467,
+    "degisim": 1.83
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 6027.05,
-    "satis": 6028.14,
-    "degisim": -0.12
+    "alis": 6026.2,
+    "satis": 6027.3,
+    "degisim": -0.14
    },
    {
     "k": "CEYREKALTIN",
@@ -1003,9 +1019,9 @@
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4172,
-    "satis": 4885,
-    "degisim": -0.2
+    "alis": 4171,
+    "satis": 4880,
+    "degisim": -0.31
    },
    {
     "k": "14AYARALTIN",
@@ -1017,25 +1033,25 @@
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5996.92,
-    "satis": 5998,
-    "degisim": -0.12
+    "alis": 5996.07,
+    "satis": 5997.16,
+    "degisim": -0.14
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 70.69,
-    "satis": 70.8,
-    "degisim": -0.15
+    "alis": 70.68,
+    "satis": 70.79,
+    "degisim": -0.16
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.4831,
-    "satis": 51.6198,
-    "degisim": -0.12
+    "alis": 51.469,
+    "satis": 51.6194,
+    "degisim": -0.14
    },
    {
     "k": "EUR",
@@ -1054,16 +1070,16 @@
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.7439,
-    "satis": 59.8846,
-    "degisim": -0.04
+    "alis": 59.695,
+    "satis": 59.8833,
+    "degisim": -0.09
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.7279,
-    "satis": 13.76,
-    "degisim": -0.07
+    "alis": 13.7167,
+    "satis": 13.7597,
+    "degisim": -0.11
    },
    {
     "k": "RUB",
@@ -1073,7 +1089,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-25 16:03:01"
+  "kaynakSaati": "2026-12-25 16:20:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20984,7 +21000,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-25T13:03:28.999Z",
+  "guncelleme": "2026-12-25T13:20:28.513Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -21012,10 +21028,6 @@
    },
    {
     "yol": "/haber/toros-universitesi-nden-kalitede-buyuk-basari-2026-yilinda-tam-akred-dbebvc/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/minibuslere-engelli-rampasi-zorunlulugu-arac-ureticilerine-getirilmeli-1u8oqww/",
     "sayi": 2
    },
    {
@@ -21117,7 +21129,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-25T13:03:31.737Z",
+  "guncelleme": "2026-12-25T13:20:30.327Z",
   "deniz": {
    "sicaklik": 17.3,
    "dalga": 0.64
