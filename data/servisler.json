@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T14:03:30.761Z",
+ "guncelleme": "2026-12-25T14:23:56.072Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 17,
@@ -74,13 +74,13 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 19,
-   "durum": "Az bulutlu",
+   "sicaklik": 18,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-25",
      "min": 15,
-     "max": 19,
+     "max": 18,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -802,7 +802,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-25T14:03:35.058Z",
+  "guncelleme": "2026-12-25T14:24:11.502Z",
   "liste": [
    {
     "tur": "su",
@@ -835,31 +835,48 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Mezitli ilçesi Eski Mezitli Mahallesi’nde meydana gelen şebeke arızası nedeniyle Eski Mezitli Mahallesi ve Esenbağlar Mahallesi’nin bir kısmında su kesintisi yaşanmaktadır. Arızanın giderilerek su arzının yeniden sağlanması için çalışmalar devam etmekte olup, kesintinin tahmini 3 saat sürmesi öngörülmektedir.",
+    "baslangic": "2026-12-25T14:25:08.000Z",
+    "bitis": "2026-12-25T17:20:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mezitli",
+      "ad": "Mezitli",
+      "mahalleler": [
+       "Esenbağlar",
+       "Eski Mezitli"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-25T14:03:38.924Z",
+  "guncelleme": "2026-12-25T14:24:14.522Z",
   "kalemler": {
    "gram": {
-    "alis": 6023.43,
-    "satis": 6024.53,
-    "degisim": -0.18
+    "alis": 6031.34,
+    "satis": 6032.43,
+    "degisim": -0.05
    },
    "ceyrek": {
-    "alis": 9843,
-    "satis": 9945,
-    "degisim": -0.52
+    "alis": 9845,
+    "satis": 9957,
+    "degisim": -0.4
    },
    "gumus": {
-    "alis": 70.64,
-    "satis": 70.76,
-    "degisim": -0.21
+    "alis": 70.74,
+    "satis": 70.85,
+    "degisim": -0.08
    },
    "usd": {
-    "alis": 51.4219,
-    "satis": 51.6191,
-    "degisim": -0.18
+    "alis": 51.5584,
+    "satis": 51.6178,
+    "degisim": -0.05
    },
    "eur": {
     "alis": 55.2617,
@@ -868,71 +885,71 @@
    },
    "bist": {
     "alis": null,
-    "satis": 11069.13,
-    "degisim": -0.23
+    "satis": 11074.93,
+    "degisim": -0.18
    },
    "btc": {
-    "satis": 2567252,
-    "usd": 49729,
-    "degisim": 2.57
+    "satis": 2569512,
+    "usd": 49773,
+    "degisim": 2.74
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 6023.43,
-    "satis": 6024.53,
-    "degisim": -0.18
+    "alis": 6031.34,
+    "satis": 6032.43,
+    "degisim": -0.05
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9843,
-    "satis": 9945,
-    "degisim": -0.52
+    "alis": 9845,
+    "satis": 9957,
+    "degisim": -0.4
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19523,
-    "satis": 19878,
-    "degisim": -0.52
+    "alis": 19526,
+    "satis": 19901,
+    "degisim": -0.41
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 39082,
-    "satis": 39628,
-    "degisim": -0.47
+    "alis": 39088,
+    "satis": 39675,
+    "degisim": -0.36
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 40382,
-    "satis": 40655,
-    "degisim": -0.52
+    "alis": 40389,
+    "satis": 40703,
+    "degisim": -0.4
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 40382,
-    "satis": 40655,
-    "degisim": -0.52
+    "alis": 40389,
+    "satis": 40703,
+    "degisim": -0.4
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 40382,
-    "satis": 40655,
-    "degisim": -0.52
+    "alis": 40389,
+    "satis": 40703,
+    "degisim": -0.4
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5503.33,
-    "satis": 5694.69,
-    "degisim": -0.52
+    "alis": 5504.2,
+    "satis": 5701.46,
+    "degisim": -0.4
    },
    {
     "k": "18AYARALTIN",
@@ -944,32 +961,32 @@
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3297.89,
-    "satis": 4451.65,
-    "degisim": -0.46
+    "alis": 3298.43,
+    "satis": 4456.33,
+    "degisim": -0.36
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5993.31,
-    "satis": 5994.4,
-    "degisim": -0.18
+    "alis": 6001.18,
+    "satis": 6002.27,
+    "degisim": -0.05
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 70.64,
-    "satis": 70.76,
-    "degisim": -0.21
+    "alis": 70.74,
+    "satis": 70.85,
+    "degisim": -0.08
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.4219,
-    "satis": 51.6191,
-    "degisim": -0.18
+    "alis": 51.5584,
+    "satis": 51.6178,
+    "degisim": -0.05
    },
    {
     "k": "EUR",
@@ -988,16 +1005,16 @@
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.6797,
-    "satis": 59.8829,
-    "degisim": -0.1
+    "alis": 59.7987,
+    "satis": 59.8814,
+    "degisim": 0
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.7131,
-    "satis": 13.7596,
-    "degisim": -0.12
+    "alis": 13.7267,
+    "satis": 13.7573,
+    "degisim": -0.08
    },
    {
     "k": "RUB",
@@ -1007,7 +1024,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-25 17:03:01"
+  "kaynakSaati": "2026-12-25 17:24:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20918,7 +20935,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-25T14:03:39.550Z",
+  "guncelleme": "2026-12-25T14:24:15.123Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -20934,10 +20951,10 @@
    },
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
-    "sayi": 4
+    "sayi": 3
    },
    {
-    "yol": "/kesintiler/",
+    "yol": "/is-ilanlari/ilan-ver/",
     "sayi": 2
    },
    {
@@ -20953,7 +20970,7 @@
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/ilan-ver/",
+    "yol": "/kesintiler/",
     "sayi": 2
    },
    {
@@ -20969,11 +20986,11 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/tasucu-na-angus-gemisi-yine-geldi-bolgede-koku-endisesi-j1odcc/",
+    "yol": "/trafik/",
     "sayi": 1
    },
    {
-    "yol": "/trafik/",
+    "yol": "/haber/tasucu-na-angus-gemisi-yine-geldi-bolgede-koku-endisesi-j1odcc/",
     "sayi": 1
    },
    {
@@ -20985,11 +21002,11 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/yenisehir/",
+    "yol": "/haber/boltac-in-amedspor-a-destek-cagrisina-mersinli-taraftarlardan-tepki-heb5z1/",
     "sayi": 1
    },
    {
-    "yol": "/haber/boltac-in-amedspor-a-destek-cagrisina-mersinli-taraftarlardan-tepki-heb5z1/",
+    "yol": "/is-ilanlari/yenisehir/",
     "sayi": 1
    },
    {
@@ -21051,7 +21068,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-25T14:03:40.753Z",
+  "guncelleme": "2026-12-25T14:24:16.986Z",
   "deniz": {
    "sicaklik": 17.3,
    "dalga": 0.62
