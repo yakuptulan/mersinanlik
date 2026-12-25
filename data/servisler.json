@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T11:03:50.093Z",
+ "guncelleme": "2026-12-25T11:33:41.546Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 20,
@@ -75,7 +75,7 @@
   },
   "aydincik": {
    "sicaklik": 20,
-   "durum": "Az bulutlu",
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-25",
@@ -97,14 +97,14 @@
     },
     {
      "tarih": "2026-12-28",
-     "min": 10,
-     "max": 14,
+     "min": 9,
+     "max": 13,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-29",
      "min": 8,
-     "max": 18,
+     "max": 16,
      "durum": "Az bulutlu"
     }
    ]
@@ -472,6 +472,16 @@
  },
  "deprem": [
   {
+   "buyukluk": 1.9,
+   "yer": "Akdeniz",
+   "il": "Antalya",
+   "ilce": "Gazipaşa",
+   "derinlik": 7,
+   "lat": 35.68083,
+   "lon": 32.38467,
+   "tarih": "2026-12-25T11:03:29.000Z"
+  },
+  {
    "buyukluk": 1.8,
    "yer": "Erdemli (Mersin)",
    "il": "Mersin",
@@ -523,7 +533,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-25T11:03:54.637Z",
+  "guncelleme": "2026-12-25T11:33:44.905Z",
   "liste": [
    {
     "ad": "Alkım Eczanesi",
@@ -792,7 +802,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-25T11:03:55.989Z",
+  "guncelleme": "2026-12-25T11:33:45.885Z",
   "liste": [
    {
     "tur": "su",
@@ -806,6 +816,22 @@
       "ad": "Silifke",
       "mahalleler": [
        "Göksu"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "ERDEMLİ İLÇESİ,TÜRBE MAHALLESİNE BAĞLI KESKİNLER SOKAK ARIZA NEDENİ SAAT 17:00 E KADAR SU KESİNTİSİ YAŞANACAKTIR",
+    "baslangic": "2026-12-25T11:10:00.000Z",
+    "bitis": "2026-12-25T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Türbe"
       ]
      }
     ]
@@ -1775,7 +1801,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-25T10:33:26.076Z",
+  "guncelleme": "2026-12-25T11:33:52.902Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20695,7 +20721,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-25T10:34:08.980Z",
+    "guncelleme": "2026-12-25T11:34:32.370Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20777,7 +20803,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-25T10:34:10.266Z",
+    "guncelleme": "2026-12-25T11:34:33.581Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20859,7 +20885,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-25T10:34:11.568Z",
+    "guncelleme": "2026-12-25T11:34:34.796Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -20958,7 +20984,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-25T11:04:02.227Z",
+  "guncelleme": "2026-12-25T11:33:51.527Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -20985,15 +21011,11 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-de-haksiz-fiyat-artisina-karsi-market-denetimi-yapildi-uat8zz/",
+    "yol": "/haber/toros-universitesi-nden-kalitede-buyuk-basari-2026-yilinda-tam-akred-dbebvc/",
     "sayi": 2
    },
    {
     "yol": "/haber/minibuslere-engelli-rampasi-zorunlulugu-arac-ureticilerine-getirilmeli-1u8oqww/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/toros-universitesi-nden-kalitede-buyuk-basari-2026-yilinda-tam-akred-dbebvc/",
     "sayi": 2
    },
    {
@@ -21005,6 +21027,10 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/tasucu-na-angus-gemisi-yine-geldi-bolgede-koku-endisesi-j1odcc/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/bassavci-yilmaz-gorevine-basladi-1dzx49g/",
     "sayi": 1
    },
@@ -21013,15 +21039,15 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/tasucu-na-angus-gemisi-yine-geldi-bolgede-koku-endisesi-j1odcc/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/bakan-bayraktar-akkuyu-nukleer-santrali-nde-2027-yili-icerisinde-ilk-e-uxyqji/",
     "sayi": 1
    },
    {
-    "yol": "/haber/7-ilceden-gececek-mut-mersin-dogal-gaz-hatti-nda-ilk-kazma-icin-geri-s-zxi2rp/",
+    "yol": "/kesintiler/silifke/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/boltac-in-amedspor-a-destek-cagrisina-mersinli-taraftarlardan-tepki-heb5z1/",
     "sayi": 1
    },
    {
@@ -21049,15 +21075,11 @@
     "sayi": 1
    },
    {
-    "yol": "/kesintiler/silifke/",
+    "yol": "/haber/mersin-de-iki-akrabasini-tabancayla-olduren-sanik-yargilaniyor-11rg9fm/",
     "sayi": 1
    },
    {
     "yol": "/haber/mersin-de-yilbasi-pazari-var-mi-2026-mersin-yilbasi-pazari-nerede-ne-z-t8z3p0/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/boltac-in-amedspor-a-destek-cagrisina-mersinli-taraftarlardan-tepki-heb5z1/",
     "sayi": 1
    },
    {
@@ -21091,20 +21113,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-25T11:04:04.308Z",
+  "guncelleme": "2026-12-25T11:34:35.997Z",
   "deniz": {
    "sicaklik": 17.4,
    "dalga": 0.58
   },
   "hava": {
-   "aqi": 40,
-   "pm25": 14.8,
-   "pm10": 26.1,
+   "aqi": 38,
+   "pm25": 14.2,
+   "pm10": 23.1,
    "uvMax": 1.9
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-25T11:04:16.070Z",
+  "guncelleme": "2026-12-25T11:34:46.990Z",
   "giden": [
    {
     "no": [
@@ -21127,7 +21149,7 @@
     "planlanan": "2026-12-25T12:10:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21139,7 +21161,7 @@
     "planlanan": "2026-12-25T12:10:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21163,7 +21185,7 @@
     "planlanan": "2026-12-25T13:25:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21648,30 +21670,6 @@
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC1855"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-25T11:05:00.000Z",
-    "tahmini": "2026-12-25T11:35:00.000Z",
-    "kapi": "",
-    "durum": "GECİKME",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "TK2458"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-25T11:25:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2084"
@@ -22171,6 +22169,42 @@
     "havayolu": "THY",
     "yer": "İstanbul",
     "planlanan": "2026-12-26T09:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1855"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-26T11:20:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2458"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-26T11:25:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2086"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-26T11:25:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
