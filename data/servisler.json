@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-25T06:03:17.696Z",
+ "guncelleme": "2026-12-25T06:33:33.562Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 15,
+   "sicaklik": 16,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -74,8 +74,8 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 15,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 17,
+   "durum": "Hafif sağanak",
    "gunler": [
     {
      "tarih": "2026-12-25",
@@ -182,8 +182,8 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 14,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 16,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-25",
@@ -218,8 +218,8 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 11,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 12,
+   "durum": "Sağanak",
    "gunler": [
     {
      "tarih": "2026-12-25",
@@ -254,7 +254,7 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 15,
+   "sicaklik": 16,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-25T06:03:21.443Z",
+  "guncelleme": "2026-12-25T06:33:37.088Z",
   "liste": [
    {
     "ad": "Alkım Eczanesi",
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-25T06:03:22.401Z",
+  "guncelleme": "2026-12-25T06:33:38.201Z",
   "liste": [
    {
     "tur": "su",
@@ -809,11 +809,29 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Mut İlçesi Arıza sebebi ile Karşıyaka, Kale ve Barabanlı Mahallelerinin belirli kısımlarında kesinti yaşanmaktadır. 3 saat içerisnde suların verilmesi planlanmaktadır.",
+    "baslangic": "2026-12-25T06:14:01.000Z",
+    "bitis": "2026-12-25T09:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mut",
+      "ad": "Mut",
+      "mahalleler": [
+       "Barabanlı",
+       "Kale",
+       "Karşıyaka"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-25T06:03:26.287Z",
+  "guncelleme": "2026-12-25T06:33:42.964Z",
   "kalemler": {
    "gram": {
     "alis": 6031.12,
@@ -846,9 +864,9 @@
     "degisim": 1.32
    },
    "btc": {
-    "satis": 2568434,
-    "usd": 49752,
-    "degisim": 4.54
+    "satis": 2569085,
+    "usd": 49765,
+    "degisim": 4.11
    }
   },
   "altinlar": [
@@ -1709,7 +1727,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-25T05:33:28.542Z",
+  "guncelleme": "2026-12-25T06:33:45.875Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20629,7 +20647,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-25T05:34:18.250Z",
+    "guncelleme": "2026-12-25T06:34:29.563Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20711,7 +20729,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-25T05:34:19.458Z",
+    "guncelleme": "2026-12-25T06:34:30.798Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20793,7 +20811,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-25T05:34:20.672Z",
+    "guncelleme": "2026-12-25T06:34:32.044Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -20892,7 +20910,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-25T06:03:27.108Z",
+  "guncelleme": "2026-12-25T06:33:43.659Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -20900,15 +20918,11 @@
    },
    {
     "yol": "/haber/mersin-de-genclik-orgutleri-sokaga-indi-yoksulluga-ve-geleceksizlige-m-z29dy6/",
-    "sayi": 12
+    "sayi": 13
    },
    {
     "yol": "/",
     "sayi": 6
-   },
-   {
-    "yol": "/haber/mersin-idmanyurdu-nda-ikinci-yari-hazirliklari-basliyor-eiwggu/",
-    "sayi": 4
    },
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
@@ -20919,15 +20933,19 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/minibuslere-engelli-rampasi-zorunlulugu-arac-ureticilerine-getirilmeli-1u8oqww/",
-    "sayi": 2
-   },
-   {
     "yol": "/is-ilanlari/akdeniz/",
     "sayi": 2
    },
    {
+    "yol": "/haber/minibuslere-engelli-rampasi-zorunlulugu-arac-ureticilerine-getirilmeli-1u8oqww/",
+    "sayi": 2
+   },
+   {
     "yol": "/haber/mersin-de-haksiz-fiyat-artisina-karsi-market-denetimi-yapildi-uat8zz/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/toros-universitesi-nden-kalitede-buyuk-basari-2026-yilinda-tam-akred-dbebvc/",
     "sayi": 2
    },
    {
@@ -20987,6 +21005,10 @@
     "sayi": 1
    },
    {
+    "yol": "/kesintiler/silifke/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/mersin-de-ogrenciler-yetistirdikleri-sebzeleri-hasat-etti-jcue7r/",
     "sayi": 1
    },
@@ -21003,10 +21025,6 @@
     "sayi": 1
    },
    {
-    "yol": "/kesintiler/silifke/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/anamur-huzurevi-tamamlandi-vali-toros-yerinde-inceledi-1dyx0jy/",
     "sayi": 1
    },
@@ -21017,10 +21035,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-25T06:03:28.859Z",
+  "guncelleme": "2026-12-25T06:34:33.245Z",
   "deniz": {
    "sicaklik": 17.2,
-   "dalga": 0.48
+   "dalga": 0.5
   },
   "hava": {
    "aqi": 38,
@@ -21030,44 +21048,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-25T06:03:40.121Z",
+  "guncelleme": "2026-12-25T06:34:44.239Z",
   "giden": [
-   {
-    "no": [
-     "PC3011"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-25T06:05:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2453"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-25T06:25:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3620"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Milas Bodrum",
-    "planlanan": "2026-12-25T06:25:00.000Z",
-    "tahmini": null,
-    "kapi": "104",
-    "durum": "BOARDING",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3640"
@@ -21077,7 +21059,7 @@
     "planlanan": "2026-12-25T06:35:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21089,7 +21071,7 @@
     "planlanan": "2026-12-25T06:50:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21137,7 +21119,7 @@
     "planlanan": "2026-12-25T09:00:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21607,21 +21589,33 @@
     "kapi": "104",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3011"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-26T06:05:00.000Z",
+    "tahmini": null,
+    "kapi": "109",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2453"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-26T06:25:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "VF4086"
-    ],
-    "havayolu": "AJet",
-    "yer": "Ankara",
-    "planlanan": "2026-12-25T06:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2082"
@@ -22181,6 +22175,18 @@
     "havayolu": "THY",
     "yer": "İstanbul",
     "planlanan": "2026-12-26T05:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF4086"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2026-12-26T06:10:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
