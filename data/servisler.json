@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-25T01:02:48.158Z",
+ "guncelleme": "2026-12-25T01:20:02.814Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 15,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 16,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-25",
@@ -295,8 +295,8 @@
    "gunler": [
     {
      "tarih": "2026-12-25",
-     "min": 10,
-     "max": 18,
+     "min": 9,
+     "max": 19,
      "durum": "Açık"
     },
     {
@@ -308,8 +308,8 @@
     {
      "tarih": "2026-12-27",
      "min": 9,
-     "max": 12,
-     "durum": "Hafif yağmurlu"
+     "max": 13,
+     "durum": "Yağmurlu"
     },
     {
      "tarih": "2026-12-28",
@@ -326,8 +326,8 @@
    ]
   },
   "silifke": {
-   "sicaklik": 16,
-   "durum": "Bulutlu",
+   "sicaklik": 15,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-25",
@@ -345,7 +345,7 @@
      "tarih": "2026-12-27",
      "min": 10,
      "max": 13,
-     "durum": "Yağmurlu"
+     "durum": "Kuvvetli yağmur"
     },
     {
      "tarih": "2026-12-28",
@@ -363,25 +363,25 @@
   },
   "tarsus": {
    "sicaklik": 13,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-25",
-     "min": 12,
+     "min": 13,
      "max": 21,
-     "durum": "Yağmurlu"
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-26",
-     "min": 10,
+     "min": 11,
      "max": 18,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-27",
-     "min": 11,
+     "min": 10,
      "max": 16,
-     "durum": "Bulutlu"
+     "durum": "Yağmurlu"
     },
     {
      "tarih": "2026-12-28",
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-25T01:02:52.119Z",
+  "guncelleme": "2026-12-25T01:20:07.026Z",
   "liste": [
    {
     "ad": "Bal Eczanesi",
@@ -693,7 +693,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-25T01:02:53.313Z",
+  "guncelleme": "2026-12-25T01:20:08.255Z",
   "liste": [
    {
     "tur": "su",
@@ -20793,7 +20793,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-25T01:02:58.707Z",
+  "guncelleme": "2026-12-25T01:20:13.851Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -20808,11 +20808,11 @@
     "sayi": 4
    },
    {
-    "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
-    "sayi": 3
+    "yol": "/",
+    "sayi": 4
    },
    {
-    "yol": "/",
+    "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
     "sayi": 3
    },
    {
@@ -20922,7 +20922,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-25T01:03:01.892Z",
+  "guncelleme": "2026-12-25T01:20:15.638Z",
   "deniz": {
    "sicaklik": 17.3,
    "dalga": 0.5
@@ -20935,20 +20935,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-25T01:03:13.565Z",
+  "guncelleme": "2026-12-25T01:20:26.839Z",
   "giden": [
-   {
-    "no": [
-     "VF3149"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-25T01:10:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2475"
@@ -20958,7 +20946,7 @@
     "planlanan": "2026-12-25T01:30:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR KAPALI",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -20970,7 +20958,7 @@
     "planlanan": "2026-12-25T02:00:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21500,6 +21488,30 @@
     "kapi": "107",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3149"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-26T01:10:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1591"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Düsseldorf",
+    "planlanan": "2026-12-26T01:10:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
