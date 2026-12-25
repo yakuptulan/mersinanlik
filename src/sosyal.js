@@ -296,25 +296,23 @@ const W = 1080;
 const H = 1350;
 const kacis = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-function genislik(metin, boyut) {
+// Poppins'in gerçek harf genişlikleri (font dosyasından çıkarıldı). Tahmini ölçü "m" gibi
+// geniş harflerde yanılıp başlığı kartın dışına taşırıyordu (25 Aralık 2026).
+const HARF = JSON.parse(fs.readFileSync(new URL('./lib/poppins-genislik.json', import.meta.url), 'utf8'));
+export function genislik(metin, boyut, agirlik = 700) {
+  const tablo = HARF[agirlik] || HARF[700];
   let w = 0;
-  for (const c of metin) {
-    if (/[iıl'.,:;!|j]/.test(c)) w += 0.28;
-    else if (/[ftrI ]/.test(c)) w += 0.36;
-    else if (/[mwMW]/.test(c)) w += 0.9;
-    else if (/[A-ZÇĞİÖŞÜ0-9]/.test(c)) w += 0.7;
-    else w += 0.6;
-  }
+  for (const c of String(metin)) w += tablo[c] ?? 1; // bilinmeyen karakter: geniş say, taşmasın
   return w * boyut;
 }
 
-export function satirlara(metin, boyut, enFazla) {
-  const kelimeler = metin.split(/\s+/);
+export function satirlara(metin, boyut, enFazla, agirlik = 700) {
+  const kelimeler = String(metin).trim().split(/\s+/);
   const satirlar = [];
   let s = '';
   for (const k of kelimeler) {
     const dene = s ? s + ' ' + k : k;
-    if (genislik(dene, boyut) > enFazla && s) {
+    if (genislik(dene, boyut, agirlik) > enFazla && s) {
       satirlar.push(s);
       s = k;
     } else s = dene;
@@ -399,25 +397,27 @@ ${ozetSatir.map((s, i) => `<text x="64" y="${ozetBas + i * 46}" font-family="Pop
 // Özeti en fazla n satıra böler; sığmazsa son satırı "…" ile kapatır
 function ozetSatirlari(metin, boyut, genis, n) {
   if (!String(metin || '').trim()) return [];
-  const ilkCumle = (metin || '').split(/(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ"“])/)[0];
-  const tum = satirlara(ilkCumle, boyut, genis);
+  // "Op. Dr.", "Prof." gibi kısaltmaların noktası cümle sonu değildir
+  const ilkCumle = (metin || '').split(/(?<!(?:^|[\s(])(?:Op|Dr|Prof|Doç|Uzm|Av|Öğr|Gör|Üyesi|Yrd|Dt|Ecz|Müh|Sn|St|No|Mah|Cad|Sok|Sk|Blv|Alb|Yzb|Gen|vb|vs|[A-ZÇĞİÖŞÜ])\.)(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ"“])/)[0];
+  const tum = satirlara(ilkCumle, boyut, genis, 500);
   if (tum.length <= n) return tum;
   const kes = tum.slice(0, n);
   let son = kes[n - 1];
-  while (genislik(son + '…', boyut) > genis && son.includes(' ')) son = son.replace(/\s+\S*$/, '');
+  while (genislik(son + '…', boyut, 500) > genis && son.includes(' ')) son = son.replace(/\s+\S*$/, '');
   kes[n - 1] = son.replace(/[,;:]$/, '') + '…';
   return kes;
 }
 
 // ---------- Alternatif kart tasarımları ----------
-function baslikYerlestir(metin, enBuyuk, enKucuk, genis, enFazlaSatir) {
+export function baslikYerlestir(metin, enBuyuk, enKucuk, genis, enFazlaSatir) {
   let boyut = enBuyuk;
   let satir = satirlara(metin, boyut, genis);
-  while (satir.length > enFazlaSatir && boyut > enKucuk) {
-    boyut -= 4;
+  const sigmiyor = () => satir.length > enFazlaSatir || satir.some((x) => genislik(x, boyut) > genis);
+  // Önce enKucuk'e kadar küçült; yine sığmazsa satırları birleştirip taşırmak yerine biraz daha küçült
+  while (sigmiyor() && boyut > Math.min(enKucuk, 24)) {
+    boyut -= boyut > enKucuk ? 4 : 2;
     satir = satirlara(metin, boyut, genis);
   }
-  if (satir.length > enFazlaSatir) satir = [...satir.slice(0, enFazlaSatir - 1), satir.slice(enFazlaSatir - 1).join(' ')];
   return { boyut, satir, yuk: Math.round(boyut * 1.18) };
 }
 const yazi = (x, y, s, boyut, renk, agirlik = 700, ek = '') => `<text x="${x}" y="${y}" font-family="Poppins" font-weight="${agirlik}" font-size="${boyut}" fill="${renk}" ${ek}>${kacis(s)}</text>`;
@@ -493,7 +493,8 @@ ${yapayZeka ? yazi(sol, 76, 'Temsili görsel', 21, '#FFFFFF', 500, 'fill-opacity
 <g filter="url(#gl)" opacity="0.6">${satir.map((t, i) => yazi(sol, baslikIlk + i * yuk + 3, t, boyut, '#000')).join('')}</g>
 ${satir.map((t, i) => yazi(sol, baslikIlk + i * yuk, t, boyut, '#FFFFFF')).join('\n')}
 ${ozet.map((t, i) => yazi(sol, ozetBas + i * ozetYuk, t, 33, '#E3E9F6', 500)).join('\n')}
-${yazi(W - 60, H - 56, 'HABERİN TAMAMI  mersinanlik.com  →', 21, '#FFFFFF', 700, 'text-anchor="end" letter-spacing="1.5" fill-opacity="0.85"')}
+${yazi(W - 100, H - 56, 'HABERİN TAMAMI  mersinanlik.com', 21, '#FFFFFF', 700, 'text-anchor="end" letter-spacing="1" fill-opacity="0.85"')}
+<path d="M${W - 88} ${H - 63.5}h26m-9 -8l9 8l-9 8" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 ${yazi(sol, H - 56, tarih, 21, '#AEBBD9', 500)}
 </svg>`;
   }
