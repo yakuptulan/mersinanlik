@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T16:34:35.118Z",
+ "guncelleme": "2026-12-25T17:03:34.069Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 14,
@@ -802,7 +802,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-25T16:34:40.030Z",
+  "guncelleme": "2026-12-25T17:03:49.490Z",
   "liste": [
    {
     "tur": "su",
@@ -835,31 +835,15 @@
       ]
      }
     ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Erdemli ilçesi, Koyuncu mahallesine bağlı Güzeloluk Caddesi, Cabbarlı Sokak'ta elektrik hattı çalışması nedeniyle saat 20:00'ye kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-25T15:20:00.000Z",
-    "bitis": "2026-12-25T17:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "erdemli",
-      "ad": "Erdemli",
-      "mahalleler": [
-       "Koyuncu"
-      ]
-     }
-    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-25T16:34:42.421Z",
+  "guncelleme": "2026-12-25T17:03:52.169Z",
   "kalemler": {
    "gram": {
-    "alis": 6034.79,
-    "satis": 6035.89,
+    "alis": 6034.67,
+    "satis": 6035.76,
     "degisim": 0.01
    },
    "ceyrek": {
@@ -873,9 +857,9 @@
     "degisim": -0.02
    },
    "usd": {
-    "alis": 51.6105,
-    "satis": 51.6248,
-    "degisim": 0.01
+    "alis": 51.6113,
+    "satis": 51.6219,
+    "degisim": 0
    },
    "eur": {
     "alis": 55.2617,
@@ -888,17 +872,17 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2552368,
-    "usd": 49441,
-    "degisim": -0.58
+    "satis": 2555882,
+    "usd": 49509,
+    "degisim": -0.16
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 6034.79,
-    "satis": 6035.89,
+    "alis": 6034.67,
+    "satis": 6035.76,
     "degisim": 0.01
    },
    {
@@ -967,8 +951,8 @@
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 6004.62,
-    "satis": 6005.71,
+    "alis": 6004.49,
+    "satis": 6005.58,
     "degisim": 0.01
    },
    {
@@ -983,9 +967,9 @@
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.6105,
-    "satis": 51.6248,
-    "degisim": 0.01
+    "alis": 51.6113,
+    "satis": 51.6219,
+    "degisim": 0
    },
    {
     "k": "EUR",
@@ -1004,15 +988,15 @@
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.8586,
-    "satis": 59.8863,
+    "alis": 59.86,
+    "satis": 59.8862,
     "degisim": 0.05
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.7543,
-    "satis": 13.7604,
+    "alis": 13.7546,
+    "satis": 13.7603,
     "degisim": 0.03
    },
    {
@@ -1023,7 +1007,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-25 19:34:01"
+  "kaynakSaati": "2026-12-25 20:03:02"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20934,7 +20918,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-25T16:34:43.436Z",
+  "guncelleme": "2026-12-25T17:03:52.779Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -20946,7 +20930,7 @@
    },
    {
     "yol": "/haber/mersin-de-genclik-orgutleri-sokaga-indi-yoksulluga-ve-geleceksizlige-m-z29dy6/",
-    "sayi": 5
+    "sayi": 4
    },
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
@@ -20957,7 +20941,7 @@
     "sayi": 3
    },
    {
-    "yol": "/is-ilanlari/ilan-ver/",
+    "yol": "/kesintiler/",
     "sayi": 2
    },
    {
@@ -20973,7 +20957,11 @@
     "sayi": 2
    },
    {
-    "yol": "/kesintiler/",
+    "yol": "/is-ilanlari/ilan-ver/",
+    "sayi": 2
+   },
+   {
+    "yol": "/trafik/",
     "sayi": 2
    },
    {
@@ -20981,15 +20969,11 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/toroslar/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/tarsus-kadin-kapali-ceza-infaz-kurumu-ndan-anlamli-sergi-1gde57d/",
     "sayi": 1
    },
    {
-    "yol": "/trafik/",
+    "yol": "/is-ilanlari/toroslar/",
     "sayi": 1
    },
    {
@@ -21009,11 +20993,11 @@
     "sayi": 1
    },
    {
-    "yol": "/kesintiler/silifke/",
+    "yol": "/is-ilanlari/yenisehir/",
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/yenisehir/",
+    "yol": "/kesintiler/silifke/",
     "sayi": 1
    },
    {
@@ -21063,15 +21047,15 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-25T16:35:38.444Z",
+  "guncelleme": "2026-12-25T17:03:55.321Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.58
   },
   "hava": {
-   "aqi": 45,
-   "pm25": 23,
-   "pm10": 33.1,
+   "aqi": 44,
+   "pm25": 21.4,
+   "pm10": 35.3,
    "uvMax": 1.9
   }
  },
