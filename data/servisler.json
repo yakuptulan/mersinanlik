@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T10:33:13.631Z",
+ "guncelleme": "2026-12-25T11:03:50.093Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 20,
@@ -147,7 +147,7 @@
   },
   "camliyayla": {
    "sicaklik": 11,
-   "durum": "Parçalı bulutlu",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-25",
@@ -182,13 +182,13 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 19,
-   "durum": "Sağanak",
+   "sicaklik": 17,
+   "durum": "Kuvvetli sağanak",
    "gunler": [
     {
      "tarih": "2026-12-25",
      "min": 13,
-     "max": 19,
+     "max": 17,
      "durum": "Sağanak"
     },
     {
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 13,
-   "durum": "Parçalı bulutlu",
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-25",
@@ -255,7 +255,7 @@
   },
   "mezitli": {
    "sicaklik": 20,
-   "durum": "Parçalı bulutlu",
+   "durum": "Sağanak",
    "gunler": [
     {
      "tarih": "2026-12-25",
@@ -291,7 +291,7 @@
   },
   "mut": {
    "sicaklik": 19,
-   "durum": "Az bulutlu",
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-25",
@@ -327,7 +327,7 @@
   },
   "silifke": {
    "sicaklik": 17,
-   "durum": "Kuvvetli sağanak",
+   "durum": "Hafif sağanak",
    "gunler": [
     {
      "tarih": "2026-12-25",
@@ -362,8 +362,8 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 20,
-   "durum": "Az bulutlu",
+   "sicaklik": 21,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-25",
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-25T10:33:17.777Z",
+  "guncelleme": "2026-12-25T11:03:54.637Z",
   "liste": [
    {
     "ad": "Alkım Eczanesi",
@@ -792,20 +792,20 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-25T10:33:18.963Z",
+  "guncelleme": "2026-12-25T11:03:55.989Z",
   "liste": [
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "ERDEMLİ İLÇESİ,ADNAN MENDERES MAHALLESİNE BAĞLI AKBIYIK CADDESİ ARIZA NEDENİ SAAT 14:00 E KADAR SU KESİNTİSİ YAŞANACAKTIR",
-    "baslangic": "2026-12-25T08:15:00.000Z",
-    "bitis": "2026-12-25T11:00:00.000Z",
+    "aciklama": "Silifke ilçesi Göksu Mahallesi şebeke arızasından dolayı saat 17:00 a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-25T10:47:00.000Z",
+    "bitis": "2026-12-25T14:00:00.000Z",
     "ilceler": [
      {
-      "ilce": "erdemli",
-      "ad": "Erdemli",
+      "ilce": "silifke",
+      "ad": "Silifke",
       "mahalleler": [
-       "Adnan Menderes"
+       "Göksu"
       ]
      }
     ]
@@ -838,6 +838,40 @@
       "ad": "Mut",
       "mahalleler": [
        "Çortak"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "ERDEMLİ İLÇESİ,KOYUNCU MAHALLESİNE BAĞLI GÜZELOLUK CADDESİ,CABBARLI SOKAK ELEKTRİK HATTI ÇALIŞMASI NEDENİ İLE SAAT 17:00 E KADAR SU KESİNTİSİ YAŞANACAKTIR",
+    "baslangic": "2026-12-25T10:55:00.000Z",
+    "bitis": "2026-12-25T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Koyuncu"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Mut İlçesi şebeke vanası arızası sebebi ile Karşıyaka, Kale ve Barabanlı mahalleleri bir kısmınında su kesintisi yaşanmaktadır. 3 saat içerisinde suların verilmesi planlanmaktadır.",
+    "baslangic": "2026-12-26T10:50:00.000Z",
+    "bitis": "2026-12-25T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mut",
+      "ad": "Mut",
+      "mahalleler": [
+       "Barabanlı",
+       "Kale",
+       "Karşıyaka"
       ]
      }
     ]
@@ -20924,7 +20958,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-25T10:33:23.970Z",
+  "guncelleme": "2026-12-25T11:04:02.227Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -21057,33 +21091,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-25T10:34:12.769Z",
+  "guncelleme": "2026-12-25T11:04:04.308Z",
   "deniz": {
-   "sicaklik": 17.3,
+   "sicaklik": 17.4,
    "dalga": 0.58
   },
   "hava": {
-   "aqi": 39,
-   "pm25": 14.4,
-   "pm10": 25.7,
+   "aqi": 40,
+   "pm25": 14.8,
+   "pm10": 26.1,
    "uvMax": 1.9
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-25T10:34:24.517Z",
+  "guncelleme": "2026-12-25T11:04:16.070Z",
   "giden": [
-   {
-    "no": [
-     "PC3601"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Antalya",
-    "planlanan": "2026-12-25T10:40:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1856"
@@ -21091,9 +21113,9 @@
     "havayolu": "Pegasus",
     "yer": "Ercan",
     "planlanan": "2026-12-25T11:40:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-25T12:10:00.000Z",
     "kapi": "104",
-    "durum": "KONTUAR AÇIK",
+    "durum": "GECİKME",
     "hat": "dis"
    },
    {
@@ -21129,7 +21151,7 @@
     "planlanan": "2026-12-25T12:50:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -21153,7 +21175,7 @@
     "planlanan": "2026-12-25T13:35:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21611,21 +21633,21 @@
     "kapi": "108",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2085"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-26T10:55:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "XQ1371"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Düsseldorf",
-    "planlanan": "2026-12-25T10:40:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "dis"
-   },
    {
     "no": [
      "PC1855"
@@ -21633,9 +21655,9 @@
     "havayolu": "Pegasus",
     "yer": "Ercan",
     "planlanan": "2026-12-25T11:05:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-25T11:35:00.000Z",
     "kapi": "",
-    "durum": "",
+    "durum": "GECİKME",
     "hat": "dis"
    },
    {
