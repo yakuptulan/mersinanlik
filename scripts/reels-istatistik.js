@@ -26,3 +26,12 @@ for (const x of q) {
   console.log('REELS ' + JSON.stringify(sat));
 }
 try { const f = await g(`/${sayfa.id}?fields=followers_count,instagram_business_account{followers_count,username}`, sayfa.access_token); console.log('TAKIPCI ' + JSON.stringify({ fb: f.followers_count, ig: f.instagram_business_account?.followers_count })); } catch (e) { console.log('takipçi hata', e.message); }
+
+// Günlük yeni takipçi ve erişim (son 14 gün): reklamın ve videoların etkisini tarih tarih görmek için
+try {
+  const hesap = (await g(`/${sayfa.id}?fields=instagram_business_account`, sayfa.access_token)).instagram_business_account.id;
+  const bit = Math.floor(Date.now() / 1000), bas = bit - 14 * 86400;
+  for (const met of ['follower_count', 'reach']) {
+    try { const r = await g(`/${hesap}/insights?metric=${met}&period=day&since=${bas}&until=${bit}`); console.log(`GUNLUK ${met} ` + JSON.stringify((r.data?.[0]?.values || []).map((v) => [v.end_time.slice(0, 10), v.value]))); } catch (e) { console.log('GUNLUK', met, 'hata', e.message.slice(0, 120)); }
+  }
+} catch (e) { console.log('günlük hata', e.message); }
