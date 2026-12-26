@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T09:33:57.890Z",
+ "guncelleme": "2026-12-26T09:53:58.130Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 15,
@@ -543,7 +543,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-26T09:03:23.748Z",
+  "guncelleme": "2026-12-26T09:54:02.091Z",
   "liste": [
    {
     "ad": "Asena Eczanesi",
@@ -834,7 +834,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-26T09:34:12.304Z",
+  "guncelleme": "2026-12-26T09:54:03.144Z",
   "liste": [
    {
     "tur": "su",
@@ -21348,7 +21348,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-26T09:34:16.030Z",
+  "guncelleme": "2026-12-26T09:54:06.414Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -21376,10 +21376,6 @@
    },
    {
     "yol": "/ara/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/mersin-de-genclik-orgutleri-sokaga-indi-yoksulluga-ve-geleceksizlige-m-z29dy6/",
     "sayi": 2
    },
    {
@@ -21427,7 +21423,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/boltac-in-amedspor-a-destek-cagrisina-mersinli-taraftarlardan-tepki-heb5z1/",
+    "yol": "/haber/mersin-de-genclik-orgutleri-sokaga-indi-yoksulluga-ve-geleceksizlige-m-z29dy6/",
     "sayi": 1
    },
    {
@@ -21453,20 +21449,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-26T09:35:05.248Z",
+  "guncelleme": "2026-12-26T09:54:08.044Z",
   "deniz": {
    "sicaklik": 17.3,
-   "dalga": 0.42
+   "dalga": 0.44
   },
   "hava": {
    "aqi": 40,
    "pm25": 15.1,
    "pm10": 24.6,
-   "uvMax": 1.35
+   "uvMax": 1.1
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-26T09:03:44.296Z",
+  "guncelleme": "2026-12-26T09:54:19.569Z",
   "giden": [
    {
     "no": [
@@ -21477,7 +21473,7 @@
     "planlanan": "2026-12-26T10:00:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21489,7 +21485,7 @@
     "planlanan": "2026-12-26T10:30:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21501,7 +21497,7 @@
     "planlanan": "2026-12-26T10:55:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21513,7 +21509,7 @@
     "planlanan": "2026-12-26T11:55:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21947,45 +21943,21 @@
     "kapi": "103",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2085"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-27T09:40:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC3707"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Trabzon",
-    "planlanan": "2026-12-26T09:20:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3641"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Van",
-    "planlanan": "2026-12-26T09:25:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2456"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-26T09:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1855"
@@ -22000,10 +21972,10 @@
    },
    {
     "no": [
-     "TK2458"
+     "PC2086"
     ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-26T11:25:00.000Z",
     "tahmini": null,
     "kapi": "",
@@ -22012,10 +21984,10 @@
    },
    {
     "no": [
-     "PC2086"
+     "TK2458"
     ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
+    "havayolu": "THY",
+    "yer": "İstanbul",
     "planlanan": "2026-12-26T11:25:00.000Z",
     "tahmini": null,
     "kapi": "",
@@ -22060,10 +22032,10 @@
    },
    {
     "no": [
-     "VF1054"
+     "2S5398"
     ],
-    "havayolu": "AJet",
-    "yer": "Ercan",
+    "havayolu": "Southwind Airlines",
+    "yer": "Medine",
     "planlanan": "2026-12-26T15:10:00.000Z",
     "tahmini": null,
     "kapi": "",
@@ -22072,10 +22044,10 @@
    },
    {
     "no": [
-     "2S5398"
+     "VF1054"
     ],
-    "havayolu": "Southwind Airlines",
-    "yer": "Medine",
+    "havayolu": "AJet",
+    "yer": "Ercan",
     "planlanan": "2026-12-26T15:10:00.000Z",
     "tahmini": null,
     "kapi": "",
@@ -22449,6 +22421,18 @@
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-27T08:30:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2456"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-27T09:45:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
