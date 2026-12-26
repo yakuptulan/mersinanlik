@@ -3006,15 +3006,16 @@
    ]
   },
   "2026-12-26": {
-   "guncelleme": "2026-12-26T13:36:06.611Z",
-   "mersinHaber": 31,
-   "kendiYazimiz": 31,
-   "turkiyeDunya": 148,
-   "otomatik": 4,
+   "guncelleme": "2026-12-26T14:04:23.380Z",
+   "mersinHaber": 33,
+   "kendiYazimiz": 33,
+   "turkiyeDunya": 161,
+   "otomatik": 6,
    "otomatikTurler": {
-    "su": 2,
+    "su": 3,
     "hava": 1,
-    "piyasa": 1
+    "piyasa": 1,
+    "eczane": 1
    },
    "otomatikBasliklar": [
     {
@@ -3036,6 +3037,16 @@
      "baslik": "Tarsus'ta su kesintisi (26 Aralık): Yeşiltepe, 8 saat sürecek",
      "tur": "su",
      "saat": "10:36"
+    },
+    {
+     "baslik": "Silifke'de su kesintisi (26 Aralık): Sarıcalar ve Sayağzı, 8 saat sürecek",
+     "tur": "su",
+     "saat": "17:04"
+    },
+    {
+     "baslik": "Mersin nöbetçi eczaneler: 26 Aralık Cumartesi",
+     "tur": "eczane",
+     "saat": "17:04"
     }
    ],
    "gorsel": 29,
@@ -3043,8 +3054,7 @@
    "gezi": 0,
    "kaynakHatalari": [
     "tarim-mersin (fetch failed)",
-    "tarsus-universitesi (fetch failed)",
-    "haberturk-mersin (fetch failed)"
+    "tarsus-universitesi (fetch failed)"
    ]
   }
  }
