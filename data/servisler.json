@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T15:33:20.549Z",
+ "guncelleme": "2026-12-26T16:02:52.050Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -74,13 +74,13 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 13,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 12,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 11,
-     "max": 13,
+     "max": 12,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -110,13 +110,13 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 13,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 12,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 10,
-     "max": 13,
+     "max": 12,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -290,13 +290,13 @@
    ]
   },
   "mut": {
-   "sicaklik": 13,
+   "sicaklik": 12,
    "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 10,
-     "max": 13,
+     "max": 12,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -543,7 +543,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-26T15:33:24.361Z",
+  "guncelleme": "2026-12-26T16:02:54.939Z",
   "liste": [
    {
     "ad": "Asena Eczanesi",
@@ -711,17 +711,6 @@
     "saat": "26.12.2026 08:00 / 27.12.2026 08:00 nöbetçidir."
    },
    {
-    "ad": "Derman Eczanesi",
-    "bolge": "SİLİFKE",
-    "ilce": "silifke",
-    "adres": "ATAKENT MH. 5010 SK. NO:6AA",
-    "tarif": "ATAKENT ASM KARŞISI",
-    "telefon": "03247223334",
-    "lat": 36.404495,
-    "lon": 34.07069,
-    "saat": "26.12.2026 08:00 / 26.12.2026 19:00 nöbetçidir."
-   },
-   {
     "ad": "Fırat Eczanesi",
     "bolge": "SİLİFKE",
     "ilce": "silifke",
@@ -834,7 +823,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-26T15:33:25.276Z",
+  "guncelleme": "2026-12-26T16:02:55.842Z",
   "liste": [
    {
     "tur": "su",
@@ -889,6 +878,22 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Mut İlçesi ; Yapıntı Mahallemizde, bölgeyi besleyen ana isale hattında yaşanan tıkanıklık nedeniyle saat 00.00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-26T12:25:00.000Z",
+    "bitis": "2026-12-26T20:59:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mut",
+      "ad": "Mut",
+      "mahalleler": [
+       "Yapıntı"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "Silifke ilçesi Gazi Mahallesi şebeke arızasından dolayı saat 20:00'a kadar su kesintisi yaşanacaktır.",
     "baslangic": "2026-12-26T12:34:00.000Z",
     "bitis": "2026-12-26T17:00:00.000Z",
@@ -905,7 +910,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-26T15:33:29.724Z",
+  "guncelleme": "2026-12-26T16:02:58.150Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -938,9 +943,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2549364,
-    "usd": 49414,
-    "degisim": 0.19
+    "satis": 2545429,
+    "usd": 49338,
+    "degisim": -0.1
    }
   },
   "altinlar": [
@@ -1073,7 +1078,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-26 18:33:01"
+  "kaynakSaati": "2026-12-26 19:02:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -1997,7 +2002,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-26T13:03:15.493Z",
+  "guncelleme": "2026-12-26T16:03:01.460Z",
   "liste": [
    {
     "id": "1iqv2ge",
@@ -21284,7 +21289,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-26T15:33:30.617Z",
+  "guncelleme": "2026-12-26T16:02:58.804Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -21399,26 +21404,38 @@
     "sayi": 1
    },
    {
+    "yol": "/mahalle/toroslar/zeki-ayan/",
+    "sayi": 1
+   },
+   {
     "yol": "/is-ilanlari/akdeniz/",
+    "sayi": 1
+   },
+   {
+    "yol": "/video/mersin-en-kalabalik-mahalleler/",
+    "sayi": 1
+   },
+   {
+    "yol": "/nobetci-eczane/toroslar/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-26T15:34:17.393Z",
+  "guncelleme": "2026-12-26T16:03:01.460Z",
   "deniz": {
    "sicaklik": 17.3,
-   "dalga": 0.5
+   "dalga": 0.48
   },
   "hava": {
-   "aqi": 43,
-   "pm25": 20.8,
-   "pm10": 35.4,
+   "aqi": 46,
+   "pm25": 26.3,
+   "pm10": 39.3,
    "uvMax": 1.1
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-26T15:34:28.385Z",
+  "guncelleme": "2026-12-26T16:03:12.448Z",
   "giden": [
    {
     "no": [
@@ -21429,7 +21446,7 @@
     "planlanan": "2026-12-26T16:05:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21441,7 +21458,7 @@
     "planlanan": "2026-12-26T16:05:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "dis"
    },
    {
@@ -21453,7 +21470,7 @@
     "planlanan": "2026-12-26T17:35:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21921,6 +21938,18 @@
     "planlanan": "2026-12-27T15:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF4089"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2026-12-27T15:45:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
     "durum": "",
     "hat": "ic"
    }
