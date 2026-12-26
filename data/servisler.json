@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T12:33:03.041Z",
+ "guncelleme": "2026-12-26T13:03:04.905Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 16,
@@ -111,13 +111,13 @@
   },
   "bozyazi": {
    "sicaklik": 15,
-   "durum": "Hafif sağanak",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 10,
      "max": 15,
-     "durum": "Az bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-27",
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 9,
-   "durum": "Hafif sağanak",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
@@ -254,13 +254,13 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 16,
+   "sicaklik": 15,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 11,
-     "max": 16,
+     "max": 15,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -290,14 +290,14 @@
    ]
   },
   "mut": {
-   "sicaklik": 16,
-   "durum": "Az bulutlu",
+   "sicaklik": 15,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 9,
-     "max": 16,
-     "durum": "Parçalı bulutlu"
+     "max": 15,
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-27",
@@ -543,7 +543,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-26T12:33:06.874Z",
+  "guncelleme": "2026-12-26T13:03:08.441Z",
   "liste": [
    {
     "ad": "Asena Eczanesi",
@@ -834,25 +834,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-26T12:33:07.865Z",
+  "guncelleme": "2026-12-26T13:03:09.564Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Silifke ilçesi Sarıcalar ve sayağzi mahallesi şebeke arizasindan dolayı saat 16:00 a kadar su kesintisi yaşanacaktır",
-    "baslangic": "2026-12-26T08:49:47.000Z",
-    "bitis": "2026-12-26T13:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "silifke",
-      "ad": "Silifke",
-      "mahalleler": [
-       "Sarıcalar",
-       "Sayağzı"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -866,38 +849,6 @@
       "mahalleler": [
        "Beydeğirmeni",
        "Tozkoparan Zahit"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Yenişehir İlçesi Akkent mahallesi 2369 sokakta oluşan arıza nedeniyle saat 16.00'a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-26T10:53:55.000Z",
-    "bitis": "2026-12-26T13:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "yenisehir",
-      "ad": "Yenişehir",
-      "mahalleler": [
-       "Akkent"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Erdemli İlçesi Kızkalesi Mahallesi D400 karayolu üstünü besleyen içme suyu tesisinde oluşan arızadan kaynaklı 26/12/2026 saat 16:00 a kadar D400 karayolu üstünde yüksek kotlarda bulunan hanelerde su rezerv yetersizliği yaşanacaktır.",
-    "baslangic": "2026-12-26T09:25:00.000Z",
-    "bitis": "2026-12-26T13:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "erdemli",
-      "ad": "Erdemli",
-      "mahalleler": [
-       "Kızkalesi"
       ]
      }
     ]
@@ -933,11 +884,27 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Silifke ilçesi Gazi Mahallesi şebeke arızasından dolayı saat 20:00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-26T12:34:00.000Z",
+    "bitis": "2026-12-26T17:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "silifke",
+      "ad": "Silifke",
+      "mahalleler": [
+       "Gazi"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-26T12:33:11.550Z",
+  "guncelleme": "2026-12-26T13:03:11.863Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -970,9 +937,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2538717,
-    "usd": 49208,
-    "degisim": -2.36
+    "satis": 2539509,
+    "usd": 49223,
+    "degisim": -1.41
    }
   },
   "altinlar": [
@@ -1105,7 +1072,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-26 15:33:01"
+  "kaynakSaati": "2026-12-26 16:03:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -2029,7 +1996,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-26T10:03:14.847Z",
+  "guncelleme": "2026-12-26T13:03:15.493Z",
   "liste": [
    {
     "id": "1iqv2ge",
@@ -21316,11 +21283,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-26T12:33:12.212Z",
+  "guncelleme": "2026-12-26T13:03:12.562Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
-    "sayi": 15
+    "sayi": 16
    },
    {
     "yol": "/haber/mersin-de-yarin-kuvvetli-yagmur-bekleniyor-td0b5a/",
@@ -21331,12 +21298,24 @@
     "sayi": 4
    },
    {
+    "yol": "/",
+    "sayi": 3
+   },
+   {
     "yol": "/haber/mersinli-sporcudan-dunya-capinda-bronz-madalya-1j4ftt5/",
     "sayi": 3
    },
    {
-    "yol": "/",
-    "sayi": 3
+    "yol": "/ara/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/mezitli-ye-yapilacak-24-derslikli-fen-lisesi-ve-tesisler-icin-protokol-1v382wk/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/mersin-de-asgari-ucretin-ardindan-tarim-iscilerinin-yevmiyesi-merak-ed-74a8ne/",
+    "sayi": 2
    },
    {
     "yol": "/trafik/",
@@ -21347,31 +21326,7 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-de-asgari-ucretin-ardindan-tarim-iscilerinin-yevmiyesi-merak-ed-74a8ne/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/mezitli-ye-yapilacak-24-derslikli-fen-lisesi-ve-tesisler-icin-protokol-1v382wk/",
-    "sayi": 2
-   },
-   {
-    "yol": "/ara/",
-    "sayi": 2
-   },
-   {
     "yol": "/haber/minibuslere-engelli-rampasi-zorunlulugu-arac-ureticilerine-getirilmeli-1u8oqww/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/7-ilceden-gececek-mut-mersin-dogal-gaz-hatti-nda-ilk-kazma-icin-geri-s-zxi2rp/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/akdeniz-deki-silahli-kavgada-3-tutuklama-772syb/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/tarsus-kadin-kapali-ceza-infaz-kurumu-ndan-anlamli-sergi-1gde57d/",
     "sayi": 1
    },
    {
@@ -21379,7 +21334,15 @@
     "sayi": 1
    },
    {
+    "yol": "/is-ilanlari/ilan-ver/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/tarsus-ta-yilbasi-pazari-nda-arda-guler-ismi-kafalari-karistirdi-hi75zt/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/tarsus-kadin-kapali-ceza-infaz-kurumu-ndan-anlamli-sergi-1gde57d/",
     "sayi": 1
    },
    {
@@ -21407,26 +21370,38 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/akdeniz-deki-silahli-kavgada-3-tutuklama-772syb/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/7-ilceden-gececek-mut-mersin-dogal-gaz-hatti-nda-ilk-kazma-icin-geri-s-zxi2rp/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/mersin-de-yilbasi-fuari-ziyaretcilerini-agirlamaya-basladi-1caj5lv/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/akdeniz/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-26T12:33:58.559Z",
+  "guncelleme": "2026-12-26T13:03:15.493Z",
   "deniz": {
    "sicaklik": 17.3,
-   "dalga": 0.58
+   "dalga": 0.56
   },
   "hava": {
    "aqi": 40,
-   "pm25": 14.9,
-   "pm10": 24.2,
+   "pm25": 15.8,
+   "pm10": 24.6,
    "uvMax": 1.1
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-26T12:34:09.552Z",
+  "guncelleme": "2026-12-26T13:03:26.485Z",
   "giden": [
    {
     "no": [
@@ -21437,7 +21412,7 @@
     "planlanan": "2026-12-26T13:30:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21898,18 +21873,6 @@
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "TK2460"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-26T12:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2084"
