@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-26T08:03:25.107Z",
+ "guncelleme": "2026-12-26T08:34:11.918Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 15,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
@@ -74,7 +74,7 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 15,
+   "sicaklik": 16,
    "durum": "Hafif sağanak",
    "gunler": [
     {
@@ -290,8 +290,8 @@
    ]
   },
   "mut": {
-   "sicaklik": 12,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 13,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
@@ -326,7 +326,7 @@
    ]
   },
   "silifke": {
-   "sicaklik": 15,
+   "sicaklik": 16,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -834,7 +834,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-26T08:03:29.469Z",
+  "guncelleme": "2026-12-26T08:34:26.648Z",
   "liste": [
    {
     "tur": "su",
@@ -903,6 +903,22 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Mezitli İlçesi Fatih Mahallesi'nde oluşan şebeke arızası nedeniyle Fatih mahallesinde saat 14.30'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-26T08:20:54.000Z",
+    "bitis": "2026-12-26T11:30:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mezitli",
+      "ad": "Mezitli",
+      "mahalleler": [
+       "Fatih"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "Tarsus Taşobası Mahallesi ana isale hattındaki arıza nedeniyle saat 12:00'a kadar su kesintisi yaşanacaktır.",
     "baslangic": "2026-12-26T06:20:00.000Z",
     "bitis": "2026-12-26T09:00:00.000Z",
@@ -931,11 +947,44 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Çamlıyayla ilçesi Cumayakası Mahallesi ve Kale Mahallesi geneli şebeke hattında oluşan sebebiyle saat 14.00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-26T08:19:56.000Z",
+    "bitis": "2026-12-26T11:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "camliyayla",
+      "ad": "Çamlıyayla",
+      "mahalleler": [
+       "Cumayakası",
+       "Kale"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Çamlıyayla ilçesi fakılar Mahallesi çakırlı mevki çakırlı orman lojmanları şebeke hattında oluşan arıza sebebiyle saat 15:00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-26T08:30:00.000Z",
+    "bitis": "2026-12-26T12:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "camliyayla",
+      "ad": "Çamlıyayla",
+      "mahalleler": [
+       "Fakılar"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-26T08:03:34.404Z",
+  "guncelleme": "2026-12-26T08:34:29.859Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -968,9 +1017,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2539125,
-    "usd": 49194,
-    "degisim": -1.49
+    "satis": 2536095,
+    "usd": 49135,
+    "degisim": -1.45
    }
   },
   "altinlar": [
@@ -1103,7 +1152,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-26 11:03:01"
+  "kaynakSaati": "2026-12-26 11:34:02"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -2131,7 +2180,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-26T07:34:13.324Z",
+  "guncelleme": "2026-12-26T08:34:32.496Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21051,7 +21100,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-26T07:34:57.391Z",
+    "guncelleme": "2026-12-26T08:35:15.829Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -21133,7 +21182,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-26T07:34:58.669Z",
+    "guncelleme": "2026-12-26T08:35:17.125Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21215,7 +21264,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-26T07:34:59.963Z",
+    "guncelleme": "2026-12-26T08:35:18.436Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21314,11 +21363,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-26T08:03:35.010Z",
+  "guncelleme": "2026-12-26T08:34:30.327Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
-    "sayi": 17
+    "sayi": 15
    },
    {
     "yol": "/haber/mersin-de-yarin-kuvvetli-yagmur-bekleniyor-td0b5a/",
@@ -21326,7 +21375,7 @@
    },
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
-    "sayi": 5
+    "sayi": 4
    },
    {
     "yol": "/haber/mersinli-sporcudan-dunya-capinda-bronz-madalya-1j4ftt5/",
@@ -21357,7 +21406,7 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-de-gulnar-oteli-gastronomi-konagina-michelin-odulu-1fmhk5y/",
+    "yol": "/haber/minibuslere-engelli-rampasi-zorunlulugu-arac-ureticilerine-getirilmeli-1u8oqww/",
     "sayi": 1
    },
    {
@@ -21365,7 +21414,7 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/ilan-ver/",
+    "yol": "/haber/tarsus-kadin-kapali-ceza-infaz-kurumu-ndan-anlamli-sergi-1gde57d/",
     "sayi": 1
    },
    {
@@ -21373,15 +21422,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/tarsus-kadin-kapali-ceza-infaz-kurumu-ndan-anlamli-sergi-1gde57d/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/7-ilceden-gececek-mut-mersin-dogal-gaz-hatti-nda-ilk-kazma-icin-geri-s-zxi2rp/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/boltac-in-amedspor-a-destek-cagrisina-mersinli-taraftarlardan-tepki-heb5z1/",
     "sayi": 1
    },
    {
@@ -21397,7 +21438,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-de-iki-akrabasini-tabancayla-olduren-sanik-yargilaniyor-11rg9fm/",
+    "yol": "/haber/boltac-in-amedspor-a-destek-cagrisina-mersinli-taraftarlardan-tepki-heb5z1/",
     "sayi": 1
    },
    {
@@ -21405,7 +21446,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/minibuslere-engelli-rampasi-zorunlulugu-arac-ureticilerine-getirilmeli-1u8oqww/",
+    "yol": "/haber/mersin-de-iki-akrabasini-tabancayla-olduren-sanik-yargilaniyor-11rg9fm/",
     "sayi": 1
    },
    {
@@ -21423,7 +21464,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-26T08:03:36.814Z",
+  "guncelleme": "2026-12-26T08:35:19.637Z",
   "deniz": {
    "sicaklik": 17.3,
    "dalga": 0.44
