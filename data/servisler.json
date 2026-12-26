@@ -1,14 +1,14 @@
 {
- "guncelleme": "2026-12-26T14:33:43.871Z",
+ "guncelleme": "2026-12-26T15:03:43.611Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 14,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 12,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 12,
-     "max": 14,
+     "max": 13,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -110,13 +110,13 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 15,
-   "durum": "Az bulutlu",
+   "sicaklik": 13,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 10,
-     "max": 15,
+     "max": 13,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -218,13 +218,13 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 8,
+   "sicaklik": 6,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 5,
-     "max": 8,
+     "max": 7,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -290,13 +290,13 @@
    ]
   },
   "mut": {
-   "sicaklik": 14,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 13,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 10,
-     "max": 14,
+     "max": 13,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -834,8 +834,41 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-26T14:33:49.937Z",
+  "guncelleme": "2026-12-26T15:03:58.438Z",
   "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Gülnar ilçesi Büyükeceli Mahallesi sahil kısmını besleyen içme suyu şebeke hattındaki arızadan dolayı saat 20.00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-26T14:54:37.000Z",
+    "bitis": "2026-12-26T17:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "gulnar",
+      "ad": "Gülnar",
+      "mahalleler": [
+       "Beşparmak Adası",
+       "Büyükeceli"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Mut ilçesi Burunköy mahallesini besleyen pompa hattındaki arıza sebebi ile 27.12.2026 saat 12:00 kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-26T14:55:00.000Z",
+    "bitis": "2026-12-27T09:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mut",
+      "ad": "Mut",
+      "mahalleler": [
+       "Burunköy"
+      ]
+     }
+    ]
+   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -849,38 +882,6 @@
       "mahalleler": [
        "Sarıcalar",
        "Sayağzı"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "MUT İLÇESİ YAPINTI MAHALLESİNİ BESLEYEN ANA İSALE HATTINDA YAŞANAN TIKANIKLIK SEBEBİ İLE 18:00 KADAR SU KESİNTİSİ YAŞANACAKTIR.",
-    "baslangic": "2026-12-26T12:25:00.000Z",
-    "bitis": "2026-12-26T15:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "mut",
-      "ad": "Mut",
-      "mahalleler": [
-       "Yapıntı"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Tarsus İlçesi Yeşiltepe Mahallesi Yatırımlar ve İnşaat Dairesi Başkanlığı uhdesinde yürütülen altyapı çalışmasında oluşan içme suyu arıza onarım faaliyetlerine bağlı 18:00 kadar içme su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-26T07:30:00.000Z",
-    "bitis": "2026-12-26T15:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "tarsus",
-      "ad": "Tarsus",
-      "mahalleler": [
-       "Yeşiltepe"
       ]
      }
     ]
@@ -904,7 +905,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-26T14:33:52.464Z",
+  "guncelleme": "2026-12-26T15:04:01.406Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -937,9 +938,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2545301,
-    "usd": 49336,
-    "degisim": -0.72
+    "satis": 2543325,
+    "usd": 49297,
+    "degisim": -0.32
    }
   },
   "altinlar": [
@@ -1072,7 +1073,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-26 17:33:02"
+  "kaynakSaati": "2026-12-26 18:03:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -21283,7 +21284,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-26T14:33:53.446Z",
+  "guncelleme": "2026-12-26T15:04:03.218Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -21412,15 +21413,15 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-26T14:34:43.108Z",
+  "guncelleme": "2026-12-26T15:04:05.396Z",
   "deniz": {
    "sicaklik": 17.3,
    "dalga": 0.52
   },
   "hava": {
-   "aqi": 42,
-   "pm25": 19.2,
-   "pm10": 29.4,
+   "aqi": 43,
+   "pm25": 20.8,
+   "pm10": 35.4,
    "uvMax": 1.1
   }
  },
