@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T12:03:34.884Z",
+ "guncelleme": "2026-12-26T12:33:03.041Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 16,
@@ -38,14 +38,14 @@
    ]
   },
   "anamur": {
-   "sicaklik": 17,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 15,
+   "durum": "Hafif sağanak",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 10,
-     "max": 17,
-     "durum": "Parçalı bulutlu"
+     "max": 15,
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-27",
@@ -74,13 +74,13 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 17,
+   "sicaklik": 16,
    "durum": "Hafif sağanak",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 11,
-     "max": 17,
+     "max": 16,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -290,7 +290,7 @@
    ]
   },
   "mut": {
-   "sicaklik": 15,
+   "sicaklik": 16,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -327,7 +327,7 @@
   },
   "silifke": {
    "sicaklik": 16,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
@@ -543,7 +543,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-26T11:33:45.925Z",
+  "guncelleme": "2026-12-26T12:33:06.874Z",
   "liste": [
    {
     "ad": "Asena Eczanesi",
@@ -834,7 +834,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-26T12:03:49.250Z",
+  "guncelleme": "2026-12-26T12:33:07.865Z",
   "liste": [
    {
     "tur": "su",
@@ -905,6 +905,22 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "MUT İLÇESİ YAPINTI MAHALLESİNİ BESLEYEN ANA İSALE HATTINDA YAŞANAN TIKANIKLIK SEBEBİ İLE 18:00 KADAR SU KESİNTİSİ YAŞANACAKTIR.",
+    "baslangic": "2026-12-26T12:25:00.000Z",
+    "bitis": "2026-12-26T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mut",
+      "ad": "Mut",
+      "mahalleler": [
+       "Yapıntı"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "Tarsus İlçesi Yeşiltepe Mahallesi Yatırımlar ve İnşaat Dairesi Başkanlığı uhdesinde yürütülen altyapı çalışmasında oluşan içme suyu arıza onarım faaliyetlerine bağlı 18:00 kadar içme su kesintisi yaşanacaktır.",
     "baslangic": "2026-12-26T07:30:00.000Z",
     "bitis": "2026-12-26T15:00:00.000Z",
@@ -921,7 +937,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-26T12:03:51.428Z",
+  "guncelleme": "2026-12-26T12:33:11.550Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -954,9 +970,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2540082,
-    "usd": 49235,
-    "degisim": -2.15
+    "satis": 2538717,
+    "usd": 49208,
+    "degisim": -2.36
    }
   },
   "altinlar": [
@@ -1089,7 +1105,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-26 15:03:01"
+  "kaynakSaati": "2026-12-26 15:33:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -2117,7 +2133,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-26T11:33:52.662Z",
+  "guncelleme": "2026-12-26T12:33:14.214Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21037,7 +21053,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-26T11:34:34.823Z",
+    "guncelleme": "2026-12-26T12:33:54.928Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -21119,7 +21135,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-26T11:34:36.054Z",
+    "guncelleme": "2026-12-26T12:33:56.140Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21201,7 +21217,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-26T11:34:37.295Z",
+    "guncelleme": "2026-12-26T12:33:57.358Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21300,11 +21316,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-26T12:03:52.094Z",
+  "guncelleme": "2026-12-26T12:33:12.212Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
-    "sayi": 17
+    "sayi": 15
    },
    {
     "yol": "/haber/mersin-de-yarin-kuvvetli-yagmur-bekleniyor-td0b5a/",
@@ -21312,7 +21328,7 @@
    },
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
-    "sayi": 5
+    "sayi": 4
    },
    {
     "yol": "/haber/mersinli-sporcudan-dunya-capinda-bronz-madalya-1j4ftt5/",
@@ -21335,6 +21351,10 @@
     "sayi": 2
    },
    {
+    "yol": "/haber/mezitli-ye-yapilacak-24-derslikli-fen-lisesi-ve-tesisler-icin-protokol-1v382wk/",
+    "sayi": 2
+   },
+   {
     "yol": "/ara/",
     "sayi": 2
    },
@@ -21347,15 +21367,15 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/akdeniz-deki-silahli-kavgada-3-tutuklama-772syb/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/tarsus-kadin-kapali-ceza-infaz-kurumu-ndan-anlamli-sergi-1gde57d/",
     "sayi": 1
    },
    {
     "yol": "/haber/mersin-de-yilbasi-hediyesi-arayisi-basladi-sevdiklerinize-hangi-hediye-vdmkys/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/yenisehir/",
     "sayi": 1
    },
    {
@@ -21387,20 +21407,16 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mezitli-ye-yapilacak-24-derslikli-fen-lisesi-ve-tesisler-icin-protokol-1v382wk/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/mersin-de-yilbasi-fuari-ziyaretcilerini-agirlamaya-basladi-1caj5lv/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-26T12:03:53.561Z",
+  "guncelleme": "2026-12-26T12:33:58.559Z",
   "deniz": {
    "sicaklik": 17.3,
-   "dalga": 0.46
+   "dalga": 0.58
   },
   "hava": {
    "aqi": 40,
@@ -21410,32 +21426,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-26T12:04:04.588Z",
+  "guncelleme": "2026-12-26T12:34:09.552Z",
   "giden": [
-   {
-    "no": [
-     "TK2459"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-26T12:10:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC2087"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-26T12:15:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2461"
@@ -21445,7 +21437,7 @@
     "planlanan": "2026-12-26T13:30:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21457,7 +21449,7 @@
     "planlanan": "2026-12-26T15:20:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21891,6 +21883,18 @@
     "kapi": "102",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2459"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-27T12:10:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
