@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T10:32:52.124Z",
+ "guncelleme": "2026-12-26T11:03:09.370Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 16,
@@ -110,13 +110,13 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 17,
+   "sicaklik": 16,
    "durum": "Hafif sağanak",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 10,
-     "max": 17,
+     "max": 16,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -363,7 +363,7 @@
   },
   "tarsus": {
    "sicaklik": 16,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
@@ -543,7 +543,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-26T10:32:55.806Z",
+  "guncelleme": "2026-12-26T11:03:13.705Z",
   "liste": [
    {
     "ad": "Asena Eczanesi",
@@ -834,7 +834,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-26T10:32:56.896Z",
+  "guncelleme": "2026-12-26T11:03:14.758Z",
   "liste": [
    {
     "tur": "su",
@@ -904,6 +904,39 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi, Tozkoparan mahallesi ana isale hattında meydana gelen arızadan kaynaklı Tozkoparan ve Beydeğirmeni mahallesinde saat 17:00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-26T10:43:00.000Z",
+    "bitis": "2026-12-26T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Beydeğirmeni",
+       "Tozkoparan Zahit"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Yenişehir İlçesi Akkent mahallesi 2369 sokakta oluşan arıza nedeniyle saat 16.00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-26T10:53:55.000Z",
+    "bitis": "2026-12-26T13:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "yenisehir",
+      "ad": "Yenişehir",
+      "mahalleler": [
+       "Akkent"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "Erdemli İlçesi Kızkalesi Mahallesi D400 karayolu üstünü besleyen içme suyu tesisinde oluşan arızadan kaynaklı 26/12/2026 saat 16:00 a kadar D400 karayolu üstünde yüksek kotlarda bulunan hanelerde su rezerv yetersizliği yaşanacaktır.",
     "baslangic": "2026-12-26T09:25:00.000Z",
     "bitis": "2026-12-26T13:00:00.000Z",
@@ -936,23 +969,6 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "Çamlıyayla ilçesi Cumayakası Mahallesi ve Kale Mahallesi geneli şebeke hattında oluşan sebebiyle saat 14.00'a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-26T08:19:56.000Z",
-    "bitis": "2026-12-26T11:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "camliyayla",
-      "ad": "Çamlıyayla",
-      "mahalleler": [
-       "Cumayakası",
-       "Kale"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
     "aciklama": "Çamlıyayla ilçesi fakılar Mahallesi çakırlı mevki çakırlı orman lojmanları şebeke hattında oluşan arıza sebebiyle saat 15:00'a kadar su kesintisi yaşanacaktır.",
     "baslangic": "2026-12-26T08:30:00.000Z",
     "bitis": "2026-12-26T12:00:00.000Z",
@@ -969,7 +985,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-26T10:33:01.819Z",
+  "guncelleme": "2026-12-26T11:03:19.080Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -1002,9 +1018,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2524457,
-    "usd": 48910,
-    "degisim": -3.09
+    "satis": 2544081,
+    "usd": 49312,
+    "degisim": -1.99
    }
   },
   "altinlar": [
@@ -1137,7 +1153,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-26 13:32:01"
+  "kaynakSaati": "2026-12-26 14:03:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -21348,7 +21364,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-26T10:33:02.361Z",
+  "guncelleme": "2026-12-26T11:03:20.162Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -21391,15 +21407,15 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/yenisehir/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/mersin-de-yilbasi-hediyesi-arayisi-basladi-sevdiklerinize-hangi-hediye-vdmkys/",
     "sayi": 1
    },
    {
     "yol": "/haber/tarsus-kadin-kapali-ceza-infaz-kurumu-ndan-anlamli-sergi-1gde57d/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/yenisehir/",
     "sayi": 1
    },
    {
@@ -21449,33 +21465,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-26T10:33:49.169Z",
+  "guncelleme": "2026-12-26T11:03:21.644Z",
   "deniz": {
    "sicaklik": 17.3,
    "dalga": 0.44
   },
   "hava": {
-   "aqi": 40,
-   "pm25": 14.8,
-   "pm10": 23.9,
+   "aqi": 39,
+   "pm25": 14.4,
+   "pm10": 23.8,
    "uvMax": 1.1
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-26T10:34:00.182Z",
+  "guncelleme": "2026-12-26T11:03:32.648Z",
   "giden": [
-   {
-    "no": [
-     "PC2085"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-26T10:55:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1856"
@@ -21941,6 +21945,18 @@
     "planlanan": "2026-12-27T10:30:00.000Z",
     "tahmini": null,
     "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2087"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-27T10:35:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
     "durum": "",
     "hat": "ic"
    }
