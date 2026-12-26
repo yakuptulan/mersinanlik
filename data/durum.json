@@ -15,17 +15,21 @@
   },
   "tarim-mersin": {
    "hata": "fetch failed",
-   "zaman": "2026-12-26T06:02:34.920Z"
+   "zaman": "2026-12-26T06:32:40.104Z"
   },
   "tarsus-universitesi": {
    "hata": "fetch failed",
-   "zaman": "2026-12-26T06:02:45.413Z"
+   "zaman": "2026-12-26T06:32:50.598Z"
+  },
+  "haberturk-mersin": {
+   "hata": "fetch failed",
+   "zaman": "2026-12-26T06:32:13.206Z"
   }
  },
  "gorsel": {
   "gun": "2026-12-26",
-  "adet": 1,
-  "premium": 1
+  "adet": 2,
+  "premium": 2
  },
  "kurumGorulen": {
   "mersin-buyuksehir": [
@@ -1003,11 +1007,27 @@
   ]
  },
  "trendler": {
-  "guncelleme": "2026-12-26T06:02:53.715Z",
+  "guncelleme": "2026-12-26T06:33:02.519Z",
   "liste": [
    {
-    "baslik": "a.101",
+    "baslik": "can uzun",
+    "trafik": 20000
+   },
+   {
+    "baslik": "alacabel tüneli",
     "trafik": 100
+   },
+   {
+    "baslik": "çiğ süt",
+    "trafik": 1000
+   },
+   {
+    "baslik": "prim",
+    "trafik": 20000
+   },
+   {
+    "baslik": "a.101",
+    "trafik": 200
    },
    {
     "baslik": "alanya hava durumu",
@@ -1027,23 +1047,7 @@
    },
    {
     "baslik": "giresun hava durumu",
-    "trafik": 100
-   },
-   {
-    "baslik": "anayasa mahkemesi",
-    "trafik": 100
-   },
-   {
-    "baslik": "hava durumu konya",
     "trafik": 200
-   },
-   {
-    "baslik": "wetter",
-    "trafik": 200
-   },
-   {
-    "baslik": "fındık",
-    "trafik": 100
    }
   ]
  },
