@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T11:03:09.370Z",
+ "guncelleme": "2026-12-26T11:33:42.549Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 16,
@@ -61,15 +61,15 @@
     },
     {
      "tarih": "2026-12-29",
-     "min": 9,
-     "max": 14,
+     "min": 10,
+     "max": 13,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-30",
-     "min": 6,
-     "max": 15,
-     "durum": "Az bulutlu"
+     "min": 7,
+     "max": 16,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -97,15 +97,15 @@
     },
     {
      "tarih": "2026-12-29",
-     "min": 10,
+     "min": 9,
      "max": 14,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-30",
-     "min": 8,
+     "min": 9,
      "max": 16,
-     "durum": "Az bulutlu"
+     "durum": "Açık"
     }
    ]
   },
@@ -146,13 +146,13 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 7,
-   "durum": "Bulutlu",
+   "sicaklik": 6,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 3,
-     "max": 7,
+     "max": 6,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -169,21 +169,21 @@
     },
     {
      "tarih": "2026-12-29",
-     "min": 0,
-     "max": 6,
+     "min": 1,
+     "max": 5,
      "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-30",
-     "min": -3,
+     "min": -4,
      "max": 6,
-     "durum": "Bulutlu"
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
   "erdemli": {
    "sicaklik": 15,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 10,
-   "durum": "Sağanak",
+   "durum": "Hafif sağanak",
    "gunler": [
     {
      "tarih": "2026-12-26",
@@ -254,8 +254,8 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 16,
-   "durum": "Bulutlu",
+   "sicaklik": 15,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
@@ -314,20 +314,20 @@
     {
      "tarih": "2026-12-29",
      "min": 6,
-     "max": 12,
+     "max": 13,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-30",
      "min": 3,
      "max": 12,
-     "durum": "Parçalı bulutlu"
+     "durum": "Az bulutlu"
     }
    ]
   },
   "silifke": {
    "sicaklik": 16,
-   "durum": "Parçalı bulutlu",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
@@ -350,14 +350,14 @@
     {
      "tarih": "2026-12-29",
      "min": 6,
-     "max": 15,
+     "max": 14,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-30",
      "min": 6,
      "max": 14,
-     "durum": "Az bulutlu"
+     "durum": "Açık"
     }
    ]
   },
@@ -422,13 +422,13 @@
     {
      "tarih": "2026-12-29",
      "min": 8,
-     "max": 14,
+     "max": 12,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-30",
-     "min": 6,
-     "max": 14,
+     "min": 7,
+     "max": 13,
      "durum": "Parçalı bulutlu"
     }
    ]
@@ -458,13 +458,13 @@
     {
      "tarih": "2026-12-29",
      "min": 8,
-     "max": 14,
+     "max": 12,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-30",
-     "min": 6,
-     "max": 14,
+     "min": 7,
+     "max": 13,
      "durum": "Parçalı bulutlu"
     }
    ]
@@ -543,7 +543,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-26T11:03:13.705Z",
+  "guncelleme": "2026-12-26T11:33:45.925Z",
   "liste": [
    {
     "ad": "Asena Eczanesi",
@@ -834,7 +834,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-26T11:03:14.758Z",
+  "guncelleme": "2026-12-26T11:33:46.927Z",
   "liste": [
    {
     "tur": "su",
@@ -864,22 +864,6 @@
       "ad": "Mut",
       "mahalleler": [
        "Yapıntı"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Mezitli İlçesi Fatih Mahallesi'nde oluşan şebeke arızası nedeniyle Fatih mahallesinde saat 14.30'a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-26T08:20:54.000Z",
-    "bitis": "2026-12-26T11:30:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "mezitli",
-      "ad": "Mezitli",
-      "mahalleler": [
-       "Fatih"
       ]
      }
     ]
@@ -985,7 +969,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-26T11:03:19.080Z",
+  "guncelleme": "2026-12-26T11:33:50.526Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -1018,9 +1002,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2544081,
-    "usd": 49312,
-    "degisim": -1.99
+    "satis": 2539577,
+    "usd": 49225,
+    "degisim": -2.04
    }
   },
   "altinlar": [
@@ -1153,7 +1137,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-26 14:03:01"
+  "kaynakSaati": "2026-12-26 14:33:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -2181,7 +2165,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-26T10:33:04.030Z",
+  "guncelleme": "2026-12-26T11:33:52.662Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -21101,7 +21085,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-26T10:33:45.482Z",
+    "guncelleme": "2026-12-26T11:34:34.823Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -21183,7 +21167,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-26T10:33:46.720Z",
+    "guncelleme": "2026-12-26T11:34:36.054Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21265,7 +21249,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-26T10:33:47.968Z",
+    "guncelleme": "2026-12-26T11:34:37.295Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21364,7 +21348,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-26T11:03:20.162Z",
+  "guncelleme": "2026-12-26T11:33:51.303Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -21387,11 +21371,11 @@
     "sayi": 3
    },
    {
-    "yol": "/haber/mersin-de-haftanin-son-mesai-gunu-olan-25-aralik-cuma-gunu-sabahinda-t-13p8hd3/",
+    "yol": "/trafik/",
     "sayi": 2
    },
    {
-    "yol": "/ara/",
+    "yol": "/haber/mersin-de-haftanin-son-mesai-gunu-olan-25-aralik-cuma-gunu-sabahinda-t-13p8hd3/",
     "sayi": 2
    },
    {
@@ -21399,7 +21383,7 @@
     "sayi": 2
    },
    {
-    "yol": "/trafik/",
+    "yol": "/ara/",
     "sayi": 2
    },
    {
@@ -21407,7 +21391,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-de-yilbasi-hediyesi-arayisi-basladi-sevdiklerinize-hangi-hediye-vdmkys/",
+    "yol": "/haber/7-ilceden-gececek-mut-mersin-dogal-gaz-hatti-nda-ilk-kazma-icin-geri-s-zxi2rp/",
     "sayi": 1
    },
    {
@@ -21415,11 +21399,11 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/yenisehir/",
+    "yol": "/haber/mersin-de-yilbasi-hediyesi-arayisi-basladi-sevdiklerinize-hangi-hediye-vdmkys/",
     "sayi": 1
    },
    {
-    "yol": "/haber/7-ilceden-gececek-mut-mersin-dogal-gaz-hatti-nda-ilk-kazma-icin-geri-s-zxi2rp/",
+    "yol": "/is-ilanlari/yenisehir/",
     "sayi": 1
    },
    {
@@ -21455,30 +21439,26 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-de-iki-akrabasini-tabancayla-olduren-sanik-yargilaniyor-11rg9fm/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/mersin-de-yilbasi-fuari-ziyaretcilerini-agirlamaya-basladi-1caj5lv/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-26T11:03:21.644Z",
+  "guncelleme": "2026-12-26T11:34:38.496Z",
   "deniz": {
    "sicaklik": 17.3,
-   "dalga": 0.44
+   "dalga": 0.46
   },
   "hava": {
-   "aqi": 39,
-   "pm25": 14.4,
-   "pm10": 23.8,
+   "aqi": 40,
+   "pm25": 15.1,
+   "pm10": 24.1,
    "uvMax": 1.1
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-26T11:03:32.648Z",
+  "guncelleme": "2026-12-26T11:34:49.491Z",
   "giden": [
    {
     "no": [
@@ -21489,7 +21469,7 @@
     "planlanan": "2026-12-26T11:55:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "KONTUAR AÇIK",
+    "durum": "BOARDING",
     "hat": "dis"
    },
    {
@@ -21501,7 +21481,7 @@
     "planlanan": "2026-12-26T12:10:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21513,7 +21493,7 @@
     "planlanan": "2026-12-26T12:15:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21962,42 +21942,6 @@
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC1855"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-26T11:20:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "PC2086"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-26T11:25:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2458"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-26T11:25:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2460"
@@ -22453,6 +22397,30 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2458"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-27T11:25:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1855"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-27T11:25:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
    }
   ]
  },
