@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T08:34:11.918Z",
+ "guncelleme": "2026-12-26T09:03:19.272Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 15,
@@ -110,7 +110,7 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 16,
+   "sicaklik": 17,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -219,13 +219,13 @@
   },
   "gulnar": {
    "sicaklik": 10,
-   "durum": "Hafif sağanak",
+   "durum": "Sağanak",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 6,
      "max": 10,
-     "durum": "Bulutlu"
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-27",
@@ -290,7 +290,7 @@
    ]
   },
   "mut": {
-   "sicaklik": 13,
+   "sicaklik": 14,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -543,7 +543,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-26T08:03:28.498Z",
+  "guncelleme": "2026-12-26T09:03:23.748Z",
   "liste": [
    {
     "ad": "Asena Eczanesi",
@@ -834,40 +834,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-26T08:34:26.648Z",
+  "guncelleme": "2026-12-26T09:03:24.991Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Erdemli İlçesi Kızkalesi Mahallesi D400 karayolu üstünü besleyen içme suyu tesisinde oluşan arızadan kaynaklı 26/12/2026 saat 12.00 a kadar D400 karayolu üstünde yüksek kotlarda bulunan hanelerde su rezerv yetersizliği yaşanacaktır.",
-    "baslangic": "2026-12-25T13:30:00.000Z",
-    "bitis": "2026-12-26T09:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "erdemli",
-      "ad": "Erdemli",
-      "mahalleler": [
-       "Kızkalesi"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Tarsus ilçesi, Kemalpaşa mahallesinde meydana gelen ve Fahrettinpaşa, Kemalpaşa, Tozkoparan, Beydeğirmeni,Yarbay Şemsettin, Ferahim Şalvuz, Bolatlı, Mahmutağa,Hacıbozan, Nemiroğlu, Esenler, Yüksek, Kocaköy, Yunusoğlu, Tekeliören, Kamberhöyüğü, Heleke, Alifakı, Kelahmet, Akarsu, Çatalca,, Ağzıdelik, Egemen, Konaklar, Ballıca, Halitağa, Baharlı mahalleleriyle birlikte, Üçtepe Askeriye hattı, Tarsus Belediye Tesisleri ve Adana yolu üzerindeki fabrikalarada su temini sağlayan Ø280 HDPE isale hattı arızası sebebiyle belirtilen bölgelerde saat 12:00’a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-26T04:41:00.000Z",
-    "bitis": "2026-12-26T09:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "tarsus",
-      "ad": "Tarsus",
-      "mahalleler": [
-       "Kemalpaşa"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -919,15 +887,16 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "Tarsus Taşobası Mahallesi ana isale hattındaki arıza nedeniyle saat 12:00'a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-26T06:20:00.000Z",
-    "bitis": "2026-12-26T09:00:00.000Z",
+    "aciklama": "Silifke ilçesi Sarıcalar ve sayağzi mahallesi şebeke arizasindan dolayı saat 16:00 a kadar su kesintisi yaşanacaktır",
+    "baslangic": "2026-12-26T08:49:47.000Z",
+    "bitis": "2026-12-26T13:00:00.000Z",
     "ilceler": [
      {
-      "ilce": "tarsus",
-      "ad": "Tarsus",
+      "ilce": "silifke",
+      "ad": "Silifke",
       "mahalleler": [
-       "Taşobası"
+       "Sarıcalar",
+       "Sayağzı"
       ]
      }
     ]
@@ -984,7 +953,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-26T08:34:29.859Z",
+  "guncelleme": "2026-12-26T09:03:29.798Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -1017,9 +986,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2536095,
-    "usd": 49135,
-    "degisim": -1.45
+    "satis": 2533463,
+    "usd": 49084,
+    "degisim": -1.83
    }
   },
   "altinlar": [
@@ -1152,7 +1121,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-26 11:34:02"
+  "kaynakSaati": "2026-12-26 12:03:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -21363,11 +21332,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-26T08:34:30.327Z",
+  "guncelleme": "2026-12-26T09:03:30.740Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
-    "sayi": 15
+    "sayi": 17
    },
    {
     "yol": "/haber/mersin-de-yarin-kuvvetli-yagmur-bekleniyor-td0b5a/",
@@ -21375,7 +21344,7 @@
    },
    {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
-    "sayi": 4
+    "sayi": 5
    },
    {
     "yol": "/haber/mersinli-sporcudan-dunya-capinda-bronz-madalya-1j4ftt5/",
@@ -21386,15 +21355,11 @@
     "sayi": 3
    },
    {
+    "yol": "/trafik/",
+    "sayi": 2
+   },
+   {
     "yol": "/haber/mersin-de-haftanin-son-mesai-gunu-olan-25-aralik-cuma-gunu-sabahinda-t-13p8hd3/",
-    "sayi": 2
-   },
-   {
-    "yol": "/ara/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/mersin-de-genclik-orgutleri-sokaga-indi-yoksulluga-ve-geleceksizlige-m-z29dy6/",
     "sayi": 2
    },
    {
@@ -21402,7 +21367,11 @@
     "sayi": 2
    },
    {
-    "yol": "/trafik/",
+    "yol": "/haber/mersin-de-genclik-orgutleri-sokaga-indi-yoksulluga-ve-geleceksizlige-m-z29dy6/",
+    "sayi": 2
+   },
+   {
+    "yol": "/ara/",
     "sayi": 2
    },
    {
@@ -21410,7 +21379,15 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-de-yilbasi-hediyesi-arayisi-basladi-sevdiklerinize-hangi-hediye-vdmkys/",
+    "yol": "/haber/mersin-de-iki-akrabasini-tabancayla-olduren-sanik-yargilaniyor-11rg9fm/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/boltac-in-amedspor-a-destek-cagrisina-mersinli-taraftarlardan-tepki-heb5z1/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/7-ilceden-gececek-mut-mersin-dogal-gaz-hatti-nda-ilk-kazma-icin-geri-s-zxi2rp/",
     "sayi": 1
    },
    {
@@ -21418,11 +21395,11 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/yenisehir/",
+    "yol": "/haber/mersin-de-yilbasi-hediyesi-arayisi-basladi-sevdiklerinize-hangi-hediye-vdmkys/",
     "sayi": 1
    },
    {
-    "yol": "/haber/7-ilceden-gececek-mut-mersin-dogal-gaz-hatti-nda-ilk-kazma-icin-geri-s-zxi2rp/",
+    "yol": "/is-ilanlari/yenisehir/",
     "sayi": 1
    },
    {
@@ -21438,71 +21415,35 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/boltac-in-amedspor-a-destek-cagrisina-mersinli-taraftarlardan-tepki-heb5z1/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/mersin-de-daire-baskani-akdag-dan-milli-egitim-mudurlugune-ziyaret-96h4qw/",
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-de-iki-akrabasini-tabancayla-olduren-sanik-yargilaniyor-11rg9fm/",
+    "yol": "/haber/mezitli-ye-yapilacak-24-derslikli-fen-lisesi-ve-tesisler-icin-protokol-1v382wk/",
     "sayi": 1
    },
    {
     "yol": "/haber/mersin-de-yilbasi-fuari-ziyaretcilerini-agirlamaya-basladi-1caj5lv/",
     "sayi": 1
-   },
-   {
-    "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u34f41/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mezitli-devlet-hastanesi-ne-zaman-acilacak-1ymldue/",
-    "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-26T08:35:19.637Z",
+  "guncelleme": "2026-12-26T09:03:33.065Z",
   "deniz": {
    "sicaklik": 17.3,
-   "dalga": 0.44
+   "dalga": 0.42
   },
   "hava": {
    "aqi": 40,
-   "pm25": 15.2,
-   "pm10": 24.8,
+   "pm25": 15.1,
+   "pm10": 24.6,
    "uvMax": 1.35
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-26T08:03:48.001Z",
+  "guncelleme": "2026-12-26T09:03:44.296Z",
   "giden": [
-   {
-    "no": [
-     "PC1852"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-26T08:25:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
-    "durum": "BOARDING",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "TK2455"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-26T08:45:00.000Z",
-    "tahmini": "2026-12-26T08:55:00.000Z",
-    "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3601"
@@ -21512,7 +21453,7 @@
     "planlanan": "2026-12-26T10:00:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21524,7 +21465,7 @@
     "planlanan": "2026-12-26T10:30:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21763,7 +21704,7 @@
     "yer": "Köln",
     "planlanan": "2026-12-27T01:05:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "104",
     "durum": "",
     "hat": "dis"
    },
@@ -21847,7 +21788,7 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-27T03:45:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "105",
     "durum": "",
     "hat": "ic"
    },
@@ -21946,6 +21887,42 @@
     "kapi": "105",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1852"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-27T08:25:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2455"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-27T08:45:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF1051"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ercan",
+    "planlanan": "2026-12-27T09:00:00.000Z",
+    "tahmini": null,
+    "kapi": "103",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
@@ -22440,6 +22417,18 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2084"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-27T08:30:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
