@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T11:33:42.549Z",
+ "guncelleme": "2026-12-26T12:03:34.884Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 16,
@@ -26,13 +26,13 @@
     {
      "tarih": "2026-12-29",
      "min": 8,
-     "max": 14,
+     "max": 12,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-30",
-     "min": 6,
-     "max": 14,
+     "min": 7,
+     "max": 13,
      "durum": "Parçalı bulutlu"
     }
    ]
@@ -110,14 +110,14 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 16,
+   "sicaklik": 15,
    "durum": "Hafif sağanak",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 10,
-     "max": 16,
-     "durum": "Parçalı bulutlu"
+     "max": 15,
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-27",
@@ -134,12 +134,12 @@
     {
      "tarih": "2026-12-29",
      "min": 9,
-     "max": 14,
+     "max": 13,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-30",
-     "min": 6,
+     "min": 7,
      "max": 15,
      "durum": "Az bulutlu"
     }
@@ -206,26 +206,26 @@
     {
      "tarih": "2026-12-29",
      "min": 6,
-     "max": 14,
+     "max": 12,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-30",
-     "min": 7,
-     "max": 15,
-     "durum": "Az bulutlu"
+     "min": 8,
+     "max": 14,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
   "gulnar": {
-   "sicaklik": 10,
+   "sicaklik": 9,
    "durum": "Hafif sağanak",
    "gunler": [
     {
      "tarih": "2026-12-26",
      "min": 6,
-     "max": 10,
-     "durum": "Hafif yağmurlu"
+     "max": 9,
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2026-12-27",
@@ -241,20 +241,20 @@
     },
     {
      "tarih": "2026-12-29",
-     "min": 5,
-     "max": 8,
+     "min": 4,
+     "max": 7,
      "durum": "Hafif sağanak"
     },
     {
      "tarih": "2026-12-30",
      "min": 3,
      "max": 8,
-     "durum": "Az bulutlu"
+     "durum": "Açık"
     }
    ]
   },
   "mezitli": {
-   "sicaklik": 15,
+   "sicaklik": 16,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -278,14 +278,14 @@
     {
      "tarih": "2026-12-29",
      "min": 7,
-     "max": 14,
+     "max": 12,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-30",
-     "min": 6,
-     "max": 14,
-     "durum": "Az bulutlu"
+     "min": 7,
+     "max": 13,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -363,7 +363,7 @@
   },
   "tarsus": {
    "sicaklik": 16,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-26",
@@ -385,15 +385,15 @@
     },
     {
      "tarih": "2026-12-29",
-     "min": 6,
-     "max": 14,
+     "min": 7,
+     "max": 12,
      "durum": "Sisli"
     },
     {
      "tarih": "2026-12-30",
-     "min": 6,
-     "max": 15,
-     "durum": "Bulutlu"
+     "min": 5,
+     "max": 14,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -834,40 +834,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-26T11:33:46.927Z",
+  "guncelleme": "2026-12-26T12:03:49.250Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Mezitli davultepe mahallesinde altyapı çalışmaları esnasında şebeke hattına zarar verdiğinden dolayı saat 14:40'a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-26T07:43:00.000Z",
-    "bitis": "2026-12-26T11:40:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "mezitli",
-      "ad": "Mezitli",
-      "mahalleler": [
-       "Davultepe"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "MUT İLÇESİ YAPINTI MAHALLESİNİ BESLEYEN ANA İSALE HATTINDA YAŞANAN TIKANIKLIK SEBEBİ İLE 15:00 KADAR SU KESİNTİSİ YAŞANACAKTIR.",
-    "baslangic": "2026-12-26T05:40:00.000Z",
-    "bitis": "2026-12-26T12:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "mut",
-      "ad": "Mut",
-      "mahalleler": [
-       "Yapıntı"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -949,27 +917,11 @@
       ]
      }
     ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Çamlıyayla ilçesi fakılar Mahallesi çakırlı mevki çakırlı orman lojmanları şebeke hattında oluşan arıza sebebiyle saat 15:00'a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-26T08:30:00.000Z",
-    "bitis": "2026-12-26T12:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "camliyayla",
-      "ad": "Çamlıyayla",
-      "mahalleler": [
-       "Fakılar"
-      ]
-     }
-    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-26T11:33:50.526Z",
+  "guncelleme": "2026-12-26T12:03:51.428Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -1002,9 +954,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2539577,
-    "usd": 49225,
-    "degisim": -2.04
+    "satis": 2540082,
+    "usd": 49235,
+    "degisim": -2.15
    }
   },
   "altinlar": [
@@ -1137,7 +1089,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-26 14:33:01"
+  "kaynakSaati": "2026-12-26 15:03:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -21348,7 +21300,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-26T11:33:51.303Z",
+  "guncelleme": "2026-12-26T12:03:52.094Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -21375,11 +21327,11 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-de-haftanin-son-mesai-gunu-olan-25-aralik-cuma-gunu-sabahinda-t-13p8hd3/",
+    "yol": "/haber/filistin-yararina-kermes-tejnzf/",
     "sayi": 2
    },
    {
-    "yol": "/haber/filistin-yararina-kermes-tejnzf/",
+    "yol": "/haber/mersin-de-asgari-ucretin-ardindan-tarim-iscilerinin-yevmiyesi-merak-ed-74a8ne/",
     "sayi": 2
    },
    {
@@ -21445,33 +21397,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-26T11:34:38.496Z",
+  "guncelleme": "2026-12-26T12:03:53.561Z",
   "deniz": {
    "sicaklik": 17.3,
    "dalga": 0.46
   },
   "hava": {
    "aqi": 40,
-   "pm25": 15.1,
-   "pm10": 24.1,
+   "pm25": 14.9,
+   "pm10": 24.2,
    "uvMax": 1.1
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-26T11:34:49.491Z",
+  "guncelleme": "2026-12-26T12:04:04.588Z",
   "giden": [
-   {
-    "no": [
-     "PC1856"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-26T11:55:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
-    "durum": "BOARDING",
-    "hat": "dis"
-   },
    {
     "no": [
      "TK2459"
@@ -21493,7 +21433,7 @@
     "planlanan": "2026-12-26T12:15:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21505,7 +21445,7 @@
     "planlanan": "2026-12-26T13:30:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21939,6 +21879,18 @@
     "kapi": "107",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1856"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-27T12:00:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
@@ -21956,10 +21908,10 @@
    },
    {
     "no": [
-     "TK2462"
+     "PC2084"
     ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-26T14:40:00.000Z",
     "tahmini": null,
     "kapi": "",
@@ -21968,10 +21920,10 @@
    },
    {
     "no": [
-     "PC2084"
+     "TK2462"
     ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
+    "havayolu": "THY",
+    "yer": "İstanbul",
     "planlanan": "2026-12-26T14:40:00.000Z",
     "tahmini": null,
     "kapi": "",
