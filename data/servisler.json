@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T06:33:21.753Z",
+ "guncelleme": "2026-12-27T07:03:24.070Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 13,
@@ -254,8 +254,8 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 13,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 12,
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
@@ -327,7 +327,7 @@
   },
   "silifke": {
    "sicaklik": 12,
-   "durum": "Hafif yağmurlu",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
@@ -362,12 +362,12 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 12,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 13,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
-     "min": 12,
+     "min": 13,
      "max": 17,
      "durum": "Bulutlu"
     },
@@ -543,7 +543,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-27T06:33:25.433Z",
+  "guncelleme": "2026-12-27T07:03:27.675Z",
   "liste": [
    {
     "ad": "Acil Eczanesi",
@@ -834,24 +834,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-27T06:33:26.352Z",
+  "guncelleme": "2026-12-27T07:03:28.788Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Tarsus ilçesi Yunus Emre mahallesi ana isale hattında meydana gelen arıza sebebiyle saat 10.00'a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-27T03:21:00.000Z",
-    "bitis": "2026-12-27T07:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "tarsus",
-      "ad": "Tarsus",
-      "mahalleler": [
-       "Yunus Emre"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -919,15 +903,47 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "Toroslar Kaşlı mahallesinde ana boru arızası nedeniyle saat 10:00'a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-26T20:47:00.000Z",
-    "bitis": "2026-12-27T07:00:00.000Z",
+    "aciklama": "Tarsus İlçesi Yeşiltepe Mahallesi Yatırımlar ve İnşaat Dairesi Başkanlığı uhdesinde yürütülen altyapı çalışmasında oluşan içme su arıza onarım faaliyetlerine bağlı 18:00 kadar içme su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-27T06:45:01.000Z",
+    "bitis": "2026-12-27T15:00:00.000Z",
     "ilceler": [
      {
-      "ilce": "toroslar",
-      "ad": "Toroslar",
+      "ilce": "tarsus",
+      "ad": "Tarsus",
       "mahalleler": [
-       "Kaşlı"
+       "Yeşiltepe"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi Yunus Emre mahallesi ana isale hattında meydana gelen arıza sebebiyle saat 12.00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-27T03:21:00.000Z",
+    "bitis": "2026-12-27T09:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Yunus Emre"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Akdeniz İlçesi Parmakkurdu Mahallesi ana hat arızasına bağlı olarak 13:00'a kadar içme suyu kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-27T07:01:03.000Z",
+    "bitis": "2026-12-27T10:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "akdeniz",
+      "ad": "Akdeniz",
+      "mahalleler": [
+       "Parmakkurdu"
       ]
      }
     ]
@@ -935,7 +951,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-27T06:33:31.094Z",
+  "guncelleme": "2026-12-27T07:03:33.879Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -968,9 +984,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2541208,
-    "usd": 49256,
-    "degisim": 0.61
+    "satis": 2546241,
+    "usd": 49354,
+    "degisim": 0.75
    }
   },
   "altinlar": [
@@ -1103,7 +1119,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-27 09:33:01"
+  "kaynakSaati": "2026-12-27 10:03:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -1927,7 +1943,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2026-12-27T04:03:05.054Z",
+  "guncelleme": "2026-12-27T07:03:37.568Z",
   "liste": [
    {
     "id": "1iqv2ge",
@@ -21214,7 +21230,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-27T06:33:31.897Z",
+  "guncelleme": "2026-12-27T07:03:34.310Z",
   "liste": [
    {
     "yol": "/",
@@ -21355,15 +21371,15 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-27T06:34:31.634Z",
+  "guncelleme": "2026-12-27T07:03:37.568Z",
   "deniz": {
    "sicaklik": 17.4,
    "dalga": 0.36
   },
   "hava": {
    "aqi": 43,
-   "pm25": 20.8,
-   "pm10": 28.2,
+   "pm25": 19.8,
+   "pm10": 28.7,
    "uvMax": 1.25
   }
  },
