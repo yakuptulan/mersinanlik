@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T07:33:47.075Z",
+ "guncelleme": "2026-12-27T08:03:23.085Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 14,
@@ -218,19 +218,19 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 6,
+   "sicaklik": 7,
    "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
-     "min": 6,
+     "min": 5,
      "max": 7,
      "durum": "Kuvvetli yağmur"
     },
     {
      "tarih": "2026-12-28",
-     "min": 3,
-     "max": 8,
+     "min": 2,
+     "max": 9,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -243,7 +243,7 @@
      "tarih": "2026-12-30",
      "min": 2,
      "max": 6,
-     "durum": "Açık"
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-31",
@@ -254,8 +254,8 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 12,
-   "durum": "Yağmurlu",
+   "sicaklik": 13,
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
@@ -265,21 +265,21 @@
     },
     {
      "tarih": "2026-12-28",
-     "min": 7,
-     "max": 12,
-     "durum": "Sağanak"
+     "min": 8,
+     "max": 13,
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-29",
-     "min": 6,
-     "max": 14,
-     "durum": "Az bulutlu"
+     "min": 5,
+     "max": 15,
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-30",
      "min": 6,
      "max": 13,
-     "durum": "Açık"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-31",
@@ -290,8 +290,8 @@
    ]
   },
   "mut": {
-   "sicaklik": 11,
-   "durum": "Bulutlu",
+   "sicaklik": 13,
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
@@ -332,18 +332,18 @@
     {
      "tarih": "2026-12-27",
      "min": 11,
-     "max": 15,
-     "durum": "Hafif yağmurlu"
+     "max": 14,
+     "durum": "Yağmurlu"
     },
     {
      "tarih": "2026-12-28",
-     "min": 7,
-     "max": 14,
-     "durum": "Parçalı bulutlu"
+     "min": 6,
+     "max": 15,
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-29",
-     "min": 5,
+     "min": 4,
      "max": 15,
      "durum": "Az bulutlu"
     },
@@ -362,7 +362,7 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 13,
+   "sicaklik": 15,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -375,12 +375,12 @@
      "tarih": "2026-12-28",
      "min": 7,
      "max": 13,
-     "durum": "Parçalı bulutlu"
+     "durum": "Hafif sağanak"
     },
     {
      "tarih": "2026-12-29",
      "min": 5,
-     "max": 14,
+     "max": 16,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -834,8 +834,42 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-27T07:33:54.025Z",
+  "guncelleme": "2026-12-27T08:03:28.773Z",
   "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli İlçesi Tömük Mahallesine bağlı Yeşildere Mevkii, Güney Mevkii ve Karahıdırlı Mahallesine bağlı Dayaklı Mevkiinde elektrik kesintisi nedeniyle saat 18.00'a kadar içme suyu kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-27T07:50:00.000Z",
+    "bitis": "2026-12-27T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Karahıdırlı",
+       "Tömük"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli İlçesi Yüksek Mahalle ve Koyuncu Mahallesinin bir bölümünde elektrik kesintisi nedeniyle saat 18.00'a kadar içme suyu kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-27T07:50:00.000Z",
+    "bitis": "2026-12-27T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Koyuncu",
+       "Yüksek"
+      ]
+     }
+    ]
+   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -848,6 +882,23 @@
       "ad": "Tarsus",
       "mahalleler": [
        "Fahrettin Paşa"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Mezitli İlçesi Merkez mahallesinde oluşan şebeke arızası nedeniyle Merkez Mahallesi ve Kuyuluk mahallesinde saat 13.45'e kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-27T07:43:55.000Z",
+    "bitis": "2026-12-27T10:45:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mezitli",
+      "ad": "Mezitli",
+      "mahalleler": [
+       "Kuyuluk",
+       "Merkez"
       ]
      }
     ]
@@ -951,7 +1002,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-27T07:33:57.158Z",
+  "guncelleme": "2026-12-27T08:03:33.325Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -984,9 +1035,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2552492,
-    "usd": 49475,
-    "degisim": 0.9
+    "satis": 2555742,
+    "usd": 49538,
+    "degisim": 0.66
    }
   },
   "altinlar": [
@@ -1119,7 +1170,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-27 10:33:02"
+  "kaynakSaati": "2026-12-27 11:03:02"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -21230,7 +21281,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-27T07:33:57.710Z",
+  "guncelleme": "2026-12-27T08:03:34.207Z",
   "liste": [
    {
     "yol": "/",
@@ -21371,15 +21422,15 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-27T07:34:51.680Z",
+  "guncelleme": "2026-12-27T08:03:35.754Z",
   "deniz": {
-   "sicaklik": 17.4,
+   "sicaklik": 17.5,
    "dalga": 0.36
   },
   "hava": {
    "aqi": 43,
-   "pm25": 19.8,
-   "pm10": 28.7,
+   "pm25": 19.6,
+   "pm10": 28.4,
    "uvMax": 1.25
   }
  },
