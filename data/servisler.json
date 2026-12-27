@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-27T03:02:57.914Z",
+ "guncelleme": "2026-12-27T03:33:21.550Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 13,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
@@ -38,8 +38,8 @@
    ]
   },
   "anamur": {
-   "sicaklik": 11,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 10,
+   "durum": "Hafif sağanak",
    "gunler": [
     {
      "tarih": "2026-12-27",
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 6,
-   "durum": "Parçalı bulutlu",
+   "durum": "Hafif sağanak",
    "gunler": [
     {
      "tarih": "2026-12-27",
@@ -290,8 +290,8 @@
    ]
   },
   "mut": {
-   "sicaklik": 9,
-   "durum": "Bulutlu",
+   "sicaklik": 10,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
@@ -326,7 +326,7 @@
    ]
   },
   "silifke": {
-   "sicaklik": 13,
+   "sicaklik": 12,
    "durum": "Hafif sağanak",
    "gunler": [
     {
@@ -363,7 +363,7 @@
   },
   "tarsus": {
    "sicaklik": 13,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
@@ -399,7 +399,7 @@
   },
   "toroslar": {
    "sicaklik": 13,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
@@ -746,8 +746,40 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-27T03:03:03.085Z",
+  "guncelleme": "2026-12-27T03:33:36.233Z",
   "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi Yunus Emre mahallesi ana isale hattında meydana gelen arıza sebebiyle saat 10.00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-27T03:21:00.000Z",
+    "bitis": "2026-12-27T07:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Yunus Emre"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi Fahretin Paşa mahallesi ana isale hattında meydana gelen arıza sebebiyle saat 12.00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-27T03:24:00.000Z",
+    "bitis": "2026-12-27T09:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Fahrettin Paşa"
+      ]
+     }
+    ]
+   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -799,7 +831,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-27T03:03:05.405Z",
+  "guncelleme": "2026-12-27T03:33:39.120Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -832,9 +864,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2535332,
-    "usd": 49142,
-    "degisim": -0.81
+    "satis": 2539233,
+    "usd": 49218,
+    "degisim": -0.41
    }
   },
   "altinlar": [
@@ -967,7 +999,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-27 06:03:02"
+  "kaynakSaati": "2026-12-27 06:33:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -1895,7 +1927,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-27T02:33:11.241Z",
+  "guncelleme": "2026-12-27T03:33:42.323Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20815,7 +20847,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-27T02:33:52.766Z",
+    "guncelleme": "2026-12-27T03:34:26.211Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20897,7 +20929,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-27T02:33:53.998Z",
+    "guncelleme": "2026-12-27T03:34:27.505Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20979,7 +21011,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-27T02:33:55.238Z",
+    "guncelleme": "2026-12-27T03:34:28.813Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21078,7 +21110,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-27T03:03:06.425Z",
+  "guncelleme": "2026-12-27T03:33:40.099Z",
   "liste": [
    {
     "yol": "/",
@@ -21215,7 +21247,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-27T03:03:08.331Z",
+  "guncelleme": "2026-12-27T03:34:30.012Z",
   "deniz": {
    "sicaklik": 17.4,
    "dalga": 0.42
