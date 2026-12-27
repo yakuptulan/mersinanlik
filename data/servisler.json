@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T10:33:46.568Z",
+ "guncelleme": "2026-12-27T11:02:59.961Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 16,
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 6,
-   "durum": "Yağmurlu",
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-27",
@@ -291,7 +291,7 @@
   },
   "mut": {
    "sicaklik": 13,
-   "durum": "Hafif yağmurlu",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
@@ -326,7 +326,7 @@
    ]
   },
   "silifke": {
-   "sicaklik": 13,
+   "sicaklik": 14,
    "durum": "Hafif yağmurlu",
    "gunler": [
     {
@@ -824,25 +824,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-27T10:33:51.708Z",
+  "guncelleme": "2026-12-27T11:03:15.672Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Mezitli İlçesi Merkez mahallesinde oluşan şebeke arızası nedeniyle Merkez Mahallesi ve Kuyuluk mahallesinde saat 13.45'e kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-27T07:43:55.000Z",
-    "bitis": "2026-12-27T10:45:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "mezitli",
-      "ad": "Mezitli",
-      "mahalleler": [
-       "Kuyuluk",
-       "Merkez"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -924,11 +907,27 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus Bahşiş Mahallesi Yatırımlar ve İnşaat Dairesi Başkanlığı uhdesinde yürütülen altyapı çalışmasında oluşan içme su arıza onarım faaliyetlerine bağlı 17:00 kadar içme suyu kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-27T10:37:00.000Z",
+    "bitis": "2026-12-27T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Bahşiş"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-27T10:33:56.618Z",
+  "guncelleme": "2026-12-27T11:03:18.903Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -961,9 +960,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2568826,
-    "usd": 49792,
-    "degisim": 1.42
+    "satis": 2567272,
+    "usd": 49762,
+    "degisim": 0.89
    }
   },
   "altinlar": [
@@ -1096,7 +1095,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-27 13:33:01"
+  "kaynakSaati": "2026-12-27 14:03:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -21207,7 +21206,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-27T10:33:57.315Z",
+  "guncelleme": "2026-12-27T11:03:19.578Z",
   "liste": [
    {
     "yol": "/",
@@ -21215,27 +21214,15 @@
    },
    {
     "yol": "/is-ilanlari/",
-    "sayi": 14
-   },
-   {
-    "yol": "/kesintiler/tarsus/",
-    "sayi": 6
+    "sayi": 16
    },
    {
     "yol": "/haber/tarsus-ta-su-kesintisi-27-aralik-fahrettin-pasa-6-saat-surecek-s737ce/",
     "sayi": 6
    },
    {
-    "yol": "/haber/akdeniz-deki-silahli-kavgada-3-tutuklama-772syb/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/mersin-universitesi-nin-yeni-rektoru-kim-olacak-1g2mfnu/",
-    "sayi": 2
-   },
-   {
-    "yol": "/is-ilanlari/akdeniz/",
-    "sayi": 2
+    "yol": "/kesintiler/tarsus/",
+    "sayi": 6
    },
    {
     "yol": "/is-ilanlari/tarsus/",
@@ -21246,87 +21233,27 @@
     "sayi": 2
    },
    {
+    "yol": "/haber/mersin-universitesi-nin-yeni-rektoru-kim-olacak-1g2mfnu/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/ozel-hastanelerde-paket-ve-ilave-ucret-oyunu-sgk-ya-7-bin-hastaya-60-b-w0t01r/",
+    "sayi": 2
+   },
+   {
     "yol": "/is-ilanlari/yenisehir/",
     "sayi": 2
    },
    {
-    "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u2f2a8/",
-    "sayi": 1
+    "yol": "/is-ilanlari/akdeniz/",
+    "sayi": 2
    },
    {
-    "yol": "/nobetci-eczane/toroslar/",
-    "sayi": 1
+    "yol": "/haber/akdeniz-deki-silahli-kavgada-3-tutuklama-772syb/",
+    "sayi": 2
    },
    {
-    "yol": "/haber/erdemli-belediyesinin-fuardaki-yoruk-kil-cadiri-ilgi-odagi-oldu-1gg7uxh/",
-    "sayi": 1
-   },
-   {
-    "yol": "/trafik/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/ilan-ver/",
-    "sayi": 1
-   },
-   {
-    "yol": "/bilgi/voleybol-nedir-kurallari-pozisyonlari-ve-tarihi/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/mezitli/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/ak-parti-mersin-de-yil-sonu-basin-toplantisi-duzenledi-107x2sc/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/filistin-yararina-kermes-tejnzf/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/meslek/on-muhasebeci/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-is-ilanlari-iskur-da-bu-hafta-328-acik-ilan-839-kisilik-pozisyo-j2f2a8/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/bozyazi/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u3f9c8/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-genclik-orgutleri-sokaga-indi-yoksulluga-ve-geleceksizlige-m-z29dy6/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mezitli-ye-yapilacak-24-derslikli-fen-lisesi-ve-tesisler-icin-protokol-1v382wk/",
-    "sayi": 1
-   },
-   {
-    "yol": "/hava-durumu/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mezitli-de-aile-ve-dini-rehberlik-burosu-acildi-tg5f97/",
-    "sayi": 1
-   },
-   {
-    "yol": "/ara/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-yilbasi-fuari-ziyaretcilerini-agirlamaya-basladi-1caj5lv/",
+    "yol": "/mahalle/toroslar/zeki-ayan/",
     "sayi": 1
    },
    {
@@ -21334,11 +21261,15 @@
     "sayi": 1
    },
    {
-    "yol": "/mahalle/toroslar/zeki-ayan/",
+    "yol": "/haber/mersin-de-yilbasi-fuari-ziyaretcilerini-agirlamaya-basladi-1caj5lv/",
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-kushimoto-sokak-sanatcilari-festivali-26-aralik-ta-basliyor-1ne21bm/",
+    "yol": "/ara/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mezitli-de-aile-ve-dini-rehberlik-burosu-acildi-tg5f97/",
     "sayi": 1
    },
    {
@@ -21354,11 +21285,23 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/mezitli-ye-yapilacak-24-derslikli-fen-lisesi-ve-tesisler-icin-protokol-1v382wk/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-genclik-orgutleri-sokaga-indi-yoksulluga-ve-geleceksizlige-m-z29dy6/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/mersin-de-kanatli-isletmelerine-mersin-il-tarim-dan-siki-denetim-1avy86i/",
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
+    "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u2f2a8/",
+    "sayi": 1
+   },
+   {
+    "yol": "/nobetci-eczane/toroslar/",
     "sayi": 1
    },
    {
@@ -21366,21 +21309,77 @@
     "sayi": 1
    },
    {
+    "yol": "/is-ilanlari/meslek/on-muhasebeci/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/filistin-yararina-kermes-tejnzf/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-kushimoto-sokak-sanatcilari-festivali-26-aralik-ta-basliyor-1ne21bm/",
+    "sayi": 1
+   },
+   {
+    "yol": "/hava-durumu/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u3f9c8/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/bozyazi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-is-ilanlari-iskur-da-bu-hafta-328-acik-ilan-839-kisilik-pozisyo-j2f2a8/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/mezitli/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
+    "sayi": 1
+   },
+   {
+    "yol": "/bilgi/voleybol-nedir-kurallari-pozisyonlari-ve-tarihi/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/tarsus-kadin-kapali-ceza-infaz-kurumu-ndan-anlamli-sergi-1gde57d/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/ak-parti-mersin-de-yil-sonu-basin-toplantisi-duzenledi-107x2sc/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/ilan-ver/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
+    "sayi": 1
+   },
+   {
+    "yol": "/trafik/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-27T10:34:45.482Z",
+  "guncelleme": "2026-12-27T11:03:21.674Z",
   "deniz": {
    "sicaklik": 17.5,
-   "dalga": 0.44
+   "dalga": 0.46
   },
   "hava": {
    "aqi": 43,
-   "pm25": 21.1,
-   "pm10": 30.2,
+   "pm25": 20.1,
+   "pm10": 27.4,
    "uvMax": 1.45
   }
  },
