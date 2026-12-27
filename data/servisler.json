@@ -1,15 +1,15 @@
 {
- "guncelleme": "2026-12-27T14:03:16.800Z",
+ "guncelleme": "2026-12-27T14:33:06.531Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 17,
+   "sicaklik": 15,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
      "min": 12,
-     "max": 17,
-     "durum": "Bulutlu"
+     "max": 15,
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2026-12-28",
@@ -326,13 +326,13 @@
    ]
   },
   "silifke": {
-   "sicaklik": 15,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 14,
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
      "min": 11,
-     "max": 15,
+     "max": 14,
      "durum": "Kuvvetli yağmur"
     },
     {
@@ -533,7 +533,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-27T13:34:25.864Z",
+  "guncelleme": "2026-12-27T14:33:10.115Z",
   "liste": [
    {
     "ad": "Acil Eczanesi",
@@ -824,7 +824,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-27T14:03:31.027Z",
+  "guncelleme": "2026-12-27T14:33:11.066Z",
   "liste": [
    {
     "tur": "su",
@@ -909,11 +909,28 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi Dadali Mahallesi'nde meydana gelen motor arızası nedeniyle, Dadali ve Kayadibi mahallelerinde 28/12/2026 Pazartesi günü saat 14:00'e kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-27T14:25:00.000Z",
+    "bitis": "2026-12-28T11:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Dadalı",
+       "Kayadibi"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-27T14:03:33.768Z",
+  "guncelleme": "2026-12-27T14:33:16.475Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -946,9 +963,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2558240,
-    "usd": 49586,
-    "degisim": 0.25
+    "satis": 2567839,
+    "usd": 49773,
+    "degisim": 0.89
    }
   },
   "altinlar": [
@@ -1081,7 +1098,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-27 17:03:02"
+  "kaynakSaati": "2026-12-27 17:33:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -2009,7 +2026,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-27T13:34:33.136Z",
+  "guncelleme": "2026-12-27T14:33:19.287Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20929,7 +20946,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-27T13:35:16.805Z",
+    "guncelleme": "2026-12-27T14:34:04.035Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -21011,7 +21028,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-27T13:35:18.052Z",
+    "guncelleme": "2026-12-27T14:34:05.268Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21093,7 +21110,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-27T13:35:19.310Z",
+    "guncelleme": "2026-12-27T14:34:06.482Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21192,7 +21209,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-27T14:03:34.663Z",
+  "guncelleme": "2026-12-27T14:33:17.763Z",
   "liste": [
    {
     "yol": "/",
@@ -21240,10 +21257,6 @@
    },
    {
     "yol": "/haber/tarsus-kadin-kapali-ceza-infaz-kurumu-ndan-anlamli-sergi-1gde57d/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/erdemli-belediyesinin-fuardaki-yoruk-kil-cadiri-ilgi-odagi-oldu-1gg7uxh/",
     "sayi": 1
    },
    {
@@ -21349,10 +21362,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-27T14:03:36.142Z",
+  "guncelleme": "2026-12-27T14:34:07.682Z",
   "deniz": {
    "sicaklik": 17.5,
-   "dalga": 0.54
+   "dalga": 0.56
   },
   "hava": {
    "aqi": 43,
@@ -21362,320 +21375,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-26T23:03:33.831Z",
+  "guncelleme": "2026-12-27T14:34:18.676Z",
   "giden": [
-   {
-    "no": [
-     "PC1583"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Köln",
-    "planlanan": "2026-12-27T01:05:00.000Z",
-    "tahmini": null,
-    "kapi": "104",
-    "durum": "KONTUAR AÇIK",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "XQ1370"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Düsseldorf",
-    "planlanan": "2026-12-27T01:20:00.000Z",
-    "tahmini": null,
-    "kapi": "103",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "TK2475"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-27T01:30:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC2097"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-27T02:00:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF3149"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-27T02:05:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3706"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Trabzon",
-    "planlanan": "2026-12-27T02:50:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "XQ1702"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Stuttgart",
-    "planlanan": "2026-12-27T03:40:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "PC2095"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-27T03:45:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC1850"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-27T04:15:00.000Z",
-    "tahmini": null,
-    "kapi": "103",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "PC2081"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-27T05:10:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3011"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-27T06:05:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF3143"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-27T06:15:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2453"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-27T06:25:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3620"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Milas Bodrum",
-    "planlanan": "2026-12-27T06:45:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "XQ1610"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Frankfurt",
-    "planlanan": "2026-12-27T06:50:00.000Z",
-    "tahmini": null,
-    "kapi": "104",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "PC2083"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-27T07:35:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC1852"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-27T08:25:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "TK2455"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-27T08:45:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF1051"
-    ],
-    "havayolu": "AJet",
-    "yer": "Ercan",
-    "planlanan": "2026-12-27T09:00:00.000Z",
-    "tahmini": null,
-    "kapi": "103",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "PC2085"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-27T09:40:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2457"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-27T10:30:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC2087"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-27T10:35:00.000Z",
-    "tahmini": null,
-    "kapi": "107",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC1856"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-27T12:00:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "TK2459"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-27T12:10:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3013"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-27T13:50:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC1890"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-27T14:05:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
-    "durum": "",
-    "hat": "dis"
-   },
    {
     "no": [
      "XQ7631"
@@ -21685,7 +21386,7 @@
     "planlanan": "2026-12-27T14:55:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21697,20 +21398,8 @@
     "planlanan": "2026-12-27T15:05:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
-   },
-   {
-    "no": [
-     "XQ9207"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
-    "planlanan": "2026-12-27T15:25:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "",
-    "hat": "ic"
    },
    {
     "no": [
@@ -21721,7 +21410,19 @@
     "planlanan": "2026-12-27T15:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KAPIYA GİDİNİZ",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ9207"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2026-12-27T15:25:00.000Z",
+    "tahmini": "2026-12-27T15:55:00.000Z",
+    "kapi": "109",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
@@ -21733,7 +21434,7 @@
     "planlanan": "2026-12-27T15:45:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21745,7 +21446,7 @@
     "planlanan": "2026-12-27T16:05:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21755,9 +21456,9 @@
     "havayolu": "Pegasus",
     "yer": "İzmir",
     "planlanan": "2026-12-27T16:20:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-27T17:05:00.000Z",
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21903,285 +21604,333 @@
     "kapi": "107",
     "durum": "",
     "hat": "ic"
-   }
-  ],
-  "gelen": [
-   {
-    "no": [
-     "PC1584"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Köln",
-    "planlanan": "2026-12-26T23:15:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "dis"
    },
    {
     "no": [
-     "VF3148"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-26T23:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2474"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-27T00:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC1849"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-27T03:40:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "PC2080"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-27T04:20:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF3142"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-27T04:30:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3010"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-27T05:30:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2452"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-27T05:40:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "XQ7630"
+     "XQ1370"
     ],
     "havayolu": "SunExpress",
-    "yer": "Antalya",
-    "planlanan": "2026-12-27T05:50:00.000Z",
+    "yer": "Düsseldorf",
+    "planlanan": "2026-12-28T01:20:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "103",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2475"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-28T01:30:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
     "durum": "",
     "hat": "ic"
    },
    {
     "no": [
-     "PC3707"
+     "PC2097"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-28T01:45:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3706"
     ],
     "havayolu": "Pegasus",
     "yer": "Trabzon",
-    "planlanan": "2026-12-27T06:10:00.000Z",
+    "planlanan": "2026-12-28T02:50:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "105",
     "durum": "",
     "hat": "ic"
    },
    {
     "no": [
-     "PC2082"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-27T07:00:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC1851"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-27T07:50:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "TK2454"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-27T08:00:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF1052"
+     "VF3149"
     ],
     "havayolu": "AJet",
-    "yer": "Ercan",
-    "planlanan": "2026-12-27T08:00:00.000Z",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-28T03:15:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "106",
     "durum": "",
-    "hat": "dis"
+    "hat": "ic"
    },
    {
     "no": [
-     "PC2084"
+     "PC2103"
     ],
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-27T08:30:00.000Z",
+    "planlanan": "2026-12-28T03:40:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "109",
     "durum": "",
     "hat": "ic"
    },
    {
     "no": [
-     "TK2456"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-27T09:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3621"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Milas Bodrum",
-    "planlanan": "2026-12-27T10:00:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2458"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-27T11:25:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC1855"
+     "PC1850"
     ],
     "havayolu": "Pegasus",
     "yer": "Ercan",
-    "planlanan": "2026-12-27T11:25:00.000Z",
+    "planlanan": "2026-12-28T04:15:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "102",
     "durum": "",
     "hat": "dis"
    },
    {
     "no": [
-     "PC3012"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-27T13:15:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC1889"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-27T13:30:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "PC2086"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-27T14:20:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "XQ7710"
+     "XQ7631"
     ],
     "havayolu": "SunExpress",
     "yer": "Antalya",
-    "planlanan": "2026-12-27T14:20:00.000Z",
+    "planlanan": "2026-12-28T05:10:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
     "hat": "ic"
    },
+   {
+    "no": [
+     "PC2081"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-28T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3143"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-28T05:15:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ9007"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2026-12-28T05:50:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3011"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-28T06:10:00.000Z",
+    "tahmini": null,
+    "kapi": "109",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2453"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-28T06:25:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3640"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Van",
+    "planlanan": "2026-12-28T06:35:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3620"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Milas Bodrum",
+    "planlanan": "2026-12-28T06:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF4087"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2026-12-28T06:50:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2083"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-28T07:45:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1852"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-28T08:25:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2455"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-28T08:45:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2085"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-28T09:20:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2457"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-28T10:30:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2087"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-28T10:35:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3601"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Antalya",
+    "planlanan": "2026-12-28T10:40:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1856"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-28T11:40:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2459"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-28T12:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "İPTAL",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2461"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-28T13:30:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3013"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-28T13:50:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "TK2462"
@@ -22201,9 +21950,9 @@
     "havayolu": "SunExpress",
     "yer": "İzmir",
     "planlanan": "2026-12-27T14:55:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-27T15:25:00.000Z",
     "kapi": "",
-    "durum": "",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
@@ -22237,9 +21986,9 @@
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-27T15:30:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-27T16:20:00.000Z",
     "kapi": "",
-    "durum": "",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
@@ -22328,10 +22077,10 @@
    },
    {
     "no": [
-     "VF3146"
+     "XQ9306"
     ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
     "planlanan": "2026-12-27T19:10:00.000Z",
     "tahmini": null,
     "kapi": "",
@@ -22340,10 +22089,10 @@
    },
    {
     "no": [
-     "XQ9306"
+     "VF3146"
     ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-27T19:10:00.000Z",
     "tahmini": null,
     "kapi": "",
@@ -22405,6 +22154,318 @@
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-27T22:05:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3148"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-27T23:30:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ1371"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Düsseldorf",
+    "planlanan": "2026-12-27T23:50:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2102"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-28T00:05:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2474"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-28T00:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1849"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-28T03:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2080"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-28T04:20:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3142"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-28T04:30:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ7630"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Antalya",
+    "planlanan": "2026-12-28T04:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ9006"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2026-12-28T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3010"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-28T05:35:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2452"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-28T05:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3600"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Antalya",
+    "planlanan": "2026-12-28T06:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3707"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Trabzon",
+    "planlanan": "2026-12-28T06:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF4086"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2026-12-28T06:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2082"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-28T06:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1851"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-28T07:50:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2454"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-28T08:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2084"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-28T08:30:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2456"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-28T09:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3621"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Milas Bodrum",
+    "planlanan": "2026-12-28T10:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3641"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Van",
+    "planlanan": "2026-12-28T10:05:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1855"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-28T11:05:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "TK2458"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-28T11:25:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "İPTAL",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2460"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2026-12-28T12:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3012"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-28T13:15:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2086"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-28T14:20:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
