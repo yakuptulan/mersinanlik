@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-27T09:03:21.706Z",
+ "guncelleme": "2026-12-27T09:33:29.338Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -147,7 +147,7 @@
   },
   "camliyayla": {
    "sicaklik": 5,
-   "durum": "Hafif yağmurlu",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
@@ -183,7 +183,7 @@
   },
   "erdemli": {
    "sicaklik": 12,
-   "durum": "Hafif yağmurlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-27",
@@ -362,7 +362,7 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 15,
+   "sicaklik": 16,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -434,7 +434,7 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -834,7 +834,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-27T09:03:26.975Z",
+  "guncelleme": "2026-12-27T09:33:42.635Z",
   "liste": [
    {
     "tur": "su",
@@ -906,6 +906,22 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi Fahretin Paşa mahallesi ana isale hattında meydana gelen arıza sebebiyle saat 15.00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-27T03:24:00.000Z",
+    "bitis": "2026-12-27T12:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Fahrettin Paşa"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "Mut ilçesi Kırkkavak mahallesini besleyen pompa hattındaki arıza sebebi ile 27.12.2026 saat 13:00 kadar su kesintisi yaşanacaktır.",
     "baslangic": "2026-12-26T18:00:00.000Z",
     "bitis": "2026-12-27T10:00:00.000Z",
@@ -954,7 +970,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-27T09:03:31.591Z",
+  "guncelleme": "2026-12-27T09:33:45.137Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -987,9 +1003,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2566023,
-    "usd": 49737,
-    "degisim": 1.24
+    "satis": 2567355,
+    "usd": 49763,
+    "degisim": 1.3
    }
   },
   "altinlar": [
@@ -1122,7 +1138,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-27 12:03:01"
+  "kaynakSaati": "2026-12-27 12:33:02"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -2050,7 +2066,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-27T08:33:56.919Z",
+  "guncelleme": "2026-12-27T09:33:47.157Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20970,7 +20986,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-27T08:34:39.136Z",
+    "guncelleme": "2026-12-27T09:34:27.238Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -21052,7 +21068,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-27T08:34:40.349Z",
+    "guncelleme": "2026-12-27T09:34:28.447Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21134,7 +21150,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-27T08:34:41.567Z",
+    "guncelleme": "2026-12-27T09:34:29.663Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21233,7 +21249,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-27T09:03:32.247Z",
+  "guncelleme": "2026-12-27T09:33:45.700Z",
   "liste": [
    {
     "yol": "/",
@@ -21296,11 +21312,11 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/filistin-yararina-kermes-tejnzf/",
+    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
     "sayi": 1
    },
    {
-    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
+    "yol": "/haber/filistin-yararina-kermes-tejnzf/",
     "sayi": 1
    },
    {
@@ -21308,15 +21324,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/msk-da-dagilma-tehlikesi-kadro-dagildi-gelecek-belirsizlesti-fmcfmt/",
-    "sayi": 1
-   },
-   {
     "yol": "/is-ilanlari/bozyazi/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-genclik-orgutleri-sokaga-indi-yoksulluga-ve-geleceksizlige-m-z29dy6/",
     "sayi": 1
    },
    {
@@ -21324,7 +21332,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-yabanci-nufusunda-5-inci-sirada-1em4ie8/",
+    "yol": "/haber/mersin-de-genclik-orgutleri-sokaga-indi-yoksulluga-ve-geleceksizlige-m-z29dy6/",
     "sayi": 1
    },
    {
@@ -21368,6 +21376,10 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/mut-ta-bugun-okullar-tatil-o38ebe/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/mersin-de-kanatli-isletmelerine-mersin-il-tarim-dan-siki-denetim-1avy86i/",
     "sayi": 1
    },
@@ -21386,10 +21398,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-27T09:03:33.852Z",
+  "guncelleme": "2026-12-27T09:34:30.865Z",
   "deniz": {
    "sicaklik": 17.5,
-   "dalga": 0.36
+   "dalga": 0.38
   },
   "hava": {
    "aqi": 43,
