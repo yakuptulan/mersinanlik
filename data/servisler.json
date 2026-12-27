@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T13:11:12.126Z",
+ "guncelleme": "2026-12-27T13:34:21.994Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 17,
@@ -14,8 +14,8 @@
     {
      "tarih": "2026-12-28",
      "min": 8,
-     "max": 13,
-     "durum": "Hafif sağanak"
+     "max": 14,
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-29",
@@ -27,7 +27,7 @@
      "tarih": "2026-12-30",
      "min": 6,
      "max": 14,
-     "durum": "Az bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-31",
@@ -223,25 +223,25 @@
    "gunler": [
     {
      "tarih": "2026-12-27",
-     "min": 5,
+     "min": 6,
      "max": 6,
      "durum": "Kuvvetli yağmur"
     },
     {
      "tarih": "2026-12-28",
-     "min": 2,
+     "min": 3,
      "max": 9,
-     "durum": "Parçalı bulutlu"
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-29",
-     "min": 2,
-     "max": 10,
+     "min": 3,
+     "max": 9,
      "durum": "Hafif sağanak"
     },
     {
      "tarih": "2026-12-30",
-     "min": 3,
+     "min": 2,
      "max": 7,
      "durum": "Az bulutlu"
     },
@@ -533,7 +533,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-27T13:11:16.252Z",
+  "guncelleme": "2026-12-27T13:34:25.864Z",
   "liste": [
    {
     "ad": "Acil Eczanesi",
@@ -824,7 +824,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-27T13:11:17.441Z",
+  "guncelleme": "2026-12-27T13:34:27.069Z",
   "liste": [
    {
     "tur": "su",
@@ -927,22 +927,6 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "Akdeniz İlçesi Toroslar Mahallesi ana hat arızasına bağlı 17:00 kadar içme suyu kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-27T11:40:01.000Z",
-    "bitis": "2026-12-27T14:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "akdeniz",
-      "ad": "Akdeniz",
-      "mahalleler": [
-       "Toroslar"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
     "aciklama": "Bozyazı İlçesi Merkez Mahallesinde oluşan arıza sebebiyle mustafa deniz cd. bölgesinde bu gün saat 17:00 a kadar kısmi su kesintisi yaşanacaktır.",
     "baslangic": "2026-12-27T12:00:00.000Z",
     "bitis": "2026-12-27T14:00:00.000Z",
@@ -955,11 +939,45 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Toroslar ilçesi Kaşlı mahallesi ,Düğdüören mahallesi ,Çamlıdere mahallelerinde arızadan kaynaklı olarak sular kesik durumdadır. Sular 18:00 ' da verilecektir.",
+    "baslangic": "2026-12-27T13:20:00.000Z",
+    "bitis": "2026-12-27T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "toroslar",
+      "ad": "Toroslar",
+      "mahalleler": [
+       "Çamlıdere",
+       "Düğdüören",
+       "Kaşlı"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Akdeniz İlçesi Toroslar Mahallesi ana hat arızasına bağlı 19:00 kadar içme suyu kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-27T11:40:01.000Z",
+    "bitis": "2026-12-27T16:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "akdeniz",
+      "ad": "Akdeniz",
+      "mahalleler": [
+       "Toroslar"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-27T13:03:05.081Z",
+  "guncelleme": "2026-12-27T13:34:29.847Z",
   "kalemler": {
    "gram": {
     "alis": 6034.77,
@@ -992,9 +1010,9 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2567486,
-    "usd": 49766,
-    "degisim": 1.01
+    "satis": 2566383,
+    "usd": 49744,
+    "degisim": 0.75
    }
   },
   "altinlar": [
@@ -1127,7 +1145,7 @@
     "degisim": -0.19
    }
   ],
-  "kaynakSaati": "2026-12-27 16:03:01"
+  "kaynakSaati": "2026-12-27 16:34:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -2055,7 +2073,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-27T12:33:32.331Z",
+  "guncelleme": "2026-12-27T13:34:33.136Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20975,7 +20993,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-27T12:34:16.473Z",
+    "guncelleme": "2026-12-27T13:35:16.805Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -21057,7 +21075,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-27T12:34:17.703Z",
+    "guncelleme": "2026-12-27T13:35:18.052Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21139,7 +21157,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-27T12:34:18.942Z",
+    "guncelleme": "2026-12-27T13:35:19.310Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21238,7 +21256,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-27T13:11:36.389Z",
+  "guncelleme": "2026-12-27T13:34:31.133Z",
   "liste": [
    {
     "yol": "/",
@@ -21269,11 +21287,11 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/ozel-hastanelerde-paket-ve-ilave-ucret-oyunu-sgk-ya-7-bin-hastaya-60-b-w0t01r/",
+    "yol": "/is-ilanlari/yenisehir/",
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/yenisehir/",
+    "yol": "/haber/ozel-hastanelerde-paket-ve-ilave-ucret-oyunu-sgk-ya-7-bin-hastaya-60-b-w0t01r/",
     "sayi": 2
    },
    {
@@ -21317,7 +21335,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/minibuslere-engelli-rampasi-zorunlulugu-arac-ureticilerine-getirilmeli-1u8oqww/",
+    "yol": "/bilgi/kastamonu-tarihi-ve-adi-nereden-gelir-sehir-hakkinda-6-bilgi/",
     "sayi": 1
    },
    {
@@ -21325,11 +21343,11 @@
     "sayi": 1
    },
    {
-    "yol": "/nobetci-eczane/toroslar/",
+    "yol": "/haber/minibuslere-engelli-rampasi-zorunlulugu-arac-ureticilerine-getirilmeli-1u8oqww/",
     "sayi": 1
    },
    {
-    "yol": "/haber/tarsus-ta-su-kesintisi-27-aralik-fahrettin-pasa-9-saat-surecek-s3b7dd/",
+    "yol": "/nobetci-eczane/toroslar/",
     "sayi": 1
    },
    {
@@ -21337,11 +21355,15 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
+    "yol": "/haber/tarsus-ta-su-kesintisi-27-aralik-fahrettin-pasa-9-saat-surecek-s3b7dd/",
     "sayi": 1
    },
    {
     "yol": "/is-ilanlari/meslek/on-muhasebeci/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/soguk-hava-ve-ithal-cilek-silifkeli-ureticiyi-zorluyor-1t0n1m/",
     "sayi": 1
    },
    {
@@ -21369,15 +21391,11 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/mezitli/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u2f2a8/",
     "sayi": 1
    },
    {
-    "yol": "/bilgi/voleybol-nedir-kurallari-pozisyonlari-ve-tarihi/",
+    "yol": "/is-ilanlari/mezitli/",
     "sayi": 1
    },
    {
@@ -21403,7 +21421,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-27T13:11:38.016Z",
+  "guncelleme": "2026-12-27T13:35:20.511Z",
   "deniz": {
    "sicaklik": 17.5,
    "dalga": 0.54
