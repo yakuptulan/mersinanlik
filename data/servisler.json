@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T13:34:17.385Z",
+ "guncelleme": "2026-12-28T14:03:29.905Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 14,
@@ -74,14 +74,14 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 16,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 15,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-28",
-     "min": 8,
-     "max": 16,
-     "durum": "Az bulutlu"
+     "min": 7,
+     "max": 15,
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-29",
@@ -92,12 +92,12 @@
     {
      "tarih": "2026-12-30",
      "min": 8,
-     "max": 15,
+     "max": 14,
      "durum": "Açık"
     },
     {
      "tarih": "2026-12-31",
-     "min": 7,
+     "min": 6,
      "max": 14,
      "durum": "Açık"
     },
@@ -110,30 +110,30 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 15,
-   "durum": "Az bulutlu",
+   "sicaklik": 13,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-28",
-     "min": 7,
-     "max": 15,
-     "durum": "Az bulutlu"
+     "min": 8,
+     "max": 13,
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-29",
      "min": 6,
      "max": 15,
-     "durum": "Açık"
+     "durum": "Hafif sağanak"
     },
     {
      "tarih": "2026-12-30",
-     "min": 5,
+     "min": 6,
      "max": 16,
      "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-31",
-     "min": 4,
+     "min": 3,
      "max": 15,
      "durum": "Açık"
     },
@@ -218,30 +218,30 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 9,
+   "sicaklik": 7,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-28",
      "min": 2,
-     "max": 9,
+     "max": 7,
      "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-29",
      "min": 2,
-     "max": 9,
+     "max": 10,
      "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-30",
      "min": 2,
-     "max": 7,
+     "max": 6,
      "durum": "Açık"
     },
     {
      "tarih": "2026-12-31",
-     "min": 3,
+     "min": 2,
      "max": 10,
      "durum": "Açık"
     },
@@ -290,19 +290,19 @@
    ]
   },
   "mut": {
-   "sicaklik": 13,
+   "sicaklik": 11,
    "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-28",
      "min": 5,
-     "max": 13,
+     "max": 11,
      "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-29",
-     "min": 3,
-     "max": 13,
+     "min": 4,
+     "max": 12,
      "durum": "Az bulutlu"
     },
     {
@@ -435,17 +435,17 @@
   },
   "yenisehir": {
    "sicaklik": 13,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-28",
-     "min": 9,
+     "min": 8,
      "max": 13,
-     "durum": "Parçalı bulutlu"
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-29",
-     "min": 6,
+     "min": 7,
      "max": 15,
      "durum": "Az bulutlu"
     },
@@ -453,13 +453,13 @@
      "tarih": "2026-12-30",
      "min": 6,
      "max": 14,
-     "durum": "Parçalı bulutlu"
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-31",
-     "min": 6,
+     "min": 4,
      "max": 14,
-     "durum": "Parçalı bulutlu"
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2027-01-01",
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-28T13:34:21.948Z",
+  "guncelleme": "2026-12-28T14:03:33.295Z",
   "liste": [
    {
     "ad": "Akdaş Eczanesi",
@@ -792,24 +792,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-28T13:34:23.309Z",
+  "guncelleme": "2026-12-28T14:03:34.547Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Mezitli İlçesi Cemilli Mahallesinde meydana gelen şebeke arızası nedeniyle geçici süre ile su kesintisi yaşancaktır.",
-    "baslangic": "2026-12-28T07:46:00.000Z",
-    "bitis": "2026-12-28T14:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "mezitli",
-      "ad": "Mezitli",
-      "mahalleler": [
-       "Cemilli"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -825,23 +809,6 @@
        "Güneş",
        "Hal",
        "Şevketsümer"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Tarsus ilçesi Dadali Mahallesi'nde meydana gelen motor arızası nedeniyle, Dadali ve Kayadibi mahallelerinde 28/12/2026 Pazartesi günü saat 17:00'e kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-28T11:12:00.000Z",
-    "bitis": "2026-12-28T14:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "tarsus",
-      "ad": "Tarsus",
-      "mahalleler": [
-       "Dadalı",
-       "Kayadibi"
       ]
      }
     ]
@@ -21028,7 +20995,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-28T13:34:28.149Z",
+  "guncelleme": "2026-12-28T14:03:38.812Z",
   "liste": [
    {
     "yol": "/okullar-tatil-mi/mersin/erdemli/",
@@ -21193,33 +21160,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-28T13:35:17.404Z",
+  "guncelleme": "2026-12-28T14:03:40.421Z",
   "deniz": {
-   "sicaklik": 18,
+   "sicaklik": 17.9,
    "dalga": 0.9
   },
   "hava": {
-   "aqi": 26,
-   "pm25": 6.9,
-   "pm10": 8.5,
+   "aqi": 28,
+   "pm25": 9.1,
+   "pm10": 16.3,
    "uvMax": 0.75
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-28T13:35:29.113Z",
+  "guncelleme": "2026-12-28T14:03:51.410Z",
   "giden": [
-   {
-    "no": [
-     "PC3013"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-28T13:50:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1858"
@@ -21227,9 +21182,9 @@
     "havayolu": "Pegasus",
     "yer": "Ercan",
     "planlanan": "2026-12-28T15:00:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-28T15:50:00.000Z",
     "kapi": "104",
-    "durum": "KONTUAR AÇIK",
+    "durum": "GECİKME",
     "hat": "dis"
    },
    {
@@ -21468,7 +21423,7 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-29T05:10:00.000Z",
     "tahmini": null,
-    "kapi": "107",
+    "kapi": "105",
     "durum": "",
     "hat": "ic"
    },
@@ -21588,7 +21543,7 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-29T09:40:00.000Z",
     "tahmini": null,
-    "kapi": "107",
+    "kapi": "105",
     "durum": "",
     "hat": "ic"
    },
@@ -21663,6 +21618,18 @@
     "kapi": "108",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3013"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-29T13:50:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
@@ -21673,9 +21640,9 @@
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-28T14:20:00.000Z",
-    "tahmini": null,
+    "tahmini": "2026-12-28T15:10:00.000Z",
     "kapi": "",
-    "durum": "",
+    "durum": "GECİKME",
     "hat": "ic"
    },
    {
