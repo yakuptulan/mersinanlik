@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T11:54:48.355Z",
+ "guncelleme": "2026-12-28T12:03:40.812Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 13,
@@ -218,14 +218,14 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 7,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 9,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-28",
      "min": 2,
      "max": 9,
-     "durum": "Parçalı bulutlu"
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-29",
@@ -792,25 +792,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-28T11:54:53.632Z",
+  "guncelleme": "2026-12-28T12:03:54.132Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "GÜLNAR İLÇESİ,BÜYÜKECELİ MAHALLESİ SAHİL KISMI BESLEYEN İÇMESUYU ŞEBEKE HATTINDA ARIZA MEYDANA GELMİŞTİR.15:00 'A KADAR SU KESİNTİLERİ YAŞANACAKTIR.",
-    "baslangic": "2026-12-28T05:58:00.000Z",
-    "bitis": "2026-12-28T12:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "gulnar",
-      "ad": "Gülnar",
-      "mahalleler": [
-       "Beşparmak Adası",
-       "Büyükeceli"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -831,6 +814,22 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Mezitli İlçesi Cemilli Mahallesinde meydana gelen şebeke arızası nedeniyle geçici süre ile su kesintisi yaşancaktır.",
+    "baslangic": "2026-12-28T07:46:00.000Z",
+    "bitis": "2026-12-28T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mezitli",
+      "ad": "Mezitli",
+      "mahalleler": [
+       "Cemilli"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "Tarsus ilçesi Dadali Mahallesi'nde meydana gelen motor arızası nedeniyle, Dadali ve Kayadibi mahallelerinde 28/12/2026 Pazartesi günü saat 17:00'e kadar su kesintisi yaşanacaktır.",
     "baslangic": "2026-12-28T11:12:00.000Z",
     "bitis": "2026-12-28T14:00:00.000Z",
@@ -841,39 +840,6 @@
       "mahalleler": [
        "Dadalı",
        "Kayadibi"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Bozyazı İlçesi Kaledibi Mahallesinde oluşan arıza sebebiyle, Kaledibi Mahallesi 1013 ve 1014 sokaklarda bu gün saat 15:00 a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-28T07:00:00.000Z",
-    "bitis": "2026-12-28T12:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "bozyazi",
-      "ad": "Bozyazı",
-      "mahalleler": [
-       "Kaledibi"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Tarsus ilçesi Atatürk mahallesi şebeke hattında oluşan arızadan dolayı Atatürk Mahallesi’nin ve Takbaş Mahallesi’nin bir kısmında kesinti uygulanmaktadır saat 15:00 de su verilmesi planlanmaktadır",
-    "baslangic": "2026-12-28T10:00:00.000Z",
-    "bitis": "2026-12-28T12:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "tarsus",
-      "ad": "Tarsus",
-      "mahalleler": [
-       "Atatürk",
-       "Takbaş"
       ]
      }
     ]
@@ -21060,7 +21026,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-28T11:54:57.372Z",
+  "guncelleme": "2026-12-28T12:03:57.521Z",
   "liste": [
    {
     "yol": "/okullar-tatil-mi/mersin/erdemli/",
@@ -21091,6 +21057,10 @@
     "sayi": 7
    },
    {
+    "yol": "/is-ilanlari/akdeniz/",
+    "sayi": 6
+   },
+   {
     "yol": "/okullar-tatil-mi/mersin/mut/",
     "sayi": 6
    },
@@ -21099,15 +21069,11 @@
     "sayi": 6
    },
    {
-    "yol": "/is-ilanlari/akdeniz/",
-    "sayi": 6
-   },
-   {
-    "yol": "/okullar-tatil-mi/mersin/toroslar/",
+    "yol": "/okullar-tatil-mi/",
     "sayi": 5
    },
    {
-    "yol": "/okullar-tatil-mi/",
+    "yol": "/okullar-tatil-mi/mersin/toroslar/",
     "sayi": 5
    },
    {
@@ -21127,23 +21093,7 @@
     "sayi": 3
    },
    {
-    "yol": "/haber/mersin-de-yilbasi-fuari-ziyaretcilerini-agirlamaya-basladi-1caj5lv/",
-    "sayi": 3
-   },
-   {
     "yol": "/haber/mezitli-agiz-ve-dis-sagligi-merkezine-bashekim-atandi-1dp3oae/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/tarsus-dem-parti-de-es-baskanlar-sari-ve-demir-oldu-1ru9a8z/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/7-ilceden-gececek-mut-mersin-dogal-gaz-hatti-nda-ilk-kazma-icin-geri-s-zxi2rp/",
     "sayi": 2
    },
    {
@@ -21151,7 +21101,7 @@
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/erdemli/",
+    "yol": "/haber/mersin-de-yilbasi-fuari-ziyaretcilerini-agirlamaya-basladi-1caj5lv/",
     "sayi": 2
    },
    {
@@ -21159,7 +21109,15 @@
     "sayi": 2
    },
    {
-    "yol": "/okullar-tatil-mi/mersin/bozyazi/",
+    "yol": "/haber/tarsus-dem-parti-de-es-baskanlar-sari-ve-demir-oldu-1ru9a8z/",
+    "sayi": 2
+   },
+   {
+    "yol": "/is-ilanlari/erdemli/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/7-ilceden-gececek-mut-mersin-dogal-gaz-hatti-nda-ilk-kazma-icin-geri-s-zxi2rp/",
     "sayi": 2
    },
    {
@@ -21167,11 +21125,23 @@
     "sayi": 2
    },
    {
+    "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
+    "sayi": 2
+   },
+   {
+    "yol": "/okullar-tatil-mi/mersin/bozyazi/",
+    "sayi": 2
+   },
+   {
     "yol": "/kesintiler/",
     "sayi": 2
    },
    {
-    "yol": "/ilce/bozyazi/",
+    "yol": "/haber/mersin-icin-de-sari-kodlu-uyari-verilmisti-siddetli-yagis-antalya-yi-v-1mwpg0f/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/toroslar/",
     "sayi": 1
    },
    {
@@ -21183,6 +21153,10 @@
     "sayi": 1
    },
    {
+    "yol": "/is-ilanlari/silifke/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/mersin-de-yilbasi-pazari-bu-yil-da-kurulacak-mi-1nuv8z7/",
     "sayi": 1
    },
@@ -21191,7 +21165,19 @@
     "sayi": 1
    },
    {
-    "yol": "/bilgi/kastamonu-tarihi-ve-adi-nereden-gelir-sehir-hakkinda-6-bilgi/",
+    "yol": "/okullar-tatil-mi/mersin/camliyayla/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mugla-da-5-0-buyuklugunde-deprem-d67690/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mdob-tan-yeni-yila-ozel-konser-14zejsb/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/soguk-hava-ve-ithal-cilek-silifkeli-ureticiyi-zorluyor-1t0n1m/",
     "sayi": 1
    },
    {
@@ -21199,41 +21185,21 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/kiratli-bu-gece-siyaset-degil-birlik-ve-kardeslik-konusulmali-1814kcw/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/toroslar-belediyesi-tarafindan-yeni-yil-pazari-kurularak-etkinlikler-d-117xrjr/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/tarsus/",
-    "sayi": 1
-   },
-   {
-    "yol": "/kesintiler/tarsus/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u3f9c8/",
-    "sayi": 1
-   },
-   {
-    "yol": "/okullar-tatil-mi/mersin/camliyayla/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-28T11:54:59.555Z",
+  "guncelleme": "2026-12-28T12:03:58.846Z",
   "deniz": {
    "sicaklik": 18,
    "dalga": 0.9
   },
   "hava": {
-   "aqi": 28,
-   "pm25": 6,
-   "pm10": 8.1,
+   "aqi": 27,
+   "pm25": 6.3,
+   "pm10": 7.6,
    "uvMax": 0.75
   }
  },
