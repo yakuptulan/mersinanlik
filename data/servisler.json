@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T01:02:10.443Z",
+ "guncelleme": "2026-12-28T01:06:47.125Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 10,
@@ -39,7 +39,7 @@
   },
   "anamur": {
    "sicaklik": 10,
-   "durum": "Kuvvetli yağmur",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-28",
@@ -75,7 +75,7 @@
   },
   "aydincik": {
    "sicaklik": 10,
-   "durum": "Yağmurlu",
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-28",
@@ -254,8 +254,8 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 9,
-   "durum": "Kuvvetli yağmur",
+   "sicaklik": 10,
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-28",
@@ -327,7 +327,7 @@
   },
   "silifke": {
    "sicaklik": 10,
-   "durum": "Yağmurlu",
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-28",
@@ -533,7 +533,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-28T01:02:13.925Z",
+  "guncelleme": "2026-12-28T01:06:50.997Z",
   "liste": [
    {
     "ad": "Acil Eczanesi",
@@ -736,7 +736,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-28T01:02:15.181Z",
+  "guncelleme": "2026-12-28T01:06:51.917Z",
   "liste": [
    {
     "tur": "su",
@@ -774,32 +774,32 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-28T01:02:19.660Z",
+  "guncelleme": "2026-12-28T01:06:54.380Z",
   "kalemler": {
    "gram": {
-    "alis": 6029.5,
-    "satis": 6030.4,
-    "degisim": -0.09
+    "alis": 6045.39,
+    "satis": 6046.35,
+    "degisim": 0.17
    },
    "ceyrek": {
-    "alis": 9837,
-    "satis": 9949,
-    "degisim": -0.48
+    "alis": 9861,
+    "satis": 9974,
+    "degisim": -0.23
    },
    "gumus": {
-    "alis": 70.61,
-    "satis": 70.73,
-    "degisim": -0.24
+    "alis": 71.08,
+    "satis": 71.18,
+    "degisim": 0.4
    },
    "usd": {
-    "alis": 51.6437,
-    "satis": 51.6597,
+    "alis": 51.6473,
+    "satis": 51.6567,
     "degisim": 0.07
    },
    "eur": {
-    "alis": 55.3354,
-    "satis": 55.3676,
-    "degisim": 0.13
+    "alis": 55.3024,
+    "satis": 55.334,
+    "degisim": 0.07
    },
    "bist": {
     "alis": null,
@@ -807,125 +807,125 @@
     "degisim": -0.19
    },
    "btc": {
-    "satis": 2540920,
-    "usd": 49196,
-    "degisim": 0.11
+    "satis": 2544047,
+    "usd": 49258,
+    "degisim": 0.3
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 6029.5,
-    "satis": 6030.4,
-    "degisim": -0.09
+    "alis": 6045.39,
+    "satis": 6046.35,
+    "degisim": 0.17
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9837,
-    "satis": 9949,
-    "degisim": -0.48
+    "alis": 9861,
+    "satis": 9974,
+    "degisim": -0.23
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19510,
-    "satis": 19886,
-    "degisim": -0.48
+    "alis": 19559,
+    "satis": 19936,
+    "degisim": -0.23
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 39057,
-    "satis": 39645,
-    "degisim": -0.43
+    "alis": 39155,
+    "satis": 39743,
+    "degisim": -0.19
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 40357,
-    "satis": 40672,
-    "degisim": -0.48
+    "alis": 40458,
+    "satis": 40774,
+    "degisim": -0.23
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 40357,
-    "satis": 40672,
-    "degisim": -0.48
+    "alis": 40458,
+    "satis": 40774,
+    "degisim": -0.23
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 40357,
-    "satis": 40672,
-    "degisim": -0.48
+    "alis": 40458,
+    "satis": 40774,
+    "degisim": -0.23
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5499.84,
-    "satis": 5697.13,
-    "degisim": -0.48
+    "alis": 5513.63,
+    "satis": 5711.4,
+    "degisim": -0.23
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4182,
-    "satis": 4880,
-    "degisim": -0.31
+    "alis": 4189,
+    "satis": 4890,
+    "degisim": -0.1
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3295.75,
-    "satis": 4453.34,
-    "degisim": -0.42
+    "alis": 3304.23,
+    "satis": 4463.2,
+    "degisim": -0.2
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5999.36,
-    "satis": 6000.25,
-    "degisim": -0.09
+    "alis": 6015.16,
+    "satis": 6016.12,
+    "degisim": 0.17
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 70.61,
-    "satis": 70.73,
-    "degisim": -0.24
+    "alis": 71.08,
+    "satis": 71.18,
+    "degisim": 0.4
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.6437,
-    "satis": 51.6597,
+    "alis": 51.6473,
+    "satis": 51.6567,
     "degisim": 0.07
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.3354,
-    "satis": 55.3676,
-    "degisim": 0.13
+    "alis": 55.3024,
+    "satis": 55.334,
+    "degisim": 0.07
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 66.1245,
-    "satis": 66.1342,
-    "degisim": -0.08
+    "alis": 66.1114,
+    "satis": 66.121,
+    "degisim": -0.1
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.9323,
-    "satis": 59.9718,
-    "degisim": 0.13
+    "alis": 59.9062,
+    "satis": 59.9493,
+    "degisim": 0.09
    },
    {
     "k": "SAR",
@@ -937,12 +937,12 @@
    {
     "k": "RUB",
     "ad": "Rus rublesi",
-    "alis": 0.6276,
-    "satis": 0.6293,
-    "degisim": -0.19
+    "alis": 0.6297,
+    "satis": 0.63,
+    "degisim": 0.22
    }
   ],
-  "kaynakSaati": "2026-12-28 04:02:01"
+  "kaynakSaati": "2026-12-28 04:06:02"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20953,7 +20953,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-28T01:02:20.534Z",
+  "guncelleme": "2026-12-28T01:06:55.105Z",
   "liste": [
    {
     "yol": "/okullar-tatil-mi/mersin/erdemli/",
@@ -21100,7 +21100,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/soguk-hava-ve-ithal-cilek-silifkeli-ureticiyi-zorluyor-1t0n1m/",
+    "yol": "/haber/mezitli-agiz-ve-dis-sagligi-merkezine-bashekim-atandi-1dp3oae/",
     "sayi": 1
    },
    {
@@ -21118,7 +21118,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-28T01:02:23.473Z",
+  "guncelleme": "2026-12-28T01:06:56.735Z",
   "deniz": {
    "sicaklik": 18.1,
    "dalga": 0.92
@@ -21131,7 +21131,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-28T01:02:34.463Z",
+  "guncelleme": "2026-12-28T01:07:07.649Z",
   "giden": [
    {
     "no": [
