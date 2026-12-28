@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T22:03:06.414Z",
+ "guncelleme": "2026-12-28T22:24:56.332Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 9,
@@ -75,7 +75,7 @@
   },
   "aydincik": {
    "sicaklik": 8,
-   "durum": "Parçalı bulutlu",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-29",
@@ -110,7 +110,7 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 8,
+   "sicaklik": 9,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -183,7 +183,7 @@
   },
   "erdemli": {
    "sicaklik": 8,
-   "durum": "Parçalı bulutlu",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-29",
@@ -326,7 +326,7 @@
    ]
   },
   "silifke": {
-   "sicaklik": 7,
+   "sicaklik": 6,
    "durum": "Az bulutlu",
    "gunler": [
     {
@@ -362,8 +362,8 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 8,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 7,
+   "durum": "Sisli",
    "gunler": [
     {
      "tarih": "2026-12-29",
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-28T21:06:07.107Z",
+  "guncelleme": "2026-12-28T22:25:00.428Z",
   "liste": [
    {
     "ad": "Akdaş Eczanesi",
@@ -726,7 +726,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-28T22:03:19.664Z",
+  "guncelleme": "2026-12-28T22:25:01.406Z",
   "liste": []
  },
  "piyasa": {
@@ -20809,7 +20809,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-28T22:03:22.312Z",
+  "guncelleme": "2026-12-28T22:25:06.894Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -20872,10 +20872,6 @@
     "sayi": 2
    },
    {
-    "yol": "/okullar-tatil-mi/mersin/tarsus/",
-    "sayi": 2
-   },
-   {
     "yol": "/okullar-tatil-mi/mersin/mut/",
     "sayi": 2
    },
@@ -20888,6 +20884,10 @@
     "sayi": 2
    },
    {
+    "yol": "/piyasalar/gram-altin/",
+    "sayi": 2
+   },
+   {
     "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
     "sayi": 2
    },
@@ -20896,19 +20896,15 @@
     "sayi": 2
    },
    {
-    "yol": "/piyasalar/gram-altin/",
-    "sayi": 2
-   },
-   {
     "yol": "/kategori/belediye/",
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/meslek/buro-iscisi/",
+    "yol": "/haber/mersin-de-29-aralik-elektrik-kesintisi-uyarisi-1qbz0pe/",
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-de-29-aralik-elektrik-kesintisi-uyarisi-1qbz0pe/",
+    "yol": "/is-ilanlari/meslek/buro-iscisi/",
     "sayi": 1
    },
    {
@@ -20921,6 +20917,10 @@
    },
    {
     "yol": "/haber/mersin-de-genc-ar-ge-soz-meclisi-munazaralari-basladi-exbelz/",
+    "sayi": 1
+   },
+   {
+    "yol": "/okullar-tatil-mi/mersin/tarsus/",
     "sayi": 1
    },
    {
@@ -20952,7 +20952,7 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/silifke/",
+    "yol": "/haber/toros-devlet-hastanesine-yeni-bashekim-atandi-jcgmnm/",
     "sayi": 1
    },
    {
@@ -20974,10 +20974,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-28T22:03:26.162Z",
+  "guncelleme": "2026-12-28T22:25:08.799Z",
   "deniz": {
    "sicaklik": 17.8,
-   "dalga": 0.76
+   "dalga": 0.74
   },
   "hava": {
    "aqi": 38,
@@ -20987,7 +20987,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-28T21:06:30.708Z",
+  "guncelleme": "2026-12-28T22:25:19.923Z",
   "giden": [
    {
     "no": [
@@ -21444,33 +21444,21 @@
     "kapi": "102",
     "durum": "",
     "hat": "dis"
-   }
-  ],
-  "gelen": [
-   {
-    "no": [
-     "PC3014"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-28T21:25:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
    },
    {
     "no": [
-     "PC2096"
+     "PC2099"
     ],
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-28T22:05:00.000Z",
+    "planlanan": "2026-12-29T21:20:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "104",
     "durum": "",
     "hat": "ic"
-   },
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "VF3148"
@@ -21926,6 +21914,30 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "XQ1613"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Londra (Stn)",
+    "planlanan": "2026-12-29T21:55:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2096"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-29T22:20:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
