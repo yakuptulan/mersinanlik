@@ -1,14 +1,14 @@
 {
- "guncelleme": "2026-12-28T07:34:36.278Z",
+ "guncelleme": "2026-12-28T08:04:30.485Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
-   "durum": "Kuvvetli yağmur",
+   "durum": "Yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-28",
-     "min": 8,
-     "max": 14,
+     "min": 9,
+     "max": 13,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -19,15 +19,15 @@
     },
     {
      "tarih": "2026-12-30",
-     "min": 5,
+     "min": 6,
      "max": 14,
-     "durum": "Az bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-31",
      "min": 6,
      "max": 14,
-     "durum": "Az bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2027-01-01",
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-28T07:34:49.564Z",
+  "guncelleme": "2026-12-28T08:04:44.866Z",
   "liste": [
    {
     "tur": "su",
@@ -823,6 +823,22 @@
       "mahalleler": [
        "Beşparmak Adası",
        "Büyükeceli"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Mezitli İlçesi Cemilli Mahallesinde meydana gelen şebeke arızası nedeniyle geçici süre ile su kesintisi yaşancaktır.",
+    "baslangic": "2026-12-28T07:46:00.000Z",
+    "bitis": "2026-12-28T11:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mezitli",
+      "ad": "Mezitli",
+      "mahalleler": [
+       "Cemilli"
       ]
      }
     ]
@@ -21042,7 +21058,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-28T07:34:53.201Z",
+  "guncelleme": "2026-12-28T08:04:48.957Z",
   "liste": [
    {
     "yol": "/okullar-tatil-mi/mersin/erdemli/",
@@ -21050,14 +21066,14 @@
    },
    {
     "yol": "/okullar-tatil-mi/mersin/anamur/",
-    "sayi": 30
-   },
-   {
-    "yol": "/is-ilanlari/",
-    "sayi": 23
+    "sayi": 31
    },
    {
     "yol": "/okullar-tatil-mi/mersin/silifke/",
+    "sayi": 23
+   },
+   {
+    "yol": "/is-ilanlari/",
     "sayi": 23
    },
    {
@@ -21073,11 +21089,11 @@
     "sayi": 7
    },
    {
-    "yol": "/okullar-tatil-mi/mersin/mut/",
+    "yol": "/kesintiler/gulnar/",
     "sayi": 6
    },
    {
-    "yol": "/kesintiler/gulnar/",
+    "yol": "/okullar-tatil-mi/mersin/mut/",
     "sayi": 6
    },
    {
@@ -21093,10 +21109,6 @@
     "sayi": 4
    },
    {
-    "yol": "/is-ilanlari/akdeniz/",
-    "sayi": 4
-   },
-   {
     "yol": "/trafik/",
     "sayi": 4
    },
@@ -21105,35 +21117,19 @@
     "sayi": 4
    },
    {
-    "yol": "/haber/mezitli-devlet-hastanesi-ne-zaman-acilacak-1ymldue/",
-    "sayi": 3
+    "yol": "/is-ilanlari/akdeniz/",
+    "sayi": 4
    },
    {
     "yol": "/haber/mersin-de-yilbasi-fuari-ziyaretcilerini-agirlamaya-basladi-1caj5lv/",
     "sayi": 3
    },
    {
-    "yol": "/haber/tarsus-dem-parti-de-es-baskanlar-sari-ve-demir-oldu-1ru9a8z/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/mezitli-agiz-ve-dis-sagligi-merkezine-bashekim-atandi-1dp3oae/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/ozel-hastanelerde-paket-ve-ilave-ucret-oyunu-sgk-ya-7-bin-hastaya-60-b-w0t01r/",
-    "sayi": 2
+    "yol": "/haber/mezitli-devlet-hastanesi-ne-zaman-acilacak-1ymldue/",
+    "sayi": 3
    },
    {
     "yol": "/okullar-tatil-mi/mersin/bozyazi/",
-    "sayi": 2
-   },
-   {
-    "yol": "/okullar-tatil-mi/mersin/gulnar/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
     "sayi": 2
    },
    {
@@ -21145,11 +21141,31 @@
     "sayi": 2
    },
    {
+    "yol": "/haber/ozel-hastanelerde-paket-ve-ilave-ucret-oyunu-sgk-ya-7-bin-hastaya-60-b-w0t01r/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/tarsus-dem-parti-de-es-baskanlar-sari-ve-demir-oldu-1ru9a8z/",
+    "sayi": 2
+   },
+   {
     "yol": "/is-ilanlari/yenisehir/",
     "sayi": 2
    },
    {
-    "yol": "/okullar-tatil-mi/mersin/camliyayla/",
+    "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
+    "sayi": 2
+   },
+   {
+    "yol": "/okullar-tatil-mi/mersin/gulnar/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/mezitli-agiz-ve-dis-sagligi-merkezine-bashekim-atandi-1dp3oae/",
+    "sayi": 2
+   },
+   {
+    "yol": "/kategori/belediye/",
     "sayi": 1
    },
    {
@@ -21157,35 +21173,7 @@
     "sayi": 1
    },
    {
-    "yol": "/kategori/belediye/",
-    "sayi": 1
-   },
-   {
     "yol": "/okullar-tatil-mi/mersin/mezitli/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mugla-da-5-0-buyuklugunde-deprem-d67690/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/toroslar-belediyesi-tarafindan-yeni-yil-pazari-kurularak-etkinlikler-d-117xrjr/",
-    "sayi": 1
-   },
-   {
-    "yol": "/nobetci-eczane/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/soguk-hava-ve-ithal-cilek-silifkeli-ureticiyi-zorluyor-1t0n1m/",
-    "sayi": 1
-   },
-   {
-    "yol": "/ilce/bozyazi/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/minibuslere-engelli-rampasi-zorunlulugu-arac-ureticilerine-getirilmeli-1u8oqww/",
     "sayi": 1
    },
    {
@@ -21193,29 +21181,57 @@
     "sayi": 1
    },
    {
+    "yol": "/bilgi/kastamonu-tarihi-ve-adi-nereden-gelir-sehir-hakkinda-6-bilgi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/tarsus-ta-su-kesintisi-27-aralik-fahrettin-pasa-9-saat-surecek-s3b7dd/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/toroslar-belediyesi-tarafindan-yeni-yil-pazari-kurularak-etkinlikler-d-117xrjr/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-asgari-ucretin-ardindan-tarim-iscilerinin-yevmiyesi-merak-ed-74a8ne/",
+    "sayi": 1
+   },
+   {
+    "yol": "/ilce/bozyazi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-is-ilanlari-iskur-da-bu-hafta-328-acik-ilan-839-kisilik-pozisyo-j2f2a8/",
+    "sayi": 1
+   },
+   {
     "yol": "/haber/7-ilceden-gececek-mut-mersin-dogal-gaz-hatti-nda-ilk-kazma-icin-geri-s-zxi2rp/",
     "sayi": 1
    },
    {
-    "yol": "/haber/mdob-tan-yeni-yila-ozel-konser-14zejsb/",
+    "yol": "/haber/mersin-temsilcisi-deplasmandan-yenilgiyle-geldi-ook1zf/",
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/toroslar/",
+    "yol": "/okullar-tatil-mi/mersin/aydincik/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u3f9c8/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-28T07:35:48.381Z",
+  "guncelleme": "2026-12-28T08:04:51.145Z",
   "deniz": {
    "sicaklik": 18,
-   "dalga": 0.8
+   "dalga": 0.82
   },
   "hava": {
-   "aqi": 32,
-   "pm25": 10.9,
-   "pm10": 14.3,
+   "aqi": 29,
+   "pm25": 9.5,
+   "pm10": 13.5,
    "uvMax": 0.55
   }
  },
