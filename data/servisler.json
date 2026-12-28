@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T02:32:46.322Z",
+ "guncelleme": "2026-12-28T03:02:19.393Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 10,
@@ -291,7 +291,7 @@
   },
   "mut": {
    "sicaklik": 9,
-   "durum": "Kuvvetli yağmur",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-28",
@@ -434,8 +434,8 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 10,
-   "durum": "Yağmurlu",
+   "sicaklik": 11,
+   "durum": "Kuvvetli yağmur",
    "gunler": [
     {
      "tarih": "2026-12-28",
@@ -523,7 +523,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-28T02:02:10.447Z",
+  "guncelleme": "2026-12-28T03:02:23.338Z",
   "liste": [
    {
     "ad": "Acil Eczanesi",
@@ -726,7 +726,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-28T02:33:02.041Z",
+  "guncelleme": "2026-12-28T03:02:24.390Z",
   "liste": [
    {
     "tur": "su",
@@ -20943,7 +20943,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-28T02:33:07.294Z",
+  "guncelleme": "2026-12-28T03:02:27.938Z",
   "liste": [
    {
     "yol": "/okullar-tatil-mi/mersin/erdemli/",
@@ -20990,6 +20990,10 @@
     "sayi": 4
    },
    {
+    "yol": "/okullar-tatil-mi/mersin/tarsus/",
+    "sayi": 4
+   },
+   {
     "yol": "/",
     "sayi": 4
    },
@@ -20999,10 +21003,6 @@
    },
    {
     "yol": "/haber/mersin-de-yilbasi-fuari-ziyaretcilerini-agirlamaya-basladi-1caj5lv/",
-    "sayi": 3
-   },
-   {
-    "yol": "/okullar-tatil-mi/mersin/tarsus/",
     "sayi": 3
    },
    {
@@ -21078,7 +21078,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mugla-da-5-0-buyuklugunde-deprem-d67690/",
+    "yol": "/haber/mezitli-agiz-ve-dis-sagligi-merkezine-bashekim-atandi-1dp3oae/",
     "sayi": 1
    },
    {
@@ -21090,7 +21090,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/soguk-hava-ve-ithal-cilek-silifkeli-ureticiyi-zorluyor-1t0n1m/",
+    "yol": "/haber/mugla-da-5-0-buyuklugunde-deprem-d67690/",
     "sayi": 1
    },
    {
@@ -21108,33 +21108,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-28T02:34:19.110Z",
+  "guncelleme": "2026-12-28T03:02:29.280Z",
   "deniz": {
    "sicaklik": 18.1,
-   "dalga": 0.88
+   "dalga": 0.86
   },
   "hava": {
-   "aqi": 27,
-   "pm25": 8.7,
-   "pm10": 11.3,
+   "aqi": 30,
+   "pm25": 9.9,
+   "pm10": 12.1,
    "uvMax": 0.55
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-28T02:02:28.968Z",
+  "guncelleme": "2026-12-28T03:02:40.426Z",
   "giden": [
-   {
-    "no": [
-     "PC3706"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Trabzon",
-    "planlanan": "2026-12-28T02:50:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "KONTUAR AÇIK",
-    "hat": "ic"
-   },
    {
     "no": [
      "VF3149"
@@ -21144,7 +21132,7 @@
     "planlanan": "2026-12-28T03:15:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21156,7 +21144,7 @@
     "planlanan": "2026-12-28T03:40:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21600,6 +21588,30 @@
     "planlanan": "2026-12-29T01:55:00.000Z",
     "tahmini": null,
     "kapi": "109",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3149"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-29T02:05:00.000Z",
+    "tahmini": null,
+    "kapi": "104",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3706"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Trabzon",
+    "planlanan": "2026-12-29T02:20:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
     "durum": "",
     "hat": "ic"
    }
