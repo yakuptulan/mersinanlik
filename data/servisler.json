@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T22:02:46.632Z",
+ "guncelleme": "2026-12-29T22:32:23.835Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 8,
@@ -111,7 +111,7 @@
   },
   "bozyazi": {
    "sicaklik": 7,
-   "durum": "Parçalı bulutlu",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-30",
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 5,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-30",
@@ -255,7 +255,7 @@
   },
   "mezitli": {
    "sicaklik": 8,
-   "durum": "Sağanak",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-30",
@@ -399,7 +399,7 @@
   },
   "toroslar": {
    "sicaklik": 8,
-   "durum": "Kuvvetli sağanak",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-30",
@@ -772,7 +772,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-29T22:02:52.030Z",
+  "guncelleme": "2026-12-29T22:32:28.085Z",
   "liste": [
    {
     "tur": "su",
@@ -21172,7 +21172,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-29T22:02:58.660Z",
+  "guncelleme": "2026-12-29T22:32:33.775Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
@@ -21337,7 +21337,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-29T22:03:46.057Z",
+  "guncelleme": "2026-12-29T22:32:35.586Z",
   "deniz": {
    "sicaklik": 17.4,
    "dalga": 0.48
@@ -21350,8 +21350,20 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-29T22:03:57.050Z",
+  "guncelleme": "2026-12-29T22:32:46.764Z",
   "giden": [
+   {
+    "no": [
+     "XQ1702"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Stuttgart",
+    "planlanan": "2026-12-30T01:10:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "KONTUAR AÇIK",
+    "hat": "dis"
+   },
    {
     "no": [
      "XQ1370"
@@ -21361,7 +21373,7 @@
     "planlanan": "2026-12-30T01:10:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21373,19 +21385,7 @@
     "planlanan": "2026-12-30T01:10:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "XQ1702"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Stuttgart",
-    "planlanan": "2026-12-30T01:10:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21397,7 +21397,7 @@
     "planlanan": "2026-12-30T01:15:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21920,18 +21920,6 @@
   "gelen": [
    {
     "no": [
-     "PC2096"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-29T22:20:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "PC1592"
     ],
     "havayolu": "Pegasus",
@@ -22445,6 +22433,18 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2096"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-30T22:05:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
