@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T11:33:36.345Z",
+ "guncelleme": "2026-12-29T12:03:42.678Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 14,
@@ -67,7 +67,7 @@
     },
     {
      "tarih": "2027-01-02",
-     "min": 10,
+     "min": 8,
      "max": 15,
      "durum": "Bulutlu"
     }
@@ -218,14 +218,14 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 9,
-   "durum": "Yağmurlu",
+   "sicaklik": 7,
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2026-12-29",
      "min": 3,
-     "max": 9,
-     "durum": "Hafif sağanak"
+     "max": 7,
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-30",
@@ -247,8 +247,8 @@
     },
     {
      "tarih": "2027-01-02",
-     "min": 3,
-     "max": 10,
+     "min": 4,
+     "max": 9,
      "durum": "Bulutlu"
     }
    ]
@@ -321,7 +321,7 @@
      "tarih": "2027-01-02",
      "min": 8,
      "max": 13,
-     "durum": "Parçalı bulutlu"
+     "durum": "Bulutlu"
     }
    ]
   },
@@ -503,7 +503,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-29T11:33:40.726Z",
+  "guncelleme": "2026-12-29T12:03:47.701Z",
   "liste": [
    {
     "ad": "Çığlı Eczanesi",
@@ -772,7 +772,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-29T11:33:41.871Z",
+  "guncelleme": "2026-12-29T12:03:48.950Z",
   "liste": [
    {
     "tur": "su",
@@ -869,15 +869,32 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
-    "aciklama": "Toroslar ilçesi Doruklu Mahallesi'nde pompa arızası nedeniyle depodaki su rezervi yetersiz kalmaktadır. Saat 15:00'a kadar rezerv yetersizliği yaşanacaktır.",
-    "baslangic": "2026-12-29T05:00:00.000Z",
-    "bitis": "2026-12-29T12:00:00.000Z",
+    "aciklama": "Çağlarca mahallesinde enerji çalışmasından kaynaklı geçici süre ile su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-29T11:40:00.000Z",
+    "bitis": "2026-12-29T19:00:00.000Z",
     "ilceler": [
      {
       "ilce": "toroslar",
       "ad": "Toroslar",
       "mahalleler": [
-       "Doruklu"
+       "Çağlarca"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Silifke İlçesi Sarıcalar ve Sayağzı Mahallerinde içme suyu şebeke arızasından kaynaklı saat 18:30 a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-29T11:42:00.000Z",
+    "bitis": "2026-12-29T15:30:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "silifke",
+      "ad": "Silifke",
+      "mahalleler": [
+       "Sarıcalar",
+       "Sayağzı"
       ]
      }
     ]
@@ -1797,7 +1814,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-29T11:03:27.009Z",
+  "guncelleme": "2026-12-29T12:03:58.559Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20717,7 +20734,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-29T11:04:06.967Z",
+    "guncelleme": "2026-12-29T12:04:43.024Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20799,7 +20816,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-29T11:04:08.175Z",
+    "guncelleme": "2026-12-29T12:04:44.307Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20881,7 +20898,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-29T11:04:09.389Z",
+    "guncelleme": "2026-12-29T12:04:45.605Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -20980,37 +20997,186 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-29T11:33:47.106Z",
-  "liste": []
+  "guncelleme": "2026-12-29T12:03:56.089Z",
+  "liste": [
+   {
+    "yol": "/is-ilanlari/",
+    "sayi": 21
+   },
+   {
+    "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
+    "sayi": 9
+   },
+   {
+    "yol": "/",
+    "sayi": 7
+   },
+   {
+    "yol": "/haber/mersin-universitesi-nin-yeni-rektoru-kim-olacak-1g2mfnu/",
+    "sayi": 6
+   },
+   {
+    "yol": "/haber/operanin-kostumleri-imha-edilmesin-sanata-donsun-m7do3u/",
+    "sayi": 6
+   },
+   {
+    "yol": "/is-ilanlari/erdemli/",
+    "sayi": 5
+   },
+   {
+    "yol": "/is-ilanlari/mezitli/",
+    "sayi": 5
+   },
+   {
+    "yol": "/is-ilanlari/silifke/",
+    "sayi": 4
+   },
+   {
+    "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u34f41/",
+    "sayi": 3
+   },
+   {
+    "yol": "/is-ilanlari/anamur/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/silifke-de-yilbasi-panayiri-coskusu-yasaniyor-5pkjiq/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/gulnar-da-bugun-okullar-tatil-od8fd5/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/esnaf-kepenk-kapattiktan-sonra-kredi-neye-yarar-m25gn9/",
+    "sayi": 2
+   },
+   {
+    "yol": "/is-ilanlari/tarsus/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/tarsus-ta-yilbasi-pazari-nda-arda-guler-ismi-kafalari-karistirdi-hi75zt/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/chp-mersin-in-19-mayis-kutlamasinda-umut-mesajlari-1us0rv4/",
+    "sayi": 2
+   },
+   {
+    "yol": "/video/alahan/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/van-da-5-4-buyuklugunde-deprem-d52c48/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/gokcel-ciftci-kazanirsa-piyasa-canlanir-ulkemiz-kazanir-1axzpo9/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/tarsus-universitesi-iklim-vizyonunu-11-projeyle-cop31-e-tasidi-1oevlhd/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/akkuyu-ngs-nin-2-nci-guc-unitesinde-tasima-portalinin-kilit-bileseni-m-1kg5lko/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/memur-sen-den-3-aralik-cagrisi-engelleri-ureten-zihniyeti-kaldiralim-fxgshg/",
+    "sayi": 2
+   },
+   {
+    "yol": "/piyasalar/gram-altin/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/mersin-in-mezitli-ilcesindeki-dev-kavsak-yarin-torenle-hizmete-acilaca-1pqbrvi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/karaman-mut-sertavul-gecidi-yolu-kar-ve-tipi-tir-ve-cekici-nedeniyle-t-r7ef31/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-genc-ar-ge-soz-meclisi-munazaralari-basladi-exbelz/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-29-aralik-elektrik-kesintisi-uyarisi-1qbz0pe/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u650ce/",
+    "sayi": 1
+   },
+   {
+    "yol": "/okullar-tatil-mi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/silifke-nin-genc-hafizlari-ve-ezan-okuyuculari-simdi-turkiye-finalleri-uh7mr/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/yarin-okullar-tatil-mi-4-ilde-egitime-ara-verildi-guncel-liste-t4499a/",
+    "sayi": 1
+   },
+   {
+    "yol": "/mahalle/toroslar/yalinayak/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/akdeniz-deki-silahli-kavgada-3-tutuklama-772syb/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/meslek/buro-iscisi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/ara/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/meslek/sofor-yuk-tasima/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/yol-isleri-yaptirilacaktir-s44nbp/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/meslek/on-muhasebeci/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersinli-levent-mercan-dan-yeni-mersin-idmanyurdu-na-basari-dilegi-1utuh0n/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/anamur-da-guvenli-okul-icin-calistay-yapiliyor-42xqic/",
+    "sayi": 1
+   }
+  ]
  },
  "sayac": {
-  "guncelleme": "2026-12-29T11:33:48.656Z",
+  "guncelleme": "2026-12-29T12:04:46.806Z",
   "deniz": {
    "sicaklik": 17.6,
-   "dalga": 0.44
+   "dalga": 0.46
   },
   "hava": {
-   "aqi": 41,
-   "pm25": 16.8,
-   "pm10": 20.3,
+   "aqi": 42,
+   "pm25": 17.7,
+   "pm10": 21.4,
    "uvMax": 1.05
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-29T11:34:00.193Z",
+  "guncelleme": "2026-12-29T12:04:58.557Z",
   "giden": [
-   {
-    "no": [
-     "XQ1612"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Londra (Stn)",
-    "planlanan": "2026-12-29T11:40:00.000Z",
-    "tahmini": null,
-    "kapi": "103",
-    "durum": "KAPI KAPANDI",
-    "hat": "dis"
-   },
    {
     "no": [
      "TK2459"
@@ -21032,7 +21198,7 @@
     "planlanan": "2026-12-29T12:20:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21044,7 +21210,7 @@
     "planlanan": "2026-12-29T13:30:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21056,7 +21222,7 @@
     "planlanan": "2026-12-29T13:50:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21253,6 +21419,18 @@
    },
    {
     "no": [
+     "XQ1702"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Stuttgart",
+    "planlanan": "2026-12-30T01:10:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
      "PC1591"
     ],
     "havayolu": "Pegasus",
@@ -21272,18 +21450,6 @@
     "planlanan": "2026-12-30T01:10:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "XQ1702"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Stuttgart",
-    "planlanan": "2026-12-30T01:10:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
     "durum": "",
     "hat": "dis"
    },
@@ -21598,21 +21764,21 @@
     "kapi": "103",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC1856"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-30T11:55:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC2086"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-29T11:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2460"
