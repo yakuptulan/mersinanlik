@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T13:33:13.262Z",
+ "guncelleme": "2026-12-29T14:02:59.728Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 14,
@@ -13,13 +13,13 @@
     },
     {
      "tarih": "2026-12-30",
-     "min": 6,
+     "min": 5,
      "max": 15,
      "durum": "Açık"
     },
     {
      "tarih": "2026-12-31",
-     "min": 4,
+     "min": 3,
      "max": 13,
      "durum": "Açık"
     },
@@ -39,23 +39,23 @@
   },
   "anamur": {
    "sicaklik": 14,
-   "durum": "Hafif sağanak",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-29",
-     "min": 7,
+     "min": 6,
      "max": 14,
-     "durum": "Az bulutlu"
+     "durum": "Açık"
     },
     {
      "tarih": "2026-12-30",
      "min": 6,
      "max": 16,
-     "durum": "Açık"
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-31",
-     "min": 5,
+     "min": 4,
      "max": 15,
      "durum": "Açık"
     },
@@ -290,14 +290,14 @@
    ]
   },
   "mut": {
-   "sicaklik": 12,
-   "durum": "Az bulutlu",
+   "sicaklik": 11,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-29",
      "min": 8,
-     "max": 12,
-     "durum": "Az bulutlu"
+     "max": 11,
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-30",
@@ -308,7 +308,7 @@
     {
      "tarih": "2026-12-31",
      "min": 0,
-     "max": 12,
+     "max": 13,
      "durum": "Açık"
     },
     {
@@ -362,19 +362,19 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 14,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 13,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-29",
-     "min": 9,
-     "max": 14,
+     "min": 8,
+     "max": 13,
      "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-30",
      "min": 5,
-     "max": 16,
+     "max": 15,
      "durum": "Açık"
     },
     {
@@ -385,9 +385,9 @@
     },
     {
      "tarih": "2027-01-01",
-     "min": 3,
+     "min": 2,
      "max": 15,
-     "durum": "Sisli"
+     "durum": "Açık"
     },
     {
      "tarih": "2027-01-02",
@@ -503,7 +503,7 @@
   }
  ],
  "eczane": {
-  "guncelleme": "2026-12-29T13:33:17.289Z",
+  "guncelleme": "2026-12-29T14:03:03.787Z",
   "liste": [
    {
     "ad": "Çığlı Eczanesi",
@@ -772,68 +772,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-29T13:33:18.418Z",
+  "guncelleme": "2026-12-29T14:03:04.907Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Akdeniz İlçesi Enerjisa'nın bölgedeki enerji kesintisine bağlı Adanalıoğlu, A.Limonlu, Akdeniz, Evci, Sariibrahimli, Adnan Menderes, Bahşiş, Gazi,Kulak,Köselerli ,Nacarlı ve Tarsus İlçesi Atalar ,Köselerli Mahallelerinde 17:00 kadar içme su kesintisi ve basınç düşüklüğü yaşanacaktır.",
-    "baslangic": "2026-12-29T07:05:00.000Z",
-    "bitis": "2026-12-29T14:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "akdeniz",
-      "ad": "Akdeniz",
-      "mahalleler": [
-       "Adanalıoğlu",
-       "Adanalıoğlu Limonlu",
-       "Adnan Menderes",
-       "Akdeniz",
-       "Bahşiş",
-       "Evci",
-       "Gazi",
-       "Köselerli",
-       "Kulak",
-       "Nacarlı",
-       "Sarıibrahimli"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Tarsus İlçesi Atalar ,Köselerli Mahallelerinde 17:00 kadar içme su kesintisi ve basınç düşüklüğü yaşanacaktır.",
-    "baslangic": "2026-12-29T07:05:00.000Z",
-    "bitis": "2026-12-29T14:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "tarsus",
-      "ad": "Tarsus",
-      "mahalleler": [
-       "Atalar",
-       "Köselerli"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Akdeniz İlçesi Evci ve Sarıibrahimli Mahallesi yeni depo hat bağlantısına bağlı 17:00 kadar içme su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-29T05:40:00.000Z",
-    "bitis": "2026-12-29T14:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "akdeniz",
-      "ad": "Akdeniz",
-      "mahalleler": [
-       "Evci",
-       "Sarıibrahimli"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -879,22 +819,6 @@
       "mahalleler": [
        "Sarıcalar",
        "Sayağzı"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Silifke ilçesi Atakent Mahallesi Bakanlıklar caddesi arızadan kaynaklı tahmini saat 17:00 a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-29T10:46:00.000Z",
-    "bitis": "2026-12-29T14:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "silifke",
-      "ad": "Silifke",
-      "mahalleler": [
-       "Atakent"
       ]
      }
     ]
@@ -1798,7 +1722,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-29T13:03:12.939Z",
+  "guncelleme": "2026-12-29T14:03:12.578Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20718,7 +20642,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-29T13:03:56.811Z",
+    "guncelleme": "2026-12-29T14:03:55.898Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20800,7 +20724,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-29T13:03:58.041Z",
+    "guncelleme": "2026-12-29T14:03:57.143Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20882,7 +20806,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-29T13:03:59.282Z",
+    "guncelleme": "2026-12-29T14:03:58.401Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -20981,7 +20905,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-29T13:33:22.812Z",
+  "guncelleme": "2026-12-29T14:03:11.088Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -20989,7 +20913,7 @@
    },
    {
     "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
-    "sayi": 10
+    "sayi": 11
    },
    {
     "yol": "/",
@@ -21146,33 +21070,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-29T13:33:24.365Z",
+  "guncelleme": "2026-12-29T14:03:59.601Z",
   "deniz": {
    "sicaklik": 17.6,
    "dalga": 0.46
   },
   "hava": {
-   "aqi": 42,
-   "pm25": 18.1,
-   "pm10": 21.9,
+   "aqi": 43,
+   "pm25": 19.8,
+   "pm10": 25.2,
    "uvMax": 1.05
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-29T13:33:35.999Z",
+  "guncelleme": "2026-12-29T14:04:10.593Z",
   "giden": [
-   {
-    "no": [
-     "PC3013"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2026-12-29T13:50:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "BOARDING",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1856"
@@ -21182,7 +21094,7 @@
     "planlanan": "2026-12-29T15:00:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -21218,7 +21130,7 @@
     "planlanan": "2026-12-29T15:55:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21734,6 +21646,18 @@
     "planlanan": "2026-12-30T12:10:00.000Z",
     "tahmini": null,
     "kapi": "108",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3013"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2026-12-30T13:50:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
     "durum": "",
     "hat": "ic"
    }

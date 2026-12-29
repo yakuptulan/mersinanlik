@@ -3066,16 +3066,17 @@
    ]
   },
   "2026-12-29": {
-   "guncelleme": "2026-12-29T13:34:49.094Z",
-   "mersinHaber": 63,
-   "kendiYazimiz": 62,
-   "turkiyeDunya": 168,
-   "otomatik": 10,
+   "guncelleme": "2026-12-29T14:04:58.041Z",
+   "mersinHaber": 65,
+   "kendiYazimiz": 64,
+   "turkiyeDunya": 178,
+   "otomatik": 11,
    "otomatikTurler": {
     "ucus": 1,
     "su": 7,
     "piyasa": 1,
-    "okul": 1
+    "okul": 1,
+    "eczane": 1
    },
    "otomatikBasliklar": [
     {
@@ -3127,13 +3128,19 @@
      "baslik": "Toroslar'da su kesintisi (29 Aralık): Çağlarca, 7 saat sürecek",
      "tur": "su",
      "saat": "15:06"
+    },
+    {
+     "baslik": "Mersin nöbetçi eczaneler: 29 Aralık Salı",
+     "tur": "eczane",
+     "saat": "17:04"
     }
    ],
-   "gorsel": 49,
+   "gorsel": 52,
    "bilgi": 2,
    "gezi": 0,
    "kaynakHatalari": [
-    "tarsus-universitesi (fetch failed)"
+    "tarsus-universitesi (fetch failed)",
+    "mut-belediyesi (The operation was aborted due to timeout)"
    ]
   }
  }
