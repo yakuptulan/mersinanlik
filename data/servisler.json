@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T05:32:19.884Z",
+ "guncelleme": "2026-12-29T06:02:39.413Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 7,
@@ -38,7 +38,7 @@
    ]
   },
   "anamur": {
-   "sicaklik": 8,
+   "sicaklik": 10,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -74,8 +74,8 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 10,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 11,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-29",
@@ -146,7 +146,7 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 1,
+   "sicaklik": 2,
    "durum": "Sisli",
    "gunler": [
     {
@@ -254,12 +254,12 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 7,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 10,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-29",
-     "min": 7,
+     "min": 9,
      "max": 14,
      "durum": "Az bulutlu"
     },
@@ -326,12 +326,12 @@
    ]
   },
   "silifke": {
-   "sicaklik": 6,
+   "sicaklik": 8,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-29",
-     "min": 6,
+     "min": 7,
      "max": 15,
      "durum": "Hafif sağanak"
     },
@@ -362,12 +362,12 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 6,
-   "durum": "Sisli",
+   "sicaklik": 8,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-29",
-     "min": 6,
+     "min": 8,
      "max": 14,
      "durum": "Parçalı bulutlu"
     },
@@ -398,12 +398,12 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 7,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 9,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-29",
-     "min": 7,
+     "min": 9,
      "max": 14,
      "durum": "Az bulutlu"
     },
@@ -782,8 +782,57 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-29T05:32:24.303Z",
+  "guncelleme": "2026-12-29T06:02:53.904Z",
   "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "YENİŞEHİR İLÇESİ FUATMOREL MAHALLESİNDE İSMET İNÖNÜ BULVARINDAKİ 160 LIK HDPE BORU ARIZASI NEDENİYLE SAAT 12:00 A KADAR SU KESİNTİSİ YAŞANACAKTIR.",
+    "baslangic": "2026-12-29T05:59:55.000Z",
+    "bitis": "2026-12-29T09:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "yenisehir",
+      "ad": "Yenişehir",
+      "mahalleler": [
+       "Fuatmorel"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Akdeniz İlçesi Evci ve Sarıibrahimli Mahallesi yeni depo hat bağlantısına bağlı 17:00 kadar içme su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-29T05:40:00.000Z",
+    "bitis": "2026-12-29T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "akdeniz",
+      "ad": "Akdeniz",
+      "mahalleler": [
+       "Evci",
+       "Sarıibrahimli"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus İlçesi Yeşiltepe Mahallesi altyapı çalışmasında oluşan içme su arızasına bağlı 18:00 kadar kesinti yaşanacaktır.",
+    "baslangic": "2026-12-29T06:05:00.000Z",
+    "bitis": "2026-12-29T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Yeşiltepe"
+      ]
+     }
+    ]
+   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -803,32 +852,32 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-29T05:32:28.715Z",
+  "guncelleme": "2026-12-29T06:02:57.085Z",
   "kalemler": {
    "gram": {
-    "alis": 5988.27,
-    "satis": 5989.15,
-    "degisim": 0.36
+    "alis": 6003.61,
+    "satis": 6004.66,
+    "degisim": 0.62
    },
    "ceyrek": {
-    "alis": 9785,
-    "satis": 9913,
-    "degisim": 0.24
+    "alis": 9803,
+    "satis": 9930,
+    "degisim": 0.41
    },
    "gumus": {
-    "alis": 70.21,
-    "satis": 70.31,
-    "degisim": 1.1
+    "alis": 70.46,
+    "satis": 70.58,
+    "degisim": 1.49
    },
    "usd": {
-    "alis": 51.6632,
-    "satis": 51.6858,
-    "degisim": 0.05
+    "alis": 51.6644,
+    "satis": 51.6904,
+    "degisim": 0.06
    },
    "eur": {
-    "alis": 55.1328,
-    "satis": 55.1772,
-    "degisim": 0.04
+    "alis": 55.1548,
+    "satis": 55.1915,
+    "degisim": 0.07
    },
    "bist": {
     "alis": null,
@@ -836,142 +885,142 @@
     "degisim": -0.27
    },
    "btc": {
-    "satis": 2540295,
-    "usd": 49161,
-    "degisim": 1.86
+    "satis": 2532890,
+    "usd": 49008,
+    "degisim": 1.28
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 5988.27,
-    "satis": 5989.15,
-    "degisim": 0.36
+    "alis": 6003.61,
+    "satis": 6004.66,
+    "degisim": 0.62
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9785,
-    "satis": 9913,
-    "degisim": 0.24
+    "alis": 9803,
+    "satis": 9930,
+    "degisim": 0.41
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19420,
-    "satis": 19825,
-    "degisim": 0.24
+    "alis": 19454,
+    "satis": 19847,
+    "degisim": 0.35
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 38840,
-    "satis": 39529,
-    "degisim": 0.24
+    "alis": 38909,
+    "satis": 39584,
+    "degisim": 0.38
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 40195,
-    "satis": 40541,
-    "degisim": 0.24
+    "alis": 40266,
+    "satis": 40610,
+    "degisim": 0.41
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 40195,
-    "satis": 40541,
-    "degisim": 0.24
+    "alis": 40266,
+    "satis": 40610,
+    "degisim": 0.41
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 40195,
-    "satis": 40541,
-    "degisim": 0.24
+    "alis": 40266,
+    "satis": 40610,
+    "degisim": 0.41
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5478.23,
-    "satis": 5676.56,
-    "degisim": 0.25
+    "alis": 5487.45,
+    "satis": 5685.82,
+    "degisim": 0.41
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4145,
-    "satis": 4850,
-    "degisim": 0.31
+    "alis": 4157,
+    "satis": 4865,
+    "degisim": 0.62
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3282.45,
-    "satis": 4439.11,
-    "degisim": 0.22
+    "alis": 3288.13,
+    "satis": 4445.52,
+    "degisim": 0.37
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5958.33,
-    "satis": 5959.21,
-    "degisim": 0.36
+    "alis": 5973.59,
+    "satis": 5974.64,
+    "degisim": 0.62
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 70.21,
-    "satis": 70.31,
-    "degisim": 1.1
+    "alis": 70.46,
+    "satis": 70.58,
+    "degisim": 1.49
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.6632,
-    "satis": 51.6858,
-    "degisim": 0.05
+    "alis": 51.6644,
+    "satis": 51.6904,
+    "degisim": 0.06
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 55.1328,
-    "satis": 55.1772,
-    "degisim": 0.04
+    "alis": 55.1548,
+    "satis": 55.1915,
+    "degisim": 0.07
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 66.0621,
-    "satis": 66.1019,
-    "degisim": 0.11
+    "alis": 66.0755,
+    "satis": 66.1154,
+    "degisim": 0.13
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.6778,
-    "satis": 59.7249,
-    "degisim": 0.02
+    "alis": 59.6727,
+    "satis": 59.7231,
+    "degisim": 0.01
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.7716,
-    "satis": 13.7783,
+    "alis": 13.7711,
+    "satis": 13.7797,
     "degisim": 0.1
    },
    {
     "k": "RUB",
     "ad": "Rus rublesi",
-    "alis": 0.6287,
-    "satis": 0.629,
-    "degisim": -0.17
+    "alis": 0.6286,
+    "satis": 0.6289,
+    "degisim": -0.18
    }
   ],
-  "kaynakSaati": "2026-12-29 08:32:01"
+  "kaynakSaati": "2026-12-29 09:02:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20882,11 +20931,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-29T05:32:29.913Z",
+  "guncelleme": "2026-12-29T06:02:59.081Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
-    "sayi": 22
+    "sayi": 20
    },
    {
     "yol": "/haber/gulnar-da-su-kesintisi-28-aralik-besparmak-adasi-ve-buyukeceli-6-saat-s49046/",
@@ -20894,19 +20943,19 @@
    },
    {
     "yol": "/",
-    "sayi": 9
+    "sayi": 7
    },
    {
     "yol": "/haber/mersin-universitesi-nin-yeni-rektoru-kim-olacak-1g2mfnu/",
     "sayi": 6
    },
    {
-    "yol": "/kesintiler/gulnar/",
+    "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
     "sayi": 6
    },
    {
-    "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
-    "sayi": 5
+    "yol": "/kesintiler/gulnar/",
+    "sayi": 6
    },
    {
     "yol": "/haber/mezitli-devlet-hastanesi-ne-zaman-acilacak-1ymldue/",
@@ -20921,7 +20970,7 @@
     "sayi": 3
    },
    {
-    "yol": "/haber/gulnar-da-bugun-okullar-tatil-od8fd5/",
+    "yol": "/okullar-tatil-mi/mersin/erdemli/",
     "sayi": 2
    },
    {
@@ -20929,11 +20978,11 @@
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/erdemli/",
+    "yol": "/piyasalar/gram-altin/",
     "sayi": 2
    },
    {
-    "yol": "/haber/kreste-cocuklara-eziyet-davasinda-5-saniga-hapis-cezasi-10l7wiv/",
+    "yol": "/haber/gulnar-da-bugun-okullar-tatil-od8fd5/",
     "sayi": 2
    },
    {
@@ -20941,7 +20990,7 @@
     "sayi": 2
    },
    {
-    "yol": "/okullar-tatil-mi/mersin/erdemli/",
+    "yol": "/is-ilanlari/erdemli/",
     "sayi": 2
    },
    {
@@ -20949,7 +20998,7 @@
     "sayi": 2
    },
    {
-    "yol": "/piyasalar/gram-altin/",
+    "yol": "/haber/kreste-cocuklara-eziyet-davasinda-5-saniga-hapis-cezasi-10l7wiv/",
     "sayi": 2
    },
    {
@@ -20957,31 +21006,11 @@
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/meslek/buro-iscisi/",
+    "yol": "/haber/yarin-okullar-tatil-mi-4-ilde-egitime-ara-verildi-guncel-liste-t4499a/",
     "sayi": 1
    },
    {
     "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u650ce/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-198-magdurlu-kuyumcu-davasinda-karar-399-yil-hapis-cezasi-1x78o5c/",
-    "sayi": 1
-   },
-   {
-    "yol": "/ara/",
-    "sayi": 1
-   },
-   {
-    "yol": "/ilce/bozyazi/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/karaman-mut-sertavul-gecidi-yolu-kar-ve-tipi-tir-ve-cekici-nedeniyle-t-r7ef31/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/kiratli-bu-gece-siyaset-degil-birlik-ve-kardeslik-konusulmali-1814kcw/",
     "sayi": 1
    },
    {
@@ -20993,7 +21022,11 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/tarsus-dem-parti-de-es-baskanlar-sari-ve-demir-oldu-1ru9a8z/",
+    "yol": "/haber/karaman-mut-sertavul-gecidi-yolu-kar-ve-tipi-tir-ve-cekici-nedeniyle-t-r7ef31/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/zehra-korkmaz-genc-muhendislere-mesleki-kariyer-tuyolari-anlatti-aagw6h/",
     "sayi": 1
    },
    {
@@ -21001,39 +21034,7 @@
     "sayi": 1
    },
    {
-    "yol": "/kategori/belediye/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-icin-de-sari-kodlu-uyari-verilmisti-siddetli-yagis-antalya-yi-v-1mwpg0f/",
-    "sayi": 1
-   },
-   {
-    "yol": "/nobetci-eczane/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-acilan-hali-ve-ev-tekstili-festivali-ilgi-goruyor-69lhip/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/7-ilceden-gececek-mut-mersin-dogal-gaz-hatti-nda-ilk-kazma-icin-geri-s-zxi2rp/",
-    "sayi": 1
-   },
-   {
-    "yol": "/okullar-tatil-mi/mersin/mut/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-is-ilanlari-iskur-da-bu-hafta-328-acik-ilan-839-kisilik-pozisyo-j2f2a8/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/toros-devlet-hastanesine-yeni-bashekim-atandi-jcgmnm/",
+    "yol": "/haber/mezitli-agiz-ve-dis-sagligi-merkezine-bashekim-atandi-1dp3oae/",
     "sayi": 1
    },
    {
@@ -21041,21 +21042,69 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mezitli-agiz-ve-dis-sagligi-merkezine-bashekim-atandi-1dp3oae/",
+    "yol": "/haber/toros-devlet-hastanesine-yeni-bashekim-atandi-jcgmnm/",
+    "sayi": 1
+   },
+   {
+    "yol": "/trafik/",
+    "sayi": 1
+   },
+   {
+    "yol": "/kategori/belediye/",
+    "sayi": 1
+   },
+   {
+    "yol": "/okullar-tatil-mi/mersin/yenisehir/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-198-magdurlu-kuyumcu-davasinda-karar-399-yil-hapis-cezasi-1x78o5c/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/meslek/buro-iscisi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
+    "sayi": 1
+   },
+   {
+    "yol": "/ara/",
+    "sayi": 1
+   },
+   {
+    "yol": "/okullar-tatil-mi/mersin/mut/",
+    "sayi": 1
+   },
+   {
+    "yol": "/okullar-tatil-mi/mersin/anamur/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/cati-tadilati-isi-yaptirilacaktir-1uf6fro/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/meslek/on-muhasebeci/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/anamur-da-guvenli-okul-icin-calistay-yapiliyor-42xqic/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-29T05:33:15.310Z",
+  "guncelleme": "2026-12-29T06:03:01.114Z",
   "deniz": {
    "sicaklik": 17.7,
    "dalga": 0.52
   },
   "hava": {
-   "aqi": 40,
-   "pm25": 13.6,
-   "pm10": 20.7,
+   "aqi": 41,
+   "pm25": 12.9,
+   "pm10": 19.3,
    "uvMax": 1
   }
  },
