@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T18:02:30.681Z",
+ "guncelleme": "2026-12-29T18:32:38.957Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 10,
@@ -182,8 +182,8 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 9,
-   "durum": "Açık",
+   "sicaklik": 8,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-29",
@@ -218,8 +218,8 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 4,
-   "durum": "Az bulutlu",
+   "sicaklik": 3,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-29",
@@ -254,13 +254,13 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 10,
+   "sicaklik": 9,
    "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-29",
      "min": 9,
-     "max": 10,
+     "max": 9,
      "durum": "Sağanak"
     },
     {
@@ -326,14 +326,14 @@
    ]
   },
   "silifke": {
-   "sicaklik": 9,
+   "sicaklik": 7,
    "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-29",
      "min": 6,
-     "max": 9,
-     "durum": "Az bulutlu"
+     "max": 7,
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2026-12-30",
@@ -772,7 +772,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-29T18:02:37.150Z",
+  "guncelleme": "2026-12-29T18:32:53.517Z",
   "liste": [
    {
     "tur": "su",
@@ -814,32 +814,32 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-29T18:02:41.830Z",
+  "guncelleme": "2026-12-29T18:32:57.546Z",
   "kalemler": {
    "gram": {
-    "alis": 5897.96,
-    "satis": 5898.91,
-    "degisim": -1.15
+    "alis": 5897.32,
+    "satis": 5898.23,
+    "degisim": -1.16
    },
    "ceyrek": {
-    "alis": 9649,
-    "satis": 9777,
-    "degisim": -1.13
+    "alis": 9648,
+    "satis": 9776,
+    "degisim": -1.14
    },
    "gumus": {
-    "alis": 68.5,
+    "alis": 68.48,
     "satis": 68.58,
     "degisim": -1.38
    },
    "usd": {
-    "alis": 51.6661,
-    "satis": 51.6849,
+    "alis": 51.667,
+    "satis": 51.6801,
     "degisim": 0.05
    },
    "eur": {
-    "alis": 54.974,
-    "satis": 55.0061,
-    "degisim": -0.26
+    "alis": 54.9566,
+    "satis": 54.9763,
+    "degisim": -0.3
    },
    "bist": {
     "alis": null,
@@ -847,66 +847,66 @@
     "degisim": 3.92
    },
    "btc": {
-    "satis": 2480777,
-    "usd": 48006,
-    "degisim": -1.12
+    "satis": 2471225,
+    "usd": 47817,
+    "degisim": -1.5
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 5897.96,
-    "satis": 5898.91,
-    "degisim": -1.15
+    "alis": 5897.32,
+    "satis": 5898.23,
+    "degisim": -1.16
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9649,
-    "satis": 9777,
-    "degisim": -1.13
+    "alis": 9648,
+    "satis": 9776,
+    "degisim": -1.14
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19150,
-    "satis": 19542,
-    "degisim": -1.19
+    "alis": 19149,
+    "satis": 19540,
+    "degisim": -1.2
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 38300,
-    "satis": 38976,
-    "degisim": -1.16
+    "alis": 38297,
+    "satis": 38973,
+    "degisim": -1.17
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 39636,
-    "satis": 39986,
-    "degisim": -1.13
+    "alis": 39633,
+    "satis": 39983,
+    "degisim": -1.14
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 39636,
-    "satis": 39986,
-    "degisim": -1.13
+    "alis": 39633,
+    "satis": 39983,
+    "degisim": -1.14
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 39636,
-    "satis": 39986,
-    "degisim": -1.13
+    "alis": 39633,
+    "satis": 39983,
+    "degisim": -1.14
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5401.63,
-    "satis": 5598.06,
+    "alis": 5401.15,
+    "satis": 5597.62,
     "degisim": -1.14
    },
    {
@@ -919,21 +919,21 @@
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3235.31,
-    "satis": 4384.83,
-    "degisim": -1
+    "alis": 3235.01,
+    "satis": 4384.52,
+    "degisim": -1.01
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5868.47,
-    "satis": 5869.41,
-    "degisim": -1.15
+    "alis": 5867.83,
+    "satis": 5868.74,
+    "degisim": -1.16
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 68.5,
+    "alis": 68.48,
     "satis": 68.58,
     "degisim": -1.38
    }
@@ -942,36 +942,36 @@
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.6661,
-    "satis": 51.6849,
+    "alis": 51.667,
+    "satis": 51.6801,
     "degisim": 0.05
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 54.974,
-    "satis": 55.0061,
-    "degisim": -0.26
+    "alis": 54.9566,
+    "satis": 54.9763,
+    "degisim": -0.3
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 65.8355,
-    "satis": 65.8623,
-    "degisim": -0.25
+    "alis": 65.8231,
+    "satis": 65.8546,
+    "degisim": -0.26
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.5186,
-    "satis": 59.5568,
-    "degisim": -0.26
+    "alis": 59.4979,
+    "satis": 59.5308,
+    "degisim": -0.3
    },
    {
     "k": "SAR",
     "ad": "Suudi riyali",
-    "alis": 13.7666,
-    "satis": 13.7748,
+    "alis": 13.7667,
+    "satis": 13.7742,
     "degisim": 0.07
    },
    {
@@ -982,7 +982,7 @@
     "degisim": -0.2
    }
   ],
-  "kaynakSaati": "2026-12-29 21:02:01"
+  "kaynakSaati": "2026-12-29 21:32:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20893,7 +20893,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-29T18:02:43.192Z",
+  "guncelleme": "2026-12-29T18:32:58.449Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -20901,7 +20901,7 @@
    },
    {
     "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
-    "sayi": 17
+    "sayi": 19
    },
    {
     "yol": "/",
@@ -20912,7 +20912,7 @@
     "sayi": 7
    },
    {
-    "yol": "/haber/mersin-universitesi-nin-yeni-rektoru-kim-olacak-1g2mfnu/",
+    "yol": "/haber/operanin-kostumleri-imha-edilmesin-sanata-donsun-m7do3u/",
     "sayi": 6
    },
    {
@@ -20920,16 +20920,16 @@
     "sayi": 6
    },
    {
-    "yol": "/haber/operanin-kostumleri-imha-edilmesin-sanata-donsun-m7do3u/",
-    "sayi": 6
+    "yol": "/haber/mersin-universitesi-nin-yeni-rektoru-kim-olacak-1g2mfnu/",
+    "sayi": 5
+   },
+   {
+    "yol": "/is-ilanlari/tarsus/",
+    "sayi": 4
    },
    {
     "yol": "/is-ilanlari/silifke/",
     "sayi": 4
-   },
-   {
-    "yol": "/is-ilanlari/tarsus/",
-    "sayi": 3
    },
    {
     "yol": "/haber/gokcel-ciftci-kazanirsa-piyasa-canlanir-ulkemiz-kazanir-1axzpo9/",
@@ -20956,15 +20956,11 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/chp-mersin-in-19-mayis-kutlamasinda-umut-mesajlari-1us0rv4/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/mersinli-ozel-sporcudan-turkiye-birinciligi-q8h4yg/",
-    "sayi": 2
-   },
-   {
     "yol": "/haber/tarsus-universitesi-iklim-vizyonunu-11-projeyle-cop31-e-tasidi-1oevlhd/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/chp-mersin-in-19-mayis-kutlamasinda-umut-mesajlari-1us0rv4/",
     "sayi": 2
    },
    {
@@ -20972,31 +20968,19 @@
     "sayi": 2
    },
    {
+    "yol": "/haber/mersinli-ozel-sporcudan-turkiye-birinciligi-q8h4yg/",
+    "sayi": 2
+   },
+   {
+    "yol": "/is-ilanlari/akdeniz/",
+    "sayi": 2
+   },
+   {
     "yol": "/haber/gulnar-da-bugun-okullar-tatil-od8fd5/",
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-in-mezitli-ilcesindeki-dev-kavsak-yarin-torenle-hizmete-acilaca-1pqbrvi/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/mersinli-levent-mercan-dan-yeni-mersin-idmanyurdu-na-basari-dilegi-1utuh0n/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/karaman-mut-sertavul-gecidi-yolu-kar-ve-tipi-tir-ve-cekici-nedeniyle-t-r7ef31/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-batan-gemideki-8-denizcinin-aileleri-naaslarin-cikarilmasini-1gib5zi/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/cbk-mersin-ormanspor-deplasmanina-gidiyor-b1lw77/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u650ce/",
     "sayi": 1
    },
    {
@@ -21004,23 +20988,35 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/meslek/sofor-yuk-tasima/",
-    "sayi": 1
-   },
-   {
     "yol": "/is-ilanlari/anamur/",
     "sayi": 1
    },
    {
-    "yol": "/haber/tarsus-ta-yilbasi-pazari-nda-arda-guler-ismi-kafalari-karistirdi-hi75zt/",
+    "yol": "/is-ilanlari/meslek/sofor-yuk-tasima/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-in-mezitli-ilcesindeki-dev-kavsak-yarin-torenle-hizmete-acilaca-1pqbrvi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/cukurova-havalimani-nda-bugun-2-sefer-iptal-edildi-u650ce/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-batan-gemideki-8-denizcinin-aileleri-naaslarin-cikarilmasini-1gib5zi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/karaman-mut-sertavul-gecidi-yolu-kar-ve-tipi-tir-ve-cekici-nedeniyle-t-r7ef31/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/cbk-mersin-ormanspor-deplasmanina-gidiyor-b1lw77/",
     "sayi": 1
    },
    {
     "yol": "/piyasalar/gram-altin/",
-    "sayi": 1
-   },
-   {
-    "yol": "/okullar-tatil-mi/",
     "sayi": 1
    },
    {
@@ -21032,7 +21028,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/yol-isleri-yaptirilacaktir-s44nbp/",
+    "yol": "/haber/tarsus-ta-yilbasi-pazari-nda-arda-guler-ismi-kafalari-karistirdi-hi75zt/",
     "sayi": 1
    },
    {
@@ -21044,21 +21040,25 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/silifke-nin-genc-hafizlari-ve-ezan-okuyuculari-simdi-turkiye-finalleri-uh7mr/",
+    "sayi": 1
+   },
+   {
     "yol": "/okullar-tatil-mi/mersin/mut/",
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/yenisehir/",
+    "yol": "/is-ilanlari/meslek/makine-muhendisi/",
     "sayi": 1
    },
    {
-    "yol": "/haber/anamur-da-guvenli-okul-icin-calistay-yapiliyor-42xqic/",
+    "yol": "/haber/akdeniz-deki-silahli-kavgada-3-tutuklama-772syb/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-29T18:03:32.173Z",
+  "guncelleme": "2026-12-29T18:33:00.736Z",
   "deniz": {
    "sicaklik": 17.5,
    "dalga": 0.48
