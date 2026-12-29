@@ -1,16 +1,10 @@
 {
- "guncelleme": "2026-12-29T20:32:15.452Z",
+ "guncelleme": "2026-12-29T21:02:24.291Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 9,
-   "durum": "Hafif sağanak",
+   "sicaklik": 8,
+   "durum": "Kuvvetli sağanak",
    "gunler": [
-    {
-     "tarih": "2026-12-29",
-     "min": 9,
-     "max": 9,
-     "durum": "Sağanak"
-    },
     {
      "tarih": "2026-12-30",
      "min": 5,
@@ -33,6 +27,12 @@
      "tarih": "2027-01-02",
      "min": 6,
      "max": 15,
+     "durum": "Parçalı bulutlu"
+    },
+    {
+     "tarih": "2027-01-03",
+     "min": 10,
+     "max": 17,
      "durum": "Parçalı bulutlu"
     }
    ]
@@ -74,15 +74,9 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 9,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 10,
+   "durum": "Az bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-29",
-     "min": 9,
-     "max": 9,
-     "durum": "Az bulutlu"
-    },
     {
      "tarih": "2026-12-30",
      "min": 8,
@@ -106,19 +100,19 @@
      "min": 11,
      "max": 15,
      "durum": "Bulutlu"
+    },
+    {
+     "tarih": "2027-01-03",
+     "min": 7,
+     "max": 18,
+     "durum": "Az bulutlu"
     }
    ]
   },
   "bozyazi": {
    "sicaklik": 7,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-29",
-     "min": 7,
-     "max": 7,
-     "durum": "Az bulutlu"
-    },
     {
      "tarih": "2026-12-30",
      "min": 6,
@@ -142,19 +136,19 @@
      "min": 9,
      "max": 15,
      "durum": "Bulutlu"
+    },
+    {
+     "tarih": "2027-01-03",
+     "min": 7,
+     "max": 17,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
   "camliyayla": {
-   "sicaklik": 1,
+   "sicaklik": 0,
    "durum": "Parçalı bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-29",
-     "min": 1,
-     "max": 1,
-     "durum": "Parçalı bulutlu"
-    },
     {
      "tarih": "2026-12-30",
      "min": -5,
@@ -178,6 +172,12 @@
      "min": 0,
      "max": 6,
      "durum": "Parçalı bulutlu"
+    },
+    {
+     "tarih": "2027-01-03",
+     "min": 0,
+     "max": 8,
+     "durum": "Az bulutlu"
     }
    ]
   },
@@ -290,15 +290,9 @@
    ]
   },
   "mut": {
-   "sicaklik": 8,
-   "durum": "Bulutlu",
+   "sicaklik": 9,
+   "durum": "Parçalı bulutlu",
    "gunler": [
-    {
-     "tarih": "2026-12-29",
-     "min": 8,
-     "max": 8,
-     "durum": "Parçalı bulutlu"
-    },
     {
      "tarih": "2026-12-30",
      "min": 3,
@@ -322,6 +316,12 @@
      "min": 8,
      "max": 13,
      "durum": "Bulutlu"
+    },
+    {
+     "tarih": "2027-01-03",
+     "min": 7,
+     "max": 15,
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -434,15 +434,9 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 9,
-   "durum": "Hafif sağanak",
+   "sicaklik": 8,
+   "durum": "Kuvvetli sağanak",
    "gunler": [
-    {
-     "tarih": "2026-12-29",
-     "min": 9,
-     "max": 9,
-     "durum": "Sağanak"
-    },
     {
      "tarih": "2026-12-30",
      "min": 5,
@@ -465,6 +459,12 @@
      "tarih": "2027-01-02",
      "min": 6,
      "max": 15,
+     "durum": "Parçalı bulutlu"
+    },
+    {
+     "tarih": "2027-01-03",
+     "min": 10,
+     "max": 17,
      "durum": "Parçalı bulutlu"
     }
    ]
@@ -772,7 +772,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-29T20:32:21.632Z",
+  "guncelleme": "2026-12-29T21:02:29.286Z",
   "liste": [
    {
     "tur": "su",
@@ -1059,19 +1059,9 @@
   "degisim": "2026-12-23T21:32:49.399Z"
  },
  "namaz": {
-  "guncelleme": "2026-12-28T21:06:09.980Z",
+  "guncelleme": "2026-12-29T21:03:24.521Z",
   "bolgeler": {
    "9731": [
-    {
-     "tarih": "2026-12-29",
-     "imsak": "06:27",
-     "gunes": "07:52",
-     "ogle": "12:55",
-     "ikindi": "15:28",
-     "aksam": "17:49",
-     "yatsi": "19:09",
-     "hicri": "20 Recep 1448"
-    },
     {
      "tarih": "2026-12-30",
      "imsak": "06:27",
@@ -1111,19 +1101,49 @@
      "aksam": "17:52",
      "yatsi": "19:12",
      "hicri": "24 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-03",
+     "imsak": "06:28",
+     "gunes": "07:53",
+     "ogle": "12:58",
+     "ikindi": "15:32",
+     "aksam": "17:53",
+     "yatsi": "19:12",
+     "hicri": "25 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-04",
+     "imsak": "06:28",
+     "gunes": "07:53",
+     "ogle": "12:58",
+     "ikindi": "15:33",
+     "aksam": "17:54",
+     "yatsi": "19:13",
+     "hicri": "26 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-05",
+     "imsak": "06:29",
+     "gunes": "07:53",
+     "ogle": "12:59",
+     "ikindi": "15:33",
+     "aksam": "17:55",
+     "yatsi": "19:14",
+     "hicri": "27 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-06",
+     "imsak": "06:29",
+     "gunes": "07:53",
+     "ogle": "12:59",
+     "ikindi": "15:34",
+     "aksam": "17:55",
+     "yatsi": "19:15",
+     "hicri": "28 Recep 1448"
     }
    ],
    "9732": [
-    {
-     "tarih": "2026-12-29",
-     "imsak": "06:25",
-     "gunes": "07:50",
-     "ogle": "12:53",
-     "ikindi": "15:26",
-     "aksam": "17:47",
-     "yatsi": "19:07",
-     "hicri": "20 Recep 1448"
-    },
     {
      "tarih": "2026-12-30",
      "imsak": "06:25",
@@ -1163,19 +1183,49 @@
      "aksam": "17:50",
      "yatsi": "19:10",
      "hicri": "24 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-03",
+     "imsak": "06:26",
+     "gunes": "07:51",
+     "ogle": "12:56",
+     "ikindi": "15:30",
+     "aksam": "17:51",
+     "yatsi": "19:10",
+     "hicri": "25 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-04",
+     "imsak": "06:26",
+     "gunes": "07:51",
+     "ogle": "12:56",
+     "ikindi": "15:31",
+     "aksam": "17:52",
+     "yatsi": "19:11",
+     "hicri": "26 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-05",
+     "imsak": "06:27",
+     "gunes": "07:51",
+     "ogle": "12:57",
+     "ikindi": "15:31",
+     "aksam": "17:52",
+     "yatsi": "19:12",
+     "hicri": "27 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-06",
+     "imsak": "06:27",
+     "gunes": "07:51",
+     "ogle": "12:57",
+     "ikindi": "15:32",
+     "aksam": "17:53",
+     "yatsi": "19:13",
+     "hicri": "28 Recep 1448"
     }
    ],
    "9733": [
-    {
-     "tarih": "2026-12-29",
-     "imsak": "06:26",
-     "gunes": "07:51",
-     "ogle": "12:55",
-     "ikindi": "15:28",
-     "aksam": "17:49",
-     "yatsi": "19:08",
-     "hicri": "20 Recep 1448"
-    },
     {
      "tarih": "2026-12-30",
      "imsak": "06:27",
@@ -1215,19 +1265,49 @@
      "aksam": "17:52",
      "yatsi": "19:11",
      "hicri": "24 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-03",
+     "imsak": "06:28",
+     "gunes": "07:52",
+     "ogle": "12:57",
+     "ikindi": "15:31",
+     "aksam": "17:52",
+     "yatsi": "19:12",
+     "hicri": "25 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-04",
+     "imsak": "06:28",
+     "gunes": "07:52",
+     "ogle": "12:58",
+     "ikindi": "15:32",
+     "aksam": "17:53",
+     "yatsi": "19:13",
+     "hicri": "26 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-05",
+     "imsak": "06:28",
+     "gunes": "07:52",
+     "ogle": "12:58",
+     "ikindi": "15:33",
+     "aksam": "17:54",
+     "yatsi": "19:13",
+     "hicri": "27 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-06",
+     "imsak": "06:28",
+     "gunes": "07:52",
+     "ogle": "12:59",
+     "ikindi": "15:34",
+     "aksam": "17:55",
+     "yatsi": "19:14",
+     "hicri": "28 Recep 1448"
     }
    ],
    "9734": [
-    {
-     "tarih": "2026-12-29",
-     "imsak": "06:21",
-     "gunes": "07:48",
-     "ogle": "12:48",
-     "ikindi": "15:18",
-     "aksam": "17:39",
-     "yatsi": "19:00",
-     "hicri": "20 Recep 1448"
-    },
     {
      "tarih": "2026-12-30",
      "imsak": "06:22",
@@ -1267,19 +1347,49 @@
      "aksam": "17:42",
      "yatsi": "19:03",
      "hicri": "24 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-03",
+     "imsak": "06:23",
+     "gunes": "07:49",
+     "ogle": "12:51",
+     "ikindi": "15:22",
+     "aksam": "17:43",
+     "yatsi": "19:04",
+     "hicri": "25 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-04",
+     "imsak": "06:23",
+     "gunes": "07:49",
+     "ogle": "12:51",
+     "ikindi": "15:23",
+     "aksam": "17:44",
+     "yatsi": "19:05",
+     "hicri": "26 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-05",
+     "imsak": "06:23",
+     "gunes": "07:49",
+     "ogle": "12:52",
+     "ikindi": "15:24",
+     "aksam": "17:45",
+     "yatsi": "19:05",
+     "hicri": "27 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-06",
+     "imsak": "06:23",
+     "gunes": "07:49",
+     "ogle": "12:52",
+     "ikindi": "15:24",
+     "aksam": "17:46",
+     "yatsi": "19:06",
+     "hicri": "28 Recep 1448"
     }
    ],
    "9735": [
-    {
-     "tarih": "2026-12-29",
-     "imsak": "06:22",
-     "gunes": "07:47",
-     "ogle": "12:50",
-     "ikindi": "15:21",
-     "aksam": "17:42",
-     "yatsi": "19:02",
-     "hicri": "20 Recep 1448"
-    },
     {
      "tarih": "2026-12-30",
      "imsak": "06:22",
@@ -1319,19 +1429,49 @@
      "aksam": "17:45",
      "yatsi": "19:05",
      "hicri": "24 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-03",
+     "imsak": "06:23",
+     "gunes": "07:48",
+     "ogle": "12:52",
+     "ikindi": "15:25",
+     "aksam": "17:46",
+     "yatsi": "19:06",
+     "hicri": "25 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-04",
+     "imsak": "06:23",
+     "gunes": "07:48",
+     "ogle": "12:52",
+     "ikindi": "15:25",
+     "aksam": "17:46",
+     "yatsi": "19:07",
+     "hicri": "26 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-05",
+     "imsak": "06:23",
+     "gunes": "07:48",
+     "ogle": "12:53",
+     "ikindi": "15:26",
+     "aksam": "17:47",
+     "yatsi": "19:07",
+     "hicri": "27 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-06",
+     "imsak": "06:23",
+     "gunes": "07:48",
+     "ogle": "12:53",
+     "ikindi": "15:27",
+     "aksam": "17:48",
+     "yatsi": "19:08",
+     "hicri": "28 Recep 1448"
     }
    ],
    "9736": [
-    {
-     "tarih": "2026-12-29",
-     "imsak": "06:25",
-     "gunes": "07:50",
-     "ogle": "12:53",
-     "ikindi": "15:26",
-     "aksam": "17:46",
-     "yatsi": "19:06",
-     "hicri": "20 Recep 1448"
-    },
     {
      "tarih": "2026-12-30",
      "imsak": "06:25",
@@ -1371,19 +1511,49 @@
      "aksam": "17:49",
      "yatsi": "19:09",
      "hicri": "24 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-03",
+     "imsak": "06:26",
+     "gunes": "07:51",
+     "ogle": "12:56",
+     "ikindi": "15:29",
+     "aksam": "17:50",
+     "yatsi": "19:10",
+     "hicri": "25 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-04",
+     "imsak": "06:26",
+     "gunes": "07:51",
+     "ogle": "12:56",
+     "ikindi": "15:30",
+     "aksam": "17:51",
+     "yatsi": "19:11",
+     "hicri": "26 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-05",
+     "imsak": "06:27",
+     "gunes": "07:51",
+     "ogle": "12:57",
+     "ikindi": "15:31",
+     "aksam": "17:52",
+     "yatsi": "19:11",
+     "hicri": "27 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-06",
+     "imsak": "06:27",
+     "gunes": "07:51",
+     "ogle": "12:57",
+     "ikindi": "15:31",
+     "aksam": "17:53",
+     "yatsi": "19:12",
+     "hicri": "28 Recep 1448"
     }
    ],
    "9737": [
-    {
-     "tarih": "2026-12-29",
-     "imsak": "06:21",
-     "gunes": "07:46",
-     "ogle": "12:48",
-     "ikindi": "15:19",
-     "aksam": "17:40",
-     "yatsi": "19:01",
-     "hicri": "20 Recep 1448"
-    },
     {
      "tarih": "2026-12-30",
      "imsak": "06:21",
@@ -1423,19 +1593,49 @@
      "aksam": "17:43",
      "yatsi": "19:04",
      "hicri": "24 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-03",
+     "imsak": "06:22",
+     "gunes": "07:47",
+     "ogle": "12:51",
+     "ikindi": "15:23",
+     "aksam": "17:44",
+     "yatsi": "19:04",
+     "hicri": "25 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-04",
+     "imsak": "06:22",
+     "gunes": "07:48",
+     "ogle": "12:51",
+     "ikindi": "15:24",
+     "aksam": "17:45",
+     "yatsi": "19:05",
+     "hicri": "26 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-05",
+     "imsak": "06:22",
+     "gunes": "07:48",
+     "ogle": "12:52",
+     "ikindi": "15:24",
+     "aksam": "17:46",
+     "yatsi": "19:06",
+     "hicri": "27 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-06",
+     "imsak": "06:22",
+     "gunes": "07:48",
+     "ogle": "12:52",
+     "ikindi": "15:25",
+     "aksam": "17:46",
+     "yatsi": "19:07",
+     "hicri": "28 Recep 1448"
     }
    ],
    "9738": [
-    {
-     "tarih": "2026-12-29",
-     "imsak": "06:25",
-     "gunes": "07:51",
-     "ogle": "12:53",
-     "ikindi": "15:25",
-     "aksam": "17:45",
-     "yatsi": "19:06",
-     "hicri": "20 Recep 1448"
-    },
     {
      "tarih": "2026-12-30",
      "imsak": "06:25",
@@ -1475,19 +1675,49 @@
      "aksam": "17:48",
      "yatsi": "19:08",
      "hicri": "24 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-03",
+     "imsak": "06:26",
+     "gunes": "07:52",
+     "ogle": "12:55",
+     "ikindi": "15:28",
+     "aksam": "17:49",
+     "yatsi": "19:09",
+     "hicri": "25 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-04",
+     "imsak": "06:27",
+     "gunes": "07:52",
+     "ogle": "12:56",
+     "ikindi": "15:29",
+     "aksam": "17:50",
+     "yatsi": "19:10",
+     "hicri": "26 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-05",
+     "imsak": "06:27",
+     "gunes": "07:52",
+     "ogle": "12:56",
+     "ikindi": "15:30",
+     "aksam": "17:51",
+     "yatsi": "19:11",
+     "hicri": "27 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-06",
+     "imsak": "06:27",
+     "gunes": "07:52",
+     "ogle": "12:57",
+     "ikindi": "15:30",
+     "aksam": "17:52",
+     "yatsi": "19:11",
+     "hicri": "28 Recep 1448"
     }
    ],
    "9739": [
-    {
-     "tarih": "2026-12-29",
-     "imsak": "06:23",
-     "gunes": "07:48",
-     "ogle": "12:51",
-     "ikindi": "15:23",
-     "aksam": "17:44",
-     "yatsi": "19:04",
-     "hicri": "20 Recep 1448"
-    },
     {
      "tarih": "2026-12-30",
      "imsak": "06:23",
@@ -1527,19 +1757,49 @@
      "aksam": "17:47",
      "yatsi": "19:07",
      "hicri": "24 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-03",
+     "imsak": "06:24",
+     "gunes": "07:49",
+     "ogle": "12:53",
+     "ikindi": "15:27",
+     "aksam": "17:48",
+     "yatsi": "19:08",
+     "hicri": "25 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-04",
+     "imsak": "06:24",
+     "gunes": "07:49",
+     "ogle": "12:54",
+     "ikindi": "15:28",
+     "aksam": "17:49",
+     "yatsi": "19:08",
+     "hicri": "26 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-05",
+     "imsak": "06:24",
+     "gunes": "07:49",
+     "ogle": "12:54",
+     "ikindi": "15:28",
+     "aksam": "17:49",
+     "yatsi": "19:09",
+     "hicri": "27 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-06",
+     "imsak": "06:25",
+     "gunes": "07:49",
+     "ogle": "12:55",
+     "ikindi": "15:29",
+     "aksam": "17:50",
+     "yatsi": "19:10",
+     "hicri": "28 Recep 1448"
     }
    ],
    "9740": [
-    {
-     "tarih": "2026-12-29",
-     "imsak": "06:20",
-     "gunes": "07:46",
-     "ogle": "12:47",
-     "ikindi": "15:18",
-     "aksam": "17:39",
-     "yatsi": "19:00",
-     "hicri": "20 Recep 1448"
-    },
     {
      "tarih": "2026-12-30",
      "imsak": "06:20",
@@ -1579,6 +1839,46 @@
      "aksam": "17:42",
      "yatsi": "19:02",
      "hicri": "24 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-03",
+     "imsak": "06:21",
+     "gunes": "07:47",
+     "ogle": "12:50",
+     "ikindi": "15:22",
+     "aksam": "17:43",
+     "yatsi": "19:03",
+     "hicri": "25 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-04",
+     "imsak": "06:21",
+     "gunes": "07:47",
+     "ogle": "12:50",
+     "ikindi": "15:22",
+     "aksam": "17:43",
+     "yatsi": "19:04",
+     "hicri": "26 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-05",
+     "imsak": "06:21",
+     "gunes": "07:47",
+     "ogle": "12:51",
+     "ikindi": "15:23",
+     "aksam": "17:44",
+     "yatsi": "19:05",
+     "hicri": "27 Recep 1448"
+    },
+    {
+     "tarih": "2027-01-06",
+     "imsak": "06:22",
+     "gunes": "07:47",
+     "ogle": "12:51",
+     "ikindi": "15:24",
+     "aksam": "17:45",
+     "yatsi": "19:05",
+     "hicri": "28 Recep 1448"
     }
    ]
   },
@@ -1689,7 +1989,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-29T20:02:34.279Z",
+  "guncelleme": "2026-12-29T21:03:37.234Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -3694,7 +3994,7 @@
       ]
      },
      "18": {
-      "alindi": "2026-12-28T20:36:16.761Z",
+      "alindi": "2026-12-29T21:03:47.568Z",
       "maclar": [
        {
         "ev": "Trabzonspor",
@@ -3762,7 +4062,7 @@
       ]
      },
      "19": {
-      "alindi": "2026-12-28T20:36:18.060Z",
+      "alindi": "2026-12-29T21:03:48.782Z",
       "maclar": [
        {
         "ev": "Amed Sportif Faaliyetler",
@@ -6579,7 +6879,7 @@
       ]
      },
      "21": {
-      "alindi": "2026-12-28T20:36:24.600Z",
+      "alindi": "2026-12-29T21:03:55.480Z",
       "maclar": [
        {
         "ev": "Alagöz Holding Iğdır",
@@ -6654,7 +6954,7 @@
       ]
      },
      "22": {
-      "alindi": "2026-12-28T20:36:25.898Z",
+      "alindi": "2026-12-29T21:03:56.695Z",
       "maclar": [
        {
         "ev": "Metro Holding Kayserispor",
@@ -9414,7 +9714,7 @@
       ]
      },
      "19": {
-      "alindi": "2026-12-28T20:36:32.483Z",
+      "alindi": "2026-12-29T21:04:02.809Z",
       "maclar": [
        {
         "ev": "Arkent Arnavutköy Belediyesi Futbol SK",
@@ -9482,7 +9782,7 @@
       ]
      },
      "20": {
-      "alindi": "2026-12-28T20:36:33.788Z",
+      "alindi": "2026-12-29T21:04:04.147Z",
       "maclar": [
        {
         "ev": "Muş Spor",
@@ -11867,7 +12167,7 @@
       ]
      },
      "19": {
-      "alindi": "2026-12-28T20:36:41.068Z",
+      "alindi": "2026-12-29T21:04:10.655Z",
       "maclar": [
        {
         "ev": "Adana 01 Futbol Kulübü SK",
@@ -11928,7 +12228,7 @@
       ]
      },
      "20": {
-      "alindi": "2026-12-28T20:36:42.374Z",
+      "alindi": "2026-12-29T21:04:11.902Z",
       "maclar": [
        {
         "ev": "Ankara Demirspor",
@@ -14213,7 +14513,7 @@
       ]
      },
      "19": {
-      "alindi": "2026-12-28T20:36:49.614Z",
+      "alindi": "2026-12-29T21:04:18.035Z",
       "maclar": [
        {
         "ev": "İnkılap",
@@ -14281,7 +14581,7 @@
       ]
      },
      "20": {
-      "alindi": "2026-12-28T20:36:50.941Z",
+      "alindi": "2026-12-29T21:04:19.254Z",
       "maclar": [
        {
         "ev": "Küçükçekmece Sinop Spor",
@@ -16800,7 +17100,7 @@
       ]
      },
      "19": {
-      "alindi": "2026-12-28T20:36:59.016Z",
+      "alindi": "2026-12-29T21:04:25.423Z",
       "maclar": [
        {
         "ev": "1922 Akşehir Spor",
@@ -16868,7 +17168,7 @@
       ]
      },
      "20": {
-      "alindi": "2026-12-28T20:37:00.335Z",
+      "alindi": "2026-12-29T21:04:26.641Z",
       "maclar": [
        {
         "ev": "Söke 1970 Spor",
@@ -19387,7 +19687,7 @@
       ]
      },
      "19": {
-      "alindi": "2026-12-28T20:37:07.250Z",
+      "alindi": "2026-12-29T21:04:32.776Z",
       "maclar": [
        {
         "ev": "Yeni Malatyaspor",
@@ -19455,7 +19755,7 @@
       ]
      },
      "20": {
-      "alindi": "2026-12-28T20:37:08.859Z",
+      "alindi": "2026-12-29T21:04:33.995Z",
       "maclar": [
        {
         "ev": "Eti Gübre Mazıdağı Fosfat Spor",
@@ -20609,7 +20909,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-29T20:03:27.837Z",
+    "guncelleme": "2026-12-29T21:04:35.227Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20691,7 +20991,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-29T20:03:29.084Z",
+    "guncelleme": "2026-12-29T21:04:36.440Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20773,7 +21073,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-29T20:03:30.339Z",
+    "guncelleme": "2026-12-29T21:04:37.659Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -20855,36 +21155,36 @@
   }
  },
  "burc": {
-  "tarih": "2026-12-29",
+  "tarih": "2026-12-30",
   "yorumlar": {
-   "koc": "Sevgili Koç, bugün iş yerindeki projelerinde liderliğini konuşturabilir ve ekibine ilham verebilirsin. Yoğun temponun arasında kısa yürüyüşler yapmak zihnini tazeleyebilir. Akşam saatlerini kendine ayırarak sevdiğin bir kitabın sayfalarını çevirebilirsin.",
-   "boga": "Sevgili Boğa, evinin dekorasyonunda küçük ama neşeli değişiklikler yapmak ruhuna çok iyi gelebilir. Uzun süredir görmediğin bir dostundan alacağın tatlı bir haber gününü güzelleştirebilir. Akşam mutfakta yeni bir tarif denemek keyfini artıracaktır.",
-   "ikizler": "Sevgili İkizler, iletişim becerilerinin zirvesinde olduğun bu gün, yeni insanlarla tanışmak için harika bir fırsat sunuyor. Gün içinde yapacağın planlı kısa seyahatler zihnini açabilir. Akşam sevdiklerinle yapacağın keyifli sohbetler yorgunluğunu unutturabilir.",
-   "yengec": "Sevgili Yengeç, aile ilişkilerine odaklanmak ve evde sıcak bir atmosfer yaratmak bugün seni çok mutlu edebilir. Eski aile albümlerini karıştırmak nostaljik ve huzurlu anlar yaşatabilir. Akşam sevdiklerinle birlikte yemek yemek ruhunu besleyecektir.",
-   "aslan": "Sevgili Aslan, yaratıcılığını konuşturabileceğin sanatsal hobilerle ilgilenmek için harika bir gün seni bekliyor. Kendine yapacağın küçük bir hediye motivasyonunu artırabilir. Günün sonunda enerjini yükseltecek neşeli müzikler dinleyebilirsin.",
-   "basak": "Sevgili Başak, çalışma masanı düzenlemek ve günlük rutini sadeleştirmek zihinsel olarak seni rahatlatabilir. Kendine hazırlayacağın bitki çayı ile mola vermek günün stresini alıp götürebilir. Akşam erken saatlerde dinlenmeye geçmek formunu korumanı sağlayabilir.",
-   "terazi": "Sevgili Terazi, estetik anlayışını ön plana çıkaran sanatsal etkinlikler gününe renk katabilir. Yakın bir arkadaşınla sanat veya tasarım üzerine yapacağın sohbetler ilham verici olabilir. Akşam odanda loş ışık eşliğinde dinlenmek huzur verecektir.",
-   "akrep": "Sevgili Akrep, kişisel gelişim kitapları okumak ve içsel dünyanı keşfetmek bugün sana çok şey katabilir. Yeni bir yabancı dil veya beceri öğrenmek için araştırma yapmaya başlayabilirsin. Akşam sessiz bir ortamda günün muhasebesini yapmak iyi gelebilir.",
-   "yay": "Sevgili Yay, hayatın macera dolu yönlerine odaklanmak ve yeni seyahat planları yapmak seni heyecanlandırabilir. Doğa ile iç içe olabileceğin kısa bir park yürüyüşü enerjini tazeleyebilir. Akşam felsefi sohbetler ruhunu besleyecektir.",
-   "oglak": "Sevgili Oğlak, kariyerinde uzun vadeli hedeflerini gözden geçirmek ve küçük adımlar atmak için harika bir gün. Çalışma alanında yapacağın pratik düzenlemeler verimliliğini artırabilir. Akşam ılık bir duş alarak günün tüm yorgunluğunu atabilirsin.",
-   "kova": "Sevgili Kova, teknoloji ve inovasyon odaklı konularla ilgilenmek gününü oldukça verimli kılabilir. Toplumsal projelere destek vermek veya bir gruba dahil olmak sosyal çevreni genişletebilir. Akşam gökyüzünü izleyerek hayallere dalmak sana ilham verecektir.",
-   "balik": "Sevgili Balık, iç sesini dinlemek ve meditasyon yapmak ruhsal olarak seni şifalandırabilir. Hayal gücünü kağıda dökerek resim yapmak veya yazI yazmak gününü anlamlı kurgulayabilir. Akşam dinlendirici müzikler eşliğinde huzurlu bir uykuya hazırlanabilirsin."
+   "koc": "Sevgili Koç, yeni yılın arifesinde enerjinle etrafına ne saçıyorsun. Bugün iş yerinde atacağın küçük ama yaratıcı adımlar, önümüzdeki günlerde yüzünü güldürebilir. Kendine güzel bir kahve ısmarlayıp bu keyifli anın tadını çıkar.",
+   "boga": "Sevgili Boğa, evinde yapacağın ufak dekoratif değişiklikler ruhuna çok iyi gelebilir. Yaşam alanını tazelemek, zihnini de ferahlatacak. Akşam saatlerinde sevdiğin bir filmle dinlenerek huzuru yakalayabilirsin.",
+   "ikizler": "Sevgili İkizler, iletişim becerilerinin zirvesindesin ve arkadaşlarından alacağın sürpriz bir telefon gününü neşelendirebilir. Birlikte planlayacağınız keyifli bir hafta sonu aktivitesi şimdiden seni heyecanlandıracak.",
+   "yengec": "Sevgili Yengeç, aile ilişkilerine odaklanmak ve sevdiklerinle sıcak sohbetler etmek bugün sana büyük bir huzur verecek. Ev yapımı lezzetli bir akşam yemeği, günün en tatlı ödülü olabilir.",
+   "aslan": "Sevgili Aslan, bugün yaratıcı yönünü ortaya koyabileceğin projelerle ilgilenmek için harika bir gün. Sahne senin, içindeki neşeyi ve ışıltıyı çevrendekilerle paylaşmaktan çekinme.",
+   "basak": "Sevgili Başak, kişisel gelişimine zaman ayırmak ve uzun zamandır merak ettiğin bir konuda araştırma yapmak sana çok iyi gelebilir. Zihnini tazeleyecek yeni bilgilerle güne değer katabilirsin.",
+   "terazi": "Sevgili Terazi, estetik ve sanat dolu bir gün seni bekliyor. Favori müzik listeni açıp evde dans etmek ya da yeni bir sanatsal hobiye adım atmak için harika bir zaman.",
+   "akrep": "Sevgili Akrep, içsel huzurunu bulmak ve biraz kendi kabuğuna çekilmek sana iyi gelebilir. Günlük tutarak düşüncelerini kağıda dökebilir, zihnindeki berraklığı artırabilirsin.",
+   "yay": "Sevgili Yay, yeni yerler keşfetme arzun bugün seni kısa bir yürüyüşe veya doğa kaçamağına yönlendirebilir. Farklı rotalar denemek ruhuna taze bir nefes getirecek.",
+   "oglak": "Sevgili Oğlak, kariyerinde attığın adımların tatlı meyvelerini toplarken, bugün biraz da kendi başarılarını kutlamaya odaklanmalısın. Kendine küçük bir ödül vermeyi unutma.",
+   "kova": "Sevgili Kova, sosyal çevrenle ilgili harika fikirler üretebilir, geleceğe dair ilham verici sohbetler gerçekleştirebilirsin. Yeni projeler için zihninde harika tohumlar yeşeriyor.",
+   "balik": "Sevgili Balık, hayal gücünün en yaratıcı saatlerindesin. Yazı yazmak, resim yapmak ya da sadece hayallere dalmak ruhunu dinlendirecek ve sana ilham verecek."
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-29T20:32:26.758Z",
+  "guncelleme": "2026-12-29T21:03:27.157Z",
   "liste": [
-   {
-    "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
-    "sayi": 22
-   },
    {
     "yol": "/is-ilanlari/",
     "sayi": 21
    },
    {
+    "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
+    "sayi": 21
+   },
+   {
     "yol": "/",
-    "sayi": 8
+    "sayi": 10
    },
    {
     "yol": "/is-ilanlari/erdemli/",
@@ -20971,6 +21271,10 @@
     "sayi": 2
    },
    {
+    "yol": "/trafik/",
+    "sayi": 2
+   },
+   {
     "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
     "sayi": 2
    },
@@ -21023,34 +21327,30 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mezitli-devlet-hastanesi-nin-acilisi-ocak-ayinda-yapilacak-11dcrkv/",
-    "sayi": 1
-   },
-   {
-    "yol": "/gundemim/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/tarsus-ta-yilbasi-pazari-nda-arda-guler-ismi-kafalari-karistirdi-hi75zt/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mezitli-devlet-hastanesi-nin-acilisi-ocak-ayinda-yapilacak-11dcrkv/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-29T20:32:28.921Z",
+  "guncelleme": "2026-12-29T21:04:38.860Z",
   "deniz": {
-   "sicaklik": 17.5,
+   "sicaklik": 17.4,
    "dalga": 0.48
   },
   "hava": {
-   "aqi": 52,
-   "pm25": 36,
-   "pm10": 40.3,
-   "uvMax": 1.05
+   "aqi": 49,
+   "pm25": 31.2,
+   "pm10": 34.8,
+   "uvMax": 1.8
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-29T20:32:40.467Z",
+  "guncelleme": "2026-12-29T21:04:49.854Z",
   "giden": [
    {
     "no": [
@@ -21061,7 +21361,7 @@
     "planlanan": "2026-12-29T21:20:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
