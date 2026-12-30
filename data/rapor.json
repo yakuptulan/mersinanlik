@@ -3061,15 +3061,16 @@
    ]
   },
   "2026-12-30": {
-   "guncelleme": "2026-12-30T13:35:09.207Z",
-   "mersinHaber": 59,
-   "kendiYazimiz": 59,
-   "turkiyeDunya": 221,
-   "otomatik": 11,
+   "guncelleme": "2026-12-30T14:06:39.385Z",
+   "mersinHaber": 63,
+   "kendiYazimiz": 62,
+   "turkiyeDunya": 229,
+   "otomatik": 12,
    "otomatikTurler": {
     "su": 9,
     "piyasa": 1,
-    "okul": 1
+    "okul": 1,
+    "eczane": 1
    },
    "otomatikBasliklar": [
     {
@@ -3126,13 +3127,19 @@
      "baslik": "Silifke'de su kesintisi (30 Aralık): Atayurt, 14 saat sürecek",
      "tur": "su",
      "saat": "16:34"
+    },
+    {
+     "baslik": "Mersin nöbetçi eczaneler: 30 Aralık Çarşamba",
+     "tur": "eczane",
+     "saat": "17:06"
     }
    ],
-   "gorsel": 43,
+   "gorsel": 46,
    "bilgi": 2,
    "gezi": 0,
    "kaynakHatalari": [
-    "tarsus-universitesi (fetch failed)"
+    "tarsus-universitesi (fetch failed)",
+    "haberturk-mersin (fetch failed)"
    ]
   }
  }
