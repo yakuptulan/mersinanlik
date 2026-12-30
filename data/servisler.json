@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T12:03:13.699Z",
+ "guncelleme": "2026-12-30T12:33:36.163Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 15,
@@ -38,14 +38,14 @@
    ]
   },
   "anamur": {
-   "sicaklik": 16,
-   "durum": "Açık",
+   "sicaklik": 15,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-30",
      "min": 6,
-     "max": 16,
-     "durum": "Az bulutlu"
+     "max": 15,
+     "durum": "Açık"
     },
     {
      "tarih": "2026-12-31",
@@ -110,13 +110,13 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 16,
+   "sicaklik": 15,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-30",
      "min": 6,
-     "max": 16,
+     "max": 15,
      "durum": "Açık"
     },
     {
@@ -772,7 +772,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-30T12:03:20.537Z",
+  "guncelleme": "2026-12-30T12:33:41.733Z",
   "liste": [
    {
     "tur": "su",
@@ -827,6 +827,22 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi günyurdu mah ana isale hattında meydana gelen arızadan kaynaklı su kesintisi yaşanmaktadır tahmini olarak saat 17,00 da verilmesi planlanmaktadır",
+    "baslangic": "2026-12-30T12:20:00.000Z",
+    "bitis": "2026-12-30T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Günyurdu"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "MEZİTLİ İLÇESİ DAVULTEPE MAHALLESİNDE ALTYAPI ÇALIŞMALARI SIRASINDA MEYDANA GELEN ŞEBEKE ARIZASI NEDENİYLE DAVULTEPE, 75. YIL VE İSTİKLAL MAHALLELERİNDE SAAT 21:00 A KADAR BİR KISIM SU KESİNTİSİ YAŞANACAKTIR.",
     "baslangic": "2026-12-30T07:23:13.000Z",
     "bitis": "2026-12-30T18:00:00.000Z",
@@ -854,6 +870,24 @@
       "ad": "Silifke",
       "mahalleler": [
        "Atayurt"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Tarsus ilçesi kanberhüyüğü mah ana isale hattında meydana gelen arızadan kaynaklı kanberhüyüğü mah,Esenler mah,Tekeliören mah ve üç tepe askeriye bölgesinde kesinti yaşanmaktadır. Tahmini olarak saat 17,00 da su verilmesi planlanmaktadır",
+    "baslangic": "2026-12-30T12:23:00.000Z",
+    "bitis": "2026-12-30T14:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "tarsus",
+      "ad": "Tarsus",
+      "mahalleler": [
+       "Esenler",
+       "Kanberhüyüğü",
+       "Tekeliören"
       ]
      }
     ]
@@ -21240,54 +21274,70 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-30T12:03:24.687Z",
+  "guncelleme": "2026-12-30T12:33:46.045Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
-    "sayi": 18
+    "sayi": 19
    },
    {
     "yol": "/is-ilanlari/",
-    "sayi": 17
+    "sayi": 14
+   },
+   {
+    "yol": "/",
+    "sayi": 8
    },
    {
     "yol": "/is-ilanlari/tarsus/",
     "sayi": 8
    },
    {
-    "yol": "/",
-    "sayi": 7
+    "yol": "/is-ilanlari/akdeniz/",
+    "sayi": 3
    },
    {
-    "yol": "/haber/mersin-universitesi-nin-yeni-rektoru-kim-olacak-1g2mfnu/",
-    "sayi": 3
+    "yol": "/haber/mersinli-ozel-sporcudan-turkiye-birinciligi-q8h4yg/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/tarsus-un-kurtulusunun-105-yilinda-kuvayi-milliye-ruhu-sokaklara-tasti-kph80d/",
+    "sayi": 2
    },
    {
     "yol": "/is-ilanlari/erdemli/",
-    "sayi": 3
+    "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/akdeniz/",
-    "sayi": 3
+    "yol": "/haber/dalkilic-firincilar-kepenk-indiriyor-gxwh1w/",
+    "sayi": 2
    },
    {
     "yol": "/menu/",
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/mezitli/",
-    "sayi": 2
-   },
-   {
-    "yol": "/mahalle/toroslar/yalinayak/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/memur-sen-den-3-aralik-cagrisi-engelleri-ureten-zihniyeti-kaldiralim-fxgshg/",
+    "yol": "/haber/mersin-de-yilbasi-gecesi-nereye-gidilir-mezitli-yeni-yil-festivali-nde-1tlzmzc/",
     "sayi": 2
    },
    {
     "yol": "/son-dakika/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/erdemli-de-narenciyeye-deger-katacak-soguk-hava-deposu-icin-calismalar-1gqczf1/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/mersin-universitesi-nin-yeni-rektoru-kim-olacak-1g2mfnu/",
+    "sayi": 2
+   },
+   {
+    "yol": "/trafik/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/van-da-5-4-buyuklugunde-deprem-d52c48/",
     "sayi": 2
    },
    {
@@ -21299,7 +21349,23 @@
     "sayi": 2
    },
    {
+    "yol": "/haber/akkuyu-ngs-nin-2-nci-guc-unitesinde-tasima-portalinin-kilit-bileseni-m-1kg5lko/",
+    "sayi": 2
+   },
+   {
     "yol": "/haber/minibuslere-engelli-rampasi-zorunlulugu-arac-ureticilerine-getirilmeli-1u8oqww/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/memur-sen-den-3-aralik-cagrisi-engelleri-ureten-zihniyeti-kaldiralim-fxgshg/",
+    "sayi": 2
+   },
+   {
+    "yol": "/is-ilanlari/silifke/",
+    "sayi": 2
+   },
+   {
+    "yol": "/is-ilanlari/mezitli/",
     "sayi": 2
    },
    {
@@ -21307,47 +21373,11 @@
     "sayi": 2
    },
    {
-    "yol": "/trafik/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/erdemli-de-narenciyeye-deger-katacak-soguk-hava-deposu-icin-calismalar-1gqczf1/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/van-da-5-4-buyuklugunde-deprem-d52c48/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/mersin-de-yilbasi-gecesi-nereye-gidilir-mezitli-yeni-yil-festivali-nde-1tlzmzc/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/dalkilic-firincilar-kepenk-indiriyor-gxwh1w/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/tarsus-un-kurtulusunun-105-yilinda-kuvayi-milliye-ruhu-sokaklara-tasti-kph80d/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/akkuyu-ngs-nin-2-nci-guc-unitesinde-tasima-portalinin-kilit-bileseni-m-1kg5lko/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/mersinli-ozel-sporcudan-turkiye-birinciligi-q8h4yg/",
-    "sayi": 2
-   },
-   {
-    "yol": "/okullar-tatil-mi/mersin/mut/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/akdeniz-ve-erdemli-den-galibiyetli-kapanis-19a2cbk/",
-    "sayi": 1
-   },
-   {
     "yol": "/is-ilanlari/anamur/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-buyuksehir-calisanlarina-tam-81-firmada-ozel-indirim-1j0etxn/",
     "sayi": 1
    },
    {
@@ -21359,27 +21389,11 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/meslek/buro-iscisi/",
+    "yol": "/mahalle/toroslar/yalinayak/",
     "sayi": 1
    },
    {
-    "yol": "/haber/hamit-izol-un-aciklamalariyla-mersin-turizmi-yeniden-gundemde-1gbpr6x/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/esnaf-kepenk-kapattiktan-sonra-kredi-neye-yarar-m25gn9/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/tarsus-universitesi-iklim-vizyonunu-11-projeyle-cop31-e-tasidi-1oevlhd/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-genclik-orgutleri-sokaga-indi-yoksulluga-ve-geleceksizlige-m-z29dy6/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/silifke/",
+    "yol": "/haber/akdeniz-ve-erdemli-den-galibiyetli-kapanis-19a2cbk/",
     "sayi": 1
    },
    {
@@ -21391,24 +21405,44 @@
     "sayi": 1
    },
    {
+    "yol": "/kategori/belediye/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/meslek/buro-iscisi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/hamit-izol-un-aciklamalariyla-mersin-turizmi-yeniden-gundemde-1gbpr6x/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/tarsus-universitesi-iklim-vizyonunu-11-projeyle-cop31-e-tasidi-1oevlhd/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mezitli-de-su-kesintisi-30-aralik-camlica-cankaya-ve-1-mahalle-daha-s1607c/",
+    "sayi": 1
+   },
+   {
     "yol": "/okullar-tatil-mi/mersin/anamur/",
     "sayi": 1
    },
    {
-    "yol": "/haber/kadina-yonelik-siddetle-mucadelede-sosyal-politikalar-ve-destek-hizmet-v3ve05/",
+    "yol": "/haber/esnaf-kepenk-kapattiktan-sonra-kredi-neye-yarar-m25gn9/",
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-de-kamyonet-ile-otomobilin-carpistigi-kazada-1-kisi-oldu-2-kisi-1bfosq4/",
+    "yol": "/haber/chp-mersin-in-19-mayis-kutlamasinda-umut-mesajlari-1us0rv4/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-30T12:04:16.082Z",
+  "guncelleme": "2026-12-30T12:33:48.043Z",
   "deniz": {
    "sicaklik": 17.4,
-   "dalga": 0.26
+   "dalga": 0.28
   },
   "hava": {
    "aqi": 35,
@@ -21418,20 +21452,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-30T12:04:30.218Z",
+  "guncelleme": "2026-12-30T12:33:59.744Z",
   "giden": [
-   {
-    "no": [
-     "TK2459"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2026-12-30T12:10:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3013"
@@ -21453,7 +21475,7 @@
     "planlanan": "2026-12-30T15:05:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21875,6 +21897,18 @@
     "kapi": "103",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2087"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2026-12-31T12:15:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
@@ -21904,10 +21938,10 @@
    },
    {
     "no": [
-     "TK2462"
+     "PC2088"
     ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-30T14:40:00.000Z",
     "tahmini": null,
     "kapi": "",
@@ -21916,10 +21950,10 @@
    },
    {
     "no": [
-     "PC2088"
+     "TK2462"
     ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
+    "havayolu": "THY",
+    "yer": "İstanbul",
     "planlanan": "2026-12-30T14:40:00.000Z",
     "tahmini": null,
     "kapi": "",
