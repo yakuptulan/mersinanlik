@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T11:33:34.011Z",
+ "guncelleme": "2026-12-30T12:03:13.699Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 15,
@@ -33,7 +33,7 @@
      "tarih": "2027-01-03",
      "min": 10,
      "max": 17,
-     "durum": "Az bulutlu"
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -69,7 +69,7 @@
      "tarih": "2027-01-03",
      "min": 9,
      "max": 17,
-     "durum": "Az bulutlu"
+     "durum": "Bulutlu"
     }
    ]
   },
@@ -97,15 +97,15 @@
     },
     {
      "tarih": "2027-01-02",
-     "min": 10,
+     "min": 11,
      "max": 14,
      "durum": "Sisli"
     },
     {
      "tarih": "2027-01-03",
-     "min": 7,
+     "min": 9,
      "max": 17,
-     "durum": "Az bulutlu"
+     "durum": "Açık"
     }
    ]
   },
@@ -314,7 +314,7 @@
     {
      "tarih": "2027-01-02",
      "min": 7,
-     "max": 13,
+     "max": 12,
      "durum": "Bulutlu"
     },
     {
@@ -357,7 +357,7 @@
      "tarih": "2027-01-03",
      "min": 8,
      "max": 16,
-     "durum": "Az bulutlu"
+     "durum": "Parçalı bulutlu"
     }
    ]
   },
@@ -772,7 +772,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-30T11:33:38.933Z",
+  "guncelleme": "2026-12-30T12:03:20.537Z",
   "liste": [
    {
     "tur": "su",
@@ -786,6 +786,24 @@
       "ad": "Tarsus",
       "mahalleler": [
        "Bahşiş"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "MEZİTLİ İLÇESİ KUYULUK MAHALLESİNDE MEYDANA GELEN ŞEBEKE ARIZASI NEDENİYLE KUYULUK, ÇAMLICA VE ÇANKAYA MAHALLELERİNDE SAAT 18:00 A KADAR BİR KISIM SU KESİNTİSİ YAŞANACAKTIR.",
+    "baslangic": "2026-12-30T11:57:30.000Z",
+    "bitis": "2026-12-30T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mezitli",
+      "ad": "Mezitli",
+      "mahalleler": [
+       "Çamlıca",
+       "Çankaya",
+       "Kuyuluk"
       ]
      }
     ]
@@ -820,24 +838,6 @@
        "75.Yıl",
        "Davultepe",
        "İstiklal"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Tarsus ilçesi kanberhüyüğü mah ana isale hattında meydana gelen arızadan kaynaklı kanberhüyüğü mah,Esenler mah,Tekeliören mah ve üç tepe askeriye bölgesinde kesinti yaşanmaktadır. Tahmini olarak saat 15,00 da su verilmesi planlanmaktadır",
-    "baslangic": "2026-12-30T06:10:00.000Z",
-    "bitis": "2026-12-30T12:00:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "tarsus",
-      "ad": "Tarsus",
-      "mahalleler": [
-       "Esenler",
-       "Kanberhüyüğü",
-       "Tekeliören"
       ]
      }
     ]
@@ -2057,7 +2057,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-30T11:04:46.429Z",
+  "guncelleme": "2026-12-30T12:03:27.019Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -12094,20 +12094,20 @@
      "İskenderunspor": "4258",
      "Hatayspor": "121",
      "Güzide Gebze Spor": "746",
+     "Arkent Arnavutköy Belediyesi Futbol SK": "6039",
+     "Aliağa": "2720",
      "Menemen": "1120",
      "İnegöl Kafkas Spor": "3276",
      "Isbaş Isparta 32 Spor": "1484",
      "Adana Demirspor": "3603",
-     "Gmg Kastamonuspor": "4342",
-     "Çorlu Spor 1947": "5044",
-     "Arkent Arnavutköy Belediyesi Futbol SK": "6039",
-     "Aliağa": "2720",
      "Kızılkaya Tarım Şanlıurfaspor": "31",
      "Ankaraspor": "4355",
-     "Seza Çimento Elazığspor": "37",
-     "Sebat Spor": "10300",
+     "Gmg Kastamonuspor": "4342",
+     "Çorlu Spor 1947": "5044",
      "Somaspor": "497",
      "68 Aksaray Belediye Spor": "6496",
+     "Seza Çimento Elazığspor": "37",
+     "Sebat Spor": "10300",
      "Efor Çay Erbaaspor": "3641",
      "Muş Spor": "8722"
     },
@@ -14476,40 +14476,40 @@
      "Beykoz İshaklı Spor Faaliyetleri": "4485",
      "Bursa Yıldırım Spor": "8550",
      "Söke 1970 Spor": "6176",
+     "1922 Akşehir Spor": "6835",
+     "Gemlik Sümerbey Futbol Spor": "8486",
+     "Bigaspor": "136",
+     "Uşak Spor": "5155",
+     "Etimesgut Spor": "4212",
+     "Karşıyaka": "3598",
+     "Eskişehirspor": "3",
+     "Alanya 1221": "3808",
      "Kepez Spor": "1841",
      "Eskişehir Anadolu Spor Faaliyetleri": "4152",
      "Balıkesirspor": "135",
      "Bucaspor 1928": "4274",
-     "Etimesgut Spor": "4212",
-     "Karşıyaka": "3598",
-     "Bigaspor": "136",
-     "Uşak Spor": "5155",
-     "Eskişehirspor": "3",
-     "Alanya 1221": "3808",
-     "1922 Akşehir Spor": "6835",
-     "Gemlik Sümerbey Futbol Spor": "8486",
      "Gaziemir G.o.g. Spor Yat.": "3095",
      "Ayvalıkgücü Belediyespor": "105",
      "Altay": "3591",
      "Denizli İdmanyurdu 1959 Spor": "384",
-     "Diyarbekir Spor": "3196",
-     "Malatya Yeşilyurt Spor": "4844",
+     "Yeni Malatyaspor": "4879",
+     "Karaman": "165",
+     "Bitlis 1916": "3840",
+     "1964 Silifke Spor": "3666",
+     "Ağrı 1970 Spor": "7890",
+     "Açıkalın Erciyes 38": "4398",
      "Yozgat Belediyesi Bozok Spor": "7787",
      "Ejderoğlu Kırşehir": "4499",
      "Kırıkkale FK Spor": "186",
      "Halil Bayram İnşaat Karaköprü Belediyespor": "4517",
-     "Ağrı 1970 Spor": "7890",
-     "Açıkalın Erciyes 38": "4398",
-     "Bitlis 1916": "3840",
-     "1964 Silifke Spor": "3666",
-     "Yeni Mersin İdmanyurdu": "4228",
-     "Eti Gübre Mazıdağı Fosfat Spor": "10337",
-     "Yeni Malatyaspor": "4879",
-     "Karaman": "165",
+     "Diyarbekir Spor": "3196",
+     "Malatya Yeşilyurt Spor": "4844",
+     "Ayos Osmaniyespor": "3051",
+     "Adana Adaletgücü Spor": "8742",
      "Adanaspor": "3605",
      "Niğde Belediyesi Spor": "9399",
-     "Ayos Osmaniyespor": "3051",
-     "Adana Adaletgücü Spor": "8742"
+     "Yeni Mersin İdmanyurdu": "4228",
+     "Eti Gübre Mazıdağı Fosfat Spor": "10337"
     },
     "fikstur": {
      "18": {
@@ -17060,8 +17060,10 @@
      "Eskişehirspor": "3",
      "Karşıyaka": "3598",
      "1922 Akşehir Spor": "6835",
-     "Kdz.ereğli 1980 Spor": "3690",
-     "Fatsa Belediyespor": "4933",
+     "Orduspor 1967": "4929",
+     "Düzce Cam Düzcespor": "98",
+     "Beykoz Anadolu Spor": "2744",
+     "Küçükçekmece Sinop Spor": "1092",
      "İnkılap": "1465",
      "Zonguldak Spor": "2434",
      "Amasyaspor FK": "2780",
@@ -17072,31 +17074,29 @@
      "Beykoz İshaklı Spor Faaliyetleri": "4485",
      "Karabük İdmanyurdu Spor": "10580",
      "Kartal Bulvar Kartalimen Spor": "4491",
-     "Orduspor 1967": "4929",
-     "Düzce Cam Düzcespor": "98",
+     "Kdz.ereğli 1980 Spor": "3690",
+     "Fatsa Belediyespor": "4933",
      "Yalova FK 77 Spor": "3087",
      "Tokat Belediye Spor": "11881",
-     "Beykoz Anadolu Spor": "2744",
-     "Küçükçekmece Sinop Spor": "1092",
      "Büyükçekmece Gücü FK Spor": "4485",
-     "Diyarbekir Spor": "3196",
-     "Malatya Yeşilyurt Spor": "4844",
+     "Yeni Malatyaspor": "4879",
+     "Karaman": "165",
+     "Bitlis 1916": "3840",
+     "1964 Silifke Spor": "3666",
+     "Ağrı 1970 Spor": "7890",
+     "Açıkalın Erciyes 38": "4398",
      "Yozgat Belediyesi Bozok Spor": "7787",
      "Ejderoğlu Kırşehir": "4499",
      "Kırıkkale FK Spor": "186",
      "Halil Bayram İnşaat Karaköprü Belediyespor": "4517",
-     "Ağrı 1970 Spor": "7890",
-     "Açıkalın Erciyes 38": "4398",
-     "Bitlis 1916": "3840",
-     "1964 Silifke Spor": "3666",
-     "Yeni Mersin İdmanyurdu": "4228",
-     "Eti Gübre Mazıdağı Fosfat Spor": "10337",
-     "Yeni Malatyaspor": "4879",
-     "Karaman": "165",
+     "Diyarbekir Spor": "3196",
+     "Malatya Yeşilyurt Spor": "4844",
+     "Ayos Osmaniyespor": "3051",
+     "Adana Adaletgücü Spor": "8742",
      "Adanaspor": "3605",
      "Niğde Belediyesi Spor": "9399",
-     "Ayos Osmaniyespor": "3051",
-     "Adana Adaletgücü Spor": "8742"
+     "Yeni Mersin İdmanyurdu": "4228",
+     "Eti Gübre Mazıdağı Fosfat Spor": "10337"
     },
     "fikstur": {
      "18": {
@@ -19647,43 +19647,43 @@
      "Ayos Osmaniyespor": "3051",
      "Halil Bayram İnşaat Karaköprü Belediyespor": "4517",
      "Diyarbekir Spor": "3196",
-     "Kdz.ereğli 1980 Spor": "3690",
-     "Fatsa Belediyespor": "4933",
      "İnkılap": "1465",
      "Zonguldak Spor": "2434",
-     "Amasyaspor FK": "2780",
-     "Gölcükspor": "3640",
-     "Galata Spor": "42",
-     "Pazarspor": "3662",
-     "Silivrispor": "44",
-     "Beykoz İshaklı Spor Faaliyetleri": "4485",
-     "Karabük İdmanyurdu Spor": "10580",
-     "Kartal Bulvar Kartalimen Spor": "4491",
-     "Orduspor 1967": "4929",
-     "Düzce Cam Düzcespor": "98",
-     "Yalova FK 77 Spor": "3087",
-     "Tokat Belediye Spor": "11881",
      "Beykoz Anadolu Spor": "2744",
      "Küçükçekmece Sinop Spor": "1092",
+     "Orduspor 1967": "4929",
+     "Düzce Cam Düzcespor": "98",
+     "Galata Spor": "42",
+     "Pazarspor": "3662",
+     "Yalova FK 77 Spor": "3087",
+     "Tokat Belediye Spor": "11881",
+     "Silivrispor": "44",
+     "Beykoz İshaklı Spor Faaliyetleri": "4485",
+     "Amasyaspor FK": "2780",
+     "Gölcükspor": "3640",
+     "Kdz.ereğli 1980 Spor": "3690",
+     "Fatsa Belediyespor": "4933",
+     "Karabük İdmanyurdu Spor": "10580",
+     "Kartal Bulvar Kartalimen Spor": "4491",
      "Büyükçekmece Gücü FK Spor": "4485",
      "Bursa Yıldırım Spor": "8550",
      "Söke 1970 Spor": "6176",
-     "Kepez Spor": "1841",
-     "Eskişehir Anadolu Spor Faaliyetleri": "4152",
-     "Balıkesirspor": "135",
-     "Bucaspor 1928": "4274",
-     "Etimesgut Spor": "4212",
-     "Karşıyaka": "3598",
-     "Bigaspor": "136",
-     "Uşak Spor": "5155",
-     "Eskişehirspor": "3",
-     "Alanya 1221": "3808",
-     "1922 Akşehir Spor": "6835",
-     "Gemlik Sümerbey Futbol Spor": "8486",
+     "Altay": "3591",
+     "Denizli İdmanyurdu 1959 Spor": "384",
      "Gaziemir G.o.g. Spor Yat.": "3095",
      "Ayvalıkgücü Belediyespor": "105",
-     "Altay": "3591",
-     "Denizli İdmanyurdu 1959 Spor": "384"
+     "Etimesgut Spor": "4212",
+     "Karşıyaka": "3598",
+     "1922 Akşehir Spor": "6835",
+     "Gemlik Sümerbey Futbol Spor": "8486",
+     "Balıkesirspor": "135",
+     "Bucaspor 1928": "4274",
+     "Eskişehirspor": "3",
+     "Alanya 1221": "3808",
+     "Bigaspor": "136",
+     "Uşak Spor": "5155",
+     "Kepez Spor": "1841",
+     "Eskişehir Anadolu Spor Faaliyetleri": "4152"
     },
     "fikstur": {
      "18": {
@@ -20977,7 +20977,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-30T11:05:31.649Z",
+    "guncelleme": "2026-12-30T12:04:12.311Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -21059,7 +21059,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-30T11:05:32.894Z",
+    "guncelleme": "2026-12-30T12:04:13.589Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -21141,7 +21141,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-30T11:05:34.147Z",
+    "guncelleme": "2026-12-30T12:04:14.881Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21240,11 +21240,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-30T11:33:44.315Z",
+  "guncelleme": "2026-12-30T12:03:24.687Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
-    "sayi": 19
+    "sayi": 18
    },
    {
     "yol": "/is-ilanlari/",
@@ -21271,27 +21271,11 @@
     "sayi": 3
    },
    {
-    "yol": "/haber/van-da-5-4-buyuklugunde-deprem-d52c48/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/mersinli-ozel-sporcudan-turkiye-birinciligi-q8h4yg/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/dalkilic-firincilar-kepenk-indiriyor-gxwh1w/",
-    "sayi": 2
-   },
-   {
     "yol": "/menu/",
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-de-yilbasi-gecesi-nereye-gidilir-mezitli-yeni-yil-festivali-nde-1tlzmzc/",
-    "sayi": 2
-   },
-   {
-    "yol": "/son-dakika/",
+    "yol": "/is-ilanlari/mezitli/",
     "sayi": 2
    },
    {
@@ -21299,11 +21283,47 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/erdemli-de-narenciyeye-deger-katacak-soguk-hava-deposu-icin-calismalar-1gqczf1/",
+    "yol": "/haber/memur-sen-den-3-aralik-cagrisi-engelleri-ureten-zihniyeti-kaldiralim-fxgshg/",
+    "sayi": 2
+   },
+   {
+    "yol": "/son-dakika/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
+    "sayi": 2
+   },
+   {
+    "yol": "/video/alahan/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/minibuslere-engelli-rampasi-zorunlulugu-arac-ureticilerine-getirilmeli-1u8oqww/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/gokcel-ciftci-kazanirsa-piyasa-canlanir-ulkemiz-kazanir-1axzpo9/",
     "sayi": 2
    },
    {
     "yol": "/trafik/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/erdemli-de-narenciyeye-deger-katacak-soguk-hava-deposu-icin-calismalar-1gqczf1/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/van-da-5-4-buyuklugunde-deprem-d52c48/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/mersin-de-yilbasi-gecesi-nereye-gidilir-mezitli-yeni-yil-festivali-nde-1tlzmzc/",
+    "sayi": 2
+   },
+   {
+    "yol": "/haber/dalkilic-firincilar-kepenk-indiriyor-gxwh1w/",
     "sayi": 2
    },
    {
@@ -21315,28 +21335,16 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/minibuslere-engelli-rampasi-zorunlulugu-arac-ureticilerine-getirilmeli-1u8oqww/",
+    "yol": "/haber/mersinli-ozel-sporcudan-turkiye-birinciligi-q8h4yg/",
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-universitesi-nde-rektorluk-secimleri-ne-zaman-mersin-universite-sc7fr9/",
-    "sayi": 2
+    "yol": "/okullar-tatil-mi/mersin/mut/",
+    "sayi": 1
    },
    {
-    "yol": "/haber/memur-sen-den-3-aralik-cagrisi-engelleri-ureten-zihniyeti-kaldiralim-fxgshg/",
-    "sayi": 2
-   },
-   {
-    "yol": "/is-ilanlari/mezitli/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/gokcel-ciftci-kazanirsa-piyasa-canlanir-ulkemiz-kazanir-1axzpo9/",
-    "sayi": 2
-   },
-   {
-    "yol": "/video/alahan/",
-    "sayi": 2
+    "yol": "/haber/akdeniz-ve-erdemli-den-galibiyetli-kapanis-19a2cbk/",
+    "sayi": 1
    },
    {
     "yol": "/is-ilanlari/anamur/",
@@ -21347,23 +21355,7 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/silifke/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/mersin-de-guvenli-okul-iklimi-calistayi-duzenlendi-12j16we/",
-    "sayi": 1
-   },
-   {
-    "yol": "/okullar-tatil-mi/mersin/mut/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-buyuksehir-calisanlarina-tam-81-firmada-ozel-indirim-1j0etxn/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mezitli-devlet-hastanesi-nde-ilk-bashekim-dr-hakan-eke-atandi-1ycw20s/",
     "sayi": 1
    },
    {
@@ -21375,15 +21367,27 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/tarsus-universitesi-iklim-vizyonunu-11-projeyle-cop31-e-tasidi-1oevlhd/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/esnaf-kepenk-kapattiktan-sonra-kredi-neye-yarar-m25gn9/",
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/meslek/makine-muhendisi/",
+    "yol": "/haber/tarsus-universitesi-iklim-vizyonunu-11-projeyle-cop31-e-tasidi-1oevlhd/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-genclik-orgutleri-sokaga-indi-yoksulluga-ve-geleceksizlige-m-z29dy6/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/silifke/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mezitli-devlet-hastanesi-nde-ilk-bashekim-dr-hakan-eke-atandi-1ycw20s/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/toroslar/",
     "sayi": 1
    },
    {
@@ -21391,11 +21395,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/chp-mersin-in-19-mayis-kutlamasinda-umut-mesajlari-1us0rv4/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/toroslar/",
+    "yol": "/haber/kadina-yonelik-siddetle-mucadelede-sosyal-politikalar-ve-destek-hizmet-v3ve05/",
     "sayi": 1
    },
    {
@@ -21405,33 +21405,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-30T11:33:46.543Z",
+  "guncelleme": "2026-12-30T12:04:16.082Z",
   "deniz": {
    "sicaklik": 17.4,
    "dalga": 0.26
   },
   "hava": {
-   "aqi": 40,
-   "pm25": 8.2,
-   "pm10": 12.7,
+   "aqi": 35,
+   "pm25": 7.4,
+   "pm10": 12.1,
    "uvMax": 1.8
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-30T11:33:57.808Z",
+  "guncelleme": "2026-12-30T12:04:30.218Z",
   "giden": [
-   {
-    "no": [
-     "PC1856"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-30T11:55:00.000Z",
-    "tahmini": null,
-    "kapi": "102",
-    "durum": "KONTUAR KAPALI",
-    "hat": "dis"
-   },
    {
     "no": [
      "TK2459"
@@ -21441,7 +21429,7 @@
     "planlanan": "2026-12-30T12:10:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21453,7 +21441,7 @@
     "planlanan": "2026-12-30T13:50:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21608,7 +21596,7 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-30T20:05:00.000Z",
     "tahmini": null,
-    "kapi": "106",
+    "kapi": "104",
     "durum": "",
     "hat": "ic"
    },
@@ -21692,7 +21680,7 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-31T05:10:00.000Z",
     "tahmini": null,
-    "kapi": "105",
+    "kapi": "108",
     "durum": "",
     "hat": "ic"
    },
@@ -21704,7 +21692,7 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-31T05:15:00.000Z",
     "tahmini": null,
-    "kapi": "106",
+    "kapi": "105",
     "durum": "",
     "hat": "ic"
    },
@@ -21776,7 +21764,7 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2026-12-31T07:35:00.000Z",
     "tahmini": null,
-    "kapi": "105",
+    "kapi": "107",
     "durum": "",
     "hat": "ic"
    },
@@ -21800,7 +21788,7 @@
     "yer": "İstanbul",
     "planlanan": "2026-12-31T08:45:00.000Z",
     "tahmini": null,
-    "kapi": "108",
+    "kapi": "106",
     "durum": "",
     "hat": "ic"
    },
@@ -21863,6 +21851,30 @@
     "kapi": "107",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1856"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2026-12-31T11:40:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "VF5184"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ercan",
+    "planlanan": "2026-12-31T11:45:00.000Z",
+    "tahmini": null,
+    "kapi": "103",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
