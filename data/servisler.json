@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T22:02:41.195Z",
+ "guncelleme": "2026-12-30T22:32:07.247Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 6,
@@ -772,8 +772,25 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-30T22:02:46.868Z",
-  "liste": []
+  "guncelleme": "2026-12-30T22:32:11.576Z",
+  "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Toroslar ilçesi Sağlık Mahallesi 86014 sokaktaki ana boru arızasından dolayı saat 10.00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2026-12-30T22:20:46.000Z",
+    "bitis": "2026-12-31T07:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "toroslar",
+      "ad": "Toroslar",
+      "mahalleler": [
+       "Sağlık"
+      ]
+     }
+    ]
+   }
+  ]
  },
  "piyasa": {
   "guncelleme": "2026-12-30T22:02:51.016Z",
@@ -21055,7 +21072,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-30T22:02:52.060Z",
+  "guncelleme": "2026-12-30T22:32:14.541Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -21200,9 +21217,9 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-30T22:04:00.236Z",
+  "guncelleme": "2026-12-30T22:32:16.758Z",
   "deniz": {
-   "sicaklik": 17.3,
+   "sicaklik": 17.2,
    "dalga": 0.16
   },
   "hava": {
@@ -21213,7 +21230,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-30T22:04:11.868Z",
+  "guncelleme": "2026-12-30T22:32:28.252Z",
   "giden": [
    {
     "no": [
@@ -21224,7 +21241,7 @@
     "planlanan": "2026-12-31T00:45:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21651,18 +21668,6 @@
   "gelen": [
    {
     "no": [
-     "PC2096"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-30T22:05:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "TK2474"
     ],
     "havayolu": "THY",
@@ -22044,6 +22049,18 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ1371"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Düsseldorf",
+    "planlanan": "2026-12-31T22:05:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
    }
   ]
  },
