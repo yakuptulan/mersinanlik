@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T14:22:46.964Z",
+ "guncelleme": "2026-12-30T14:33:23.411Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 14,
@@ -38,14 +38,14 @@
    ]
   },
   "anamur": {
-   "sicaklik": 15,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 14,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-30",
      "min": 6,
-     "max": 15,
-     "durum": "Açık"
+     "max": 14,
+     "durum": "Az bulutlu"
     },
     {
      "tarih": "2026-12-31",
@@ -772,7 +772,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-30T14:22:52.301Z",
+  "guncelleme": "2026-12-30T14:33:28.202Z",
   "liste": [
    {
     "tur": "su",
@@ -827,6 +827,22 @@
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
+    "aciklama": "Eğriçam Mahallesi 22154 sokaktaki arızadan kaynaklı 20.00'a kadar kesintisi yaşanacaktır",
+    "baslangic": "2026-12-30T14:27:00.000Z",
+    "bitis": "2026-12-30T17:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "yenisehir",
+      "ad": "Yenişehir",
+      "mahalleler": [
+       "Eğriçam"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
     "aciklama": "MEZİTLİ İLÇESİ DAVULTEPE MAHALLESİNDE ALTYAPI ÇALIŞMALARI SIRASINDA MEYDANA GELEN ŞEBEKE ARIZASI NEDENİYLE DAVULTEPE, 75. YIL VE İSTİKLAL MAHALLELERİNDE SAAT 21:00 A KADAR BİR KISIM SU KESİNTİSİ YAŞANACAKTIR.",
     "baslangic": "2026-12-30T07:23:13.000Z",
     "bitis": "2026-12-30T18:00:00.000Z",
@@ -861,158 +877,158 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2026-12-30T14:22:56.510Z",
+  "guncelleme": "2026-12-30T14:33:32.675Z",
   "kalemler": {
    "gram": {
-    "alis": 5895.19,
-    "satis": 5896.14,
-    "degisim": 0.2
+    "alis": 5888.08,
+    "satis": 5889.14,
+    "degisim": 0.08
    },
    "ceyrek": {
-    "alis": 9631,
-    "satis": 9756,
-    "degisim": 0.03
+    "alis": 9619,
+    "satis": 9743,
+    "degisim": -0.1
    },
    "gumus": {
-    "alis": 68.57,
-    "satis": 68.65,
-    "degisim": 0.37
+    "alis": 68.35,
+    "satis": 68.43,
+    "degisim": 0.05
    },
    "usd": {
-    "alis": 51.6962,
-    "satis": 51.7086,
+    "alis": 51.6963,
+    "satis": 51.7082,
     "degisim": 0.05
    },
    "eur": {
-    "alis": 54.9795,
-    "satis": 55.0056,
-    "degisim": 0.07
+    "alis": 54.9835,
+    "satis": 55.0136,
+    "degisim": 0.08
    },
    "bist": {
     "alis": null,
-    "satis": 11513.04,
-    "degisim": 0.32
+    "satis": 11509.46,
+    "degisim": 0.29
    },
    "btc": {
-    "satis": 2530632,
-    "usd": 48946,
-    "degisim": 1.59
+    "satis": 2531046,
+    "usd": 48957,
+    "degisim": 1.01
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 5895.19,
-    "satis": 5896.14,
-    "degisim": 0.2
+    "alis": 5888.08,
+    "satis": 5889.14,
+    "degisim": 0.08
    },
    {
     "k": "CEYREKALTIN",
     "ad": "Çeyrek altın",
-    "alis": 9631,
-    "satis": 9756,
-    "degisim": 0.03
+    "alis": 9619,
+    "satis": 9743,
+    "degisim": -0.1
    },
    {
     "k": "YARIMALTIN",
     "ad": "Yarım altın",
-    "alis": 19114,
-    "satis": 19501,
-    "degisim": 0.04
+    "alis": 19089,
+    "satis": 19473,
+    "degisim": -0.1
    },
    {
     "k": "TAMALTIN",
     "ad": "Tam altın",
-    "alis": 38227,
-    "satis": 38877,
-    "degisim": -0.01
+    "alis": 38178,
+    "satis": 38821,
+    "degisim": -0.15
    },
    {
     "k": "CUMHURIYETALTINI",
     "ad": "Cumhuriyet altını",
-    "alis": 39561,
-    "satis": 39891,
-    "degisim": 0.01
+    "alis": 39510,
+    "satis": 39834,
+    "degisim": -0.13
    },
    {
     "k": "ATAALTIN",
     "ad": "Ata altın",
-    "alis": 39561,
-    "satis": 39891,
-    "degisim": 0.01
+    "alis": 39510,
+    "satis": 39834,
+    "degisim": -0.13
    },
    {
     "k": "RESATALTIN",
     "ad": "Reşat altın",
-    "alis": 39561,
-    "satis": 39891,
-    "degisim": 0.01
+    "alis": 39510,
+    "satis": 39834,
+    "degisim": -0.13
    },
    {
     "k": "YIA",
     "ad": "22 ayar bilezik (gr)",
-    "alis": 5391.17,
-    "satis": 5586.26,
-    "degisim": 0.04
+    "alis": 5385.23,
+    "satis": 5579.21,
+    "degisim": -0.09
    },
    {
     "k": "18AYARALTIN",
     "ad": "18 ayar altın (gr)",
-    "alis": 4091,
-    "satis": 4785,
-    "degisim": 0.42
+    "alis": 4086,
+    "satis": 4780,
+    "degisim": 0.31
    },
    {
     "k": "14AYARALTIN",
     "ad": "14 ayar altın (gr)",
-    "alis": 3228.87,
-    "satis": 4376.67,
-    "degisim": 0.03
+    "alis": 3225.22,
+    "satis": 4371.79,
+    "degisim": -0.08
    },
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5865.71,
-    "satis": 5866.65,
-    "degisim": 0.2
+    "alis": 5858.64,
+    "satis": 5859.7,
+    "degisim": 0.08
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 68.57,
-    "satis": 68.65,
-    "degisim": 0.37
+    "alis": 68.35,
+    "satis": 68.43,
+    "degisim": 0.05
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.6962,
-    "satis": 51.7086,
+    "alis": 51.6963,
+    "satis": 51.7082,
     "degisim": 0.05
    },
    {
     "k": "EUR",
     "ad": "Euro",
-    "alis": 54.9795,
-    "satis": 55.0056,
-    "degisim": 0.07
+    "alis": 54.9835,
+    "satis": 55.0136,
+    "degisim": 0.08
    },
    {
     "k": "GBP",
     "ad": "İngiliz sterlini",
-    "alis": 65.8884,
-    "satis": 65.9089,
-    "degisim": 0.1
+    "alis": 65.9067,
+    "satis": 65.9275,
+    "degisim": 0.13
    },
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.5746,
-    "satis": 59.5967,
-    "degisim": 0.15
+    "alis": 59.5859,
+    "satis": 59.6193,
+    "degisim": 0.18
    },
    {
     "k": "SAR",
@@ -1024,12 +1040,12 @@
    {
     "k": "RUB",
     "ad": "Rus rublesi",
-    "alis": 0.6106,
-    "satis": 0.6228,
-    "degisim": -2.02
+    "alis": 0.6152,
+    "satis": 0.6215,
+    "degisim": -1.76
    }
   ],
-  "kaynakSaati": "2026-12-30 17:22:01"
+  "kaynakSaati": "2026-12-30 17:33:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -21240,11 +21256,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-30T14:22:57.769Z",
+  "guncelleme": "2026-12-30T14:33:33.423Z",
   "liste": [
    {
     "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
-    "sayi": 17
+    "sayi": 16
    },
    {
     "yol": "/is-ilanlari/",
@@ -21275,11 +21291,11 @@
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/erdemli/",
+    "yol": "/haber/mersin-universitesi-nin-yeni-rektoru-kim-olacak-1g2mfnu/",
     "sayi": 2
    },
    {
-    "yol": "/haber/tarsus-un-kurtulusunun-105-yilinda-kuvayi-milliye-ruhu-sokaklara-tasti-kph80d/",
+    "yol": "/is-ilanlari/erdemli/",
     "sayi": 2
    },
    {
@@ -21287,7 +21303,7 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-universitesi-nin-yeni-rektoru-kim-olacak-1g2mfnu/",
+    "yol": "/haber/tarsus-un-kurtulusunun-105-yilinda-kuvayi-milliye-ruhu-sokaklara-tasti-kph80d/",
     "sayi": 2
    },
    {
@@ -21295,11 +21311,11 @@
     "sayi": 2
    },
    {
-    "yol": "/menu/",
+    "yol": "/son-dakika/",
     "sayi": 2
    },
    {
-    "yol": "/son-dakika/",
+    "yol": "/menu/",
     "sayi": 2
    },
    {
@@ -21319,11 +21335,23 @@
     "sayi": 2
    },
    {
+    "yol": "/kategori/belediye/",
+    "sayi": 1
+   },
+   {
+    "yol": "/bilgi/middlesbrough-nerededir-tarihi-ve-ozellikleri/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/van-da-5-4-buyuklugunde-deprem-d52c48/",
+    "sayi": 1
+   },
+   {
     "yol": "/is-ilanlari/meslek/buro-iscisi/",
     "sayi": 1
    },
    {
-    "yol": "/haber/tarsus-universitesi-iklim-vizyonunu-11-projeyle-cop31-e-tasidi-1oevlhd/",
+    "yol": "/haber/mersin-de-guvenli-okul-iklimi-calistayi-duzenlendi-12j16we/",
     "sayi": 1
    },
    {
@@ -21335,27 +21363,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-e-saglik-bakanligi-atamalari-kapsaminda-106-personel-alinacak-1ct85x/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/van-da-5-4-buyuklugunde-deprem-d52c48/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/esnaf-kepenk-kapattiktan-sonra-kredi-neye-yarar-m25gn9/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-yilbasi-pazari-var-mi-2026-mersin-yilbasi-pazari-nerede-ne-z-t8z3p0/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-guvenli-okul-iklimi-calistayi-duzenlendi-12j16we/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-genclik-orgutleri-sokaga-indi-yoksulluga-ve-geleceksizlige-m-z29dy6/",
     "sayi": 1
    },
    {
@@ -21363,15 +21371,27 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/mersin-de-yilbasi-pazari-var-mi-2026-mersin-yilbasi-pazari-nerede-ne-z-t8z3p0/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-genclik-orgutleri-sokaga-indi-yoksulluga-ve-geleceksizlige-m-z29dy6/",
+    "sayi": 1
+   },
+   {
     "yol": "/is-ilanlari/anamur/",
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-de-batan-gemideki-8-denizcinin-aileleri-naaslarin-cikarilmasini-1gib5zi/",
+    "yol": "/haber/mersin-e-saglik-bakanligi-atamalari-kapsaminda-106-personel-alinacak-1ct85x/",
     "sayi": 1
    },
    {
-    "yol": "/kategori/belediye/",
+    "yol": "/haber/tarsus-universitesi-iklim-vizyonunu-11-projeyle-cop31-e-tasidi-1oevlhd/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-kamyonet-ile-otomobilin-carpistigi-kazada-1-kisi-oldu-2-kisi-1bfosq4/",
     "sayi": 1
    },
    {
@@ -21379,19 +21399,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/kadina-yonelik-siddetle-mucadelede-sosyal-politikalar-ve-destek-hizmet-v3ve05/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/cbk-mersin-ormanspor-deplasmanina-gidiyor-b1lw77/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/akkuyu-ngs-nin-2-nci-guc-unitesinde-tasima-portalinin-kilit-bileseni-m-1kg5lko/",
-    "sayi": 1
-   },
-   {
-    "yol": "/okullar-tatil-mi/mersin/mut/",
+    "yol": "/haber/mersin-de-batan-gemideki-8-denizcinin-aileleri-naaslarin-cikarilmasini-1gib5zi/",
     "sayi": 1
    },
    {
@@ -21399,16 +21407,24 @@
     "sayi": 1
    },
    {
-    "yol": "/bilgi/middlesbrough-nerededir-tarihi-ve-ozellikleri/",
+    "yol": "/haber/akkuyu-ngs-nin-2-nci-guc-unitesinde-tasima-portalinin-kilit-bileseni-m-1kg5lko/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/kadina-yonelik-siddetle-mucadelede-sosyal-politikalar-ve-destek-hizmet-v3ve05/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-buyuksehir-calisanlarina-tam-81-firmada-ozel-indirim-1j0etxn/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-30T14:22:59.522Z",
+  "guncelleme": "2026-12-30T14:33:35.013Z",
   "deniz": {
    "sicaklik": 17.4,
-   "dalga": 0.26
+   "dalga": 0.24
   },
   "hava": {
    "aqi": 42,
@@ -21418,7 +21434,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-30T14:23:10.514Z",
+  "guncelleme": "2026-12-30T14:33:46.063Z",
   "giden": [
    {
     "no": [
@@ -21441,7 +21457,7 @@
     "planlanan": "2026-12-30T15:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
