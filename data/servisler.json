@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T06:02:13.842Z",
+ "guncelleme": "2026-12-31T06:15:52.776Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 6,
@@ -38,12 +38,12 @@
    ]
   },
   "anamur": {
-   "sicaklik": 5,
+   "sicaklik": 8,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-31",
-     "min": 5,
+     "min": 8,
      "max": 15,
      "durum": "Açık"
     },
@@ -74,8 +74,8 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 7,
-   "durum": "Açık",
+   "sicaklik": 9,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2026-12-31",
@@ -110,12 +110,12 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 4,
+   "sicaklik": 7,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-31",
-     "min": 4,
+     "min": 5,
      "max": 15,
      "durum": "Açık"
     },
@@ -182,12 +182,12 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 7,
+   "sicaklik": 8,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-31",
-     "min": 7,
+     "min": 8,
      "max": 13,
      "durum": "Açık"
     },
@@ -290,12 +290,12 @@
    ]
   },
   "mut": {
-   "sicaklik": 1,
+   "sicaklik": 3,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-31",
-     "min": 1,
+     "min": 3,
      "max": 14,
      "durum": "Açık"
     },
@@ -326,7 +326,7 @@
    ]
   },
   "silifke": {
-   "sicaklik": 6,
+   "sicaklik": 7,
    "durum": "Açık",
    "gunler": [
     {
@@ -362,12 +362,12 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 2,
-   "durum": "Az bulutlu",
+   "sicaklik": 5,
+   "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-31",
-     "min": 2,
+     "min": 4,
      "max": 14,
      "durum": "Açık"
     },
@@ -772,7 +772,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-31T06:02:19.066Z",
+  "guncelleme": "2026-12-31T06:15:59.551Z",
   "liste": [
    {
     "tur": "su",
@@ -21105,7 +21105,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-31T06:02:23.856Z",
+  "guncelleme": "2026-12-31T06:16:05.578Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -21266,7 +21266,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-31T06:03:10.586Z",
+  "guncelleme": "2026-12-31T06:16:07.683Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.14
@@ -21279,20 +21279,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-31T06:03:21.573Z",
+  "guncelleme": "2026-12-31T06:16:19.177Z",
   "giden": [
-   {
-    "no": [
-     "PC3640"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Van",
-    "planlanan": "2026-12-31T06:05:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2453"
@@ -21302,7 +21290,7 @@
     "planlanan": "2026-12-31T06:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR KAPALI",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -21362,7 +21350,7 @@
     "planlanan": "2026-12-31T09:00:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21640,6 +21628,18 @@
     "kapi": "103",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC3011"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2027-01-01T06:05:00.000Z",
+    "tahmini": null,
+    "kapi": "105",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
@@ -21986,6 +21986,18 @@
     "havayolu": "Pegasus",
     "yer": "Antalya",
     "planlanan": "2027-01-01T06:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF4086"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2027-01-01T06:10:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
