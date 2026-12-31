@@ -1,14 +1,14 @@
 {
- "guncelleme": "2026-12-31T17:32:14.448Z",
+ "guncelleme": "2026-12-31T18:02:23.563Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 7,
+   "sicaklik": 6,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-31",
      "min": 5,
-     "max": 7,
+     "max": 6,
      "durum": "Açık"
     },
     {
@@ -290,13 +290,13 @@
    ]
   },
   "mut": {
-   "sicaklik": 4,
+   "sicaklik": 3,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2026-12-31",
      "min": 3,
-     "max": 4,
+     "max": 3,
      "durum": "Açık"
     },
     {
@@ -782,8 +782,26 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-31T17:32:29.246Z",
-  "liste": []
+  "guncelleme": "2026-12-31T18:02:28.211Z",
+  "liste": [
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Çilek Mahallesi 138. Cadde üzerinde meydana gelen içme suyu şebeke hattı arızası nedeniyle Çilek Mahallesi ve Yeşilçimen Mahallesi’nin bir kısmında su kesintisi yaşanmaktadır. Arızanın giderilerek suyun saat 23.30’a kadar yeniden verilmesi planlanmaktadır.",
+    "baslangic": "2026-12-31T17:58:21.000Z",
+    "bitis": "2026-12-31T20:30:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "akdeniz",
+      "ad": "Akdeniz",
+      "mahalleler": [
+       "Çilek",
+       "Yeşilçimen"
+      ]
+     }
+    ]
+   }
+  ]
  },
  "piyasa": {
   "guncelleme": "2026-12-31T16:32:40.921Z",
@@ -1882,7 +1900,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2026-12-31T17:02:28.742Z",
+  "guncelleme": "2026-12-31T18:02:35.297Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20802,7 +20820,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2026-12-31T17:03:08.763Z",
+    "guncelleme": "2026-12-31T18:03:22.863Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20884,7 +20902,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2026-12-31T17:03:09.975Z",
+    "guncelleme": "2026-12-31T18:03:24.140Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20966,7 +20984,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2026-12-31T17:03:11.195Z",
+    "guncelleme": "2026-12-31T18:03:25.430Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21065,19 +21083,15 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-31T17:32:35.010Z",
+  "guncelleme": "2026-12-31T18:02:33.755Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
-    "sayi": 13
+    "sayi": 12
    },
    {
     "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
     "sayi": 8
-   },
-   {
-    "yol": "/haber/erdemli-de-su-kesintisi-31-aralik-arpacbahsis-8-saat-surecek-s747b4/",
-    "sayi": 6
    },
    {
     "yol": "/haber/mersin-de-emeklilerden-iktidara-hodri-meydan-ya-insanca-yasayacagiz-ya-1xdwwve/",
@@ -21086,6 +21100,18 @@
    {
     "yol": "/kesintiler/erdemli/",
     "sayi": 6
+   },
+   {
+    "yol": "/haber/erdemli-de-su-kesintisi-31-aralik-arpacbahsis-8-saat-surecek-s747b4/",
+    "sayi": 6
+   },
+   {
+    "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
+    "sayi": 3
+   },
+   {
+    "yol": "/okullar-tatil-mi/mersin/mut/",
+    "sayi": 3
    },
    {
     "yol": "/haber/mersin-de-yilbasi-etkinlikleri-basliyor-hangi-belediyeler-yilbasi-prog-wh5dbi/",
@@ -21098,14 +21124,6 @@
    {
     "yol": "/",
     "sayi": 3
-   },
-   {
-    "yol": "/haber/tarsus-ta-yilbasi-pazari-nda-arda-guler-ismi-kafalari-karistirdi-hi75zt/",
-    "sayi": 2
-   },
-   {
-    "yol": "/okullar-tatil-mi/mersin/mut/",
-    "sayi": 2
    },
    {
     "yol": "/haber/mersin-e-saglik-bakanligi-atamalari-kapsaminda-106-personel-alinacak-1ct85x/",
@@ -21124,19 +21142,15 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
-    "sayi": 2
-   },
-   {
     "yol": "/haber/mersin-de-yilbasi-gecesi-hangi-otobuslere-ek-sefer-var-1-ocak-ta-hangi-e0f4u2/",
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/silifke/",
-    "sayi": 1
+    "yol": "/haber/tarsus-ta-yilbasi-pazari-nda-arda-guler-ismi-kafalari-karistirdi-hi75zt/",
+    "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/meslek/makine-muhendisi/",
+    "yol": "/is-ilanlari/meslek/satis-elemani-danismani/",
     "sayi": 1
    },
    {
@@ -21152,11 +21166,11 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-8-aile-mahkemesinden-ilan-1a3y78g/",
+    "yol": "/is-ilanlari/meslek/makine-muhendisi/",
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/toroslar/",
+    "yol": "/haber/mersin-8-aile-mahkemesinden-ilan-1a3y78g/",
     "sayi": 1
    },
    {
@@ -21164,7 +21178,7 @@
     "sayi": 1
    },
    {
-    "yol": "/okullar-tatil-mi/mersin/bozyazi/",
+    "yol": "/is-ilanlari/toroslar/",
     "sayi": 1
    },
    {
@@ -21172,11 +21186,11 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mezitli-de-yeni-yil-festivali-basliyor-1u722vn/",
+    "yol": "/okullar-tatil-mi/mersin/bozyazi/",
     "sayi": 1
    },
    {
-    "yol": "/bilgi/zeytinyagi-nedir-mersin-in-meshur-lezzeti-hakkinda-7-bilgi/",
+    "yol": "/haber/mezitli-de-yeni-yil-festivali-basliyor-1u722vn/",
     "sayi": 1
    },
    {
@@ -21200,11 +21214,11 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/mezitli/",
+    "yol": "/bilgi/zeytinyagi-nedir-mersin-in-meshur-lezzeti-hakkinda-7-bilgi/",
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/meslek/satis-elemani-danismani/",
+    "yol": "/is-ilanlari/mezitli/",
     "sayi": 1
    },
    {
@@ -21214,33 +21228,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-31T17:32:36.335Z",
+  "guncelleme": "2026-12-31T18:03:26.630Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.1
   },
   "hava": {
    "aqi": 52,
-   "pm25": 35.8,
-   "pm10": 44.6,
+   "pm25": 36.3,
+   "pm10": 48.2,
    "uvMax": 1.55
   }
  },
  "ucus": {
-  "guncelleme": "2026-12-31T17:03:23.395Z",
+  "guncelleme": "2026-12-31T18:03:38.291Z",
   "giden": [
-   {
-    "no": [
-     "PC2091"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2026-12-31T17:35:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "BOARDING",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2467"
@@ -21250,7 +21252,7 @@
     "planlanan": "2026-12-31T18:20:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21262,7 +21264,7 @@
     "planlanan": "2026-12-31T18:25:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21274,7 +21276,7 @@
     "planlanan": "2026-12-31T19:15:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21286,7 +21288,7 @@
     "planlanan": "2026-12-31T19:55:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21321,7 +21323,7 @@
     "yer": "Sabiha Gökçen",
     "planlanan": "2027-01-01T01:55:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "104",
     "durum": "",
     "hat": "ic"
    },
@@ -21588,33 +21590,33 @@
     "kapi": "105",
     "durum": "",
     "hat": "ic"
-   }
-  ],
-  "gelen": [
-   {
-    "no": [
-     "PC1857"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2026-12-31T17:20:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "dis"
    },
    {
     "no": [
-     "VF4090"
+     "VF3145"
     ],
     "havayolu": "AJet",
-    "yer": "Ankara",
-    "planlanan": "2026-12-31T17:45:00.000Z",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2027-01-01T17:15:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "106",
     "durum": "",
     "hat": "ic"
    },
+   {
+    "no": [
+     "VF4091"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2027-01-01T18:00:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "XQ7710"
@@ -21934,6 +21936,42 @@
     "havayolu": "AJet",
     "yer": "Sabiha Gökçen",
     "planlanan": "2027-01-01T16:30:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF4090"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ankara",
+    "planlanan": "2027-01-01T17:20:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2466"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2027-01-01T17:35:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2090"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2027-01-01T17:45:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
