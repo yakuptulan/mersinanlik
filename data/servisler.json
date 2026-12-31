@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T11:02:54.249Z",
+ "guncelleme": "2026-12-31T11:32:59.069Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 13,
@@ -290,7 +290,7 @@
    ]
   },
   "mut": {
-   "sicaklik": 11,
+   "sicaklik": 13,
    "durum": "Açık",
    "gunler": [
     {
@@ -319,14 +319,14 @@
     },
     {
      "tarih": "2027-01-04",
-     "min": 4,
-     "max": 14,
+     "min": 5,
+     "max": 15,
      "durum": "Açık"
     }
    ]
   },
   "silifke": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Açık",
    "gunler": [
     {
@@ -356,7 +356,7 @@
     {
      "tarih": "2027-01-04",
      "min": 8,
-     "max": 16,
+     "max": 15,
      "durum": "Açık"
     }
    ]
@@ -386,13 +386,13 @@
     {
      "tarih": "2027-01-03",
      "min": 8,
-     "max": 17,
+     "max": 16,
      "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2027-01-04",
-     "min": 9,
-     "max": 17,
+     "min": 7,
+     "max": 16,
      "durum": "Açık"
     }
    ]
@@ -772,7 +772,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2026-12-31T11:02:59.025Z",
+  "guncelleme": "2026-12-31T11:33:12.929Z",
   "liste": [
    {
     "tur": "su",
@@ -786,24 +786,6 @@
       "ad": "Silifke",
       "mahalleler": [
        "Bolacalıkoyuncu"
-      ]
-     }
-    ]
-   },
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Mezitli ilçesi Kuyuluk Mahallesi'nde meydana gelen şebeke arızası nedeniyle Kuyuluk, Çamlıca ve Çankaya mahallelerinde saat 14:30'a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2026-12-31T08:30:00.000Z",
-    "bitis": "2026-12-31T11:30:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "mezitli",
-      "ad": "Mezitli",
-      "mahalleler": [
-       "Çamlıca",
-       "Çankaya",
-       "Kuyuluk"
       ]
      }
     ]
@@ -836,6 +818,22 @@
       "ad": "Erdemli",
       "mahalleler": [
        "Arpaçbahşiş"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli İlçesi Kargpınarı Mahallesi D-400 karayolu kuzeyinde ana hat arızası nedeniyle saat 20.00'a kadar zorunlu içme suyu kesintisi uygulanacaktır.",
+    "baslangic": "2026-12-31T11:35:00.000Z",
+    "bitis": "2026-12-31T17:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Kargıpınarı"
       ]
      }
     ]
@@ -21122,7 +21120,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2026-12-31T11:03:04.133Z",
+  "guncelleme": "2026-12-31T11:33:15.899Z",
   "liste": [
    {
     "yol": "/is-ilanlari/",
@@ -21134,11 +21132,7 @@
    },
    {
     "yol": "/is-ilanlari/akdeniz/",
-    "sayi": 9
-   },
-   {
-    "yol": "/kesintiler/erdemli/",
-    "sayi": 6
+    "sayi": 10
    },
    {
     "yol": "/haber/erdemli-de-su-kesintisi-31-aralik-arpacbahsis-8-saat-surecek-s747b4/",
@@ -21146,6 +21140,10 @@
    },
    {
     "yol": "/haber/mersin-de-emeklilerden-iktidara-hodri-meydan-ya-insanca-yasayacagiz-ya-1xdwwve/",
+    "sayi": 6
+   },
+   {
+    "yol": "/kesintiler/erdemli/",
     "sayi": 6
    },
    {
@@ -21159,6 +21157,10 @@
    {
     "yol": "/",
     "sayi": 3
+   },
+   {
+    "yol": "/is-ilanlari/tarsus/",
+    "sayi": 2
    },
    {
     "yol": "/haber/mersin-de-genc-ar-ge-soz-meclisi-munazaralari-basladi-exbelz/",
@@ -21177,7 +21179,7 @@
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/tarsus/",
+    "yol": "/haber/isvecli-nicole-ailesi-tayland-a-tasinmasina-ragmen-mersin-de-yasamayi-jw570r/",
     "sayi": 2
    },
    {
@@ -21186,10 +21188,6 @@
    },
    {
     "yol": "/bilgi/middlesbrough-nerededir-tarihi-ve-ozellikleri/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-8-aile-mahkemesinden-ilan-1a3y78g/",
     "sayi": 1
    },
    {
@@ -21205,11 +21203,15 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-buyuksehirde-16-personele-sorusturma-izni-yt7e29/",
+    "yol": "/haber/mersin-8-aile-mahkemesinden-ilan-1a3y78g/",
     "sayi": 1
    },
    {
     "yol": "/haber/mersin-de-yilbasi-pazari-var-mi-2026-mersin-yilbasi-pazari-nerede-ne-z-t8z3p0/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-buyuksehirde-16-personele-sorusturma-izni-yt7e29/",
     "sayi": 1
    },
    {
@@ -21261,11 +21263,11 @@
     "sayi": 1
    },
    {
-    "yol": "/okullar-tatil-mi/mersin/mut/",
+    "yol": "/is-ilanlari/meslek/satis-elemani-danismani/",
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/meslek/satis-elemani-danismani/",
+    "yol": "/okullar-tatil-mi/mersin/mut/",
     "sayi": 1
    },
    {
@@ -21275,7 +21277,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2026-12-31T11:04:02.214Z",
+  "guncelleme": "2026-12-31T11:33:17.340Z",
   "deniz": {
    "sicaklik": 17.3,
    "dalga": 0.12
@@ -21283,7 +21285,7 @@
   "hava": {
    "aqi": 41,
    "pm25": 12.2,
-   "pm10": 15.5,
+   "pm10": 19,
    "uvMax": 1.55
   }
  },
