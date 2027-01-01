@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T15:34:24.525Z",
+ "guncelleme": "2027-01-01T16:02:34.079Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -74,7 +74,7 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 11,
+   "sicaklik": 12,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -183,7 +183,7 @@
   },
   "erdemli": {
    "sicaklik": 10,
-   "durum": "Parçalı bulutlu",
+   "durum": "Sisli",
    "gunler": [
     {
      "tarih": "2027-01-01",
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 5,
-   "durum": "Bulutlu",
+   "durum": "Sisli",
    "gunler": [
     {
      "tarih": "2027-01-01",
@@ -326,14 +326,14 @@
    ]
   },
   "silifke": {
-   "sicaklik": 11,
-   "durum": "Bulutlu",
+   "sicaklik": 10,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
      "min": 7,
-     "max": 11,
-     "durum": "Bulutlu"
+     "max": 10,
+     "durum": "Sisli"
     },
     {
      "tarih": "2027-01-02",
@@ -362,13 +362,13 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 11,
+   "sicaklik": 10,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
      "min": 8,
-     "max": 11,
+     "max": 10,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -398,13 +398,13 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 12,
+   "sicaklik": 11,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
      "min": 8,
-     "max": 12,
+     "max": 11,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -434,13 +434,13 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 12,
+   "sicaklik": 11,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
      "min": 8,
-     "max": 12,
+     "max": 11,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-01T15:34:31.892Z",
+  "guncelleme": "2027-01-01T16:02:38.179Z",
   "liste": [
    {
     "tur": "su",
@@ -838,11 +838,11 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2027-01-01T15:34:37.536Z",
+  "guncelleme": "2027-01-01T16:02:43.042Z",
   "kalemler": {
    "gram": {
-    "alis": 5960.38,
-    "satis": 5963.96,
+    "alis": 5960.56,
+    "satis": 5963.79,
     "degisim": 0.21
    },
    "ceyrek": {
@@ -851,13 +851,13 @@
     "degisim": 0.32
    },
    "gumus": {
-    "alis": 70.31,
-    "satis": 70.56,
-    "degisim": 0.3
+    "alis": 70.33,
+    "satis": 70.55,
+    "degisim": 0.28
    },
    "usd": {
-    "alis": 51.8322,
-    "satis": 51.8419,
+    "alis": 51.832,
+    "satis": 51.842,
     "degisim": 0.02
    },
    "eur": {
@@ -871,17 +871,17 @@
     "degisim": 2.13
    },
    "btc": {
-    "satis": 2537307,
-    "usd": 48944,
-    "degisim": -2.71
+    "satis": 2542851,
+    "usd": 49051,
+    "degisim": -1.06
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 5960.38,
-    "satis": 5963.96,
+    "alis": 5960.56,
+    "satis": 5963.79,
     "degisim": 0.21
    },
    {
@@ -950,24 +950,24 @@
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5930.58,
-    "satis": 5934.14,
+    "alis": 5930.75,
+    "satis": 5933.97,
     "degisim": 0.21
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 70.31,
-    "satis": 70.56,
-    "degisim": 0.3
+    "alis": 70.33,
+    "satis": 70.55,
+    "degisim": 0.28
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.8322,
-    "satis": 51.8419,
+    "alis": 51.832,
+    "satis": 51.842,
     "degisim": 0.02
    },
    {
@@ -987,8 +987,8 @@
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.2236,
-    "satis": 59.3767,
+    "alis": 59.223,
+    "satis": 59.3769,
     "degisim": 0.07
    },
    {
@@ -1006,7 +1006,7 @@
     "degisim": 0.06
    }
   ],
-  "kaynakSaati": "2027-01-01 18:34:01"
+  "kaynakSaati": "2027-01-01 19:02:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -1730,7 +1730,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2027-01-01T13:03:14.818Z",
+  "guncelleme": "2027-01-01T16:02:46.880Z",
   "liste": [
    {
     "id": "miuwbt",
@@ -1834,7 +1834,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2027-01-01T15:04:38.958Z",
+  "guncelleme": "2027-01-01T16:02:46.881Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20754,7 +20754,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2027-01-01T15:05:19.162Z",
+    "guncelleme": "2027-01-01T16:03:29.299Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20836,7 +20836,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2027-01-01T15:05:20.370Z",
+    "guncelleme": "2027-01-01T16:03:30.529Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20918,7 +20918,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2027-01-01T15:05:21.588Z",
+    "guncelleme": "2027-01-01T16:03:31.769Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -21017,7 +21017,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-01T15:34:38.637Z",
+  "guncelleme": "2027-01-01T16:02:44.047Z",
   "liste": [
    {
     "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
@@ -21036,16 +21036,16 @@
     "sayi": 4
    },
    {
-    "yol": "/is-ilanlari/",
-    "sayi": 4
-   },
-   {
     "yol": "/haber/mersin-de-yilbasi-etkinlikleri-basliyor-hangi-belediyeler-yilbasi-prog-wh5dbi/",
     "sayi": 3
    },
    {
     "yol": "/is-ilanlari/erdemli/",
     "sayi": 3
+   },
+   {
+    "yol": "/is-ilanlari/",
+    "sayi": 2
    },
    {
     "yol": "/haber/mersin-de-asgari-ucretin-ardindan-tarim-iscilerinin-yevmiyesi-merak-ed-74a8ne/",
@@ -21056,11 +21056,11 @@
     "sayi": 2
    },
    {
-    "yol": "/okullar-tatil-mi/mersin/mut/",
-    "sayi": 1
+    "yol": "/",
+    "sayi": 2
    },
    {
-    "yol": "/",
+    "yol": "/okullar-tatil-mi/mersin/mut/",
     "sayi": 1
    },
    {
@@ -21124,14 +21124,6 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/tarsus-ta-supheli-olum-bir-kisi-gozaltinda-18md4n0/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/tarsus-ta-gelecegine-sahip-cik-projesi-kapanis-yemegiyle-tamamlandi-rrr4dp/",
-    "sayi": 1
-   },
-   {
     "yol": "/is-ilanlari/anamur/",
     "sayi": 1
    },
@@ -21150,33 +21142,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-01T15:34:41.295Z",
+  "guncelleme": "2027-01-01T16:03:32.970Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.04
   },
   "hava": {
-   "aqi": 62,
-   "pm25": 28.6,
-   "pm10": 37.5,
+   "aqi": 61,
+   "pm25": 39,
+   "pm10": 50,
    "uvMax": 1.75
   }
  },
  "ucus": {
-  "guncelleme": "2027-01-01T15:34:53.048Z",
+  "guncelleme": "2027-01-01T16:03:43.963Z",
   "giden": [
-   {
-    "no": [
-     "VF4089"
-    ],
-    "havayolu": "AJet",
-    "yer": "Ankara",
-    "planlanan": "2027-01-01T15:45:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "VF1053"
@@ -21186,7 +21166,7 @@
     "planlanan": "2027-01-01T16:05:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "BOARDING",
+    "durum": "KAPI KAPANDI",
     "hat": "dis"
    },
    {
@@ -21198,7 +21178,7 @@
     "planlanan": "2027-01-01T16:35:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -21210,7 +21190,7 @@
     "planlanan": "2027-01-01T16:40:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21673,18 +21653,6 @@
   "gelen": [
    {
     "no": [
-     "PC2092"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2027-01-01T15:50:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "PC2100"
     ],
     "havayolu": "Pegasus",
@@ -21692,7 +21660,7 @@
     "planlanan": "2027-01-01T16:05:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
