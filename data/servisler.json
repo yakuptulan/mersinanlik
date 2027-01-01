@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T16:02:34.079Z",
+ "guncelleme": "2027-01-01T16:08:34.283Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -38,14 +38,14 @@
    ]
   },
   "anamur": {
-   "sicaklik": 13,
+   "sicaklik": 12,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
      "min": 10,
-     "max": 13,
-     "durum": "Parçalı bulutlu"
+     "max": 12,
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2027-01-02",
@@ -110,13 +110,13 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 13,
+   "sicaklik": 12,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
      "min": 10,
-     "max": 13,
+     "max": 12,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-01T16:02:38.179Z",
+  "guncelleme": "2027-01-01T16:08:39.734Z",
   "liste": [
    {
     "tur": "su",
@@ -838,7 +838,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2027-01-01T16:02:43.042Z",
+  "guncelleme": "2027-01-01T16:08:42.197Z",
   "kalemler": {
    "gram": {
     "alis": 5960.56,
@@ -871,9 +871,9 @@
     "degisim": 2.13
    },
    "btc": {
-    "satis": 2542851,
-    "usd": 49051,
-    "degisim": -1.06
+    "satis": 2541948,
+    "usd": 49034,
+    "degisim": -0.74
    }
   },
   "altinlar": [
@@ -1006,7 +1006,7 @@
     "degisim": 0.06
    }
   ],
-  "kaynakSaati": "2027-01-01 19:02:01"
+  "kaynakSaati": "2027-01-01 19:08:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -21017,7 +21017,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-01T16:02:44.047Z",
+  "guncelleme": "2027-01-01T16:08:42.670Z",
   "liste": [
    {
     "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
@@ -21142,7 +21142,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-01T16:03:32.970Z",
+  "guncelleme": "2027-01-01T16:08:44.156Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.04
@@ -21155,20 +21155,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2027-01-01T16:03:43.963Z",
+  "guncelleme": "2027-01-01T16:08:55.463Z",
   "giden": [
-   {
-    "no": [
-     "VF1053"
-    ],
-    "havayolu": "AJet",
-    "yer": "Ercan",
-    "planlanan": "2027-01-01T16:05:00.000Z",
-    "tahmini": null,
-    "kapi": "103",
-    "durum": "KAPI KAPANDI",
-    "hat": "dis"
-   },
    {
     "no": [
      "PC1854"
@@ -21214,7 +21202,7 @@
     "planlanan": "2027-01-01T18:00:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21648,21 +21636,33 @@
     "kapi": "108",
     "durum": "",
     "hat": "ic"
-   }
-  ],
-  "gelen": [
+   },
    {
     "no": [
-     "PC2100"
+     "PC2089"
     ],
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
-    "planlanan": "2027-01-01T16:05:00.000Z",
+    "planlanan": "2027-01-02T16:05:00.000Z",
     "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
+    "kapi": "105",
+    "durum": "",
     "hat": "ic"
    },
+   {
+    "no": [
+     "VF1053"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ercan",
+    "planlanan": "2027-01-02T16:05:00.000Z",
+    "tahmini": null,
+    "kapi": "103",
+    "durum": "",
+    "hat": "dis"
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "VF3144"
