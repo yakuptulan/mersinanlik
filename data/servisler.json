@@ -1,8 +1,8 @@
 {
- "guncelleme": "2027-01-01T08:02:42.517Z",
+ "guncelleme": "2027-01-01T08:32:46.437Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 11,
+   "sicaklik": 13,
    "durum": "Açık",
    "gunler": [
     {
@@ -110,8 +110,8 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 13,
-   "durum": "Açık",
+   "sicaklik": 14,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
@@ -146,7 +146,7 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 5,
+   "sicaklik": 6,
    "durum": "Açık",
    "gunler": [
     {
@@ -254,7 +254,7 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 12,
+   "sicaklik": 13,
    "durum": "Açık",
    "gunler": [
     {
@@ -290,12 +290,12 @@
    ]
   },
   "mut": {
-   "sicaklik": 6,
+   "sicaklik": 8,
    "durum": "Açık",
    "gunler": [
     {
      "tarih": "2027-01-01",
-     "min": 6,
+     "min": 8,
      "max": 12,
      "durum": "Az bulutlu"
     },
@@ -326,7 +326,7 @@
    ]
   },
   "silifke": {
-   "sicaklik": 12,
+   "sicaklik": 14,
    "durum": "Açık",
    "gunler": [
     {
@@ -398,7 +398,7 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 11,
+   "sicaklik": 13,
    "durum": "Açık",
    "gunler": [
     {
@@ -434,7 +434,7 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 11,
+   "sicaklik": 13,
    "durum": "Açık",
    "gunler": [
     {
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-01T08:02:58.060Z",
+  "guncelleme": "2027-01-01T08:32:52.143Z",
   "liste": [
    {
     "tur": "su",
@@ -800,16 +800,32 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Gülnar ilçesi Dayıcık mahallesi motor değişim süreci devam etmesinden kaynaklı saat 17:00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2027-01-01T08:12:26.000Z",
+    "bitis": "2027-01-01T14:00:34.000Z",
+    "ilceler": [
+     {
+      "ilce": "gulnar",
+      "ad": "Gülnar",
+      "mahalleler": [
+       "Dayıcık"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2027-01-01T08:03:01.546Z",
+  "guncelleme": "2027-01-01T08:32:54.733Z",
   "kalemler": {
    "gram": {
-    "alis": 5960.14,
-    "satis": 5963.7,
-    "degisim": 0.21
+    "alis": 5960.09,
+    "satis": 5963.32,
+    "degisim": 0.2
    },
    "ceyrek": {
     "alis": 9758,
@@ -817,14 +833,14 @@
     "degisim": 0.32
    },
    "gumus": {
-    "alis": 70.31,
-    "satis": 70.56,
-    "degisim": 0.3
+    "alis": 70.32,
+    "satis": 70.54,
+    "degisim": 0.27
    },
    "usd": {
-    "alis": 51.8313,
-    "satis": 51.8408,
-    "degisim": 0.02
+    "alis": 51.8285,
+    "satis": 51.8383,
+    "degisim": 0.01
    },
    "eur": {
     "alis": 55.2617,
@@ -837,18 +853,18 @@
     "degisim": 2.13
    },
    "btc": {
-    "satis": 2559958,
-    "usd": 49381,
-    "degisim": -3.56
+    "satis": 2558886,
+    "usd": 49361,
+    "degisim": -3.43
    }
   },
   "altinlar": [
    {
     "k": "GRA",
     "ad": "Gram altın",
-    "alis": 5960.14,
-    "satis": 5963.7,
-    "degisim": 0.21
+    "alis": 5960.09,
+    "satis": 5963.32,
+    "degisim": 0.2
    },
    {
     "k": "CEYREKALTIN",
@@ -916,25 +932,25 @@
    {
     "k": "HAS",
     "ad": "Has altın (gr)",
-    "alis": 5930.34,
-    "satis": 5933.88,
-    "degisim": 0.21
+    "alis": 5930.29,
+    "satis": 5933.51,
+    "degisim": 0.2
    },
    {
     "k": "GUMUS",
     "ad": "Gümüş (gr)",
-    "alis": 70.31,
-    "satis": 70.56,
-    "degisim": 0.3
+    "alis": 70.32,
+    "satis": 70.54,
+    "degisim": 0.27
    }
   ],
   "dovizler": [
    {
     "k": "USD",
     "ad": "ABD doları",
-    "alis": 51.8313,
-    "satis": 51.8408,
-    "degisim": 0.02
+    "alis": 51.8285,
+    "satis": 51.8383,
+    "degisim": 0.01
    },
    {
     "k": "EUR",
@@ -953,9 +969,9 @@
    {
     "k": "CHF",
     "ad": "İsviçre frangı",
-    "alis": 59.2222,
-    "satis": 59.3756,
-    "degisim": 0.07
+    "alis": 59.219,
+    "satis": 59.3727,
+    "degisim": 0.06
    },
    {
     "k": "SAR",
@@ -972,7 +988,7 @@
     "degisim": 0.06
    }
   ],
-  "kaynakSaati": "2027-01-01 11:02:01"
+  "kaynakSaati": "2027-01-01 11:32:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20983,7 +20999,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-01T08:03:02.388Z",
+  "guncelleme": "2027-01-01T08:32:55.426Z",
   "liste": [
    {
     "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
@@ -21026,11 +21042,7 @@
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/mezitli/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/silifke-de-yilbasi-panayiri-coskusu-yasaniyor-5pkjiq/",
+    "yol": "/is-ilanlari/erdemli/",
     "sayi": 2
    },
    {
@@ -21038,19 +21050,31 @@
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/erdemli/",
+    "yol": "/haber/silifke-de-yilbasi-panayiri-coskusu-yasaniyor-5pkjiq/",
     "sayi": 2
+   },
+   {
+    "yol": "/is-ilanlari/mezitli/",
+    "sayi": 2
+   },
+   {
+    "yol": "/is-ilanlari/yenisehir/",
+    "sayi": 1
    },
    {
     "yol": "/trafik/",
     "sayi": 1
    },
    {
-    "yol": "/duzeltme-politikasi/",
+    "yol": "/yapay-zeka-ilkeleri/",
     "sayi": 1
    },
    {
     "yol": "/haber/tarsus-ta-yilbasi-pazari-nda-arda-guler-ismi-kafalari-karistirdi-hi75zt/",
+    "sayi": 1
+   },
+   {
+    "yol": "/duzeltme-politikasi/",
     "sayi": 1
    },
    {
@@ -21059,10 +21083,6 @@
    },
    {
     "yol": "/haber/mersin-de-yilbasi-pazari-var-mi-2026-mersin-yilbasi-pazari-nerede-ne-z-t8z3p0/",
-    "sayi": 1
-   },
-   {
-    "yol": "/yapay-zeka-ilkeleri/",
     "sayi": 1
    },
    {
@@ -21075,10 +21095,6 @@
    },
    {
     "yol": "/haber/mersin-de-1-milyar-tl-heyecani-yeni-yila-gunler-kala-piyango-biletleri-wpsdke/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-emeklilerden-iktidara-hodri-meydan-ya-insanca-yasayacagiz-ya-1xdwwve/",
     "sayi": 1
    },
    {
@@ -21098,19 +21114,11 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/31-aralik-2026-altin-fiyatlari-gram-altin-ceyrek-altin-bugun-ne-kadar-a44407/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/tarsus-ta-gelecegine-sahip-cik-projesi-kapanis-yemegiyle-tamamlandi-rrr4dp/",
     "sayi": 1
    },
    {
     "yol": "/is-ilanlari/anamur/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/yenisehir/",
     "sayi": 1
    },
    {
@@ -21124,7 +21132,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-01T08:03:51.338Z",
+  "guncelleme": "2027-01-01T08:32:56.763Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.04
@@ -21137,7 +21145,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2027-01-01T08:04:02.828Z",
+  "guncelleme": "2027-01-01T08:33:08.185Z",
   "giden": [
    {
     "no": [
@@ -21148,7 +21156,7 @@
     "planlanan": "2027-01-01T08:45:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR KAPALI",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21160,7 +21168,7 @@
     "planlanan": "2027-01-01T09:00:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "KONTUAR KAPALI",
+    "durum": "SON ÇAĞRI",
     "hat": "dis"
    },
    {
@@ -21172,7 +21180,7 @@
     "planlanan": "2027-01-01T09:05:00.000Z",
     "tahmini": "2027-01-01T09:25:00.000Z",
     "kapi": "105",
-    "durum": "GECİKME",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21666,21 +21674,21 @@
     "kapi": "106",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1852"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2027-01-02T08:25:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "VF3142"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2027-01-01T08:20:00.000Z",
-    "tahmini": "2027-01-01T08:45:00.000Z",
-    "kapi": "",
-    "durum": "GECİKME",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC3641"
