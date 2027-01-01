@@ -21,10 +21,10 @@ export function bilgiKarti(y) {
 export function bilgiListeSayfasi({ yazilar, servis }) {
   const turler = [...new Set(yazilar.map((y) => y.tur))];
   return sayfa({
-    baslik: 'Merak edilenler – Mersin ve dünya hakkında bilgiler',
-    aciklama: "Mersin'in lezzetleri, tarihi yerleri, doğası ve bilim dünyasından merak edilen bilgiler.",
+    baslik: 'Merak edilenler – Mersin hakkında bilgiler',
+    aciklama: "Mersin'in lezzetleri, tarihi yerleri, doğası ve ilçeleri hakkında merak edilen bilgiler.",
     yol: '/bilgi/',
-    ust: `<div class="su-an-bas"><div><h1>Merak edilenler</h1><p style="margin-top:8px">Mersin'in lezzetleri, tarihi, doğası ve bilimden ilginç bilgiler</p></div></div>
+    ust: `<div class="su-an-bas"><div><h1>Merak edilenler</h1><p style="margin-top:8px">Mersin'in lezzetleri, tarihi yerleri, doğası ve ilçeleri</p></div></div>
 ${turler.length > 1 ? `<nav class="kat-menu">${turler.map((t) => `<a href="#${t}" style="--kat:${TUR_RENK[t]}">${h(TUR_AD[t] || t)}</a>`).join('')}</nav>` : ''}`,
     icerik: `<main class="kap govde"><div class="ana">
 ${yazilar.length ? turler.map((t) => `<section class="kat-blok" id="${t}" style="--kat:${TUR_RENK[t]}"><div class="bolum-bas kat-bas"><h2><span class="kat-cizgi"></span>${h(TUR_AD[t] || t)}</h2></div><div class="izgara">${yazilar.filter((y) => y.tur === t).map(bilgiKarti).join('')}</div></section>`).join('') : '<div class="bos">İlk yazılar hazırlanıyor.</div>'}
