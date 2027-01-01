@@ -1,9 +1,9 @@
 {
- "guncelleme": "2027-01-01T22:03:30.555Z",
+ "guncelleme": "2027-01-01T22:32:28.315Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 9,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -38,8 +38,8 @@
    ]
   },
   "anamur": {
-   "sicaklik": 10,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 9,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -74,7 +74,7 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 11,
+   "sicaklik": 10,
    "durum": "Hafif yağmurlu",
    "gunler": [
     {
@@ -110,8 +110,8 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 10,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 9,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -255,7 +255,7 @@
   },
   "mezitli": {
    "sicaklik": 9,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -326,12 +326,12 @@
    ]
   },
   "silifke": {
-   "sicaklik": 7,
-   "durum": "Sisli",
+   "sicaklik": 8,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
-     "min": 7,
+     "min": 8,
      "max": 15,
      "durum": "Parçalı bulutlu"
     },
@@ -363,7 +363,7 @@
   },
   "tarsus": {
    "sicaklik": 8,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -399,7 +399,7 @@
   },
   "toroslar": {
    "sicaklik": 9,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -435,7 +435,7 @@
   },
   "yenisehir": {
    "sicaklik": 9,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-01T22:03:44.930Z",
+  "guncelleme": "2027-01-01T22:32:35.183Z",
   "liste": [
    {
     "tur": "su",
@@ -803,7 +803,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2027-01-01T22:03:48.082Z",
+  "guncelleme": "2027-01-01T22:32:39.605Z",
   "kalemler": {
    "gram": {
     "alis": 5960.42,
@@ -836,9 +836,9 @@
     "degisim": 2.13
    },
    "btc": {
-    "satis": 2478130,
-    "usd": 47806,
-    "degisim": -3.21
+    "satis": 2477166,
+    "usd": 47787,
+    "degisim": -3.5
    }
   },
   "altinlar": [
@@ -971,7 +971,7 @@
     "degisim": 0.06
    }
   ],
-  "kaynakSaati": "2027-01-02 01:03:01"
+  "kaynakSaati": "2027-01-02 01:32:02"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20882,11 +20882,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-01T22:03:49.524Z",
+  "guncelleme": "2027-01-01T22:32:40.128Z",
   "liste": [
    {
     "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
-    "sayi": 27
+    "sayi": 23
    },
    {
     "yol": "/is-ilanlari/tarsus/",
@@ -21003,33 +21003,21 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-01T22:05:04.770Z",
+  "guncelleme": "2027-01-01T22:32:42.216Z",
   "deniz": {
    "sicaklik": 17.2,
-   "dalga": 0.06
+   "dalga": 0.08
   },
   "hava": {
    "aqi": 55,
    "pm25": 41.8,
    "pm10": 47.8,
-   "uvMax": 1.3
+   "uvMax": 1.2
   }
  },
  "ucus": {
-  "guncelleme": "2027-01-01T21:32:47.492Z",
+  "guncelleme": "2027-01-01T22:32:53.293Z",
   "giden": [
-   {
-    "no": [
-     "PC4015"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2027-01-01T22:25:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "KAPIYA GİDİNİZ",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2097"
@@ -21039,7 +21027,7 @@
     "planlanan": "2027-01-02T00:25:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21063,7 +21051,7 @@
     "planlanan": "2027-01-02T01:10:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21488,30 +21476,6 @@
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "PC3014"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2027-01-01T21:45:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC2096"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2027-01-01T22:05:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "XQ1797"
@@ -21979,6 +21943,30 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2096"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2027-01-02T22:00:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ1703"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Stuttgart",
+    "planlanan": "2027-01-02T22:05:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
    }
   ]
  },
