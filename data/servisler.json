@@ -1,9 +1,9 @@
 {
- "guncelleme": "2027-01-01T12:05:35.110Z",
+ "guncelleme": "2027-01-01T12:33:26.722Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 14,
-   "durum": "Az bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
@@ -225,7 +225,7 @@
      "tarih": "2027-01-01",
      "min": 5,
      "max": 9,
-     "durum": "Parçalı bulutlu"
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2027-01-02",
@@ -297,7 +297,7 @@
      "tarih": "2027-01-01",
      "min": 8,
      "max": 12,
-     "durum": "Az bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2027-01-02",
@@ -772,7 +772,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-01T12:05:48.292Z",
+  "guncelleme": "2027-01-01T12:33:32.033Z",
   "liste": [
    {
     "tur": "su",
@@ -808,6 +808,23 @@
       "mahalleler": [
        "Kösrelik Adası",
        "Yeşilovacık"
+      ]
+     }
+    ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Silifke ilçesi Bucaklı, Camikebir ve Pazarkaşı mahallesi ana şebeke arızasından tahmini saat 18.00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2027-01-01T12:32:55.000Z",
+    "bitis": "2027-01-01T15:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "silifke",
+      "ad": "Silifke",
+      "mahalleler": [
+       "Camiikebir",
+       "Pazarkaşı"
       ]
      }
     ]
@@ -21010,18 +21027,18 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-01T12:05:51.022Z",
+  "guncelleme": "2027-01-01T12:33:37.192Z",
   "liste": [
    {
     "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
-    "sayi": 27
-   },
-   {
-    "yol": "/haber/mersin-buyuksehir-engelsiz-yasam-parki-nda-yeni-yil-coskusu-i1x9lb/",
-    "sayi": 6
+    "sayi": 28
    },
    {
     "yol": "/is-ilanlari/",
+    "sayi": 7
+   },
+   {
+    "yol": "/haber/mersin-buyuksehir-engelsiz-yasam-parki-nda-yeni-yil-coskusu-i1x9lb/",
     "sayi": 6
    },
    {
@@ -21054,10 +21071,6 @@
    },
    {
     "yol": "/is-ilanlari/tarsus/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/sma-hastasi-ata-bebek-icin-mersin-adliyesinde-dayanisma-kermesi-duzenl-1ik075a/",
     "sayi": 1
    },
    {
@@ -21145,17 +21158,13 @@
     "sayi": 1
    },
    {
-    "yol": "/mahalle/erdemli/kizilen/",
-    "sayi": 1
-   },
-   {
-    "yol": "/",
+    "yol": "/haber/sma-hastasi-ata-bebek-icin-mersin-adliyesinde-dayanisma-kermesi-duzenl-1ik075a/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-01T12:05:52.375Z",
+  "guncelleme": "2027-01-01T12:33:38.857Z",
   "deniz": {
    "sicaklik": 17.3,
    "dalga": 0.04
@@ -21168,32 +21177,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2027-01-01T12:00:54.469Z",
+  "guncelleme": "2027-01-01T12:33:50.352Z",
   "giden": [
-   {
-    "no": [
-     "PC2085"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2027-01-01T12:10:00.000Z",
-    "tahmini": null,
-    "kapi": "106",
-    "durum": "SON ÇAĞRI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2459"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2027-01-01T12:10:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "XQ1570"
@@ -21203,7 +21188,7 @@
     "planlanan": "2027-01-01T12:50:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "SON ÇAĞRI",
     "hat": "dis"
    },
    {
@@ -21215,7 +21200,7 @@
     "planlanan": "2027-01-01T13:25:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
