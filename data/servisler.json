@@ -1,9 +1,9 @@
 {
- "guncelleme": "2027-01-01T11:02:36.517Z",
+ "guncelleme": "2027-01-01T11:32:43.168Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 14,
-   "durum": "Açık",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
@@ -31,15 +31,15 @@
     },
     {
      "tarih": "2027-01-05",
-     "min": 10,
-     "max": 16,
-     "durum": "Parçalı bulutlu"
+     "min": 11,
+     "max": 14,
+     "durum": "Bulutlu"
     }
    ]
   },
   "anamur": {
    "sicaklik": 16,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
@@ -62,14 +62,14 @@
     {
      "tarih": "2027-01-04",
      "min": 7,
-     "max": 16,
+     "max": 15,
      "durum": "Açık"
     },
     {
      "tarih": "2027-01-05",
-     "min": 13,
-     "max": 15,
-     "durum": "Hafif yağmurlu"
+     "min": 11,
+     "max": 11,
+     "durum": "Kuvvetli yağmur"
     }
    ]
   },
@@ -111,7 +111,7 @@
   },
   "bozyazi": {
    "sicaklik": 15,
-   "durum": "Parçalı bulutlu",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
@@ -139,15 +139,15 @@
     },
     {
      "tarih": "2027-01-05",
-     "min": 13,
-     "max": 14,
-     "durum": "Hafif yağmurlu"
+     "min": 10,
+     "max": 11,
+     "durum": "Kuvvetli yağmur"
     }
    ]
   },
   "camliyayla": {
    "sicaklik": 6,
-   "durum": "Açık",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
@@ -175,15 +175,15 @@
     },
     {
      "tarih": "2027-01-05",
-     "min": 0,
-     "max": 6,
-     "durum": "Parçalı bulutlu"
+     "min": 2,
+     "max": 3,
+     "durum": "Karla karışık"
     }
    ]
   },
   "erdemli": {
    "sicaklik": 14,
-   "durum": "Açık",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
@@ -211,9 +211,9 @@
     },
     {
      "tarih": "2027-01-05",
-     "min": 10,
-     "max": 15,
-     "durum": "Az bulutlu"
+     "min": 9,
+     "max": 11,
+     "durum": "Yağmurlu"
     }
    ]
   },
@@ -255,7 +255,7 @@
   },
   "mezitli": {
    "sicaklik": 14,
-   "durum": "Açık",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
@@ -284,8 +284,8 @@
     {
      "tarih": "2027-01-05",
      "min": 10,
-     "max": 15,
-     "durum": "Parçalı bulutlu"
+     "max": 12,
+     "durum": "Hafif yağmurlu"
     }
    ]
   },
@@ -350,20 +350,20 @@
     {
      "tarih": "2027-01-04",
      "min": 9,
-     "max": 16,
+     "max": 15,
      "durum": "Açık"
     },
     {
      "tarih": "2027-01-05",
-     "min": 11,
-     "max": 15,
-     "durum": "Parçalı bulutlu"
+     "min": 9,
+     "max": 10,
+     "durum": "Yağmurlu"
     }
    ]
   },
   "tarsus": {
-   "sicaklik": 14,
-   "durum": "Açık",
+   "sicaklik": 15,
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
@@ -391,15 +391,15 @@
     },
     {
      "tarih": "2027-01-05",
-     "min": 8,
-     "max": 16,
-     "durum": "Parçalı bulutlu"
+     "min": 11,
+     "max": 14,
+     "durum": "Bulutlu"
     }
    ]
   },
   "toroslar": {
    "sicaklik": 14,
-   "durum": "Açık",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
@@ -427,15 +427,15 @@
     },
     {
      "tarih": "2027-01-05",
-     "min": 10,
-     "max": 16,
-     "durum": "Parçalı bulutlu"
+     "min": 11,
+     "max": 14,
+     "durum": "Bulutlu"
     }
    ]
   },
   "yenisehir": {
    "sicaklik": 14,
-   "durum": "Açık",
+   "durum": "Az bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-01",
@@ -463,9 +463,9 @@
     },
     {
      "tarih": "2027-01-05",
-     "min": 10,
-     "max": 16,
-     "durum": "Parçalı bulutlu"
+     "min": 11,
+     "max": 14,
+     "durum": "Bulutlu"
     }
    ]
   }
@@ -500,16 +500,6 @@
    "lat": 37.34033,
    "lon": 34.23683,
    "tarih": "2026-12-25T19:35:09.000Z"
-  },
-  {
-   "buyukluk": 1.9,
-   "yer": "Akdeniz",
-   "il": "Antalya",
-   "ilce": "Gazipaşa",
-   "derinlik": 7,
-   "lat": 35.68083,
-   "lon": 32.38467,
-   "tarih": "2026-12-25T11:03:29.000Z"
   }
  ],
  "eczane": {
@@ -782,7 +772,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-01T11:02:41.248Z",
+  "guncelleme": "2027-01-01T11:32:48.136Z",
   "liste": [
    {
     "tur": "su",
@@ -21036,11 +21026,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-01T11:02:46.137Z",
+  "guncelleme": "2027-01-01T11:32:51.725Z",
   "liste": [
    {
     "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
-    "sayi": 22
+    "sayi": 26
    },
    {
     "yol": "/haber/mersin-buyuksehir-engelsiz-yasam-parki-nda-yeni-yil-coskusu-i1x9lb/",
@@ -21063,14 +21053,6 @@
     "sayi": 3
    },
    {
-    "yol": "/is-ilanlari/akdeniz/",
-    "sayi": 2
-   },
-   {
-    "yol": "/haber/isvecli-nicole-ailesi-tayland-a-tasinmasina-ragmen-mersin-de-yasamayi-jw570r/",
-    "sayi": 2
-   },
-   {
     "yol": "/okullar-tatil-mi/mersin/mut/",
     "sayi": 2
    },
@@ -21087,11 +21069,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/tarsus-ta-yilbasi-pazari-nda-arda-guler-ismi-kafalari-karistirdi-hi75zt/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/yenisehir/",
+    "yol": "/haber/sma-hastasi-ata-bebek-icin-mersin-adliyesinde-dayanisma-kermesi-duzenl-1ik075a/",
     "sayi": 1
    },
    {
@@ -21099,11 +21077,11 @@
     "sayi": 1
    },
    {
-    "yol": "/trafik/",
+    "yol": "/haber/tarsus-ta-yilbasi-pazari-nda-arda-guler-ismi-kafalari-karistirdi-hi75zt/",
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/tarsus/",
+    "yol": "/trafik/",
     "sayi": 1
    },
    {
@@ -21111,11 +21089,19 @@
     "sayi": 1
    },
    {
-    "yol": "/ilce/silifke/",
+    "yol": "/duzeltme-politikasi/",
     "sayi": 1
    },
    {
-    "yol": "/duzeltme-politikasi/",
+    "yol": "/is-ilanlari/tarsus/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mezitli-de-yeni-yil-festivali-basliyor-1u722vn/",
+    "sayi": 1
+   },
+   {
+    "yol": "/ilce/silifke/",
     "sayi": 1
    },
    {
@@ -21139,7 +21125,7 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mezitli-de-yeni-yil-festivali-basliyor-1u722vn/",
+    "yol": "/is-ilanlari/akdeniz/",
     "sayi": 1
    },
    {
@@ -21175,13 +21161,13 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/sma-hastasi-ata-bebek-icin-mersin-adliyesinde-dayanisma-kermesi-duzenl-1ik075a/",
+    "yol": "/is-ilanlari/yenisehir/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-01T11:03:46.761Z",
+  "guncelleme": "2027-01-01T11:32:54.043Z",
   "deniz": {
    "sicaklik": 17.3,
    "dalga": 0.04
@@ -21194,7 +21180,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2027-01-01T11:03:57.753Z",
+  "guncelleme": "2027-01-01T11:33:05.217Z",
   "giden": [
    {
     "no": [
@@ -21205,7 +21191,7 @@
     "planlanan": "2027-01-01T11:40:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "dis"
    },
    {
@@ -21217,7 +21203,7 @@
     "planlanan": "2027-01-01T12:10:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21229,7 +21215,7 @@
     "planlanan": "2027-01-01T12:10:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21253,7 +21239,7 @@
     "planlanan": "2027-01-01T13:25:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21752,30 +21738,6 @@
   "gelen": [
    {
     "no": [
-     "PC1855"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2027-01-01T11:05:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "dis"
-   },
-   {
-    "no": [
-     "TK2458"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2027-01-01T11:25:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
      "PC2084"
     ],
     "havayolu": "Pegasus",
@@ -21783,7 +21745,7 @@
     "planlanan": "2027-01-01T11:35:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
@@ -22277,6 +22239,18 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1855"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2027-01-02T11:20:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
    }
   ]
  },
