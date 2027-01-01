@@ -17,6 +17,7 @@ import { haberYolu } from './templates/parcalar.js';
 const TZ = 'Europe/Istanbul';
 import { ilBulunma } from './templates/ulusal.js';
 import ILLER81 from './iller.json' with { type: 'json' };
+import { RESMI_TATILLER } from './templates/rehber.js';
 const DOSYA = 'data/otomatik.json';
 const MERKEZ = { lat: 36.8, lon: 34.63 };
 const BULUNMA = { akdeniz: 'de', anamur: 'da', aydincik: 'ta', bozyazi: 'da', camliyayla: 'da', erdemli: 'de', gulnar: 'da', mezitli: 'de', mut: 'ta', silifke: 'de', tarsus: 'ta', toroslar: 'da', yenisehir: 'de' };
@@ -291,7 +292,9 @@ if (/Ramazan/i.test(hicri) && trSaat >= 8 && durum.iftar !== bugunISO) {
 // ---------- 7) Hafta içi akşam: altın ve döviz günün kapanışı (18.15'ten sonra) ----------
 const pk = servis.piyasa?.kalemler;
 const trDakika = trSaat * 60 + Number(new Date(simdi).toLocaleString('en-GB', { minute: '2-digit', timeZone: TZ }));
-if (pk && haftaGunu >= 1 && haftaGunu <= 5 && trDakika >= 18 * 60 + 15 && durum.piyasa !== bugunISO) {
+// Resmî tatilde borsa kapalı: önceki günün değişimi "bugün" diye yazılmasın (arifede yarım gün işlem olur)
+const piyasaKapali = RESMI_TATILLER.some(([bas, son, , not]) => !/Yarım gün/.test(not) && bas <= bugunISO && (son || bas) >= bugunISO);
+if (pk && !piyasaKapali && haftaGunu >= 1 && haftaGunu <= 5 && trDakika >= 18 * 60 + 15 && durum.piyasa !== bugunISO) {
   durum.piyasa = bugunISO;
   const KUCUK = { 'Gram altın': 'gram altın', 'Çeyrek altın': 'çeyrek altın', Dolar: 'dolar', Euro: 'euro', 'BIST 100 endeksi': 'BIST 100 endeksi' };
   const kalem = [
