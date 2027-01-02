@@ -1,14 +1,14 @@
 {
- "guncelleme": "2027-01-02T19:04:16.455Z",
+ "guncelleme": "2027-01-02T19:33:21.903Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 11,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 10,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
      "min": 10,
-     "max": 11,
+     "max": 10,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -45,11 +45,11 @@
      "tarih": "2027-01-02",
      "min": 10,
      "max": 11,
-     "durum": "Bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2027-01-03",
-     "min": 9,
+     "min": 7,
      "max": 17,
      "durum": "Açık"
     },
@@ -57,12 +57,12 @@
      "tarih": "2027-01-04",
      "min": 7,
      "max": 16,
-     "durum": "Bulutlu"
+     "durum": "Hafif yağmurlu"
     },
     {
      "tarih": "2027-01-05",
      "min": 11,
-     "max": 13,
+     "max": 14,
      "durum": "Yağmurlu"
     },
     {
@@ -74,14 +74,14 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 11,
+   "sicaklik": 10,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
-     "min": 11,
-     "max": 11,
-     "durum": "Bulutlu"
+     "min": 10,
+     "max": 10,
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2027-01-03",
@@ -91,14 +91,14 @@
     },
     {
      "tarih": "2027-01-04",
-     "min": 7,
+     "min": 8,
      "max": 16,
-     "durum": "Parçalı bulutlu"
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2027-01-05",
-     "min": 10,
-     "max": 13,
+     "min": 11,
+     "max": 12,
      "durum": "Yağmurlu"
     },
     {
@@ -290,13 +290,13 @@
    ]
   },
   "mut": {
-   "sicaklik": 10,
-   "durum": "Bulutlu",
+   "sicaklik": 9,
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
      "min": 8,
-     "max": 10,
+     "max": 9,
      "durum": "Parçalı bulutlu"
     },
     {
@@ -333,7 +333,7 @@
      "tarih": "2027-01-02",
      "min": 10,
      "max": 10,
-     "durum": "Bulutlu"
+     "durum": "Sisli"
     },
     {
      "tarih": "2027-01-03",
@@ -350,8 +350,8 @@
     {
      "tarih": "2027-01-05",
      "min": 9,
-     "max": 13,
-     "durum": "Yağmurlu"
+     "max": 12,
+     "durum": "Bulutlu"
     },
     {
      "tarih": "2027-01-06",
@@ -435,11 +435,11 @@
   },
   "yenisehir": {
    "sicaklik": 11,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
-     "min": 10,
+     "min": 11,
      "max": 11,
      "durum": "Parçalı bulutlu"
     },
@@ -458,7 +458,7 @@
     {
      "tarih": "2027-01-05",
      "min": 10,
-     "max": 14,
+     "max": 13,
      "durum": "Bulutlu"
     },
     {
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-02T19:04:21.260Z",
+  "guncelleme": "2027-01-02T19:33:27.742Z",
   "liste": [
    {
     "tur": "su",
@@ -813,7 +813,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2027-01-02T19:04:25.555Z",
+  "guncelleme": "2027-01-02T19:33:32.227Z",
   "kalemler": {
    "gram": {
     "alis": 5960.42,
@@ -846,9 +846,9 @@
     "degisim": 2.13
    },
    "btc": {
-    "satis": 2445606,
-    "usd": 47218,
-    "degisim": -3.6
+    "satis": 2440500,
+    "usd": 47120,
+    "degisim": -4.15
    }
   },
   "altinlar": [
@@ -981,7 +981,7 @@
     "degisim": 0.06
    }
   ],
-  "kaynakSaati": "2027-01-02 22:04:01"
+  "kaynakSaati": "2027-01-02 22:33:02"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20892,27 +20892,31 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-02T19:04:26.319Z",
+  "guncelleme": "2027-01-02T19:33:32.662Z",
   "liste": [
-   {
-    "yol": "/is-ilanlari/yenisehir/",
-    "sayi": 8
-   },
    {
     "yol": "/is-ilanlari/",
     "sayi": 7
    },
    {
-    "yol": "/",
+    "yol": "/is-ilanlari/yenisehir/",
     "sayi": 7
    },
    {
     "yol": "/is-ilanlari/tarsus/",
-    "sayi": 6
+    "sayi": 5
+   },
+   {
+    "yol": "/",
+    "sayi": 5
    },
    {
     "yol": "/is-ilanlari/akdeniz/",
     "sayi": 4
+   },
+   {
+    "yol": "/ilceler/",
+    "sayi": 3
    },
    {
     "yol": "/haber/mahkeme-kararina-ragmen-degisimi-yapilmayan-luks-otomobil-curumeye-ter-n5gaka/",
@@ -20927,23 +20931,7 @@
     "sayi": 3
    },
    {
-    "yol": "/ilceler/",
-    "sayi": 3
-   },
-   {
-    "yol": "/haber/mersin-universitesi-nin-yeni-rektoru-kim-olacak-1g2mfnu/",
-    "sayi": 2
-   },
-   {
-    "yol": "/piyasalar/",
-    "sayi": 2
-   },
-   {
     "yol": "/haber/mersinli-motorcular-yeni-yilin-ilk-gunu-surus-gerceklestirdi-1p9pyzq/",
-    "sayi": 2
-   },
-   {
-    "yol": "/is-ilanlari/silifke/",
     "sayi": 2
    },
    {
@@ -20951,15 +20939,11 @@
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/mezitli/",
+    "yol": "/piyasalar/",
     "sayi": 2
    },
    {
     "yol": "/is-ilanlari/toroslar/",
-    "sayi": 2
-   },
-   {
-    "yol": "/bilgi/",
     "sayi": 2
    },
    {
@@ -20975,7 +20959,75 @@
     "sayi": 2
    },
    {
+    "yol": "/is-ilanlari/silifke/",
+    "sayi": 2
+   },
+   {
+    "yol": "/is-ilanlari/mezitli/",
+    "sayi": 2
+   },
+   {
+    "yol": "/bilgi/bu-hafta-sonu-mersinde-ne-yapilir-2027-01-02/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/yeni-parti-den-2027-de-degisim-ve-umut-vurgusu-1g54dcs/",
+    "sayi": 1
+   },
+   {
+    "yol": "/okullar-tatil-mi/mersin/mut/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-asgari-ucretin-ardindan-tarim-iscilerinin-yevmiyesi-merak-ed-74a8ne/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/eminevim-mersin-deki-5-inci-subesini-mezitli-de-acti-y1br6x/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/erdemli/",
+    "sayi": 1
+   },
+   {
+    "yol": "/kesintiler/",
+    "sayi": 1
+   },
+   {
+    "yol": "/imsakiye/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-hal-kompleksleri-cikis-ucretlerine-zam-yapildi-frui8f/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/toroslar-da-yeni-yil-coskusu-cumhuriyet-alani-nda-basliyor-1j9h0pr/",
+    "sayi": 1
+   },
+   {
     "yol": "/is-ilanlari/meslek/buro-iscisi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mezitli-agiz-ve-dis-sagligi-merkezine-bashekim-atandi-1dp3oae/",
+    "sayi": 1
+   },
+   {
+    "yol": "/is-ilanlari/ilan-ver/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-otomobille-carpisan-motosikletteki-2-kisiden-1-i-oldu-rvbykt/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/bakanlik-bazi-plajlari-erdemli-belediyesi-ne-devretti-1bqjgf2/",
     "sayi": 1
    },
    {
@@ -20991,11 +21043,7 @@
     "sayi": 1
    },
    {
-    "yol": "/tatil-takvimi/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-hal-kompleksleri-cikis-ucretlerine-zam-yapildi-frui8f/",
+    "yol": "/haber/tarsus-tan-iki-firma-anadolu-nun-en-buyuk-500-sirketi-arasina-girdi-zm3hs1/",
     "sayi": 1
    },
    {
@@ -21003,61 +21051,13 @@
     "sayi": 1
    },
    {
-    "yol": "/imsakiye/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/tarsus-tan-iki-firma-anadolu-nun-en-buyuk-500-sirketi-arasina-girdi-zm3hs1/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/erdemli/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mezitli-agiz-ve-dis-sagligi-merkezine-bashekim-atandi-1dp3oae/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/eminevim-mersin-deki-5-inci-subesini-mezitli-de-acti-y1br6x/",
-    "sayi": 1
-   },
-   {
-    "yol": "/okullar-tatil-mi/mersin/mut/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/yeni-parti-den-2027-de-degisim-ve-umut-vurgusu-1g54dcs/",
-    "sayi": 1
-   },
-   {
-    "yol": "/bilgi/bu-hafta-sonu-mersinde-ne-yapilir-2027-01-02/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/bakanlik-bazi-plajlari-erdemli-belediyesi-ne-devretti-1bqjgf2/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/toroslar-da-yeni-yil-coskusu-cumhuriyet-alani-nda-basliyor-1j9h0pr/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-otomobille-carpisan-motosikletteki-2-kisiden-1-i-oldu-rvbykt/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-asgari-ucretin-ardindan-tarim-iscilerinin-yevmiyesi-merak-ed-74a8ne/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/ilan-ver/",
+    "yol": "/haber/mersin-universitesi-nin-yeni-rektoru-kim-olacak-1g2mfnu/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-02T19:05:12.930Z",
+  "guncelleme": "2027-01-02T19:33:34.421Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.14
@@ -21070,32 +21070,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2027-01-02T19:05:23.924Z",
+  "guncelleme": "2027-01-02T19:33:45.650Z",
   "giden": [
-   {
-    "no": [
-     "XQ7711"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "Antalya",
-    "planlanan": "2027-01-02T19:15:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "BOARDING",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC2093"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2027-01-02T19:15:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
    {
     "no": [
      "XQ9307"
@@ -21105,7 +21081,7 @@
     "planlanan": "2027-01-02T19:45:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21117,7 +21093,7 @@
     "planlanan": "2027-01-02T20:00:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21129,7 +21105,7 @@
     "planlanan": "2027-01-02T20:05:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21141,7 +21117,7 @@
     "planlanan": "2027-01-02T20:20:00.000Z",
     "tahmini": null,
     "kapi": "102",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "dis"
    },
    {
@@ -21635,45 +21611,21 @@
     "kapi": "105",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC2093"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2027-01-03T19:15:00.000Z",
+    "tahmini": null,
+    "kapi": "104",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "XQ9306"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
-    "planlanan": "2027-01-02T19:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "TK2470"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2027-01-02T19:15:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF3146"
-    ],
-    "havayolu": "AJet",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2027-01-02T19:20:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1859"
@@ -22213,6 +22165,42 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "XQ9306"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2027-01-03T19:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3146"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2027-01-03T19:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2470"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2027-01-03T19:15:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
    }
   ]
  },
