@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-02T16:32:51.372Z",
+ "guncelleme": "2027-01-02T16:38:35.560Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-02T16:33:04.548Z",
+  "guncelleme": "2027-01-02T16:38:41.853Z",
   "liste": [
    {
     "tur": "su",
@@ -832,7 +832,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2027-01-02T16:33:06.728Z",
+  "guncelleme": "2027-01-02T16:38:45.151Z",
   "kalemler": {
    "gram": {
     "alis": 5960.42,
@@ -865,9 +865,9 @@
     "degisim": 2.13
    },
    "btc": {
-    "satis": 2426511,
-    "usd": 46849,
-    "degisim": -4.67
+    "satis": 2419101,
+    "usd": 46706,
+    "degisim": -4.9
    }
   },
   "altinlar": [
@@ -1000,7 +1000,7 @@
     "degisim": 0.06
    }
   ],
-  "kaynakSaati": "2027-01-02 19:33:01"
+  "kaynakSaati": "2027-01-02 19:38:02"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20911,7 +20911,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-02T16:33:08.395Z",
+  "guncelleme": "2027-01-02T16:38:46.293Z",
   "liste": [
    {
     "yol": "/is-ilanlari/tarsus/",
@@ -21076,7 +21076,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-02T16:33:09.850Z",
+  "guncelleme": "2027-01-02T16:38:48.487Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.1
@@ -21089,32 +21089,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2027-01-02T16:03:55.658Z",
+  "guncelleme": "2027-01-02T16:38:59.780Z",
   "giden": [
-   {
-    "no": [
-     "PC2089"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Sabiha Gökçen",
-    "planlanan": "2027-01-02T16:05:00.000Z",
-    "tahmini": null,
-    "kapi": "105",
-    "durum": "KAPI KAPANDI",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "VF1053"
-    ],
-    "havayolu": "AJet",
-    "yer": "Ercan",
-    "planlanan": "2027-01-02T16:05:00.000Z",
-    "tahmini": null,
-    "kapi": "103",
-    "durum": "KAPI KAPANDI",
-    "hat": "dis"
-   },
    {
     "no": [
      "PC2091"
@@ -21124,7 +21100,7 @@
     "planlanan": "2027-01-02T17:35:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KAPIYA GİDİNİZ",
     "hat": "ic"
    },
    {
@@ -21148,7 +21124,7 @@
     "planlanan": "2027-01-02T18:15:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21160,7 +21136,7 @@
     "planlanan": "2027-01-02T18:20:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21630,6 +21606,30 @@
     "kapi": "104",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "VF1053"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ercan",
+    "planlanan": "2027-01-03T16:05:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "PC3017"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2027-01-03T16:20:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
@@ -22172,6 +22172,30 @@
     "kapi": "",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "TK3802"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2027-01-03T16:15:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ1611"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Frankfurt",
+    "planlanan": "2027-01-03T16:20:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
    }
   ]
  },
