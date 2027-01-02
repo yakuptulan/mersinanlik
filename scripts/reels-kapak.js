@@ -35,7 +35,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
 ${p.alt2 ? `<text x="${CX}" y="${yBas + 140}" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="44" fill="#FFFFFF">${vurgulu(p.alt2)}</text>` : ''}
 </g>
 <rect y="${H - 520}" width="${W}" height="520" fill="url(#alt)"/>
-<image href="data:image/png;base64,${logo}" x="${CX - 120}" y="1370" width="240" height="160"/>
+<image href="data:image/png;base64,${logo}" x="${CX - 120}" y="${p.logoY || 1370}" width="240" height="160"/>
 </svg>`;
 const png = new Resvg(svg, { font: { fontFiles: ['assets/fonts/Poppins-Bold.ttf', 'assets/fonts/Poppins-Medium.ttf', 'assets/fonts/LeagueGothic.ttf'], loadSystemFonts: false, defaultFontFamily: 'Poppins' }, fitTo: { mode: 'width', value: W } }).render().asPng();
 const sharp = (await import('sharp').catch(() => null))?.default;
