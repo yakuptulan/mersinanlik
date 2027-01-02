@@ -1,9 +1,9 @@
 {
- "guncelleme": "2027-01-02T10:04:00.894Z",
+ "guncelleme": "2027-01-02T10:33:47.595Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 14,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -38,7 +38,7 @@
    ]
   },
   "anamur": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -74,7 +74,7 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -110,7 +110,7 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -146,7 +146,7 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 5,
+   "sicaklik": 6,
    "durum": "Parçalı bulutlu",
    "gunler": [
     {
@@ -219,7 +219,7 @@
   },
   "gulnar": {
    "sicaklik": 8,
-   "durum": "Bulutlu",
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -290,7 +290,7 @@
    ]
   },
   "mut": {
-   "sicaklik": 12,
+   "sicaklik": 13,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -326,7 +326,7 @@
    ]
   },
   "silifke": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -362,7 +362,7 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 14,
+   "sicaklik": 15,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -399,7 +399,7 @@
   },
   "toroslar": {
    "sicaklik": 14,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -435,7 +435,7 @@
   },
   "yenisehir": {
    "sicaklik": 14,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-02T10:04:06.071Z",
+  "guncelleme": "2027-01-02T10:33:53.221Z",
   "liste": [
    {
     "tur": "su",
@@ -825,11 +825,27 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Erdemli ilçesi Alata Mahallesi genelinde içme suyu şebekesinde meydana gelen arıza nedeniyle saat 15:00’e kadar su kesintisi uygulanacaktır.",
+    "baslangic": "2027-01-02T10:24:03.000Z",
+    "bitis": "2027-01-02T12:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "erdemli",
+      "ad": "Erdemli",
+      "mahalleler": [
+       "Alata"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2027-01-02T10:04:10.523Z",
+  "guncelleme": "2027-01-02T10:33:57.382Z",
   "kalemler": {
    "gram": {
     "alis": 5960.42,
@@ -862,9 +878,9 @@
     "degisim": 2.13
    },
    "btc": {
-    "satis": 2430796,
-    "usd": 46932,
-    "degisim": -5.22
+    "satis": 2444161,
+    "usd": 47190,
+    "degisim": -4.61
    }
   },
   "altinlar": [
@@ -997,7 +1013,7 @@
     "degisim": 0.06
    }
   ],
-  "kaynakSaati": "2027-01-02 13:04:01"
+  "kaynakSaati": "2027-01-02 13:33:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20908,11 +20924,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-02T10:04:11.271Z",
+  "guncelleme": "2027-01-02T10:33:57.869Z",
   "liste": [
    {
     "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
-    "sayi": 20
+    "sayi": 17
    },
    {
     "yol": "/is-ilanlari/tarsus/",
@@ -20955,11 +20971,11 @@
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/akdeniz/",
+    "yol": "/haber/mersin-universitesi-nin-yeni-rektoru-kim-olacak-1g2mfnu/",
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/mezitli/",
+    "yol": "/haber/yeni-parti-den-2027-de-degisim-ve-umut-vurgusu-1g54dcs/",
     "sayi": 1
    },
    {
@@ -21003,7 +21019,15 @@
     "sayi": 1
    },
    {
+    "yol": "/is-ilanlari/akdeniz/",
+    "sayi": 1
+   },
+   {
     "yol": "/uretilen/1w7kx1q.webp",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mezitli-ye-150-yatakli-devlet-hastanesi-geliyor-1yerluh/",
     "sayi": 1
    },
    {
@@ -21011,13 +21035,13 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-universitesi-nin-yeni-rektoru-kim-olacak-1g2mfnu/",
+    "yol": "/haber/nureddin-nebati-nin-aci-gunu-nnzy74/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-02T10:05:20.804Z",
+  "guncelleme": "2027-01-02T10:33:59.522Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.12
@@ -21030,20 +21054,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2027-01-02T10:05:32.412Z",
+  "guncelleme": "2027-01-02T10:34:11.283Z",
   "giden": [
-   {
-    "no": [
-     "TK2457"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2027-01-02T10:30:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "KONTUAR KAPALI",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC1856"
@@ -21497,6 +21509,18 @@
     "planlanan": "2027-01-03T09:40:00.000Z",
     "tahmini": null,
     "kapi": "105",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2457"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2027-01-03T10:30:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
     "durum": "",
     "hat": "ic"
    }
