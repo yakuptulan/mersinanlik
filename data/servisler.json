@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-02T06:03:13.813Z",
+ "guncelleme": "2027-01-02T06:08:57.819Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
@@ -110,7 +110,7 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 11,
+   "sicaklik": 12,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -146,12 +146,12 @@
    ]
   },
   "camliyayla": {
-   "sicaklik": 1,
+   "sicaklik": 3,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
-     "min": 1,
+     "min": 3,
      "max": 6,
      "durum": "Parçalı bulutlu"
     },
@@ -254,7 +254,7 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -398,12 +398,12 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
-     "min": 10,
+     "min": 11,
      "max": 15,
      "durum": "Parçalı bulutlu"
     },
@@ -434,12 +434,12 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
-     "min": 10,
+     "min": 11,
      "max": 15,
      "durum": "Parçalı bulutlu"
     },
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-02T06:03:19.941Z",
+  "guncelleme": "2027-01-02T06:09:02.970Z",
   "liste": [
    {
     "tur": "su",
@@ -829,7 +829,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2027-01-02T06:03:24.940Z",
+  "guncelleme": "2027-01-02T06:09:05.866Z",
   "kalemler": {
    "gram": {
     "alis": 5960.42,
@@ -862,9 +862,9 @@
     "degisim": 2.13
    },
    "btc": {
-    "satis": 2428292,
-    "usd": 46845,
-    "degisim": -4.71
+    "satis": 2430559,
+    "usd": 46888,
+    "degisim": -4.6
    }
   },
   "altinlar": [
@@ -997,7 +997,7 @@
     "degisim": 0.06
    }
   ],
-  "kaynakSaati": "2027-01-02 09:03:01"
+  "kaynakSaati": "2027-01-02 09:09:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20908,7 +20908,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-02T06:03:25.416Z",
+  "guncelleme": "2027-01-02T06:09:06.444Z",
   "liste": [
    {
     "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
@@ -20963,11 +20963,11 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/yenisehir/",
+    "yol": "/trafik/",
     "sayi": 1
    },
    {
-    "yol": "/trafik/",
+    "yol": "/is-ilanlari/yenisehir/",
     "sayi": 1
    },
    {
@@ -21033,7 +21033,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-02T06:04:23.480Z",
+  "guncelleme": "2027-01-02T06:09:08.638Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.12
@@ -21046,20 +21046,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2027-01-02T06:04:35.173Z",
+  "guncelleme": "2027-01-02T06:09:19.936Z",
   "giden": [
-   {
-    "no": [
-     "PC3011"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2027-01-02T06:05:00.000Z",
-    "tahmini": null,
-    "kapi": "109",
-    "durum": "BOARDING",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2453"
@@ -21069,7 +21057,7 @@
     "planlanan": "2027-01-02T06:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "KONTUAR KAPALI",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -21081,7 +21069,7 @@
     "planlanan": "2027-01-02T06:35:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "KONTUAR KAPALI",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21093,7 +21081,7 @@
     "planlanan": "2027-01-02T06:50:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21141,7 +21129,7 @@
     "planlanan": "2027-01-02T09:00:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "dis"
    },
    {
@@ -21515,6 +21503,18 @@
     "kapi": "105",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3011"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2027-01-03T06:05:00.000Z",
+    "tahmini": null,
+    "kapi": "109",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
@@ -21527,7 +21527,7 @@
     "planlanan": "2027-01-02T06:10:00.000Z",
     "tahmini": null,
     "kapi": "",
-    "durum": "",
+    "durum": "İNDİ",
     "hat": "ic"
    },
    {
