@@ -1,9 +1,9 @@
 {
- "guncelleme": "2027-01-02T15:32:42.854Z",
+ "guncelleme": "2027-01-02T16:02:46.359Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -290,7 +290,7 @@
    ]
   },
   "mut": {
-   "sicaklik": 10,
+   "sicaklik": 11,
    "durum": "Bulutlu",
    "gunler": [
     {
@@ -326,13 +326,13 @@
    ]
   },
   "silifke": {
-   "sicaklik": 11,
+   "sicaklik": 10,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
      "min": 10,
-     "max": 11,
+     "max": 10,
      "durum": "Bulutlu"
     },
     {
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-02T15:32:47.540Z",
+  "guncelleme": "2027-01-02T16:02:50.700Z",
   "liste": [
    {
     "tur": "su",
@@ -825,11 +825,30 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Mut ilçesi Yazalanı, Güllük, Palantepe, Elbeyli mahallelerinde arıza sebebiyle 21.00 a kadar kesinti yaşanacaktır.",
+    "baslangic": "2027-01-02T16:03:00.000Z",
+    "bitis": "2027-01-02T18:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "mut",
+      "ad": "Mut",
+      "mahalleler": [
+       "Elbeyli",
+       "Güllük",
+       "Palantepe",
+       "Yazalanı"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2027-01-02T15:32:51.496Z",
+  "guncelleme": "2027-01-02T16:02:55.379Z",
   "kalemler": {
    "gram": {
     "alis": 5960.42,
@@ -864,7 +883,7 @@
    "btc": {
     "satis": 2423458,
     "usd": 46791,
-    "degisim": -4.47
+    "degisim": -4.66
    }
   },
   "altinlar": [
@@ -997,7 +1016,7 @@
     "degisim": 0.06
    }
   ],
-  "kaynakSaati": "2027-01-02 18:32:01"
+  "kaynakSaati": "2027-01-02 19:02:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -1621,7 +1640,7 @@
   "eksik": 0
  },
  "etkinlik": {
-  "guncelleme": "2027-01-02T13:04:26.373Z",
+  "guncelleme": "2027-01-02T16:02:59.888Z",
   "liste": [
    {
     "id": "atdjjp",
@@ -1725,7 +1744,7 @@
   ]
  },
  "spor": {
-  "guncelleme": "2027-01-02T15:02:55.755Z",
+  "guncelleme": "2027-01-02T16:02:59.889Z",
   "superLig": {
    "ad": "Trendyol Süper Lig",
    "kaynak": "https://www.tff.org/Default.aspx?pageID=198",
@@ -20645,7 +20664,7 @@
    "super-lig": {
     "ad": "Süper Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=821",
-    "guncelleme": "2027-01-02T15:03:38.890Z",
+    "guncelleme": "2027-01-02T16:03:40.982Z",
     "liste": [
      {
       "ad": "GIFT EMMANUEL ORBAN",
@@ -20727,7 +20746,7 @@
    "1-lig": {
     "ad": "1. Lig",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=822",
-    "guncelleme": "2027-01-02T15:03:40.170Z",
+    "guncelleme": "2027-01-02T16:03:42.220Z",
     "liste": [
      {
       "ad": "KELECHI PROMISE IHEANACHO",
@@ -20809,7 +20828,7 @@
    "3-lig-3": {
     "ad": "3. Lig 3. Grup",
     "kaynak": "https://www.tff.org/Default.aspx?pageID=824",
-    "guncelleme": "2027-01-02T15:03:41.464Z",
+    "guncelleme": "2027-01-02T16:03:43.465Z",
     "liste": [
      {
       "ad": "CHRİSTOPHER JAKOB AYDEMİR",
@@ -20908,19 +20927,11 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-02T15:32:52.433Z",
+  "guncelleme": "2027-01-02T16:02:56.286Z",
   "liste": [
    {
     "yol": "/is-ilanlari/tarsus/",
     "sayi": 10
-   },
-   {
-    "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
-    "sayi": 8
-   },
-   {
-    "yol": "/",
-    "sayi": 8
    },
    {
     "yol": "/is-ilanlari/yenisehir/",
@@ -20928,7 +20939,15 @@
    },
    {
     "yol": "/is-ilanlari/",
-    "sayi": 6
+    "sayi": 7
+   },
+   {
+    "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
+    "sayi": 7
+   },
+   {
+    "yol": "/",
+    "sayi": 7
    },
    {
     "yol": "/is-ilanlari/bozyazi/",
@@ -20975,11 +20994,19 @@
     "sayi": 2
    },
    {
+    "yol": "/is-ilanlari/meslek/asci/",
+    "sayi": 2
+   },
+   {
     "yol": "/trafik/",
     "sayi": 2
    },
    {
     "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
+    "sayi": 2
+   },
+   {
+    "yol": "/is-ilanlari/mezitli/",
     "sayi": 2
    },
    {
@@ -20995,14 +21022,6 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/yeni-parti-den-2027-de-degisim-ve-umut-vurgusu-1g54dcs/",
-    "sayi": 1
-   },
-   {
     "yol": "/okullar-tatil-mi/mersin/mut/",
     "sayi": 1
    },
@@ -21011,11 +21030,11 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/mezitli/",
+    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
     "sayi": 1
    },
    {
-    "yol": "/kesintiler/",
+    "yol": "/haber/yeni-parti-den-2027-de-degisim-ve-umut-vurgusu-1g54dcs/",
     "sayi": 1
    },
    {
@@ -21023,11 +21042,11 @@
     "sayi": 1
    },
    {
-    "yol": "/tatil-takvimi/",
+    "yol": "/haber/toroslar-da-yeni-yil-coskusu-cumhuriyet-alani-nda-basliyor-1j9h0pr/",
     "sayi": 1
    },
    {
-    "yol": "/haber/toroslar-da-yeni-yil-coskusu-cumhuriyet-alani-nda-basliyor-1j9h0pr/",
+    "yol": "/tatil-takvimi/",
     "sayi": 1
    },
    {
@@ -21043,7 +21062,7 @@
     "sayi": 1
    },
    {
-    "yol": "/is-ilanlari/meslek/asci/",
+    "yol": "/kesintiler/",
     "sayi": 1
    },
    {
@@ -21073,20 +21092,20 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-02T15:32:54.192Z",
+  "guncelleme": "2027-01-02T16:03:44.667Z",
   "deniz": {
    "sicaklik": 17.2,
-   "dalga": 0.08
+   "dalga": 0.1
   },
   "hava": {
-   "aqi": 42,
-   "pm25": 18.2,
-   "pm10": 25.2,
+   "aqi": 47,
+   "pm25": 26.9,
+   "pm10": 36.8,
    "uvMax": 1.15
   }
  },
  "ucus": {
-  "guncelleme": "2027-01-02T15:33:05.469Z",
+  "guncelleme": "2027-01-02T16:03:55.658Z",
   "giden": [
    {
     "no": [
@@ -21097,7 +21116,7 @@
     "planlanan": "2027-01-02T16:05:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "BOARDING",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21109,7 +21128,7 @@
     "planlanan": "2027-01-02T16:05:00.000Z",
     "tahmini": null,
     "kapi": "103",
-    "durum": "KONTUAR KAPALI",
+    "durum": "KAPI KAPANDI",
     "hat": "dis"
    },
    {
@@ -21121,7 +21140,7 @@
     "planlanan": "2027-01-02T17:35:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21133,7 +21152,7 @@
     "planlanan": "2027-01-02T17:55:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21615,6 +21634,18 @@
     "kapi": "108",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "VF5179"
+    ],
+    "havayolu": "AJet",
+    "yer": "Ercan",
+    "planlanan": "2027-01-03T15:35:00.000Z",
+    "tahmini": null,
+    "kapi": "104",
+    "durum": "",
+    "hat": "dis"
    }
   ],
   "gelen": [
