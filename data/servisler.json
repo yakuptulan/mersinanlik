@@ -1,13 +1,13 @@
 {
- "guncelleme": "2027-01-02T05:02:42.641Z",
+ "guncelleme": "2027-01-02T05:32:34.666Z",
  "hava": {
   "akdeniz": {
-   "sicaklik": 9,
+   "sicaklik": 10,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
-     "min": 9,
+     "min": 10,
      "max": 15,
      "durum": "Parçalı bulutlu"
     },
@@ -110,8 +110,8 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 12,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 11,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -254,12 +254,12 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 9,
+   "sicaklik": 10,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
-     "min": 9,
+     "min": 10,
      "max": 15,
      "durum": "Bulutlu"
     },
@@ -398,12 +398,12 @@
    ]
   },
   "toroslar": {
-   "sicaklik": 9,
+   "sicaklik": 10,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
-     "min": 9,
+     "min": 10,
      "max": 15,
      "durum": "Parçalı bulutlu"
     },
@@ -434,12 +434,12 @@
    ]
   },
   "yenisehir": {
-   "sicaklik": 9,
+   "sicaklik": 10,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
-     "min": 9,
+     "min": 10,
      "max": 15,
      "durum": "Parçalı bulutlu"
     },
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-02T05:02:48.183Z",
+  "guncelleme": "2027-01-02T05:32:38.747Z",
   "liste": [
    {
     "tur": "su",
@@ -799,11 +799,27 @@
       ]
      }
     ]
+   },
+   {
+    "tur": "su",
+    "baslik": "SU KESİNTİSİ",
+    "aciklama": "Silifke ilçesi Taşucu Mahallesi'nde (Kum Mahallesi mevkii hariç), şebeke arızası nedeniyle saat 13:00'a kadar su kesintisi yaşanacaktır.",
+    "baslangic": "2027-01-02T05:24:42.000Z",
+    "bitis": "2027-01-02T10:00:00.000Z",
+    "ilceler": [
+     {
+      "ilce": "silifke",
+      "ad": "Silifke",
+      "mahalleler": [
+       "Taşucu"
+      ]
+     }
+    ]
    }
   ]
  },
  "piyasa": {
-  "guncelleme": "2027-01-02T05:02:52.540Z",
+  "guncelleme": "2027-01-02T05:32:42.560Z",
   "kalemler": {
    "gram": {
     "alis": 5960.42,
@@ -836,9 +852,9 @@
     "degisim": 2.13
    },
    "btc": {
-    "satis": 2433741,
-    "usd": 46950,
-    "degisim": -4.4
+    "satis": 2428189,
+    "usd": 46843,
+    "degisim": -4.64
    }
   },
   "altinlar": [
@@ -971,7 +987,7 @@
     "degisim": 0.06
    }
   ],
-  "kaynakSaati": "2027-01-02 08:02:01"
+  "kaynakSaati": "2027-01-02 08:32:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20882,7 +20898,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-02T05:02:53.389Z",
+  "guncelleme": "2027-01-02T05:32:43.254Z",
   "liste": [
    {
     "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
@@ -20917,19 +20933,15 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-de-asgari-ucretin-ardindan-tarim-iscilerinin-yevmiyesi-merak-ed-74a8ne/",
-    "sayi": 2
-   },
-   {
     "yol": "/is-ilanlari/",
     "sayi": 2
    },
    {
-    "yol": "/bilgi/",
+    "yol": "/piyasalar/",
     "sayi": 2
    },
    {
-    "yol": "/piyasalar/",
+    "yol": "/bilgi/",
     "sayi": 2
    },
    {
@@ -20949,15 +20961,19 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-de-yilbasi-gecesi-hangi-otobuslere-ek-sefer-var-1-ocak-ta-hangi-e0f4u2/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/bakanlik-bazi-plajlari-erdemli-belediyesi-ne-devretti-1bqjgf2/",
     "sayi": 1
    },
    {
+    "yol": "/haber/mersin-de-yilbasi-gecesi-hangi-otobuslere-ek-sefer-var-1-ocak-ta-hangi-e0f4u2/",
+    "sayi": 1
+   },
+   {
     "yol": "/bilgi/bu-hafta-sonu-mersinde-ne-yapilir-2027-01-02/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-asgari-ucretin-ardindan-tarim-iscilerinin-yevmiyesi-merak-ed-74a8ne/",
     "sayi": 1
    },
    {
@@ -21007,10 +21023,10 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-02T05:03:57.392Z",
+  "guncelleme": "2027-01-02T05:32:45.018Z",
   "deniz": {
    "sicaklik": 17.2,
-   "dalga": 0.1
+   "dalga": 0.12
   },
   "hava": {
    "aqi": 47,
@@ -21020,7 +21036,7 @@
   }
  },
  "ucus": {
-  "guncelleme": "2027-01-02T05:04:08.414Z",
+  "guncelleme": "2027-01-02T05:32:56.244Z",
   "giden": [
    {
     "no": [
@@ -21043,7 +21059,7 @@
     "planlanan": "2027-01-02T05:55:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "KAPIYA GİDİNİZ",
+    "durum": "BOARDING",
     "hat": "ic"
    },
    {
@@ -21055,7 +21071,7 @@
     "planlanan": "2027-01-02T06:05:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "KONTUAR AÇIK",
+    "durum": "KONTUAR KAPALI",
     "hat": "ic"
    },
    {
@@ -21489,45 +21505,21 @@
     "kapi": "",
     "durum": "",
     "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2081"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2027-01-03T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "107",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "XQ9006"
-    ],
-    "havayolu": "SunExpress",
-    "yer": "İzmir",
-    "planlanan": "2027-01-02T05:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3600"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Antalya",
-    "planlanan": "2027-01-02T05:20:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
-   {
-    "no": [
-     "PC3010"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "İzmir",
-    "planlanan": "2027-01-02T05:30:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "",
-    "hat": "ic"
-   },
    {
     "no": [
      "TK2452"
@@ -21979,6 +21971,30 @@
     "havayolu": "AJet",
     "yer": "Sabiha Gökçen",
     "planlanan": "2027-01-03T04:30:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "XQ9006"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "İzmir",
+    "planlanan": "2027-01-03T05:10:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3010"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "İzmir",
+    "planlanan": "2027-01-03T05:30:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
