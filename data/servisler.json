@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-02T06:08:57.819Z",
+ "guncelleme": "2027-01-02T06:33:36.155Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 11,
@@ -38,8 +38,8 @@
    ]
   },
   "anamur": {
-   "sicaklik": 11,
-   "durum": "Hafif yağmurlu",
+   "sicaklik": 12,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -362,12 +362,12 @@
    ]
   },
   "tarsus": {
-   "sicaklik": 8,
+   "sicaklik": 10,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
-     "min": 8,
+     "min": 10,
      "max": 15,
      "durum": "Parçalı bulutlu"
     },
@@ -792,7 +792,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-02T06:09:02.970Z",
+  "guncelleme": "2027-01-02T06:33:41.667Z",
   "liste": [
    {
     "tur": "su",
@@ -829,7 +829,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2027-01-02T06:09:05.866Z",
+  "guncelleme": "2027-01-02T06:33:46.811Z",
   "kalemler": {
    "gram": {
     "alis": 5960.42,
@@ -862,9 +862,9 @@
     "degisim": 2.13
    },
    "btc": {
-    "satis": 2430559,
-    "usd": 46888,
-    "degisim": -4.6
+    "satis": 2432652,
+    "usd": 46929,
+    "degisim": -4.92
    }
   },
   "altinlar": [
@@ -997,7 +997,7 @@
     "degisim": 0.06
    }
   ],
-  "kaynakSaati": "2027-01-02 09:09:01"
+  "kaynakSaati": "2027-01-02 09:33:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20908,7 +20908,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-02T06:09:06.444Z",
+  "guncelleme": "2027-01-02T06:33:47.499Z",
   "liste": [
    {
     "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
@@ -21033,7 +21033,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-02T06:09:08.638Z",
+  "guncelleme": "2027-01-02T06:33:49.665Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.12
@@ -21046,20 +21046,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2027-01-02T06:09:19.936Z",
+  "guncelleme": "2027-01-02T06:34:01.429Z",
   "giden": [
-   {
-    "no": [
-     "TK2453"
-    ],
-    "havayolu": "THY",
-    "yer": "İstanbul",
-    "planlanan": "2027-01-02T06:25:00.000Z",
-    "tahmini": null,
-    "kapi": "108",
-    "durum": "BOARDING",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2095"
@@ -21069,7 +21057,7 @@
     "planlanan": "2027-01-02T06:35:00.000Z",
     "tahmini": null,
     "kapi": "104",
-    "durum": "SON ÇAĞRI",
+    "durum": "KAPI KAPANDI",
     "hat": "ic"
    },
    {
@@ -21081,7 +21069,7 @@
     "planlanan": "2027-01-02T06:50:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR KAPALI",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21515,21 +21503,33 @@
     "kapi": "109",
     "durum": "",
     "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3143"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2027-01-03T06:15:00.000Z",
+    "tahmini": null,
+    "kapi": "106",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "TK2453"
+    ],
+    "havayolu": "THY",
+    "yer": "İstanbul",
+    "planlanan": "2027-01-03T06:25:00.000Z",
+    "tahmini": null,
+    "kapi": "108",
+    "durum": "",
+    "hat": "ic"
    }
   ],
   "gelen": [
-   {
-    "no": [
-     "VF4086"
-    ],
-    "havayolu": "AJet",
-    "yer": "Ankara",
-    "planlanan": "2027-01-02T06:10:00.000Z",
-    "tahmini": null,
-    "kapi": "",
-    "durum": "İNDİ",
-    "hat": "ic"
-   },
    {
     "no": [
      "PC2082"
@@ -21993,6 +21993,18 @@
     "havayolu": "SunExpress",
     "yer": "Antalya",
     "planlanan": "2027-01-03T05:50:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC3707"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Trabzon",
+    "planlanan": "2027-01-03T06:10:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
