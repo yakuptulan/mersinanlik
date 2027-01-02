@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-02T16:02:46.359Z",
+ "guncelleme": "2027-01-02T16:32:51.372Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 12,
@@ -39,7 +39,7 @@
   },
   "anamur": {
    "sicaklik": 13,
-   "durum": "Bulutlu",
+   "durum": "Parçalı bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -74,13 +74,13 @@
    ]
   },
   "aydincik": {
-   "sicaklik": 13,
+   "sicaklik": 12,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
      "min": 11,
-     "max": 13,
+     "max": 12,
      "durum": "Bulutlu"
     },
     {
@@ -153,7 +153,7 @@
      "tarih": "2027-01-02",
      "min": 3,
      "max": 4,
-     "durum": "Bulutlu"
+     "durum": "Parçalı bulutlu"
     },
     {
      "tarih": "2027-01-03",
@@ -183,7 +183,7 @@
   },
   "erdemli": {
    "sicaklik": 11,
-   "durum": "Bulutlu",
+   "durum": "Sisli",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -218,13 +218,13 @@
    ]
   },
   "gulnar": {
-   "sicaklik": 6,
+   "sicaklik": 5,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
      "min": 4,
-     "max": 6,
+     "max": 5,
      "durum": "Bulutlu"
     },
     {
@@ -254,13 +254,13 @@
    ]
   },
   "mezitli": {
-   "sicaklik": 12,
-   "durum": "Parçalı bulutlu",
+   "sicaklik": 11,
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
      "min": 9,
-     "max": 12,
+     "max": 11,
      "durum": "Bulutlu"
     },
     {
@@ -399,7 +399,7 @@
   },
   "toroslar": {
    "sicaklik": 12,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -435,7 +435,7 @@
   },
   "yenisehir": {
    "sicaklik": 12,
-   "durum": "Parçalı bulutlu",
+   "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -792,24 +792,8 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-02T16:02:50.700Z",
+  "guncelleme": "2027-01-02T16:33:04.548Z",
   "liste": [
-   {
-    "tur": "su",
-    "baslik": "SU KESİNTİSİ",
-    "aciklama": "Silifke ilçesi Atakent mahallesi Sazbaşı mevki şebeke arızasından kaynaklı tahmini saat 19:30 a kadar su kesintisi yaşanacaktır.",
-    "baslangic": "2027-01-02T12:57:00.000Z",
-    "bitis": "2027-01-02T16:30:00.000Z",
-    "ilceler": [
-     {
-      "ilce": "silifke",
-      "ad": "Silifke",
-      "mahalleler": [
-       "Atakent"
-      ]
-     }
-    ]
-   },
    {
     "tur": "su",
     "baslik": "SU KESİNTİSİ",
@@ -848,7 +832,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2027-01-02T16:02:55.379Z",
+  "guncelleme": "2027-01-02T16:33:06.728Z",
   "kalemler": {
    "gram": {
     "alis": 5960.42,
@@ -881,9 +865,9 @@
     "degisim": 2.13
    },
    "btc": {
-    "satis": 2423458,
-    "usd": 46791,
-    "degisim": -4.66
+    "satis": 2426511,
+    "usd": 46849,
+    "degisim": -4.67
    }
   },
   "altinlar": [
@@ -1016,7 +1000,7 @@
     "degisim": 0.06
    }
   ],
-  "kaynakSaati": "2027-01-02 19:02:01"
+  "kaynakSaati": "2027-01-02 19:33:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20927,18 +20911,18 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-02T16:02:56.286Z",
+  "guncelleme": "2027-01-02T16:33:08.395Z",
   "liste": [
    {
     "yol": "/is-ilanlari/tarsus/",
-    "sayi": 10
+    "sayi": 9
    },
    {
     "yol": "/is-ilanlari/yenisehir/",
     "sayi": 8
    },
    {
-    "yol": "/is-ilanlari/",
+    "yol": "/",
     "sayi": 7
    },
    {
@@ -20946,7 +20930,7 @@
     "sayi": 7
    },
    {
-    "yol": "/",
+    "yol": "/is-ilanlari/",
     "sayi": 7
    },
    {
@@ -20958,7 +20942,7 @@
     "sayi": 4
    },
    {
-    "yol": "/ilceler/",
+    "yol": "/menu/",
     "sayi": 3
    },
    {
@@ -20966,19 +20950,15 @@
     "sayi": 3
    },
    {
-    "yol": "/menu/",
+    "yol": "/ilceler/",
     "sayi": 3
    },
    {
-    "yol": "/haber/mersinli-motorcular-yeni-yilin-ilk-gunu-surus-gerceklestirdi-1p9pyzq/",
+    "yol": "/is-ilanlari/mezitli/",
     "sayi": 2
    },
    {
-    "yol": "/hava-durumu/",
-    "sayi": 2
-   },
-   {
-    "yol": "/is-ilanlari/anamur/",
+    "yol": "/is-ilanlari/meslek/asci/",
     "sayi": 2
    },
    {
@@ -20990,11 +20970,7 @@
     "sayi": 2
    },
    {
-    "yol": "/piyasalar/",
-    "sayi": 2
-   },
-   {
-    "yol": "/is-ilanlari/meslek/asci/",
+    "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
     "sayi": 2
    },
    {
@@ -21002,15 +20978,11 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/mersin-de-insaat-faciasi-4-kattan-dusen-18-yasindaki-isci-hayatini-kay-1j38t4k/",
+    "yol": "/hava-durumu/",
     "sayi": 2
    },
    {
-    "yol": "/is-ilanlari/mezitli/",
-    "sayi": 2
-   },
-   {
-    "yol": "/is-ilanlari/silifke/",
+    "yol": "/is-ilanlari/anamur/",
     "sayi": 2
    },
    {
@@ -21018,35 +20990,19 @@
     "sayi": 2
    },
    {
-    "yol": "/haber/eminevim-mersin-deki-5-inci-subesini-mezitli-de-acti-y1br6x/",
-    "sayi": 1
+    "yol": "/is-ilanlari/silifke/",
+    "sayi": 2
    },
    {
-    "yol": "/okullar-tatil-mi/mersin/mut/",
-    "sayi": 1
+    "yol": "/haber/mersinli-motorcular-yeni-yilin-ilk-gunu-surus-gerceklestirdi-1p9pyzq/",
+    "sayi": 2
    },
    {
-    "yol": "/haber/mersin-de-asgari-ucretin-ardindan-tarim-iscilerinin-yevmiyesi-merak-ed-74a8ne/",
-    "sayi": 1
+    "yol": "/piyasalar/",
+    "sayi": 2
    },
    {
-    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/yeni-parti-den-2027-de-degisim-ve-umut-vurgusu-1g54dcs/",
-    "sayi": 1
-   },
-   {
-    "yol": "/imsakiye/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/toroslar-da-yeni-yil-coskusu-cumhuriyet-alani-nda-basliyor-1j9h0pr/",
-    "sayi": 1
-   },
-   {
-    "yol": "/tatil-takvimi/",
+    "yol": "/haber/mezitli-ye-150-yatakli-devlet-hastanesi-geliyor-1yerluh/",
     "sayi": 1
    },
    {
@@ -21054,31 +21010,19 @@
     "sayi": 1
    },
    {
-    "yol": "/haber/mersin-de-spor-ve-genclikte-rekorlarla-dolu-bir-yil-1es0b09/",
-    "sayi": 1
-   },
-   {
-    "yol": "/is-ilanlari/ilan-ver/",
-    "sayi": 1
-   },
-   {
-    "yol": "/kesintiler/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mersin-de-otomobille-carpisan-motosikletteki-2-kisiden-1-i-oldu-rvbykt/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/mezitli-ye-150-yatakli-devlet-hastanesi-geliyor-1yerluh/",
-    "sayi": 1
-   },
-   {
-    "yol": "/haber/bakanlik-bazi-plajlari-erdemli-belediyesi-ne-devretti-1bqjgf2/",
-    "sayi": 1
-   },
-   {
     "yol": "/haber/nureddin-nebati-nin-aci-gunu-nnzy74/",
+    "sayi": 1
+   },
+   {
+    "yol": "/tatil-takvimi/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-hal-kompleksleri-cikis-ucretlerine-zam-yapildi-frui8f/",
+    "sayi": 1
+   },
+   {
+    "yol": "/imsakiye/",
     "sayi": 1
    },
    {
@@ -21086,13 +21030,53 @@
     "sayi": 1
    },
    {
+    "yol": "/haber/eminevim-mersin-deki-5-inci-subesini-mezitli-de-acti-y1br6x/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-asgari-ucretin-ardindan-tarim-iscilerinin-yevmiyesi-merak-ed-74a8ne/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/toroslar-da-yeni-yil-coskusu-cumhuriyet-alani-nda-basliyor-1j9h0pr/",
+    "sayi": 1
+   },
+   {
+    "yol": "/okullar-tatil-mi/mersin/mut/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/yeni-parti-den-2027-de-degisim-ve-umut-vurgusu-1g54dcs/",
+    "sayi": 1
+   },
+   {
     "yol": "/bilgi/bu-hafta-sonu-mersinde-ne-yapilir-2027-01-02/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mezitli-agiz-ve-dis-sagligi-merkezine-bashekim-atandi-1dp3oae/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/bakanlik-bazi-plajlari-erdemli-belediyesi-ne-devretti-1bqjgf2/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/mersin-de-otomobille-carpisan-motosikletteki-2-kisiden-1-i-oldu-rvbykt/",
+    "sayi": 1
+   },
+   {
+    "yol": "/kesintiler/",
+    "sayi": 1
+   },
+   {
+    "yol": "/haber/siyer-i-nebi-yarismasi-nda-mersin-birincisine-umre-odulu-11unt0c/",
     "sayi": 1
    }
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-02T16:03:44.667Z",
+  "guncelleme": "2027-01-02T16:33:09.850Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.1
