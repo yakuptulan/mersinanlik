@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-02T04:03:16.416Z",
+ "guncelleme": "2027-01-02T04:32:39.699Z",
  "hava": {
   "akdeniz": {
    "sicaklik": 9,
@@ -110,8 +110,8 @@
    ]
   },
   "bozyazi": {
-   "sicaklik": 11,
-   "durum": "Bulutlu",
+   "sicaklik": 12,
+   "durum": "Hafif yağmurlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
@@ -182,12 +182,12 @@
    ]
   },
   "erdemli": {
-   "sicaklik": 9,
+   "sicaklik": 10,
    "durum": "Bulutlu",
    "gunler": [
     {
      "tarih": "2027-01-02",
-     "min": 9,
+     "min": 10,
      "max": 14,
      "durum": "Bulutlu"
     },
@@ -782,7 +782,7 @@
   ]
  },
  "suKesintisi": {
-  "guncelleme": "2027-01-02T04:03:32.313Z",
+  "guncelleme": "2027-01-02T04:32:45.334Z",
   "liste": [
    {
     "tur": "su",
@@ -803,7 +803,7 @@
   ]
  },
  "piyasa": {
-  "guncelleme": "2027-01-02T03:32:45.666Z",
+  "guncelleme": "2027-01-02T04:32:49.905Z",
   "kalemler": {
    "gram": {
     "alis": 5960.42,
@@ -836,9 +836,9 @@
     "degisim": 2.13
    },
    "btc": {
-    "satis": 2451111,
-    "usd": 47285,
-    "degisim": -3.99
+    "satis": 2442415,
+    "usd": 47117,
+    "degisim": -4.18
    }
   },
   "altinlar": [
@@ -971,7 +971,7 @@
     "degisim": 0.06
    }
   ],
-  "kaynakSaati": "2027-01-02 06:32:01"
+  "kaynakSaati": "2027-01-02 07:32:01"
  },
  "akaryakit": {
   "guncelleme": "2026-12-24T20:02:53.365Z",
@@ -20882,7 +20882,7 @@
   }
  },
  "okunanlar": {
-  "guncelleme": "2027-01-02T04:03:45.546Z",
+  "guncelleme": "2027-01-02T04:32:50.657Z",
   "liste": [
    {
     "yol": "/haber/kemal-arslan-in-vefati-silifke-de-uzuntu-yaratti-1l61xef/",
@@ -21007,7 +21007,7 @@
   ]
  },
  "sayac": {
-  "guncelleme": "2027-01-02T04:04:54.785Z",
+  "guncelleme": "2027-01-02T04:32:52.547Z",
   "deniz": {
    "sicaklik": 17.2,
    "dalga": 0.1
@@ -21020,20 +21020,8 @@
   }
  },
  "ucus": {
-  "guncelleme": "2027-01-02T03:32:59.521Z",
+  "guncelleme": "2027-01-02T04:33:03.649Z",
   "giden": [
-   {
-    "no": [
-     "PC1850"
-    ],
-    "havayolu": "Pegasus",
-    "yer": "Ercan",
-    "planlanan": "2027-01-02T04:05:00.000Z",
-    "tahmini": null,
-    "kapi": "103",
-    "durum": "KONTUAR KAPALI",
-    "hat": "dis"
-   },
    {
     "no": [
      "PC2081"
@@ -21043,7 +21031,7 @@
     "planlanan": "2027-01-02T04:50:00.000Z",
     "tahmini": null,
     "kapi": "105",
-    "durum": "KONTUAR AÇIK",
+    "durum": "SON ÇAĞRI",
     "hat": "ic"
    },
    {
@@ -21055,7 +21043,7 @@
     "planlanan": "2027-01-02T05:50:00.000Z",
     "tahmini": null,
     "kapi": "106",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21067,7 +21055,7 @@
     "planlanan": "2027-01-02T05:55:00.000Z",
     "tahmini": null,
     "kapi": "107",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21079,7 +21067,7 @@
     "planlanan": "2027-01-02T06:05:00.000Z",
     "tahmini": null,
     "kapi": "109",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21091,7 +21079,7 @@
     "planlanan": "2027-01-02T06:25:00.000Z",
     "tahmini": null,
     "kapi": "108",
-    "durum": "",
+    "durum": "KONTUAR AÇIK",
     "hat": "ic"
    },
    {
@@ -21465,21 +21453,57 @@
     "kapi": "107",
     "durum": "",
     "hat": "ic"
-   }
-  ],
-  "gelen": [
+   },
    {
     "no": [
-     "PC2080"
+     "XQ1702"
+    ],
+    "havayolu": "SunExpress",
+    "yer": "Stuttgart",
+    "planlanan": "2027-01-03T03:40:00.000Z",
+    "tahmini": null,
+    "kapi": "102",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2095"
     ],
     "havayolu": "Pegasus",
     "yer": "Sabiha Gökçen",
-    "planlanan": "2027-01-02T04:00:00.000Z",
+    "planlanan": "2027-01-03T03:45:00.000Z",
     "tahmini": null,
-    "kapi": "",
+    "kapi": "105",
     "durum": "",
     "hat": "ic"
    },
+   {
+    "no": [
+     "PC1850"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2027-01-03T04:15:00.000Z",
+    "tahmini": null,
+    "kapi": "103",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "XC9776"
+    ],
+    "havayolu": "Corendon Airlines",
+    "yer": "Medine",
+    "planlanan": "2027-01-03T04:30:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
+   }
+  ],
+  "gelen": [
    {
     "no": [
      "XQ9006"
@@ -21931,6 +21955,42 @@
     "havayolu": "THY",
     "yer": "İstanbul",
     "planlanan": "2027-01-03T00:45:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "PC1849"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Ercan",
+    "planlanan": "2027-01-03T03:40:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "dis"
+   },
+   {
+    "no": [
+     "PC2080"
+    ],
+    "havayolu": "Pegasus",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2027-01-03T04:20:00.000Z",
+    "tahmini": null,
+    "kapi": "",
+    "durum": "",
+    "hat": "ic"
+   },
+   {
+    "no": [
+     "VF3142"
+    ],
+    "havayolu": "AJet",
+    "yer": "Sabiha Gökçen",
+    "planlanan": "2027-01-03T04:30:00.000Z",
     "tahmini": null,
     "kapi": "",
     "durum": "",
